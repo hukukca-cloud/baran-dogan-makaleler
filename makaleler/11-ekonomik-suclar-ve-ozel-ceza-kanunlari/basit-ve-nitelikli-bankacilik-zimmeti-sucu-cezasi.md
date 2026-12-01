@@ -26,12 +26,11 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 *Bankacılık zimmeti suçu*, 5411 sayılı Bankacılık Kanunu'nun 160. maddesinde şu şekilde düzenlenmiştir:
 
-**5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
-
-Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
-
-Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
-
+> **5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
+>
+> Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
+>
+> Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
 
 5411 sayılı Bankacılık Kanunundaki bankacılık zimmeti suçu özel hüküm niteliğindedir. TCK m.247'de düzenlenen genel zimmet suçu, bankacılık zimmeti suçuna göre genel hüküm niteliğindedir. Bu nedenle, bankacılık zimmeti suçu açısından TCK m.247'nin genel hükümleri değil, 5411 sayılı kanununun 160. maddesinin özel hükümleri uygulanır.
 

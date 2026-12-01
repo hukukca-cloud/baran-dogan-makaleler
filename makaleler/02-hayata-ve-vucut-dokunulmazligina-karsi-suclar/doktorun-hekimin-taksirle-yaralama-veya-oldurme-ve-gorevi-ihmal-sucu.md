@@ -58,62 +58,59 @@ Yargıtay kararlarına göre, sanık hekim tarafından meslekî özen yükümlü
 
 **1- Doktorun taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.89 Taksirle Yaralama Suçu
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> TCK m.89 Taksirle Yaralama Suçu
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **2- Doktorun taksirle öldürme suçu ve cezası, 5237 sayılı TCK'nın 85. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.85 Taksirle Öldürme Suçu
-
-(1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.85 Taksirle Öldürme Suçu
+>
+> (1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **3- Doktorun görevi kötüye kullanma veya görevi ihmal suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Doktor Hakkında Soruşturma İzni Alınması Zorunluluğu
 
@@ -123,8 +120,7 @@ Kamu veya özel hastaneler ile diğer tüm sağlık kurumlarında çalışan hek
 
 3359 sayılı SAĞLIK HİZMETLERİ TEMEL KANUNU aşağıdaki ek 18. maddesi metni aşağıdaki gibidir
 
-"EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
-
+> "EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
 
 Kamu veya özel sağlık kuruluşunda görev yapan sanık hakkında Mesleki Sorumluluk Kurulundan, soruşturma izni istenmesi ve hukuki durumunun buna göre değerlendirilmesi gerekir. Soruşturma izni istenmeden yargılamaya devam edilmesi sanık hakkında yazılı şekilde hüküm kurulması hukuka aykırı olup kararın bozulması nedenidir.
 

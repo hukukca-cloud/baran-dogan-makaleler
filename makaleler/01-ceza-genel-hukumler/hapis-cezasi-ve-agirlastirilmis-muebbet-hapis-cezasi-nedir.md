@@ -6,7 +6,7 @@ ust_grup: "Ceza ve Ceza Muhakemesi Hukuku"
 site_kategorisi: ceza-hukuku
 kaynak_url: https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir
 yayim_tarihi: 2020-10-28
-son_guncelleme: 2024-01-23
+son_guncelleme: 2026-11-20
 anilan_maddeler: ["TCK 49", "TCK 45", "TCK 157", "TCK 46", "TCK 47", "TCK 48", "TCK 328/2", "TCK 330/2", "TCK 335/2", "TCK 337/2", "TCK 323/3", "TCK 326"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
@@ -154,6 +154,8 @@ Süreli hapis cezasının alt ve üst sınırı kanunda her suç için ayrı ayr
 Suçun hapis cezasının alt sınırının belirlenmediği hallere TCK m.196 metni örnek gösterilebilir: "*Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.*" Madde metninden de anlaşılacağı üzere, suçun cezasının üst sınırı 6 ay olarak belirlenmesine rağmen alt sınırının cezası belirlenmemiştir. Alt sınırı bu şekilde kanunda açıkça belirlenmemiş olan tüm suçların hapis cezasının alt sınırı TCK m.49 gereği **bir ay** olarak kabul edilir.
 
 Suçun hapis cezasının üst sınırının belirlenmediği hallere TCK m.188'de düzenlenen uyuşturucu ticareti suçu örnek verilebilir. Madde metninde uyuşturucu ticareti suçunun cezası "...**on yıldan az olmamak** üzere hapis ve bin günden yirmibin güne kadar adlî para cezası" olarak belirlenmiştir. Görüldüğü üzere bu kez alt sınırı 10 yıl olarak belirlenmesine rağmen suçun hapis cezasının üst sınırı belirlenmemiştir. Üst sınırın kanunda açıkça belirtilmediği hallerde suçun hapis cezasının üst sınırı TCK m.49 gereği **20 yıl** olarak kabul edilecektir.
+
+Kural olarak süreli hapis cezalarına mahkûm edilmiş olanlar cezalarının yarısını infaz kurumunda çektikleri takdirde koşullu salıverilmeden yararlanabilirler (5275 sayılı CGTİHK m.107/2). Birden fazla süreli hapis cezasına mahkûmiyet hâlinde cezaevinde geçirilecek süre en fazla yirmisekiz (28) yıldır (5275 sayılı CGTİHK m.107/3-e). Örneğin, farklı suçlardan toplam 90 yıl hapis cezasına mahkum edilen kişi cezaevinde 28 yıl kaldıktan sonra hakkında koşullu salıverme kararı verilir.
 
 Süreli hapis cezası ikiye ayrılır:
 

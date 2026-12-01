@@ -26,12 +26,11 @@ Sosyal medya veya internet üzerinden işlenen özel hayatın gizliliğini ihlal
 
 Özel hayatın gizliliğini ihlal suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet ve sosyal medya üzerinden işlenen her türlü özel hayatın gizliliğini ihlal suçu TCK m.134 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.134**
-
-(1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-(2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> (1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 ## İnternet Üzerinden Özel Hayatın Gizliliğini İhlal Suçunun Unsurları
 

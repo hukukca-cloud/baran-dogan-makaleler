@@ -152,12 +152,11 @@ Tankerde ele geçirilen mazotla ilgili olarak Tüpraş tarafından düzenlenen 2
 
 *Bankacılık zimmeti suçu*, 5411 sayılı Bankacılık Kanunu'nun 160. maddesinde şu şekilde düzenlenmiştir:
 
-**5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
-
-Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
-
-Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
-
+> **5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
+>
+> Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
+>
+> Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
 
 5411 sayılı Bankacılık Kanunundaki bankacılık zimmeti suçu özel hüküm niteliğindedir. TCK m.247'de düzenlenen genel zimmet suçu, bankacılık zimmeti suçuna göre genel hüküm niteliğindedir. Bu nedenle, bankacılık zimmeti suçu açısından TCK m.247'nin genel hükümleri değil, 5411 sayılı kanununun 160. maddesinin özel hükümleri uygulanır.
 
@@ -552,17 +551,16 @@ Defter ve belgeleri gizleme suçu, varlığı noter tasdik kayıtları veya sair
 
 213 sayılı Vergi Usul Kanunu (VUK) 359. maddesinde; “Defter, Kayıt ve Belgeleri Gizleme (İbraz Etmeme) Suçu” şu şekilde düzenlenmiştir:
 
-**Kaçakçılık Suçları ve Cezaları**
-
-**VUK Madde 359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
-
+> **Kaçakçılık Suçları ve Cezaları**
+>
+> **VUK Madde 359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
 
 ## Defter, Kayıt veya Belgeleri Gizleme (İbraz Etmeme) Suçu Unsurları ve Cezası
 
@@ -595,18 +593,17 @@ Defter, kayıt ve belgeleri gizleme (ibraz etmeme) suçunun vücut bulması içi
 
 Vergi müfettişlerinin vergi incelemesini nerde yapacağı, yani defter, kayıt ve belgeleri nerde inceleyeceği 213 sayılı VUK'nin 139. maddesinde düzenlenmiştir:
 
-**VUK Madde 139**
-
-Vergi incelemeleri, esas itibariyle dairede yapılır.
-
-İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
-
-İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
-
-İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
-
-Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
-
+> **VUK Madde 139**
+>
+> Vergi incelemeleri, esas itibariyle dairede yapılır.
+>
+> İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
+>
+> İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
+>
+> İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
+>
+> Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
 
 Defter, kayıt veya belgelerin ibraz edilmesi için vergi mükellefine 15 günden aşağı olmamak şartıyla bir süre verilir. Bu süreyi, tebliği yapacak olan vergi idaresi belirler ve ilgiliye tebliğ eder (VUK m.14).
 
@@ -727,17 +724,13 @@ Fiyatları etkileme suçunun cezası nedir? İşçi ücretlerinin veya besin (yi
 
 **Fiyatları etkileme suçu**, 5237 sayılı TCK'nın 237. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Fiyatları etkileme suçu
+> Fiyatları etkileme suçu
 
+> Madde 237- (1) İşçi ücretlerinin veya besin veya malların değerlerinin artıp eksilmesi sonucunu doğurabilecek bir şekilde ve bu maksatla yalan haber veya havadis yayan veya sair hileli yollara başvuran kimseye bir yıldan üç yıla kadar hapis ve adlî para cezası verilir.
 
-Madde 237- (1) İşçi ücretlerinin veya besin veya malların değerlerinin artıp eksilmesi sonucunu doğurabilecek bir şekilde ve bu maksatla yalan haber veya havadis yayan veya sair hileli yollara başvuran kimseye bir yıldan üç yıla kadar hapis ve adlî para cezası verilir.
+> (2) Fiil sonucu besin veya malların değerleri veya işçi ücretleri artıp eksildiği takdirde ceza yarısı oranında artırılır.
 
-
-(2) Fiil sonucu besin veya malların değerleri veya işçi ücretleri artıp eksildiği takdirde ceza yarısı oranında artırılır.
-
-
-(3) Fail, ruhsatlı simsar veya borsa tellalı ise ceza ayrıca yarısı oranında artırılır.
-
+> (3) Fail, ruhsatlı simsar veya borsa tellalı ise ceza ayrıca yarısı oranında artırılır.
 
 ## Fiyatları Etkileme Suçunun Unsurları
 
@@ -975,11 +968,9 @@ Kamuya gerekli şeylerin yokluğuna neden olma suçu cezası nedir? Kamu kurum v
 
 **Kamuya gerekli şeylerin yokluğuna neden olma suçu**, 5237 sayılı TCK'nın 238. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamuya gerekli şeylerin yokluğuna neden olma suçu
+> Kamuya gerekli şeylerin yokluğuna neden olma suçu
 
-
-Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
-
+> Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
 
 ## Kamuya Gerekli Şeylerin Yokluğuna Neden Olma Suçunun Unsurları
 
@@ -1322,8 +1313,7 @@ Kaçakçılık suçu teşkil eden fiiller derli toplu bir şekilde 5607 sayılı
 
 Buna göre, ithalat kaçakçılığı şeklindeki gümrük kaçakçılığı suçunun temel cezası şu şekildedir:
 
-Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
-
+> Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
 
 Failin ithalat kaçakçılığı suçu nedeniyle md.3/1 gereği cezalandırılabilmesi için, ithal edilen eşyanın “ithali yasak olmayan eşyalardan” olması gerekir. Fail, ithali serbest olan ancak gümrük işlemlerine tabi tutulmayan eşyayı ülkeye sokmaya çalışmaktadır. Örneğin, cep telefonlarının Türkiye’ye ithal edilmesi serbesttir. Ancak, gümrük işlemlerini tabi tutulmadan ülkeye cep telefonu sokmak ithalat kaçakçılığı suçunu meydana getirir.
 
@@ -1598,11 +1588,9 @@ Mal veya hizmet satımından kaçınma suçunun cezası nedir? Belli bir mal vey
 
 **Mal veya hizmet satımından kaçınma suçu**, 5237 sayılı TCK'nın 240. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Mal veya hizmet satımından kaçınma suçu
+> Mal veya hizmet satımından kaçınma suçu
 
-
-Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Mal veya Hizmet Satımından Kaçınma Suçunun Unsurları
 
@@ -1662,43 +1650,42 @@ Marka hakkına tecavüz fiili, bir markanın sahibi olmaksızın veyahut marka s
 
 Marka hakkına tecavüz suçu 6769 sayılı yasanın 30/1. maddesinde düzenlenmiştir:
 
-**6769 sayılı Kanun m.30**
-
-Madde 30- (1) **Başkasına ait marka hakkına iktibas veya iltibas suretiyle tecavüz
-ederek mal üreten veya hizmet sunan, satışa arz eden veya satan, ithal ya da ihraç eden, ticari
-amaçla satın alan, bulunduran, nakleden veya depolayan kişi bir yıldan üç yıla kadar hapis ve
-yirmi bin güne kadar adli para cezası ile cezalandırılır.**
-
-(2) Marka koruması olduğunu belirten işareti mal veya ambalaj üzerinden yetkisi
-
-olmadan kaldıran kişi, bir yıldan üç yıla kadar hapis ve beş bin güne kadar adli para cezası ile
-
-cezalandırılır.
-
-(3) Yetkisi olmadığı hâlde başkasına ait marka hakkı üzerinde devretmek, lisans veya
-
-rehin vermek suretiyle tasarrufta bulunan kişi iki yıldan dört yıla kadar hapis ve beş bin güne
-
-kadar adli para cezası ile cezalandırılır.
-
-(4) Bu maddede yer alan suçların bir tüzel kişinin faaliyeti çerçevesinde işlenmesi
-
-hâlinde ayrıca bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(5) Bu maddede yer alan suçlardan dolayı cezaya hükmedebilmek için markanın
-
-Türkiye’de tescilli olması şarttır.
-
-(6) Bu maddede yer alan suçların soruşturulması ve kovuşturulması şikâyete bağlıdır.
-
-(7) Başkasının hak sahibi olduğu marka taklit edilerek üretilmiş malı, satışa arz eden
-
-veya satan kişinin bu malı nereden temin ettiğini bildirmesi ve bu suretle üretenlerin ortaya
-
-çıkarılmasını ve üretilmiş mallara elkonulmasını sağlaması hâlinde hakkında cezaya
-
-hükmolunmaz.
-
+> **6769 sayılı Kanun m.30**
+>
+> Madde 30- (1) **Başkasına ait marka hakkına iktibas veya iltibas suretiyle tecavüz
+> ederek mal üreten veya hizmet sunan, satışa arz eden veya satan, ithal ya da ihraç eden, ticari
+> amaçla satın alan, bulunduran, nakleden veya depolayan kişi bir yıldan üç yıla kadar hapis ve
+> yirmi bin güne kadar adli para cezası ile cezalandırılır.**
+>
+> (2) Marka koruması olduğunu belirten işareti mal veya ambalaj üzerinden yetkisi
+>
+> olmadan kaldıran kişi, bir yıldan üç yıla kadar hapis ve beş bin güne kadar adli para cezası ile
+>
+> cezalandırılır.
+>
+> (3) Yetkisi olmadığı hâlde başkasına ait marka hakkı üzerinde devretmek, lisans veya
+>
+> rehin vermek suretiyle tasarrufta bulunan kişi iki yıldan dört yıla kadar hapis ve beş bin güne
+>
+> kadar adli para cezası ile cezalandırılır.
+>
+> (4) Bu maddede yer alan suçların bir tüzel kişinin faaliyeti çerçevesinde işlenmesi
+>
+> hâlinde ayrıca bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (5) Bu maddede yer alan suçlardan dolayı cezaya hükmedebilmek için markanın
+>
+> Türkiye’de tescilli olması şarttır.
+>
+> (6) Bu maddede yer alan suçların soruşturulması ve kovuşturulması şikâyete bağlıdır.
+>
+> (7) Başkasının hak sahibi olduğu marka taklit edilerek üretilmiş malı, satışa arz eden
+>
+> veya satan kişinin bu malı nereden temin ettiğini bildirmesi ve bu suretle üretenlerin ortaya
+>
+> çıkarılmasını ve üretilmiş mallara elkonulmasını sağlaması hâlinde hakkında cezaya
+>
+> hükmolunmaz.
 
 ## Marka Hakkına Tecavüz Suçunun Unsurları
 
@@ -2661,49 +2648,48 @@ Vergi suçları arasında VUK md.359/b’de yer alan **sahte belge düzenleme ve
 
 213 sayılı Vergi Usul Kanunu (VUK) 359. maddesinde; "sahte belge düzenleme ve kullanma suçu" ile "muhteviyatı itibariyle yanıltıcı belge düzenleme ve kullanma suçu" şu şekilde düzenlenmiştir:
 
-**Kaçakçılık Suçları ve Cezaları**
-
-Madde 359
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti
-
-bulunan;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya
-
-kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı
-
-gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen
-
-veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-
-1. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya **muhteviyatı itibariyle
-yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar**,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter
-
-tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine
-
-yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında
-
-gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu
-
-muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge
-
-ise, muhteviyatı itibariyle yanıltıcı belgedir.
-
-b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti
-
-bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka
-
-yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini
-
-tamamen veya kısmen **sahte olarak düzenleyenler veya bu belgeleri kullananlar**, üç yıldan sekiz
-
-yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde
-
-bunlar varmış gibi düzenlenen belge, sahte belgedir.
-
+> **Kaçakçılık Suçları ve Cezaları**
+>
+> Madde 359
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti
+>
+> bulunan;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya
+>
+> kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı
+>
+> gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen
+>
+> veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+>
+> 1. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya **muhteviyatı itibariyle
+> yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar**,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter
+>
+> tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine
+>
+> yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında
+>
+> gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu
+>
+> muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge
+>
+> ise, muhteviyatı itibariyle yanıltıcı belgedir.
+>
+> b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti
+>
+> bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka
+>
+> yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini
+>
+> tamamen veya kısmen **sahte olarak düzenleyenler veya bu belgeleri kullananlar**, üç yıldan sekiz
+>
+> yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde
+>
+> bunlar varmış gibi düzenlenen belge, sahte belgedir.
 
 ## Sahte Belge Düzenleme veya Kullanma Suçu Unsurları ve Cezası
 
@@ -3378,22 +3364,21 @@ Suçtan kaynaklanan malvarlığı değerlerini aklama suçu (kara para aklama su
 
 Kara para aklama suçu, 5237 sayılı TCK'nın 282. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.282**
-
-**Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçu**
-
-(1) Alt sınırı altı ay veya daha fazla hapis cezasını gerektiren bir suçtan kaynaklanan malvarlığı değerlerini, yurt dışına çıkaran veya bunların gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi, üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(2) Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Bu suçun, kamu görevlisi tarafından veya belli bir meslek sahibi kişi tarafından bu mesleğin icrası sırasında işlenmesi halinde, verilecek hapis cezası yarı oranında artırılır.
-
-(4) Bu suçun, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.
-
-(5) Bu suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(6) Bu suç nedeniyle kovuşturma başlamadan önce suç konusu malvarlığı değerlerinin ele geçirilmesini sağlayan veya bulunduğu yeri yetkili makamlara haber vererek ele geçirilmesini kolaylaştıran kişi hakkında bu maddede tanımlanan suç nedeniyle cezaya hükmolunmaz.
-
+> **TCK m.282**
+>
+> **Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçu**
+>
+> (1) Alt sınırı altı ay veya daha fazla hapis cezasını gerektiren bir suçtan kaynaklanan malvarlığı değerlerini, yurt dışına çıkaran veya bunların gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi, üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (2) Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) Bu suçun, kamu görevlisi tarafından veya belli bir meslek sahibi kişi tarafından bu mesleğin icrası sırasında işlenmesi halinde, verilecek hapis cezası yarı oranında artırılır.
+>
+> (4) Bu suçun, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (5) Bu suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (6) Bu suç nedeniyle kovuşturma başlamadan önce suç konusu malvarlığı değerlerinin ele geçirilmesini sağlayan veya bulunduğu yeri yetkili makamlara haber vererek ele geçirilmesini kolaylaştıran kişi hakkında bu maddede tanımlanan suç nedeniyle cezaya hükmolunmaz.
 
 ## Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçunda Öncül Suç Kavramı
 
@@ -3657,19 +3642,18 @@ Vergi kaçakçılığı suçları, 213 sayılı Vergi Usul Kanunu'nun (VUK) 359.
 
 Vergi kaçakçılığı suçları, Vergi Usul Kanunu'nun (VUK) 359. maddesinde şu şekilde düzenlenmiştir:
 
-**VUK m.359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
-
-b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
-
-c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
-
+> **VUK m.359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
+>
+> b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
+>
+> c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
 
 ### Vergi Kaçakçılığı Suçunda Etkin Pişmanlık Ceza İndirimi
 

@@ -24,11 +24,9 @@ TCK 196'da yer alan usulsüz ölü gömülmesi suçunun cezası nedir? Habersiz,
 
 **Usulsüz Ölü Gömülmesi Suçu**, 5237 sayılı TCK'nın 196. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Usulsüz Ölü Gömülmesi
+> Usulsüz Ölü Gömülmesi
 
-
-Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 ## Usulsüz Ölü Gömülmesi Suçunun Unsurları
 

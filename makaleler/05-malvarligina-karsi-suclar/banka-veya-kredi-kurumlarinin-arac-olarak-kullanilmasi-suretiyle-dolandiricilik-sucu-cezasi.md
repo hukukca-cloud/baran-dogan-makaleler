@@ -26,16 +26,15 @@ Banka veya kredi kurumlarının araç olarak kullanılması suretiyle nitelikli 
 
 Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-f bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Banka veya Kredi Kurumlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 
@@ -53,8 +52,7 @@ Nitelikli dolandırıcılık suçunun bu şeklinde, dikkat edilmesi gereken husu
 
 Failin aldatma teşkil eden eylemi işledikten sonra bankayı bir ödeme aracı olarak kullanması halinde banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Örneğin, facebook, twitter, instagram vb. sosyal medya uygulamaları üzerinden ulaştığı mağdura "bana 1000 tl gönderirsen sana iphone telefon gönderirim" diyerek mağduru aldatan fail, mağduru ikna ettikten sonra, mağdurun parayı banka üzerinden kendisine göndermesini sağladığında banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Çünkü, banka bir aldatma aracı olarak kullanılmamış, sadece ödeme aracı olarak kullanılmıştır.
 
-Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
-
+> Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
 
 Başkasına ait banka veya kredi kartının haksız bir şekilde ele geçirilerek hesaplardan para çekilmesi TCK m.158/1-f'de düzenlenen nitelikli dolandırıcılık suçu değil, TCK 245. maddede düzenlenen Banka veya Kredi Kartının İzinsiz Kullanılması suçu oluşur.
 

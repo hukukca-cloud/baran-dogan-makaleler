@@ -38,5 +38,8 @@ Türkiye, 16 Numaralı Ek Protokolü 20 Aralık 2013 tarihinde imzalamıştı an
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/bireysel-basvuru/aihs-ek-16-nolu-protokolun-kapsami-nedir*

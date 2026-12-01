@@ -43,15 +43,13 @@ Yasadışı PKK örgütünün simgesinin veya liderinin resminin taşınması Ya
 
 5237 sayılı TCK'da "aleniyet" pek çok suçun unsuru olduğu gibi suçu ve suçluyu övmenin de unsuru olarak düzenlenmiştir. Aleniyet unsurunun gerçekleştiğinden bahsedebilmek için başkalarının fiilin işlendiği yerde bulunması yeterli olmayıp, övme fiilinin belirlenemeyen sayıda kişi tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekir. Örneğin, youtube, twitter, facebook, instagram gibi sosyal medya hesapları üzerinden hesap ayarları herkese açık bir şekilde işlenen övme fiilleri suça vücut verir. Ayrıca, gazete köşesi, internet sitesi vb. üzerinden yazılan yazılar, sokakta açılan pankartlar, hoparlör kullanarak vb. yollarla yapılan övme fiillerinde de aleniyetin gerçekleştiği kabul edilmektedir. Yargıtay da dar bir çerçevede kalan fiillerin aleniyet şartını içermemesi nedeniyle suç teşkil etmeyeceğine karar vermektedir:
 
-Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
-
+> Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
 
 **3. Açık ve Yakın Tehlike:**
 
 Suç ve suçluyu övme, somut bir tehlike suçudur. Çünkü, kamu düzeni açısından açık ve yakın bir tehlikenin ortaya çıkması şartı, suçun "objektif cezalandırılabilme şartı" olarak kabul edilmiştir. Yargıtay kararlarında da "objektif cezalandırma şartı"na değinilmektedir:
 
-Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
-
+> Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
 
 Açık ve yakın tehlike kavramı, unsurları tamamlanan suçun cezalandırılabilmesi için zorunlu bir şart olduğu halde; yargı uygulamasında açık ve yakın tehlikenin teorik bir tanımından kaçınılmaktadır. Suç özgülünde açıklık, kamu düzenini bozacak derecede bir tehlikenin mevcudiyetini; yakınlık ise, tehlikenin kamu düzenine zarar verme ihtimalinin yakın olması anlamına gelir.
 

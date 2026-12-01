@@ -24,29 +24,23 @@ Dilencilik suçu cezası nedir? Dilencilik yapmak suç mu? Dilencilik yaptırma 
 
 **Dilencilik yaptırma suçu**, 5237 sayılı TCK'nın 229. maddesinde "Genel Ahlaka Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Dilencilik Suçu
+> Dilencilik Suçu
 
+> Madde 217- (1) Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilencilikte araç olarak kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 217- (1) Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilencilikte araç olarak kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu suçun üçüncü derece dahil kan veya kayın hısımları ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır.
 
-
-(2) Bu suçun üçüncü derece dahil kan veya kayın hısımları ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır.
-
-
-(3) (3) Bu suçun örgüt faaliyeti çerçevesinde işlenmiş olması halinde, verilecek ceza bir kat artırılır.
-
+> (3) (3) Bu suçun örgüt faaliyeti çerçevesinde işlenmiş olması halinde, verilecek ceza bir kat artırılır.
 
 Dilencilik yaptırtmak suç iken, dilencilik yapmak suç olarak değil, 5326 sayılı Kabahatlar Kanunu m.33'te kabahat olarak düzenlenmiştir:
 
-Dilencilik
+> Dilencilik
 
-
-Madde 33 - (1) Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir. Ayrıca, dilencilikten
-elde edilen gelire elkonularak mülkiyetin kamuya geçirilmesine karar verilir.
-
-(2) Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk veya belediye zabıta görevlileri,
-mülkiyetin kamuya geçirilmesine mülkî amir veya belediye encümeni karar verir.
-
+> Madde 33 - (1) Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir. Ayrıca, dilencilikten
+> elde edilen gelire elkonularak mülkiyetin kamuya geçirilmesine karar verilir.
+>
+> (2) Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk veya belediye zabıta görevlileri,
+> mülkiyetin kamuya geçirilmesine mülkî amir veya belediye encümeni karar verir.
 
 ## Dilencilik Yaptırma Suçunun Unsurları
 
@@ -54,8 +48,7 @@ Madde gerekçesine göre; çocukları, fiziksel veya zihinsel engellileri dilenc
 
 Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilendirmek maddenin birinci fıkrasında suç olarak tanımlanmıştır. 5237 sayılı TCK'nın 6. maddesine göre çocuk; "henüz onsekiz yaşını doldurmamış kişi" olarak kabul edilmektedir. Örneğin, çocuğuna mendil sattırarak gelir elde etmeye çalışan anne baba kötü muamele suçu işlemiş olur. Oysa, çocuğunu trafik ışıklarında tutarak geçen araçlardan para isteten anne baba dilencilik suçu işlemiş olur.
 
-Dilencilik yapan tanık Ş.T.'nin dosyada mevcut onaysız fotokopiden ibaret özürlü kimlik belgesine göre, %80 oranında ortopedik özürlü olduğunun belirtilmesine göre, TCK'nın 229/1. maddesi uyarınca beden veya ruh bakımından kendini idare edip edemediğinin tespiti bakımından yöntemince sağlık kurulu raporu alınmadan, eksik inceleme ile karar verilmesi, bozma nedenidir (Y2CD-K.2013/17198)
-
+> Dilencilik yapan tanık Ş.T.'nin dosyada mevcut onaysız fotokopiden ibaret özürlü kimlik belgesine göre, %80 oranında ortopedik özürlü olduğunun belirtilmesine göre, TCK'nın 229/1. maddesi uyarınca beden veya ruh bakımından kendini idare edip edemediğinin tespiti bakımından yöntemince sağlık kurulu raporu alınmadan, eksik inceleme ile karar verilmesi, bozma nedenidir (Y2CD-K.2013/17198)
 
 Suçun üçüncü derece dahil kan (anne, baba, amca, dayı vs.) veya kayın hısımları (kayınbirader, kaynana, gelin vs.) ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır. Örneğin; çocuğunu dilendiren anne babanın cezası 1/2 oranında arttırılarak verilecektir.
 

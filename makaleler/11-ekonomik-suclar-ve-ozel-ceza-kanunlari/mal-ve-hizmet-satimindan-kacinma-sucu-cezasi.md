@@ -24,11 +24,9 @@ Mal veya hizmet satımından kaçınma suçunun cezası nedir? Belli bir mal vey
 
 **Mal veya hizmet satımından kaçınma suçu**, 5237 sayılı TCK'nın 240. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Mal veya hizmet satımından kaçınma suçu
+> Mal veya hizmet satımından kaçınma suçu
 
-
-Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Mal veya Hizmet Satımından Kaçınma Suçunun Unsurları
 

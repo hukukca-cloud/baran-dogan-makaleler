@@ -24,14 +24,11 @@ Resmen teslim olunan mala elkonulması ve bozulması suçunun cezası nedir? Tes
 
 **Resmen teslim olunan mala elkonulması ve bozulması suçu**, 5237 sayılı TCK'nın 290. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Resmen teslim olunan mala elkonulması ve bozulması suçu
+> Resmen teslim olunan mala elkonulması ve bozulması suçu
 
+> Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
-
+> (2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
 
 ## Resmen Teslim Olunan Mala Elkonulması ve Bozulması Suçunun Unsurları
 

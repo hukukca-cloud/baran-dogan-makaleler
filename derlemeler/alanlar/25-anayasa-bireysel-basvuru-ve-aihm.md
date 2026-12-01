@@ -80,29 +80,21 @@ AİHM’in verdiği ihlal kararlarının yerel mahkemelerce kabul edilmemesinin 
 
 Yargılamanın Yenilenmesi konusu 5271 sayılı Ceza Muhakemeleri kanunun 311. Maddesinde düzenlenmiştir.
 
-“Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
+> “Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
 
+> a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
 
-a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
+> b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
 
+> c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
 
-b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
+> d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
 
+> e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
 
-c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
+> **f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
 
-
-d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
-
-
-e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
-
-
-**f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
-
-
-(2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
-
+> (2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
 
 Bu makalede, CMK 311. Maddesinde sayılan Yargılamanın Yenilenmesini gerektiren diğer nedenler üzerinde durulmayıp, sadece 311/f fıkrasında belirtilen, Avrupa İnsan Hakları Sözleşmesinin veya eki protokollerin ihlali suretiyle verildiği tespit edilen kararlar ile dostane çözüm veya tek taraflı deklarasyon sonucunda verilen düşme kararları sonrasında yapılacak yeniden yargılama ve AYM kararları sonrasında yapılacak yeniden yargılama konusu incelenecektir.
 
@@ -132,8 +124,7 @@ Bilindiği üzere 12 Eylül 2012 tarihinden sonra verilen ya da kesinleşen kara
 
 6126 Sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Kanunun 50. Maddesini 2. Fıkrası şöyledir:
 
-“Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
-
+> “Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
 
 Yasanın düzenlemesinde görüleceği üzere, Anayasa Mahkemesi bireysel başvuru sonucunda yaptığı yargılama sonucunda üç şekilde karar verebilir;
 
@@ -210,6 +201,9 @@ Ek 16 Numaralı Protokol’e göre, taraf devletlerin yüksek mahkemeleri, önle
 Türkiye, 16 Numaralı Ek Protokolü 20 Aralık 2013 tarihinde imzalamıştı ancak henüz onaylamadı. Bu nedenle Türkiye’deki yüksek mahkemeler için henüz böyle bir imkan bulunmuyor. Ancak, protokol Türkiye açısından da uygulanmaya başlandığında Yargıtay, Danıştay, Anayasa Mahkemesi gibi yüksek mahkemeler AİHM'den danışma görüşü isteyebilecektir.
 
 ## Footnotes
+
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
 
 
 ---
@@ -742,15 +736,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Düşünce ve ifade özgürlüğü**, TC Anayasasının 26/1  ve Avrupa İnsan Hakları Sözleşmesinin 10. maddesinde düzenlenmiştir. *Düşünce ve ifade özgürlüğü hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-Düşünceyi açıklama ve yayma hürriyeti
+> Düşünceyi açıklama ve yayma hürriyeti
+>
+> ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
 
-ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
-
-
-AİHS m.10 İfade Özgürlüğü
-
-Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
-
+> AİHS m.10 İfade Özgürlüğü
+>
+> Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
 
 ## DÜŞÜNCE VE İFADE ÖZGÜRLÜĞÜ HAKKININ İHLALİ İLE İLGİLİ ANAYASA MAHKEMESİ KARARLARI
 
@@ -1406,6 +1398,9 @@ Mahkeme’nin değerlendirmesine göre, TCK’nin 314. maddesinden (örgüt üye
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -1422,15 +1417,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Özel hayata ve aile hayatına saygı hakkı**, TC Anayasası m.20  ve Avrupa İnsan Hakları Sözleşmesinin 8. maddesinde düzenlenmiştir. *Özel hayata ve aile hayatına saygı hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-ANAYASA MADDE 20 - Özel hayatın gizliliği
+> ANAYASA MADDE 20 - Özel hayatın gizliliği
+>
+> Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
 
-Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
-
-
-AİHS m.8 - Özel ve aile hayatına saygı hakkı
-
-Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
-
+> AİHS m.8 - Özel ve aile hayatına saygı hakkı
+>
+> Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
 
 Özel hayata ve aile hayatına saygı hakkının ihlal edilmesi halinde, kimi zaman özel hayatın gizliliğini ihlal suçu da vücut bulabilir.
 

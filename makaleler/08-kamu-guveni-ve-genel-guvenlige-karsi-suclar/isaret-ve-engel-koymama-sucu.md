@@ -24,11 +24,9 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **İşaret ve engel koymama suçu**, 5237 sayılı TCK'nın 178. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İşaret ve engel koymama suçu
+> İşaret ve engel koymama suçu
 
-
-Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İşaret ve Engel Koymama Suçunun Unsurları
 

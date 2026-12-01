@@ -814,8 +814,7 @@ Hemen belirtmek gerekir ki, istinaf ve temyiz olağan kanun yolları olduğundan
 
 İstinaf dilekçesinde hiçbir sebep gösterilmediği taktirde, istinaf mahkemesi sadece kamu düzenini ilgilendiren konularla sınırlı bir istinaf incelemesi yapacaktır (HMK m.355).
 
-HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
-
+> HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
 
 Kural olarak istinaf sebeplerinin istinaf dilekçesinde gösterilmesi gerekir. Ancak istinaf süresi içinde verilecek bir ek dilekçe ile istinaf dilekçesindeki sebeplere ek sebepler ilave edilebilir. İstinaf süresi içinde yapılan ek talepler istinaf incelemesine konu edilmek zorundadır (Y9HD-K.2022/5207)
 
@@ -1097,8 +1096,7 @@ Temyiz süresini kaçıran taraf, hükmü katılma yoluyla temyiz edebilir (HMK 
 
 asıl temyiz eden kişi  temyiz talebinden feragat eder veya talebi Yargıtay tarafından esasa girilmeden reddedilirse, katılma yolu ile başvuranın temyiz talebi de reddedilir (HMK m.348/2).
 
-Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
-
+> Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
 
 ### Temyiz Başvurusu Nasıl Yapılır?
 
@@ -1106,8 +1104,7 @@ Davasız yargılama olmaz ilkesi gereği, temyiz incelemesi yapılabilmesi için
 
 *Temyiz başvurusu*,  kararı veren İstinaf Mahkemesi'ne bir temyiz dilekçesi verilerek yapılır.
 
-25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
-
+> 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
 
 ### Temyiz Başvurusunda Gerekçe Gösterilmesi Gerekir mi?
 
@@ -1115,11 +1112,9 @@ Kural olarak temyiz dilekçesi temyiz nedenlerini ve gerekçesini içermelidir (
 
 Tarafların temyiz konusu etmediği konular kanunun açık hükmüne aykırı değilse, Yargıtay tarafından kendiliğinden inceleme konusu yapılamaz. Örneğin, maddi ve manevi tazminat davasında davalı aleyhine tazminat miktarı düşük belirlenmesine rağmen, davacı bu durumu temyiz konusu yapmadığı taktirde Yargıtay tazminat miktarını kendiliğinden bozma konusu yapamayacaktır.
 
-Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
+> Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
 
-
-Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
-
+> Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
 
 ### Temyiz Edilebilecek/Edilemeyecek Kararlar Nelerdir?
 
@@ -1133,14 +1128,12 @@ Yargıtay’a temyiz başvurusu koşulları şunlardır (HMK m.362):
 - İlk derece mahkemeleri arasındaki yetki, görev, merci tayinine dair istinaf mahkemesi tarafından verilen kararlar kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 - Çekişmesiz yargı işlerine dair verilen yerel mahkeme kararlarına dair istinaf mahkemesi kararları kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
-
+> Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
 
 - Soybağına ilişkin davalar hariç olmak üzere, nüfus kayıtlarının düzeltilmesine ilişkin davalara dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılmaz.
 - İhtiyati tedbir, ihtiyati haciz gibi geçici koruma kararlarına dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
-
+> 6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
 
 ### İstinaf Yoluna Başvurmayan Temyiz Yoluna Başvurabilir mi?
 
@@ -1971,13 +1964,11 @@ Tensip zaptı, açılan davanın mahiyeti, yargılama usulü ve mahkemece alına
 
 Tensip zaptıyla bazı işlemler için kesin süre verilmesi mümkün değildir. Örneğin, tarafların tanık listesini sunması için tensip zaptıyla kesin süre verilemez:
 
-Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
-
+> Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
 
 Dava şartlarındaki eksiklik gibi bazı hallerde ise mahkemenin tensip zaptıyla kesin süre vermesi zorunluluktur. Örneğin, dava harç ve giderlerinin yatırılmadığı hallerde mahkeme tensip zaptıyla davacıya kesin süre vermelidir:
 
-Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
-
+> Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
 
 ### Tensip Zaptında Bozma İbaresi Nedir?
 
@@ -3979,18 +3970,17 @@ Hükmolunan taşınırın değeri, borsa veya ticaret odalarından, olmıyan yer
 
 **İtirazın iptali davası**, İcra İflas Kanununun (İİK) 67. maddesinde şu şekilde düzenlenmiştir:
 
-**İcra İflas Kanunu m.67**
-
-Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
-
-Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
-
-İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
-
-Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
-
-Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
-
+> **İcra İflas Kanunu m.67**
+>
+> Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+>
+> Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
+>
+> İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
+>
+> Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
+>
+> Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
 
 (HGK-K.2022/694)
 
@@ -4223,16 +4213,15 @@ Borçlunun takibe yaptığı itirazına karşı alacaklı tarafından itirazın 
 
 İtirazın kesin kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68'de şu şekilde düzenlenmiştir:
 
-**İtirazın kesin kaldırılması İİK Madde 68**
-
-Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
-
-Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
-
-İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
-
-İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
-
+> **İtirazın kesin kaldırılması İİK Madde 68**
+>
+> Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
+>
+> Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
+>
+> İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
+>
+> İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
 
 (HGK-K.2022/420)
 
@@ -4246,14 +4235,13 @@ Takip konusu alacağın İİK’nın 68-68/a maddelerinde sayılan belgelerden b
 
 İtirazın geçici kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68/a'da şu şekilde düzenlenmiştir:
 
-**İtirazın geçici olarak kaldırılması İİK Madde 68/a**
-
-Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
-
-Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
-
-Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
-
+> **İtirazın geçici olarak kaldırılması İİK Madde 68/a**
+>
+> Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
+>
+> Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
+>
+> Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
 
 (Y12HD-K.2015/30388)
 
@@ -4586,20 +4574,17 @@ Tasarrufun iptali davası, İİK.’nın 277. ve devamı maddelerinde düzenlenm
 
 a) Tasarrufun iptali davası açılabilmesi için, öncelikle alacaklı ile borçlu arasında gerçek bir borç ilişkisi mevcut olmalıdır. Tasarrufun iptali davası, borçluya ve malı borçludan devralan üçüncü kişiye karşı açılacağından, bu şekilde üçüncü kişinin hukuki güvenliği korunmak istenmiştir. Davacı alacaklı ile davalı borçlu arasında doğan borç ilişkisi gerçek bir hukuki ilişkiye dayanmıyorsa buna bağlı tasarrufun iptali davası açılamaz.
 
-Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
-
+> Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
 
 b) Borçlu hakkında kati veya geçici aciz vesikasının olması gerekir; icra takibi konusu edilen alacağın borçlusu hakkında aciz vesikasının alınması gerekir. Ancak, davanın açılması aşamasında aciz vesikasına ihtiyaç yoktur. Aciz vesikası, sonradan ikame edilebilen dava şartlarındandır. Alacaklı, yani tasarrufun iptali davasında davacı kişi davanın her aşamasında, temyiz süreci de dahil olmak üzere, aciz vesikasını mahkemeye sunabilir. Davanın başında geçici aciz vesikasını sunan davacı, daha sonra kesin aciz vesikasını dosyaya ibraz etmek zorundadır. Borçlunun haczi kabil malı olmadığını gösteren haciz tutanağı da aciz vesikası yerine geçer.
 
-Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
-
+> Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
 
 c) Borçlu hakkında başlatılmış olan icra takibinin kesinleşmiş olması gerekir; hakkında icra takibi başlatılan kişi icra takibine itiraz ederse veya usulüne uygun kendisine tebligat yapılmamışsa icra takibinin kesinleşmesinden bahsedilemeyeceğinden söz konusu icra takibi üzerinden de borçlu hakkında tasarrufun iptali davası açılması mümkün değildir.
 
 d) İcra iflas Kanunu’nun 277. ve devamı maddelerine dayalı tasarrufun iptali davasının açılabilmesi için iptali talep edilen tasarrufun, icra takibi konusu edilen borcun doğum tarihinden sonra yapılması gerekir.
 
-Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
-
+> Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
 
 ## Tasarrufun İptali Davasında Hak Düşürücü Süre
 
@@ -4609,18 +4594,15 @@ Tasarrufun iptali davalarında *zamanaşımı süresi* değil, hak düşürücü
 
 İİK 280. maddesince, borçlu tarafından alacaklıya zarar verme kastıyla yapılan tasarruflara karşı dava açma hak düşürücü süresi; tasarruf işlemin alacaklı tarafından bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde bu tarihten itibaren beş yıl içinde borçlu aleyhine iptal davası açılabilir.
 
-İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
+> İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
 
-
-...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
-
+> ...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
 
 ## Tasarrufun İptali Davalarında Görevli Mahkeme
 
 Tasarrufun iptali davalarına İİK.’nın 281. Maddesince genel yetkili mahkeme olan Asliye Hukuk Mahkemeleri bakar. Çokça yanılgıya düşülen bir husus ise dava konusu olan tasarrufun ticari bir ilişkiye dayalı olması durumunda davanın Asliye Ticaret Mahkemesinde açılmasıdır. Ancak dava konusu tasarrufun hukuki mahiyetine bakılmaksızın görevli mahkeme Asliye Hukuk Mahkemesidir.
 
-Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
-
+> Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
 
 ## Tasarrufun İptali Davası Yargıtay Kararları
 
@@ -6539,8 +6521,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 ### Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi
 
@@ -6552,27 +6533,21 @@ Kural olarak, bir suçun karşılığı olan cezai yaptırım ile ilgili verilen
 
 Memuriyetten çıkarılma işleminin sebep unsuru sadece suç işlenmiş olması gösterilmiş ve suçun karşılığı olan ceza hakkında hükmün açıklanmasının geri bırakılması kararı verilmişse, işlem hukuka aykırı hale gelir. Memurun bağlı olduğu idarenin suç teşkil eden eylemi disiplin hukuku açısından yeniden değerlendirerek memuriyetten çıkarma kararı vermesi ile doğrudan ceza mahkemesi kararına dayanarak memuriyetten çıkarma kararı vermesi birbirinden farklı hukuki sebeplere dayalı işlemlerdir.
 
-Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
+> Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
 
-
-657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
-
+> 657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
 
 657 Sayılı Devlet Memurları Kanunu'nun 125. maddesinin E fıkrasının (g) bendinde; "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak" fiili, disiplin hukuku açısından devlet memurluğundan çıkarma cezasını gerektirmektedir. Özellikle vurgulayalım ki, memuriyetten çıkarılma işleminin sebep unsuru, 657 sayılı Kanunun 125/E-g maddesi olarak gösterilmişse, hükmün açıklanmasının geri bırakılması memuriyet görevine son verilmesine engel değildir. Bu maddeye dayanarak yapılan memuriyetten çıkarma işlemlerine karşı, memurun yargılandığı fiilin "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareket" olmadığı yönünde işlem aleyhine iptal davası açılmalıdır.
 
-Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
-
+> Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ### Memnu Hakların İadesi Kararının Devlet Memurluğuna Etkisi
 
@@ -6580,18 +6555,15 @@ Kural olarak, suç işlenmesine bağlı hak yoksunlukları 5237 sayılı TCK m.5
 
 657 sayılı Kanun'nun 48/A-5 maddesi gereği memuriyetten çıkarılanlar, memnu hakların iadesi kararı alsalar bile memuriyete geri dönmeleri mümkün değildir:
 
-Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
+> Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
 
-
-Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
-
+> Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
 
 ### Adli Sicil (Sabıka) Kaydının Silinmesinin Memuriyete Etkisi
 
 5237 sayılı TCK karşısında özel bir kanun olan 657 sayılı Kanunun 48/A-5 maddesi ile belli suçlar açısından, bu suçlar affa uğramış olsalar bile, süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, bu maddedeki hak yoksunlukları adli sicil kaydının silinmesi yoluyla ortadan kaldırılamaz. Yani, adli sicil kaydının silinmesi, devlet memurluğundan ihraç edilen (çıkarılan) kişinin yeniden memuriyete alınmasını sağlamaz.
 
-Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
-
+> Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
 
 
 ## Memurluktan Çıkarılma (Atılma) Danıştay Kararları
@@ -8354,29 +8326,21 @@ AİHM’in verdiği ihlal kararlarının yerel mahkemelerce kabul edilmemesinin 
 
 Yargılamanın Yenilenmesi konusu 5271 sayılı Ceza Muhakemeleri kanunun 311. Maddesinde düzenlenmiştir.
 
-“Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
+> “Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
 
+> a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
 
-a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
+> b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
 
+> c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
 
-b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
+> d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
 
+> e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
 
-c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
+> **f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
 
-
-d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
-
-
-e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
-
-
-**f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
-
-
-(2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
-
+> (2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
 
 Bu makalede, CMK 311. Maddesinde sayılan Yargılamanın Yenilenmesini gerektiren diğer nedenler üzerinde durulmayıp, sadece 311/f fıkrasında belirtilen, Avrupa İnsan Hakları Sözleşmesinin veya eki protokollerin ihlali suretiyle verildiği tespit edilen kararlar ile dostane çözüm veya tek taraflı deklarasyon sonucunda verilen düşme kararları sonrasında yapılacak yeniden yargılama ve AYM kararları sonrasında yapılacak yeniden yargılama konusu incelenecektir.
 
@@ -8406,8 +8370,7 @@ Bilindiği üzere 12 Eylül 2012 tarihinden sonra verilen ya da kesinleşen kara
 
 6126 Sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Kanunun 50. Maddesini 2. Fıkrası şöyledir:
 
-“Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
-
+> “Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
 
 Yasanın düzenlemesinde görüleceği üzere, Anayasa Mahkemesi bireysel başvuru sonucunda yaptığı yargılama sonucunda üç şekilde karar verebilir;
 
@@ -8484,6 +8447,9 @@ Ek 16 Numaralı Protokol’e göre, taraf devletlerin yüksek mahkemeleri, önle
 Türkiye, 16 Numaralı Ek Protokolü 20 Aralık 2013 tarihinde imzalamıştı ancak henüz onaylamadı. Bu nedenle Türkiye’deki yüksek mahkemeler için henüz böyle bir imkan bulunmuyor. Ancak, protokol Türkiye açısından da uygulanmaya başlandığında Yargıtay, Danıştay, Anayasa Mahkemesi gibi yüksek mahkemeler AİHM'den danışma görüşü isteyebilecektir.
 
 ## Footnotes
+
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
 
 
 ---
@@ -9016,15 +8982,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Düşünce ve ifade özgürlüğü**, TC Anayasasının 26/1  ve Avrupa İnsan Hakları Sözleşmesinin 10. maddesinde düzenlenmiştir. *Düşünce ve ifade özgürlüğü hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-Düşünceyi açıklama ve yayma hürriyeti
+> Düşünceyi açıklama ve yayma hürriyeti
+>
+> ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
 
-ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
-
-
-AİHS m.10 İfade Özgürlüğü
-
-Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
-
+> AİHS m.10 İfade Özgürlüğü
+>
+> Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
 
 ## DÜŞÜNCE VE İFADE ÖZGÜRLÜĞÜ HAKKININ İHLALİ İLE İLGİLİ ANAYASA MAHKEMESİ KARARLARI
 
@@ -9680,6 +9644,9 @@ Mahkeme’nin değerlendirmesine göre, TCK’nin 314. maddesinden (örgüt üye
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -9696,15 +9663,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Özel hayata ve aile hayatına saygı hakkı**, TC Anayasası m.20  ve Avrupa İnsan Hakları Sözleşmesinin 8. maddesinde düzenlenmiştir. *Özel hayata ve aile hayatına saygı hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-ANAYASA MADDE 20 - Özel hayatın gizliliği
+> ANAYASA MADDE 20 - Özel hayatın gizliliği
+>
+> Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
 
-Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
-
-
-AİHS m.8 - Özel ve aile hayatına saygı hakkı
-
-Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
-
+> AİHS m.8 - Özel ve aile hayatına saygı hakkı
+>
+> Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
 
 Özel hayata ve aile hayatına saygı hakkının ihlal edilmesi halinde, kimi zaman özel hayatın gizliliğini ihlal suçu da vücut bulabilir.
 
@@ -9874,13 +9839,12 @@ Adli sicil kaydınızı iki şekilde sildirebilirsiniz:
 1. Adli sicil kaydınızı sildirmek için online olarak E-devlet üzerinden Adli Sicil Silme ve Düzeltme Talebi sekmesinden silme talebinde bulunabilirsiniz.
 2. Adli sicil kaydınızı sildirmek için dilekçeyle Adli Sicil ve İstatistik Genel Müdürlüğü'ne başvurabilirsiniz. *Adli Sicil Kaydının Silinmesi Dilekçe Örneği aşağıdadır. Dilekçe PTT vasıtasıyla iadeli taahhütlü bir şekilde "Adli Sicil ve İstatistik Genel Müdürlüğü -Adres: Devlet Mahallesi, Vekaletler Caddesi, 06420 Çankaya/Ankara" adresine gönderilmelidir.*
 
-**T.C.
-ADALET BAKANLIĞI**
-
-**ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
-
-**ANKARA**
-
+> **T.C.
+> ADALET BAKANLIĞI**
+>
+> **ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
+>
+> **ANKARA**
 
 **İSTEMDE
 BULUNAN         	:** ( İsim-soyad-kısa kimlik-adres bilgileri )
@@ -9903,9 +9867,9 @@ Yukarıda açıkladığım üzere Adil Sicil Kaydımda yer alan tüm kayıtları
 
 EK : 1- Cumhuriyet Başsavcılığı Sabıka kaydı,
 
-```
-                                                                              İSTEMDE BULUNAN
-```
+> ```
+>                                                                               İSTEMDE BULUNAN
+> ```
 
 ```
                                                                                (İsim ve İmza)
@@ -10290,8 +10254,7 @@ AÇIKLAMALAR :
 
 Mahkumiyet kararının gerekçesi, arama işlemi nitecesinde elde edildiği iddia edilen maddi bulgulara dayanmaktadır. 19.10.2014 tarihli Arama Tutanağı incelendiğinde görüleceği üzere, arama işlemine Cumhuriyet Savcısının “sözlü talimatı” ile başlanmıştır. Tutanağın 2. sayfasında açıkça görüleceği üzere arama işlemi devam ederken Büyükçekmece ... Sulh Ceza Hakimliği'nin ...değişik iş sayılı kararı arama mahaline sonradan ulaştırılmıştır. Somut olayda arama işlemine başlanırken kolluğun elinde Cumhuriyet savcısının yazılı emri dahi yoktur. Cumhuriyet savcısının sözlü talimatı ile kapalı mekan niteliğindeki işyerinde arama yapılması hukuka aykırıdır.
 
-CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
-
+> CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
 
 Tanık olarak mahkeme huzurunda dinlenen tüm kolluk görevlileri içeri girdikten hemen sonra maddi birtakım delillere ulaştıklarını beyan etmişlerdir. Yani, kolluk arama işlemine başlayıp elde edildiği varsayılan delillerle temas ettikten sonra Büyükçekmece .. Sulh Ceza Hakimliği'nin .....değişik iş sayılı arama kararı arama mahaline ulaşmıştır.
 
@@ -10303,8 +10266,7 @@ Arama tutanağı incelendiğinde Nevzat Ergenç isimli şahsın “binayı tesli
 
 Hazurun olarak arama tutanağını imzalayan şahıs olan komşu işyeri sahibi İsmail Başaran, 5 Nolu Celsede yeminli tanık beyanıyla; arama mahaline girmediğini, polisin arama yapmadan önce ve sonra kendisiyle konuştuğunu söyleyerek şu şekilde beyanda bulunmuştur: “…….bir kez çağırırlar tutanağı imzalar mısın diye sordu, ben bir olay görmedim dedim, memur sadece gördüğünü söyleyeceksin dedi, hangi saatte geldiğimizi, hangi saatte ne gördüğünü söyleyeceksin,…. Benim bulunduğum yerde operasyon görünmüyordu, ancak operasyon olduğu belliydi...”
 
-CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
-
+> CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
 
 Polis, kanunen arama mahalinde hazır bulundurulması gereken iki kişiyi hazır bulundurmadan arama işlemini yapmıştır. Kolluk, arama mahaline girer girmez müvekkillerin başına çuval geçirerek yere yatırmış, daha sonra birtakım deliller elde ettiğini iddia etmiştir. Arama mahalinde kural olarak cumhuriyet savcısının hazır bulunmasının nedeni, cumhuriyet savcısının soruşturma işlemlerini yaparken tarafsız işlem yapacağının kabul edilmesidir. Cumhuriyet savcısı hazır olamadığında ise CMK 119/4 gereği tarafsız iki gözlemcinin bu fonksiyonu yerine getirmesi sağlanmak istenmiştir.
 
@@ -10840,16 +10802,13 @@ AÇIKLAMALAR :
 2. Müvekkil sanık, "ekşisözlük" isimli sitede "Eşcinsel Hastasıyla Dalga Geçen Doktor" başlığı altında açılan konuyla ilgili "a dan z ye çivisi çıkmış bir toplumda şaşılmaması gereken terbiyesiz ve ahlaksız bir doktor. Toplumun hamuru bu ne yapacaksın" şeklinde bir yorum yazmıştır. Müvekkilin yazdığı yorum en fazla ağır eleştiri olarak nitelenebilir. Müvekkilin hakaret kastı yoktur.
 3. Yargıtay'ın yerleşik içtihatları bir fiilin hakaret teşkil etmesi için davranışın muhatabını küçük düşürmeye yönelik olmasını şart koşmaktadır. Müvekkilin amacı hiç tanımadığı bir kimseyi küçük düşürmek değil, hastasının cinsel yönelimi ile alay eden bir doktoru eleştirmektir. Müvekkilin yaptığı yorum Yargıtay tarafından "ağır eleştiri" olarak nitelendirilmektedir. Nitekim, Yargıtay tüm hakaret suçları açısından uygulanmak üzere genel kriterler belirlemiştir:
 
-"...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
-
+> "...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
 
 Yargıtay uygulamasına göre, "terbiyesiz", "ahlaksız" şeklindeki eleştiri amaçlı sözler hakaret suçu teşkil etmemektedir:
 
-Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
+> Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
 
-
-Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
-
+> Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
 
 SONUÇ ve İSTEM : Yukarida arz ve izah ettiğimiz üzere, hukuka açıkça aykırı olan İstanbul 23. Asliye Ceza Mahkemesi'nin ......... esas, ............karar sayılı kesinleşmiş mahkumiyet hükmünün bozulması amacıyla kanun yararına bozma istemiyle Yargıtay Cumhuriyet Başsavcılığı'na başvurulmasını talep ediyoruz.26.03.2018
 
@@ -11107,10 +11066,9 @@ Ceza Temyiz Başvurusu, ancak bir temyiz dilekçesi ile talepte bulunulması hal
 
 **Temyiz dilekçesi,** bizzat yargılanan sanık, sanığın eşi, yasal temsilcisi veya avukat aracılığıyla kararı veren mahkemeye verilebilir. Temyiz dilekçesini alan yerel mahkeme, temyiz dilekçesiyle birlikte dava dosyasını  karar vermek üzere Yargıtay'a  gönderir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
-
-BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
+>
+> BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
 
 DOSYA NO :.....................
 
@@ -11180,8 +11138,7 @@ Temyiz dilekçesi, kararı veren mahkemeye verilerek başvuru yapılabilir. Kara
 
 Aşağıda yer alan temyiz dilekçesi mağdurların sanık aleyhine yaptıkları bir temyiz başvurusuna ilişkindir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
 
 **DOSYA NO		:**
 
@@ -11254,11 +11211,9 @@ Uygulamada, iddianamede yer verilmeyen yeni delillerin duruşma evresinde araşt
 
 Uygulamada Yargıtay tarafında tevsii tahkikat/soruşturmanın genişletilmesi kavramı da kullanılmakta ise de; yerel mahkemedeki yargılama faaliyetinin soruşturma ve kovuşturma şeklinde ikiye ayrılması nedeniyle "*kovuşturmanın genişletilmesi*" kavramının kullanılması daha doğrudur. Zira, soruşturmanın genişletilmesi kavramı 5271 sayılı CMK m.173/3'te soruşturma işlemlerinin eksik yapılması halinde de kullanılan bir kavramdır:
 
-Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
+> Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
 
-
-5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
-
+> 5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
 
 Özetle, soruşturma aşaması için soruşturmanın genişletilmesi, kovuşturma aşaması için tevsii tahkikat veya kovuşturmanın genişletilmesi kavramlarının kullanılması uygulamanın kanuna uygun şekillenmesini ve kavram kargaşasının ortadan kalkmasını sağlayacaktır.
 
@@ -11268,8 +11223,7 @@ Sanık veya müdafiinin tevsii tahkikat talepleri mahkeme tarafından değerlend
 
 Sanık veya avukatının tevsii tahkikat talepleri ileri sürmesi ve mahkemenin tevsii tahkikat taleplerini reddetmesi halinde, dosya karar aşamasında ise esas hakkında savunmalarını hazırlamaları için kendilerine ayrıca uygun bir süre verilmelidir. Aksi takdirde, yani tevsii tahkikat talepleri reddedilen sanık veya avukatına süre verilmeden karar verilmesi halinde savunma hakkı kısıtlandığından yerel mahkeme kararı istinaf veya Yargıtay incelemesi neticesinde bozulacaktır.
 
-Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
-
+> Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
 
 Uygulamada genellikle, savcılık makamının esas hakkındaki mütalaasına karşı sanık avukatları tevsii tahkikat talebinde bulunmaktadır. İşte bu tevsii tahkikat talepleri mahkeme tarafından reddedildiği takdirde, istemleri halinde avukatlara esas hakkında savunma hazırlayabilmeleri için makul bir süre verilmesi savunma hakkından kaynaklanan hukuki bir zorunluluktur.
 
@@ -11281,18 +11235,15 @@ Eksik araştırma ve soruşturmaya dayalı mahkûmiyet kararı verilmesi kadar b
 
 ## Tevsii Tahkikat (Kovuşturmanın Genişletilmesi) Dilekçesi Örneği
 
-İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
+> İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
 
+> DOSYA NO    	 :
+>
+> SANIK	  	 :
+>
+> Vekaletnameli Müdafi:
 
-DOSYA NO    	 :
-
-SANIK	  	 :
-
-Vekaletnameli Müdafi:
-
-
-D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
-
+> D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
 
 AÇIKLAMALAR :
 
@@ -11300,13 +11251,11 @@ AÇIKLAMALAR :
 
 Müvekkil aleyhine beyanda bulunan "Gizli Tanık" isimli gizli tanığın beyanlarını içeren tutanaklar dosyada olmadığından duruşmada okunamamıştır.
 
-".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
-
+> ".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
 
 Gizli tanığın beyanları duruşmada hakim huzurunda tartışılmadığı halde mütalaada suçlamanın önemli bir dayanağı olarak kabul edilmiştir.
 
-Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
-
+> Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
 
 Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı döneminde alınmış ve hakkında takipsizlik kararı verilmiştir. Bu nedenle aşağıdaki hususların kovuşturulmasını talep ediyoruz:
 
@@ -11317,8 +11266,7 @@ Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı
 
 Yargıtay uygulamasına göre tutanaklar ile sanığın beyanı arasında en ufak bir çelişki olduğunda tutanak imzacıları dinlenmelidir.
 
-“….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
-
+> “….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
 
 Arama tutanaklarında hazirunlara ilişkin oldukça ciddi çelişkiler mevcuttur:
 

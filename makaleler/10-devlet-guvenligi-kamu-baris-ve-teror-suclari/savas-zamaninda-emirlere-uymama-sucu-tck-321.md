@@ -24,11 +24,9 @@ Savaş zamanında emirlere uymama suçunun cezası nedir? TCK 321. madde metni, 
 
 **Savaş zamanında emirlere uymama suçu**, 5237 sayılı TCK'nın 321. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaş zamanında emirlere uymama
+> Savaş zamanında emirlere uymama
 
-
-Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
-
+> Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
 
 ## Savaş Zamanında Emirlere Uymama Suçunun Unsurları
 

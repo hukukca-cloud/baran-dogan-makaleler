@@ -28,8 +28,7 @@ Genel olarak **tıbbi malpraktis**, diğer bir deyişle *doktorun tıbbi uygulam
 
 Tıbbi malpraktis (kötü hekim uygulaması) kavramı, Türk Tabipleri Birliği (TTB) Hekimlik Meslek Etiği Kuralları'nın 13. maddesinde genel olarak şu şekilde tanımlanmıştır:
 
-Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
-
+> Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
 
 ## Tıbbi Malpraktis (Doktor Hatası) Nedeniyle Tazminat Davası Şartları
 

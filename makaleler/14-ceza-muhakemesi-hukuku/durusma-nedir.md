@@ -106,21 +106,21 @@ Kapalı duruşmanın içeriği hiçbir iletişim aracıyla da yayımlanamaz
 Delillerin tartışılmasından sonra duruşmanın sona erdiği taraflara açıklanır ve hüküm verilmek üzere mahkeme hakimleri müzakereye çekilir. Müzakereden sonra açık duruşmada hüküm, yani son karar açıklanır. Mahkeme son kararıyla beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararlarından birini verebilir.
 
 1. Beraat kararı türleri şu şekildedir (CMK m.223): 
-  - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
-  - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
-  - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
-  - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
-  - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
+   - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
+   - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
+   - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
+   - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
+   - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
 2. Sanık hakkında ceza verilmesine yer olmadığı kararı şu hallerde verilir: 
-  - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
-  - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
-  - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
-  - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
+   - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
+   - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
+   - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
+   - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
 3. İşlenen fiilin suç olma özelliğini devam ettirmesine rağmen, ceza verilmesine yer olmadığı kararı verilir: 
-  - Etkin pişmanlık,
-  - Şahsî cezasızlık sebebinin varlığı,
-  - Karşılıklı hakaret,
-  - İşlenen fiilin haksızlık içeriğinin azlığı.
+   - Etkin pişmanlık,
+   - Şahsî cezasızlık sebebinin varlığı,
+   - Karşılıklı hakaret,
+   - İşlenen fiilin haksızlık içeriğinin azlığı.
 4. Yüklenen suçu işlediğinin sabit olması halinde, sanık hakkında mahkûmiyet kararı verilir.
 5. Yüklenen suçu işlediğinin sabit olması halinde, belli bir cezaya mahkûmiyet yerine veya mahkûmiyetin yanı sıra güvenlik tedbirine hükmolunur.
 6. Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir.

@@ -32,17 +32,16 @@ Defter ve belgeleri gizleme suçu, varlığı noter tasdik kayıtları veya sair
 
 213 sayılı Vergi Usul Kanunu (VUK) 359. maddesinde; “Defter, Kayıt ve Belgeleri Gizleme (İbraz Etmeme) Suçu” şu şekilde düzenlenmiştir:
 
-**Kaçakçılık Suçları ve Cezaları**
-
-**VUK Madde 359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
-
+> **Kaçakçılık Suçları ve Cezaları**
+>
+> **VUK Madde 359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
 
 ## Defter, Kayıt veya Belgeleri Gizleme (İbraz Etmeme) Suçu Unsurları ve Cezası
 
@@ -75,18 +74,17 @@ Defter, kayıt ve belgeleri gizleme (ibraz etmeme) suçunun vücut bulması içi
 
 Vergi müfettişlerinin vergi incelemesini nerde yapacağı, yani defter, kayıt ve belgeleri nerde inceleyeceği 213 sayılı VUK'nin 139. maddesinde düzenlenmiştir:
 
-**VUK Madde 139**
-
-Vergi incelemeleri, esas itibariyle dairede yapılır.
-
-İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
-
-İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
-
-İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
-
-Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
-
+> **VUK Madde 139**
+>
+> Vergi incelemeleri, esas itibariyle dairede yapılır.
+>
+> İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
+>
+> İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
+>
+> İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
+>
+> Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
 
 Defter, kayıt veya belgelerin ibraz edilmesi için vergi mükellefine 15 günden aşağı olmamak şartıyla bir süre verilir. Bu süreyi, tebliği yapacak olan vergi idaresi belirler ve ilgiliye tebliğ eder (VUK m.14).
 

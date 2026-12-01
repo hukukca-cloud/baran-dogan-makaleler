@@ -231,14 +231,11 @@ Durdurma süresi, durdurma sebebine esas teşkil eden işlemin gerçekleştirilm
 
 Adli ve Önleme Aramaları Yönetmeliği'nin suç tarihinde yürürlükte bulunan "Durdurma ve kontrol işlemleri" başlıklı 27. maddesi ise;
 
-“Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
+> “Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
 
+> Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
 
-Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
-
-
-Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
-
+> Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
 
 *Durdurma* üzerine aşağıdaki işlemler yapılır:
 
@@ -250,8 +247,7 @@ Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durduru
 - Yapılan kontrolün neticesinde suça ilişkin iz, eser, emare ve delil elde edilirse, kişi yakalanır.
 - Uyuşturucu gibi belirli bir şeyin, kişinin herhangi bir yerinde gizlendiği düşünülüyorsa, daha geniş çaplı kontrol yapılabilir.
 
-Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
-
+> Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
 
 şeklindedir.
 
@@ -265,8 +261,7 @@ Yönetmeliğin 27. maddesinin (g) ve (i) fıkraları gereğince kollukça durdur
 
 Yönetmeliğin 5. maddesinde;
 
-"bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
-
+> "bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
 
 şeklinde tanımlanmıştır.
 
@@ -292,8 +287,7 @@ CMK'nın 116. maddesinin suç tarihinde yürürlükte bulunan haline göre şüp
 
 Makul şüphe Yönetmeliğin 6. maddesinde şöyle tanımlanmıştır;
 
-"Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
-
+> "Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
 
 Bu düzenlemenin getirdiği en büyük yenilik, makul şüphe sebeplerinin somut olgulara dayanması gerektiğinin açıkça belirtilmesi ve arama sonucunda belirli bir şeyin bulunacağının veya belirli bir kişinin yakalanacağının öngörülmesi gerektiğidir.
 
@@ -340,38 +334,31 @@ Bu aşamada soruşturma işlemleri ve hukuka aykırı aramaya ilişkin düzenlem
 
 5271 sayılı CMK'nın 2. maddesinin (e) bendinde soruşturma;
 
-"Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
-
+> "Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
 
 şeklinde tanımlanmış,
 
 “İhbar ve şikayet” başlığını taşıyan 158. maddesi;
 
-"(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
+> "(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
 
-
-Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
-
+> Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
 
 “Bir suçun işlendiğini öğrenen Cumhuriyet savcısının görevi” başlığını taşıyan 160. maddesi;
 
-"(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
+> "(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
 
-
-(2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
-
+> (2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
 
 "Cumhuriyet savcısının görev ve yetkileri" başlığını taşıyan 161. maddesi;
 
-"(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
-
+> "(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
 
 "Adli kolluk ve görevi" başlığını taşıyan 164. maddesi;
 
-"...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
-
-şeklinde düzenlenmiştir.
-
+> "...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
+>
+> şeklinde düzenlenmiştir.
 
 Ceza muhakemesinin kurallarının uygulanmaya başlaması "başlangıç şüphesi" ile olmaktadır. Başlangıç şüphesinin, dayandığı deliller basit, diğer aşamalarda elde edilebilecek delillere göre yetersiz ve/veya sayıca az olmakla birlikte en azından belirti düzeyinde delillere dayanıyor olması ve bir suçun işlendiği yolunda akla ve mantığa uygun bir şüphe ortaya koyması gerekmektedir.
 
@@ -383,8 +370,7 @@ Ortada bu nitelikte bir şüphe yokken ceza muhakemesi soruşturmasının başla
 
 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 4. maddesinin 3 ve 4. fıkralarında;
 
-"Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
-
+> "Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
 
 şeklinde ayrıntılı düzenlemeye yer verilmiştir.
 
@@ -408,11 +394,9 @@ Aramanın hukuka aykırı olmasının ceza muhakemesi açısından sonucu arama 
 
 5271 sayılı CMK'nın 217. maddesinde;
 
-"1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
+> "1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
 
-
-(2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
-
+> (2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
 
 şeklindeki düzenlemeyle, hakimin ancak hukukun izin verdiği yöntemlerle elde edilen delilleri dikkate alabileceği hüküm altına alınmıştır.
 
@@ -862,20 +846,19 @@ Adli kontrol tedbiri olarak imza yükümlülüğü, suç şüphesi altındaki ki
 
 Adli kontrol tedbiri olarak imza yükümlülüğü, CMK m.109/3-b'de "*Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak*" şeklinde bir yükümlülük olarak düzenlenmiştir.
 
-CMK m.109/3-b İmza Yükümlülüğü
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
-
+> CMK m.109/3-b İmza Yükümlülüğü
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
 
 İmza yükümlülüğü, şüpheli veya sanığın belli aralıklarla ikametgahının yakınında bulunan polis merkezine (karakol) giderek imza atması ve karakolda hazır bulunmasıdır. Mahkeme adli kontrol kararında karakola imza atma saatlerini ve günlerini açıkça belirtmelidir. Örneğin, mahkeme tarafından tahliye kararı verilen sanığın haftada iki gün, Pazartesi ve Perşembe günleri, saat 08.00-22.00 arası polis karakoluna giderek imza atması şeklinde adli kontrol yükümlülüğüne tabi tutulmasına karar verilebilir. İmza yükümlülüğünün yerine getirilebilmesi için imza atılacak saatler oldukça geniş tutulmalıdır. Ayrıca imza yükümlüsü imza atmak dışında herhangi başka bir işlem yapılmadan karakoldan (polis merkezi, jandarma komutanlığı karakolu) ayrılabilmelidir. Hükümlü, imza atma yükümlülüğünü **ikametgahına en yakın** polis merkezi/karakolu veya jandarma karakoluna giderek yerine getirir.
 
@@ -1634,8 +1617,7 @@ Bilirkişi, raporunda ve sözlü açıklamaları sırasında çözümü uzmanlı
 
 Daha önce açıkladığımız üzere hakimin belli teknik konularda bilirkişiye başvurma zorunluluğu vardır. Bilirkişi raporları mahkemeler için bağlayıcı mahiyette deliller olmayıp delilleri değerlendirme araçlarıdır. Hakim gerekçesini göstermek kaydıyla bilirkişi raporunun aksine de hüküm verebilir. Bilirkişi raporları arasında çelişki olsa bile çelişki esasalı noktalara ilişkin değilse yeniden rapor alınmasına gerek yoktur. Ancak bilirkişi raporundaki çelişki çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlara ilişkin ise yeniden bilirkişi raporu alınması zorunluluktur.
 
-Hâkim, çözümü ancak özel veya teknik bir bilgi gerektiren hallerde bilirkişi dinleyebilecek veya rapor isteyebilecektir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bir bilgi ile çözümü mümkün bulunan konularda ise bilirkişiye başvurmayacaktır. Kanun koyucunun uzmanlığa, özel veya teknik bir bilgiye ihtiyaç bulunduğunu baştan kabul ettiği akıl hastalığı, parada sahtecilik, moleküler genetik inceleme gibi hususlar dışında hâkimin bilirkişi raporu alması zorunluluğu bulunmadığı gibi, bilirkişi raporları da mahkemeleri bağlayıcı nitelikte değildir. İcabında gerekçesi gösterilerek bilirkişi raporunun aksine karar verilmesi de mümkündür. Dosyada mevcut birden çok rapor arasında bariz çelişki bulunması durumunda bu çelişkinin giderilmesi gerekir. Ancak, her çelişkinin giderilmesi için yeni bir bilirkişi incelemesi yapılması zorunlu değildir. Buradaki kıstas maddi gerçeğin hiçbir şüpheye yer verilmeyecek biçimde ortaya çıkarılmasıdır. Bilirkişiye başvurulma nedeni olan çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar yeterince açıklığa kavuştuğu ahvalde, artık yeni bir bilirkişi incelemesi yapılmasına gerek yoktur. (YCGK-K.2016/182)
-
+> Hâkim, çözümü ancak özel veya teknik bir bilgi gerektiren hallerde bilirkişi dinleyebilecek veya rapor isteyebilecektir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bir bilgi ile çözümü mümkün bulunan konularda ise bilirkişiye başvurmayacaktır. Kanun koyucunun uzmanlığa, özel veya teknik bir bilgiye ihtiyaç bulunduğunu baştan kabul ettiği akıl hastalığı, parada sahtecilik, moleküler genetik inceleme gibi hususlar dışında hâkimin bilirkişi raporu alması zorunluluğu bulunmadığı gibi, bilirkişi raporları da mahkemeleri bağlayıcı nitelikte değildir. İcabında gerekçesi gösterilerek bilirkişi raporunun aksine karar verilmesi de mümkündür. Dosyada mevcut birden çok rapor arasında bariz çelişki bulunması durumunda bu çelişkinin giderilmesi gerekir. Ancak, her çelişkinin giderilmesi için yeni bir bilirkişi incelemesi yapılması zorunlu değildir. Buradaki kıstas maddi gerçeğin hiçbir şüpheye yer verilmeyecek biçimde ortaya çıkarılmasıdır. Bilirkişiye başvurulma nedeni olan çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar yeterince açıklığa kavuştuğu ahvalde, artık yeni bir bilirkişi incelemesi yapılmasına gerek yoktur. (YCGK-K.2016/182)
 
 ### Bilirkişi Raporuna İtiraz
 
@@ -2258,7 +2240,7 @@ CYUY’un 251. maddesindeki sıralama gözetilmek suretiyle taraflara görüşle
 9. CGK., 24.11.1984, 2/292-376 ↩
 10. CGK., 27.11.1972, 67-384 ↩
 11. Parlar ve Hatipoğlu, A.g.e, s. 1108 ↩
-  1. CD., 09.04.2008, 1578-5819
+    1. CD., 09.04.2008, 1578-5819
 
     ↩
 13. Yaşar, A.g.e.s 1112 ↩
@@ -2851,15 +2833,13 @@ Arama işlemine dair tüm bu kurallar, konut ve işyeri dokunulmazlığını ihl
 
 a-) 5237 sayılı TCK'nın 158/1-d maddesinde yer alan suçun işlenebilmesi için, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması gerekir. Bu kurum veya kuruluşların araç olarak kullanılması, isimlerinin kullanılması şeklinde değil, bu kuruluş veya kurumlara ait basılı kağıt, evrak, tanıtım kartı, kıyafetlerin kullanılması vb. şeklinde mümkündür. TCK 158/1-d fıkrasındaki suç, ancak söz konusu kurumların yukarıda sayılan "maddi varlıkları" kullanılarak işlenebilir. Mevcut dosyada bulunan TOKİ antetli evrakların TOKİ'ye ait olmadığı, TOKİ'nin böyle bir maddi varlığı olmadığı, mahkemenin yazmış olduğu müzekerreye cevaben TOKİ tarafından bildirilmiştir. Suçta kullanıldığı iddia edilen bu belgeler bir kamu kurumunun maddi varlığı olmadığına göre fiilin ne şekilde TCK m.158/1-d fıkrasında yer alan suçu oluşturduğu mütalaada açıklanmamıştır.Yerleşik tüm Yargıtay içtihatları, TCK m.158/1-d fıkrasındaki suçun, ancak kamu kurum veya kuruluşlarının maddi varlıkları kullanılarak işlenebileceğini kabul etmektedir:
 
-Sanıkların dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması (Yargıtay 14. Ceza Dairesi - Esas: 2013/4016 - Karar: 2014/15973).
-
+> Sanıkların dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması (Yargıtay 14. Ceza Dairesi - Esas: 2013/4016 - Karar: 2014/15973).
 
 b-) Suç vasfı belirlenirken icra hareketlerinin tamamlandığı ana kadar yapılan hareketler dikkat alınır. Mahkemenin gerekçeli kararına göre, mağdurların parayı teslim etmesiyle suç tamamlanmıştır. Dolandırıcılık suçunda mağdurun zarara uğraması ile suç tüm unsurlarıyla vücut bulur. Mevcut dosyamızdaki deliller incelendiğinde görüleceği üzere, zararın gerçekleştiği ana kadar icra edildiği iddia edilen hareketler basit dolandırıcılık suçu olarak nitelenebilir. Hatta, diğer sanık açısında hizmet ilişkisi nedeniyle "hizmet nedeniyle güveni kötüye kullanma suçu" söz konusu olabilir. Savcılık bile mütalaasında bazı mağdurların parayı verdikten belli bir süre sonra kendilerine bazı evraklar geldiğini kabul etmiştir. Esasen mağdurların olay anlatımına göre, parayı verdikten sonra bazı mağdurlar kendilerine TOKİ antetli kağıt verildiğini, bazı mağdurlar ise hiçbir belge almadıklarını ifade etmişlerdir.
 
 Olayda TOKİ'nin maddi varlığı olan belgeler kullanılmamış, kullanıldığı iddia edilen adi belgelerin ise olay içinde ne şekilde, nasıl ve ne zaman kullanıldığı suç vasfı belirlenirken esas hakkında mütalaada tartışılmamıştır. Halbuki Yargıtay'ın yerleşik içtihatlarına göre, belgenin haksız menfaatin temininden önce mi sonra mı kullanıldığı suç vasfının belirlenmesinde dikkate alınır:
 
-Katılanın ibraz ettiği ve sanık tarafından kendisine verildiğini beyan ettiği PTT Genel Müdürlüğü antetli, katılanın işe alındığını bildiren, genel müdür ve genel müdür yardımcılarının imzalarının bulunduğu belgenin, haksız menfaatin temininden önce mi sonra mı verildiği tespit edildikten sonra, eylemin 158/1-d maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağının karar yerinde tartışılmaması, (Yargıtay 15. Ceza Dairesi - Esas: 2012/19013 Karar: 2014/12351)
-
+> Katılanın ibraz ettiği ve sanık tarafından kendisine verildiğini beyan ettiği PTT Genel Müdürlüğü antetli, katılanın işe alındığını bildiren, genel müdür ve genel müdür yardımcılarının imzalarının bulunduğu belgenin, haksız menfaatin temininden önce mi sonra mı verildiği tespit edildikten sonra, eylemin 158/1-d maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağının karar yerinde tartışılmaması, (Yargıtay 15. Ceza Dairesi - Esas: 2012/19013 Karar: 2014/12351)
 
 SONUÇ VE İSTEM: Yukarıda arz ve izah edildiği üzere;
 
@@ -5377,21 +5357,21 @@ Kapalı duruşmanın içeriği hiçbir iletişim aracıyla da yayımlanamaz
 Delillerin tartışılmasından sonra duruşmanın sona erdiği taraflara açıklanır ve hüküm verilmek üzere mahkeme hakimleri müzakereye çekilir. Müzakereden sonra açık duruşmada hüküm, yani son karar açıklanır. Mahkeme son kararıyla beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararlarından birini verebilir.
 
 1. Beraat kararı türleri şu şekildedir (CMK m.223): 
-  - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
-  - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
-  - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
-  - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
-  - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
+   - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
+   - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
+   - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
+   - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
+   - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
 2. Sanık hakkında ceza verilmesine yer olmadığı kararı şu hallerde verilir: 
-  - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
-  - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
-  - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
-  - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
+   - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
+   - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
+   - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
+   - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
 3. İşlenen fiilin suç olma özelliğini devam ettirmesine rağmen, ceza verilmesine yer olmadığı kararı verilir: 
-  - Etkin pişmanlık,
-  - Şahsî cezasızlık sebebinin varlığı,
-  - Karşılıklı hakaret,
-  - İşlenen fiilin haksızlık içeriğinin azlığı.
+   - Etkin pişmanlık,
+   - Şahsî cezasızlık sebebinin varlığı,
+   - Karşılıklı hakaret,
+   - İşlenen fiilin haksızlık içeriğinin azlığı.
 4. Yüklenen suçu işlediğinin sabit olması halinde, sanık hakkında mahkûmiyet kararı verilir.
 5. Yüklenen suçu işlediğinin sabit olması halinde, belli bir cezaya mahkûmiyet yerine veya mahkûmiyetin yanı sıra güvenlik tedbirine hükmolunur.
 6. Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir.
@@ -6990,8 +6970,7 @@ Tanığın dinlenmesi sırasında elde edilen ses ve görüntü kayıtları, sad
 
 Mahkeme başkanı veya hâkim, sanığın veya katılanın gösterdiği tanık veya uzman kişinin çağrılması hakkındaki dilekçeyi reddettiğinde, sanık veya katılan o kişileri mahkemeye getirebilir. Bu kişiler duruşmada dinlenir (CMK m.178).
 
-Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
-
+> Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
 
 ### Devlet Sırrı Niteliğindeki Bilgilerle İlgili Tanıklık (md.47)
 
@@ -7704,7 +7683,7 @@ Kanun'un açık düzenlemesinden de anlaşılacağı üzere yaptırımı ve sonu
 
 ## Cinsel Suçlarda İspat ve Mağdur Beyanının Delil Değeri
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri (son güncelleme: 2026-11-24)*
 
 Basit ve nitelikli cinsel saldırı suçunun (tecavüz suçunun) ispatlanması ve mağdur beyanının delil değeri nedir? Cinsel taciz, cinsel saldırı, cinsel istismar, reşit olmayanla cinsel ilişki suçları nasıl ispatlanır? Deliller Nelerdir?
 
@@ -7856,6 +7835,16 @@ Katılanın ilk beyanında sadece oral ve vajinal ilişki tarif edip daha sonrak
 ### Kovuşturma Aşamasında Mğadurenin Çelişkili Beyanları
 
 Mağdurenin kovuşturma aşamasında cinsel birlikteliğin rızası ile olduğuna ve sonrasında sanık ile aralarında tartışma çıktığına dair beyanı, sanığın cinsel ilişkinin rıza ile olduğuna dair savunması ve tüm dosya kapsamı nazara alındığında; sanığın eylemini zor kullanmak suretiyle gerçekleştirdiğine dair mağdurenin aşamalarda çelişen soyut beyanları dışında cezalandırılmasına yeter, her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gözetilerek sanığın müsnet suçtan beraati yerine, mahkûmiyetine karar verilmesinin dosya kapsamıyla çeliştiği anlaşılmakla sanık hakkında kurulan hükme yönelik istinaf başvurusunun kabulü yerine esastan reddedilmesi hukuka aykırı bulunmuştur (Yargıtay 9. Ceza Dairesi 2024/6902 E. , 2024/9386 K.).
+
+### Mağdurun Beyanını (İfadesini) Geri Alması
+
+Sanık ile mağdur arasında cinsel ilişki gerçekleştiğinin sabit olduğu olayda uyuşmazlık, söz konusu ilişkinin mağdurun rızasına dayalı olarak gerçekleşip gerçekleşmediğine yöneliktir. Sanık, aşamalardaki savunmalarında yaklaşık üç yıldır duygusal ilişki yaşadığı mağdurla olay günü de rızaya dayalı olarak cinsel ilişkiye girdiklerini savunmuştur. Mağdurun olayın hemen ardından başvurduğu hastanede yapılan muayenesi üzerine düzenlenen adli raporun "olayın öyküsü" bölümünde darbedildiğine ilişkin anlatımına yer verildiği hâlde, aynı başvuru sırasında cinsel ilişkinin rızası dışında gerçekleştirildiğine, cinsel saldırıya maruz kaldığına yönelik herhangi bir beyanının rapora yansımadığı görülmüştür. Mağdurun bu başvuru üzerine hakkında darp raporu düzenlenmesine karşın olaydan bir gün sonra sanıktan şikâyetçi olduğu; sanığın, mağdurun kendisini evlenmeye ikna edebileceği düşüncesiyle hemen şikâyetçi olmayıp evlenmeyi kabul etmesini beklediğini savunduğu, mağdurun ise şikâyetteki gecikmenin nedenine ilişkin herhangi bir açıklamada bulunmadığı anlaşılmaktadır.
+
+Mağdurun şikâyetçi olduğu gün alınan iç beden muayene raporunda cinsel saldırı bulgusuna rastlanmamıştır.
+
+Öte yandan mağdur, istinaf aşamasında şikâyetinden vazgeçmiş, sunduğu dilekçede önceki suçlayıcı beyanından dönerek olay günü sanıkla yaşadığı cinsel ilişkinin zorla gerçekleşmediğini bildirmiş, sanığın olay günü kendisini darp etmesi ve canını yakması nedeniyle ona kızdığını, yaşadığı kırgınlığı sanığa da yaşatmak amacıyla amacıyla onu itham eder şekilde beyanda bulunduğunu ifade etmiştir. Bu suretle mağdur yalnızca şikâyetinden vazgeçmekle yetinmemiş, cinsel ilişkinin rızası dışında gerçekleştiğine ilişkin önceki suçlayıcı anlatımından da dönerek bu anlatımının nedenine ilişkin açıklamalarda bulunmuş, bu hâliyle sanığın eyleminin rızası dışında gerçekleşip gerçekleşmediğine ilişkin mağdurun anlatımında esaslı bir farklılık ortaya çıkmıştır.
+
+Sanığın aşamalardaki istikrarlı savunmaları, mağdurun olayın hemen ardından sağlık kuruluşuna başvurarak aynı olaya ilişkin darp iddiasını bildirmesine rağmen cinsel ilişkinin rızası dışında gerçekleştirildiğine dair bir anlatımının rapora yansımaması, şikâyetin ortaya çıkış biçimi, muayene bulguları ve özellikle mağdurun istinaf aşamasında önceki suçlayıcı beyanından dönerek cinsel ilişkinin zorla gerçekleşmediğini açıkça belirtmesi, hususları bir bütün olarak değerlendirildiğinde; mahallinde ikame olunan ve tartışılan delillerin, gerekçeli/muhtemel şüphenin tamamen ortadan kaldırılması ve cinsel ilişkinin mağdurun rızası hilafına gerçekleştirildiği yönünde vicdani kanaat oluşması için yeterli olmadığı anlaşılmakla in dubio reo/şüpheden sanık yararlanır ilkesi gereğince nitelikli cinsel saldırı suçundan beraat kararı verilmesi gerektiği kabul edilmelidir (Yargıtay Ceza Genel Kurulu, 2026/224 Esas, 2026/487 Karar, 16/09/2026 tarihli karar).
 
 
 ---
@@ -8420,7 +8409,7 @@ Açık yapılan duruşmalar için de, yayım yasağı konulabilir. Mahkemenin du
 2. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 3. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
 4. Parlar ve Hatipoğlu, A.g.e. s.978 (1 CD., 01.05.2008, 8064-3070 ) ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩
@@ -8531,7 +8520,7 @@ C. savcısının suçtan zarar gören sıfatı ile duruşmada bulunmasına yasal
 2. Parlar ve Hatipoğlu, A.g.e.s. 984 ↩
 3. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 4. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩
@@ -8976,8 +8965,7 @@ Gizli soruşturmacı görevlendirilebilmesi için şu şartların bir arada ger�
 
 Gizli soruşturmacı kamu görevlileri arasından seçilebilir. Ancak, görevlendirme kararında usulsüzlük bulunması veya görevlendirme kararının olmaması halinde dahi adli kolluk görevlisi olan gizli soruşturmacılar CMK m.160 vd. hükümleri gereği delil toplayabileceğinden tanık olarak dinlenebilirler. Adli kolluk görevlisi olmayan kamu görevlisi gizli soruşturmacıların görevlendirme kararlarında usule aykırılık varsa, Yargıtay'a göre "suçu ve faili belirleme, suçla ilgili delilleri toplama" yetkileri olmadığından toplanan deliller hukuka aykırı kabul edilecektir.
 
-Gizli soruşturmacıların adli kolluk görevlisi olmadığının tespiti halinde “suçu ve faili belirleme, suçla ilgili delilleri toplama” konusunda faaliyette bulunamayacaklarından bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği (Y20CD-K.2019/3929).
-
+> Gizli soruşturmacıların adli kolluk görevlisi olmadığının tespiti halinde “suçu ve faili belirleme, suçla ilgili delilleri toplama” konusunda faaliyette bulunamayacaklarından bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği (Y20CD-K.2019/3929).
 
 Hâkim, soruşturmacının uyuşturucu veya uyarıcı madde imal ve ticareti bakımından kamuya açık yerlerde ve işyerlerinde delil toplamak amacıyla ses veya görüntü kaydı yapmasına izin verebilir (TCK m.188/4).
 
@@ -9023,8 +9011,7 @@ Koruma tedbirleri uygulanırken genel ilkeler olan orantılılık, geçicilik ve
 
 Gizli soruşturmacı, görevi süresinde elde ettiği her türlü delil, bilgi ve belgeyi soruşturma makamı olan savcılığa iletmelidir. Gizli soruşturmacının tuttuğu tutanak, rapor ve diğer kayıtların da soruşturma dosyasına ibraz edilmesi gerekir. Yargılamayı yapan mahkeme bu belge ve delilleri değerlendirerek karar verecektir. Ancak, yargılamada tartışılmayan bir delil hükme esas alınamaz. Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hâkimin vicdanî kanaatiyle serbestçe takdir edilir. (CMK m.217). Bu nedenle, gizli soruşturmacının elde ettiği her türlü delil, düzenlediği tutanak veya rapor mahkeme huzurunda taraflarca tartışılmadıkça hükme esas alınamaz.
 
-Gizli soruşturmacı görevlendirilmesine ilişkin kararları ile gizli soruşturmacılar tarafından yapılan güven alımına ilişkin tutanağın, gizli soruşturmacı raporunun ve sesli kayıt var ise kayıt dökümünün dosya içerisinde bulunmadığı anlaşıldığından, anılan kararların, tutanak ve raporların aslı ya da onaylı örneklerinin denetime olanak verecek şekilde dosya içerisine konularak okunup diyecekleri sorulduktan sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırmaya dayalı olarak yazılı şekilde hüküm kurulması, bozma nedenidir (Y20CD-K.2019/4051).
-
+> Gizli soruşturmacı görevlendirilmesine ilişkin kararları ile gizli soruşturmacılar tarafından yapılan güven alımına ilişkin tutanağın, gizli soruşturmacı raporunun ve sesli kayıt var ise kayıt dökümünün dosya içerisinde bulunmadığı anlaşıldığından, anılan kararların, tutanak ve raporların aslı ya da onaylı örneklerinin denetime olanak verecek şekilde dosya içerisine konularak okunup diyecekleri sorulduktan sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırmaya dayalı olarak yazılı şekilde hüküm kurulması, bozma nedenidir (Y20CD-K.2019/4051).
 
 Gizli soruşturmacı raporunun veya tuttuğu tutanakların sanıklar tarafından kabul edilmemesi halinde gizli soruşturmacının tanık olarak dinlenmesi gerekir. Gizli soruşturmacının dinlenmesi gereken hallerde, beyanı gizli tanık olarak alınabilir. Kimliğinin açığa çıkmaması için gerekli önlemler alınır. Ancak, tarafların soru sorma hakkı güvenceye alınır.
 
@@ -9034,13 +9021,11 @@ Gizli soruşturmacı raporunun veya tuttuğu tutanakların sanıklar tarafından
 
 *Gizli soruşturma yapan kolluk görevlileri* ise, CMK m.160 ve devamı maddeleri gereğince kolluğun genel yetkileri kapsamında Cumhuriyet savcısının emirlerini yerine getirir. Cumhuriyet savcısına bilgi verilmeden icra edilen her türlü gizli kolluk faaliyeti hukuka aykırıdır.
 
-Kolluk görevlilerinin, CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delilleri toplamak amacıyla, alıcı rolüne girerek, suça azmettirmeden veya teşvik etmeden sanığın kendisine kadın temin etmesini istemesi mümkündür. Bu durumlarda adli kolluk görevlisinin 5271 sayılı CMK'nun 139. maddesi uyarınca değil, 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Gizli görevlinin işlenen veya işlenmek üzere olan suçu ortaya çıkartmak için şüphelilerle temas kurarak suçüstü yakalanmalarını sağlaması Avrupa İnsan Hakları Mahkemesi tarafından da Avrupa İnsan Hakları Sözleşmesine uygun bulunmuştur. (AİHM Ludi/İsviçre) Ancak görevlinin suç işlemeye niyeti olmayan kişileri suç işlemeye teşvik ve azmettirmesi AİHS’nin ihlali olarak kabul edilmiştir. (AİHM Teixeira de Castro/Portekiz) (Y18CD K.2018/7717)
-
+> Kolluk görevlilerinin, CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delilleri toplamak amacıyla, alıcı rolüne girerek, suça azmettirmeden veya teşvik etmeden sanığın kendisine kadın temin etmesini istemesi mümkündür. Bu durumlarda adli kolluk görevlisinin 5271 sayılı CMK'nun 139. maddesi uyarınca değil, 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Gizli görevlinin işlenen veya işlenmek üzere olan suçu ortaya çıkartmak için şüphelilerle temas kurarak suçüstü yakalanmalarını sağlaması Avrupa İnsan Hakları Mahkemesi tarafından da Avrupa İnsan Hakları Sözleşmesine uygun bulunmuştur. (AİHM Ludi/İsviçre) Ancak görevlinin suç işlemeye niyeti olmayan kişileri suç işlemeye teşvik ve azmettirmesi AİHS’nin ihlali olarak kabul edilmiştir. (AİHM Teixeira de Castro/Portekiz) (Y18CD K.2018/7717)
 
 Kolluk, savcılığın yazılı ve acele hallerde sözlü emriyle, suç failini belirlemek ve suç delillerini elde etmek için uygun bir kılığa girerek görev icra edebilir. Örneğin, uyuşturucu satıcısı olan kişinin yakalanması için alıcı kılığına girerek alım-satım ilişkisi kuran kolluk görevlisi "gizli soruşturma yapan kolluk görevlisi", uyuşturucu satıcısını yakalamak için örgüt içine sızarak güvenlerini kazanıp delil toplayan kolluk görevlisi "gizli soruşturmacı" olan kolluk görevlisidir.
 
-Gizli soruşturmacı kanundaki şartlara uyarak örgüt faaliyeti çerçevesinde veya örgütlü olup olmadığına bakılmaksızın uyuşturucu ticareti suçlarında görev yapan kişilerdir. Somut olayda sanıklara atılı fuhuş suçunun örgüt faaliyeti çerçevesinde işlenmemiş olması nedeniyle gizli soruşturmacı görevlendirilmesi mümkün değildir. Ancak bu durum kolluk görevlisinin resmi sıfatını gizleyerek işlenen suçun tespiti, önlenmesi ve delillerin toplanması amacıyla soruşturma yapmasını da engellemeyecek, kolluk görevlisi 5271 sayılı CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delil toplamak için suça azmettirmeden veya teşvik etmeden bilgi toplayabilecektir. Bu durumlarda adli kolluk görevlisinin CMK'nun 139. maddesi gereğince değil, aynı kanunun 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Nitekim bu husus Yargıtay Ceza Genel Kurulunun 13.03.2018 gün ve 207-96 ile 09.06.2015 gün ve 313-195 sayılı kararları başta olmak üzere pek çok kararında vurgulanmıştır....Kolluk görevlilerinin, sanıkları suça azmettirmeden veya teşvik etmeden, 5271 sayılı CMK`nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suçu önlemek, suç ve failini belirlemek için hukuka uygun şekilde delil topladıkları, kolluk tarafından düzenlenen tutanakta CMK`nun 139. maddesindeki koruma tedbirine münhasıran kullanılan "gizli soruşturmacı" kavramına yer verilmesinin bu koruma tedbirine başvurulduğu anlamına gelmeyeceği gibi Cumhuriyet savcısı tarafından CMK\`nun 160. maddesi uyarınca yapılan görevlendirmeyi de usule aykırı hâle getirmeyeceği ve bu kapsamda sanıklar hakkında toplanan delilleri, sanık ... hakkındaki hukuka aykırı şekilde elde edilmiş görüntü kayıtlarını değerlendirme dışında bırakarak karar yerinde gösterip tartışan yerel mahkeme hükmünün, Özel Dairece yapılacak temyiz incelemesinde suçların sübutunu değerlendirme bakımından yasal ve yeterli gerekçeye sahip olduğu kabul edilmelidir.(YCGK-K.2018/319).
-
+> Gizli soruşturmacı kanundaki şartlara uyarak örgüt faaliyeti çerçevesinde veya örgütlü olup olmadığına bakılmaksızın uyuşturucu ticareti suçlarında görev yapan kişilerdir. Somut olayda sanıklara atılı fuhuş suçunun örgüt faaliyeti çerçevesinde işlenmemiş olması nedeniyle gizli soruşturmacı görevlendirilmesi mümkün değildir. Ancak bu durum kolluk görevlisinin resmi sıfatını gizleyerek işlenen suçun tespiti, önlenmesi ve delillerin toplanması amacıyla soruşturma yapmasını da engellemeyecek, kolluk görevlisi 5271 sayılı CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delil toplamak için suça azmettirmeden veya teşvik etmeden bilgi toplayabilecektir. Bu durumlarda adli kolluk görevlisinin CMK'nun 139. maddesi gereğince değil, aynı kanunun 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Nitekim bu husus Yargıtay Ceza Genel Kurulunun 13.03.2018 gün ve 207-96 ile 09.06.2015 gün ve 313-195 sayılı kararları başta olmak üzere pek çok kararında vurgulanmıştır....Kolluk görevlilerinin, sanıkları suça azmettirmeden veya teşvik etmeden, 5271 sayılı CMK`nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suçu önlemek, suç ve failini belirlemek için hukuka uygun şekilde delil topladıkları, kolluk tarafından düzenlenen tutanakta CMK`nun 139. maddesindeki koruma tedbirine münhasıran kullanılan "gizli soruşturmacı" kavramına yer verilmesinin bu koruma tedbirine başvurulduğu anlamına gelmeyeceği gibi Cumhuriyet savcısı tarafından CMK\`nun 160. maddesi uyarınca yapılan görevlendirmeyi de usule aykırı hâle getirmeyeceği ve bu kapsamda sanıklar hakkında toplanan delilleri, sanık ... hakkındaki hukuka aykırı şekilde elde edilmiş görüntü kayıtlarını değerlendirme dışında bırakarak karar yerinde gösterip tartışan yerel mahkeme hükmünün, Özel Dairece yapılacak temyiz incelemesinde suçların sübutunu değerlendirme bakımından yasal ve yeterli gerekçeye sahip olduğu kabul edilmelidir.(YCGK-K.2018/319).
 
 Yargıtay Ceza Genel Kurulu kararı, Avrupa İnsan Hakları Mahkemesi kararları ve CMK'daki düzenlemeler uyarınca, "gizli soruşturma yapan adli kolluk görevlisi"nin elde ettiği delillerin hukuka uygun kabul edilebilmesi için aşağıda belirtilen koşulların varlığı aranmalıdır (Y18CD-K.2019/11113):
 
@@ -9810,11 +9795,10 @@ Gözlem altına alma kararı verilebilmesinin şartları şunlardır:
 
 **II-** Gözlem altına alma kararı verilmeden önce bilirkişi niteliğinde olan uzman hekimin gözlem altına almayı önermesi gerekir. Uzman hekim görüşünü bizzat şüpheli veya sanığı muayene ederek açıklamalı, evrak üzerinden sanık veya şüpheliyi görmeden gözlem altına alınma önerisinde bulunmamalıdır. Uzman hekim önerisi olmadan şüpheli veya sanık gözlem altına alınamaz.
 
-Kişinin akıl hastası olup olmadığının sağlık kuruluşlarınca saptanması işlemi sırasında gözlem altına alınması da zorunlu değildir. CMK'nın 74. maddesinde düzenlenen ve özgürlüğü kısıtlayan bir işlem olan gözlem altına alma, ancak bilirkişinin uygun görüşü doğrultusunda ve gerektiğinde başvurulabilecek bir kontrol yöntemidir.
-
-Öte yandan, soruşturma sırasında şüphelinin kusur yeteneği ve ceza sorumluluğu bulunmadığını saptayan Cumhuriyet Savcısı, şüpheli hakkında CMK'nın 171. maddesine göre kovuşturmaya yer olmadığına karar verebilecek, ayrıca şüpheli hakkında koruma ve tedavi kararı verilmesi bakımından Sulh Ceza Hakimliği'ne de başvurabilecektir.
-Akı hastaları hakkındaki güvenlik tedbiri yargılamasının nasıl yürütüleceği hususunda Ceza Muhakemesi Kanunu'nda açık bir hüküm bulunmamakla birlikte, bu yargılamada fiilin akı hastası fail tarafından işlenip işlenmediği, yasada öngörülen suç tiplerinden birine uyup uymadığı, ayrıca kişinin kusur yeteneği ve sorumluluğunun bulunup bulunmadığı gibi hususların çözüme kavuşturulması gerekeceğinden, Ceza Muhakemesi Kanunu'nun yargılamaya ilişkin hükümlerinin gerekli görüldüğü ölçüde uygulanması da zorunludur. Başvuruya konu olayda, Karadeniz Teknik Üniversitesi Farabi Hastanesi Başhekimliği'nin 22.11.2007 tarihli ve 2007/2828 sayılı sağlık kurulu raporunda; şüpheliye "psikotik bozukluk" tanısı konulmuş ve "işlediği suçu tamamen rahatsızlığının neticesinde meydana geldiğinde 5237 sayılı Kanun'un 32/1. maddesinden değerlendirilmesi gerektiği" kanaatine varıldığı bildirilmiştir. Cumhuriyet Savcısının, bu rapora dayanarak kovuşturmaya yer olmadığına karar vermesi ve ardından şüpheli Yahya hakkında koruma ve tedavi tedbiri kararı verilmesi istemiyle Sulh Ceza Mahkemesine başvurmasında bir isabetsizlik bulunmadığı gibi, adı geçen kurumdan rapor aldırılırken şüphelinin gözlem altına alınması da zorunlu değildir. Kaldı ki, kişinin gözlem altına alınması gerektiğine ilişkin bir uzman hekim görüşü de bulunmamaktadır. Öte yandan, güvenlik tedbiri istemini inceleyip karara bağlayacak olan mahkemenin gerektiğinde yeniden başka kurumlardan rapor aldırmasına da hukuken olanak bulunduğu dikkate alındığında, istemi çözüme bağlamak yerine, evrakın işlem yapılmaksızın Cumhuriyet Savcılığı'na iadesi ile kişinin gözlem altına alınıp yeniden rapor aldırılması yolundaki karar ve uygulaması da isabetsiz görülmüştür (Y9CD-K.2009/1).
-
+> Kişinin akıl hastası olup olmadığının sağlık kuruluşlarınca saptanması işlemi sırasında gözlem altına alınması da zorunlu değildir. CMK'nın 74. maddesinde düzenlenen ve özgürlüğü kısıtlayan bir işlem olan gözlem altına alma, ancak bilirkişinin uygun görüşü doğrultusunda ve gerektiğinde başvurulabilecek bir kontrol yöntemidir.
+>
+> Öte yandan, soruşturma sırasında şüphelinin kusur yeteneği ve ceza sorumluluğu bulunmadığını saptayan Cumhuriyet Savcısı, şüpheli hakkında CMK'nın 171. maddesine göre kovuşturmaya yer olmadığına karar verebilecek, ayrıca şüpheli hakkında koruma ve tedavi kararı verilmesi bakımından Sulh Ceza Hakimliği'ne de başvurabilecektir.
+> Akıl hastaları hakkındaki güvenlik tedbiri yargılamasının nasıl yürütüleceği hususunda Ceza Muhakemesi Kanunu'nda açık bir hüküm bulunmamakla birlikte, bu yargılamada fiilin akıl hastası fail tarafından işlenip işlenmediği, yasada öngörülen suç tiplerinden birine uyup uymadığı, ayrıca kişinin kusur yeteneği ve sorumluluğunun bulunup bulunmadığı gibi hususların çözüme kavuşturulması gerekeceğinden, Ceza Muhakemesi Kanunu'nun yargılamaya ilişkin hükümlerinin gerekli görüldüğü ölçüde uygulanması da zorunludur. Başvuruya konu olayda, Karadeniz Teknik Üniversitesi Farabi Hastanesi Başhekimliği'nin 22.11.2007 tarihli ve 2007/2828 sayılı sağlık kurulu raporunda; şüpheliye "psikotik bozukluk" tanısı konulmuş ve "işlediği suçu tamamen rahatsızlığının neticesinde meydana geldiğinde 5237 sayılı Kanun'un 32/1. maddesinden değerlendirilmesi gerektiği" kanaatine varıldığı bildirilmiştir. Cumhuriyet Savcısının, bu rapora dayanarak kovuşturmaya yer olmadığına karar vermesi ve ardından şüpheli Yahya hakkında koruma ve tedavi tedbiri kararı verilmesi istemiyle Sulh Ceza Mahkemesine başvurmasında bir isabetsizlik bulunmadığı gibi, adı geçen kurumdan rapor aldırılırken şüphelinin gözlem altına alınması da zorunlu değildir. Kaldı ki, kişinin gözlem altına alınması gerektiğine ilişkin bir uzman hekim görüşü de bulunmamaktadır. Öte yandan, güvenlik tedbiri istemini inceleyip karara bağlayacak olan mahkemenin gerektiğinde yeniden başka kurumlardan rapor aldırmasına da hukuken olanak bulunduğu dikkate alındığında, istemi çözüme bağlamak yerine, evrakın işlem yapılmaksızın Cumhuriyet Savcılığı'na iadesi ile kişinin gözlem altına alınıp yeniden rapor aldırılması yolundaki karar ve uygulaması da isabetsiz görülmüştür (Y9CD-K.2009/1).
 
 **III-**  Şüpheli veya sanığın gözlem altına alınmasına, soruşturma evresinde sulh ceza hâkimi, kovuşturma evresinde yargılandığı mahkeme tarafından karar verilebilir.
 
@@ -9852,57 +9836,53 @@ Güvence bedeli yatırılması şeklindeki adli kontrol tedbirine uygulamada mah
 
 Güvence bedeli (kefalet) şeklindeki adli kontrol tedbiri 5271 sayılı Ceza Muhakemesi Kanunu'nun CMK m.109/3-f, CMK m.113, m.114 ve m.115'te şu şekilde düzenlenmiştir:
 
-**CMK m.109**
+> **CMK m.109**
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> ...
+>
+> **f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
 
-Adli kontrol
+> **CMK m.113**
+>
+> **Güvence**
+>
+> (1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
+>
+> a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
+>
+> b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
+>
+> 1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
+> 2. Kamusal giderler.
+> 3. Para cezaları.
+>
+> (2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
 
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+> **CMK m.114**
+>
+> **Önceden ödetme**
+>
+> (1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
+>
+> (2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
 
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-...
-
-**f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
-
-
-**CMK m.113**
-
-**Güvence**
-
-(1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
-
-a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
-
-b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
-
-1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
-2. Kamusal giderler.
-3. Para cezaları.
-
-(2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
-
-
-**CMK m.114**
-
-**Önceden ödetme**
-
-(1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
-
-(2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
-
-
-**CMK m.115**
-
-**Güvencenin geri verilmesi**
-
-(1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
-
-(2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
-
-(3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
-
+> **CMK m.115**
+>
+> **Güvencenin geri verilmesi**
+>
+> (1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
+>
+> (2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
+>
+> (3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
 
 ## Güvence (Kefalet) Bedeline Hangi Mahkeme Hükmeder?
 
@@ -9942,23 +9922,17 @@ Güvence (kefalet) bedeli aşağıdaki hususlarda bir güvence sağlar (CMK m.11
 
 **4. Güvence (kefalet) bedeli alınarak sırasıyla aşağıda gösterilen ödemelerin yapılması sağlanır:**
 
-**a.** Katılanın yaptığı masraflar,
+> **a.** Katılanın yaptığı masraflar,
 
+> **b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
-**b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
+> **d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
 
-**c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **e.** Kamusal giderler,
 
-
-**d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
-
-
-**e.** Kamusal giderler,
-
-
-**f.** Para Cezaları.
-
+> **f.** Para Cezaları.
 
 ## Hangi Suçlarda Kefalet (Güvence) Bedeli Yatırılması Kararı Verilebilir?
 
@@ -10149,8 +10123,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 **b-  Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi**
 
@@ -10172,14 +10145,11 @@ Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis ceza
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ## Hükmün Açıklanmasının Geri Bırakılması ve Cezanın Ertelenmesinin Ortak Yönleri
 
@@ -10313,18 +10283,15 @@ Hakimin davaya bakamayacağı, yani hakimlik görevi yapamayacağı ve bu nedenl
 
 **7) Cumhuriyet Savcılığı, Adli Kolluk Görevi veya Avukatlık:**  Hakimin aynı davada, Cumhuriyet savcılığı, adli kolluk görevi, şüpheli veya sanık müdafiliği veya mağdur vekilliği yapmış olması halinde davaya bakması mümkün değildir (CMK m.22/1-g). "Aynı dava" teriminden  kastedilen  soruşturma ve kovuşturma evrelerini içine alan yargılamanın tüm aşamalarıdır. Hakimin geçmişte avukatlık yaptıktan sonra hakimlik mesleğine geçmesi de mümkündür. Böyle durumlarda daha önce avukatlığını yaptığı kişilerle ilgili aynı davaya bakamaması doğaldır. Aynı şekilde, hakimin aynı davada daha önce Cumhuriyet savcısı olması halinde, şüpheli veya sanık veya mağdur aleyhine taraf olarak görüş açıklamış olması mümkündür, bu nedenle aynı davaya hakim olarak bakamaz. Adli kolluk; gümrük kolluğu, sahil güvenlik, jandarma veya polis taarfından yerine getirilen bir faaliyettir. Hakimin adli kolluk görevlisi olarak aynı davanın soruşturma veya kovuşturma aşamalarında daha önce görev almış olması bir davaya bakma yasağı halidir.
 
-Yargıtay Cumhuriyet savcısı olarak görev yaptığı sırada 13.3.2007 tarihli tebliğnameyi düzenleyip görüş bildiren .....'ın, daha sonra aynı hükmün temyiz incelemesi sırasında Yargıtay üyesi olarak görevli olduğu Yargıtay 13. Ceza Dairesinde müzakerede oy kullanmak suretiyle 21.7.2011 tarihli karara katılmasının 5271 Sayılı C.M.K.nın 22/1-g maddesine aykırılık oluşturduğunda ve Anayasa'nın 90. maddesi uyarınca bir iç hukuk normu haline gelen AİHS'nin 6/1. maddesinde düzenlenen "adil yargılanma hakkının" ihlali niteliğinde olacağında kuşku yoktur. O halde, ......'ın Yargıtay Cumhuriyet Savcısı olarak tebliğname düzenleyip görüş bildirdiği somut olayda, Özel Dairede işin müzakeresine katılıp oy kullanarak kararın oluşmasını sağladığı anlaşıldığından, açıklanan ilkeler doğrultusunda Özel Dairenin 21.7.2011 gün ve 293-63 Sayılı kararı hukuken yok hükmünde olup sonuç doğurması olanaksızdır. (YCGK-K.2011/190).
-
+> Yargıtay Cumhuriyet savcısı olarak görev yaptığı sırada 13.3.2007 tarihli tebliğnameyi düzenleyip görüş bildiren .....'ın, daha sonra aynı hükmün temyiz incelemesi sırasında Yargıtay üyesi olarak görevli olduğu Yargıtay 13. Ceza Dairesinde müzakerede oy kullanmak suretiyle 21.7.2011 tarihli karara katılmasının 5271 Sayılı C.M.K.nın 22/1-g maddesine aykırılık oluşturduğunda ve Anayasa'nın 90. maddesi uyarınca bir iç hukuk normu haline gelen AİHS'nin 6/1. maddesinde düzenlenen "adil yargılanma hakkının" ihlali niteliğinde olacağında kuşku yoktur. O halde, ......'ın Yargıtay Cumhuriyet Savcısı olarak tebliğname düzenleyip görüş bildirdiği somut olayda, Özel Dairede işin müzakeresine katılıp oy kullanarak kararın oluşmasını sağladığı anlaşıldığından, açıklanan ilkeler doğrultusunda Özel Dairenin 21.7.2011 gün ve 293-63 Sayılı kararı hukuken yok hükmünde olup sonuç doğurması olanaksızdır. (YCGK-K.2011/190).
 
 **8) Tanıklık veya Bilirkişilik:** Hakim, aynı davada tanık veya bilirkişi sıfatıyla dinlenmişse, hâkimlik görevini yapamaz (CMK m.22/1-h). "Aynı dava" terimi, soruşturma ve kovuşturma aşamalarını kapsamaktadır. Hakimin aynı davada bilirkişi olarak yazılı mütalaa vermesi de davaya bakma yasağı için yeterlidir.
 
-Ceza Genel Kurulu'nun 23.10.2001 gün ve 9MD-229/230 Sayılı ve 03.12.2002 gün ve 4MD-291/422 Sayılı kararlarında da, aynı davada soruşturma veya koğuşturma aşamalarında tanık olarak dinlenmiş bulunanların o davada hakimlik yapmalarının yargılama yöntemine kesin biçimde aykırılık oluşturduğu ve bu halin mutlak bozma nedeni olduğu vurgulanmıştır. İncelemeye konu olayda kararı veren hakimin taraflarca tanık olarak gösterildiği anlaşılmakla, mahkeme hakiminin aynı zamanda olayın tanığı olması sebebiyle hakimlik görevini yapamayacağı halde yargılamaya katılarak, hüküm kurulması suretiyle CMK'nın 22/1-h maddesine aykırı davranılması, bozma nedenidir (Y18CD-K.2017/345).
-
+> Ceza Genel Kurulu'nun 23.10.2001 gün ve 9MD-229/230 Sayılı ve 03.12.2002 gün ve 4MD-291/422 Sayılı kararlarında da, aynı davada soruşturma veya koğuşturma aşamalarında tanık olarak dinlenmiş bulunanların o davada hakimlik yapmalarının yargılama yöntemine kesin biçimde aykırılık oluşturduğu ve bu halin mutlak bozma nedeni olduğu vurgulanmıştır. İncelemeye konu olayda kararı veren hakimin taraflarca tanık olarak gösterildiği anlaşılmakla, mahkeme hakiminin aynı zamanda olayın tanığı olması sebebiyle hakimlik görevini yapamayacağı halde yargılamaya katılarak, hüküm kurulması suretiyle CMK'nın 22/1-h maddesine aykırı davranılması, bozma nedenidir (Y18CD-K.2017/345).
 
 **9) Aynı Mahkemede Görev Alma Yasağı:** 2802 Sayılı Hakimler ve Savcılar Kanununun 46/1 maddesine göre, eşler, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamazlar. Örneğin, bir kişi kardeşi veya kayınbiraderi ile aynı mahkemede hakim olarak görev yapamaz.
 
-İddianameyi düzenleyen C.Savcısı ile Asliye Ceza Mahkemesi'nde hüküm veren hakimin karı-koca oldukları, 2802 sayılı Hakimler ve Savcılar Kanunun hükmünde; karı-koca, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamayacaklarının öngörülmüş olması, 5271 sayılı CMK.nun 22. maddesinde de mani bir düzenleme getirilmiş bulunması karşısında, uyulması zorunlu bir usul kuralı olduğu gözetilip davadan çekilmesi gerekirken, yargılamaya devamla 1412 sayılı CMUK.nun 308/1. madde ve fıkrasına aykırı davranılması, bozma nedenidir (Y8CD-K.2013/26164).
-
+> İddianameyi düzenleyen C.Savcısı ile Asliye Ceza Mahkemesi'nde hüküm veren hakimin karı-koca oldukları, 2802 sayılı Hakimler ve Savcılar Kanunun hükmünde; karı-koca, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamayacaklarının öngörülmüş olması, 5271 sayılı CMK.nun 22. maddesinde de mani bir düzenleme getirilmiş bulunması karşısında, uyulması zorunlu bir usul kuralı olduğu gözetilip davadan çekilmesi gerekirken, yargılamaya devamla 1412 sayılı CMUK.nun 308/1. madde ve fıkrasına aykırı davranılması, bozma nedenidir (Y8CD-K.2013/26164).
 
 ### 2.2. Hakimin Yargılamaya Katılamayacağı Haller (Görev Yasağı Halleri) (CMK m.23)
 
@@ -10334,20 +10301,17 @@ Madde gerekçesine göre; hakimin yargılamaya katılamaması demek, hâkimin ba
 
 **1) Alt Derecede Karar ve Hükme Katılan Hakim:** Daha önce alt derecede bir mahkemede aynı kişi ile ilgili bir karar veya hükme katılan hâkim, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamaz. Hakimin sanığın suçluluğu hakkında bir kanat veya önyargı oluşturan tüm hüküm ve kararları, yüksek görevli mahkemede görev almasına engeldir. Bu nedenle görevsizlik kararında suç vasfını tartışarak delilleri değerlendiren hakimin suçluluk konusunda bir kanaat oluşturduğu kabul edilir ve alt derece mahkemelerinde görevsizlik kararı veren hakim, yüksek görevli mahkemede hükme katılamaz. Ancak, sanık hakkında tensip zaptı düzenleyerek bazı delillerin dosyaya getirtilmesini isteyen ve duruşma hazırlığı yapan hakim, sanığın suçluluğu hakkında bir kanaat oluşturmadığı için yüksek görevli mahkemede aynı davaya ilişkin hükmün incelemesine ve karar verilmesine katılabilir.
 
-5271 Sayılı CMK'nın 23/1 maddesindeki "Bir karar veya hükme katılan hakim, yüksek görevli mahkemece bu hükme dair olarak verilecek karar veya hükme katılamaz" şeklindeki düzenlemeye rağmen Adana 1. Ağır Ceza Mahkemesi'nin.....sayılı kararına iştirak etmiş olan mahkeme başkanı ..., anılan kararın temyizi üzerine yapılan temyiz incelemelerinde Yargıtay üyesi olarak müzakerelere katılıp oy kullandığı anlaşılmakla, itiraz yerinde görülerek aşağıdaki şekilde karar verilmiştir. İtirazın kabulüyle itiraza konu Dairemizin ....sayılı onama kararının kaldırılmasına, karar verilmiştir (Y9CD-K.2017/1062).
-
+> 5271 Sayılı CMK'nın 23/1 maddesindeki "Bir karar veya hükme katılan hakim, yüksek görevli mahkemece bu hükme dair olarak verilecek karar veya hükme katılamaz" şeklindeki düzenlemeye rağmen Adana 1. Ağır Ceza Mahkemesi'nin.....sayılı kararına iştirak etmiş olan mahkeme başkanı ..., anılan kararın temyizi üzerine yapılan temyiz incelemelerinde Yargıtay üyesi olarak müzakerelere katılıp oy kullandığı anlaşılmakla, itiraz yerinde görülerek aşağıdaki şekilde karar verilmiştir. İtirazın kabulüyle itiraza konu Dairemizin ....sayılı onama kararının kaldırılmasına, karar verilmiştir (Y9CD-K.2017/1062).
 
 **2) Aynı İşin Soruşturmasında Görev Almak:**  Aynı işte soruşturma evresinde görev yapmış bulunan hâkim, kovuşturma evresinde görev yapamaz.
 
 **3) Yargılamanın Yenilenmesi Halinde Asıl Karara Katılmış Olmak:** Yargılamanın yenilenmesi halinde, önceki yargılamada görev yapan hâkim, aynı işte görev alamaz.
 
-5271 Sayılı Ceza Muhakemesi Kanununun 23/3. maddesindeki "Yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz" şeklindeki düzenleme ile aynı Kanunun 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir." şeklindeki düzenlemeler karşısında, ilk kararı veren heyetin olayla ilgili kanaatinin oluştuğu, görüşünün ilk hükümle belirginleştiği, yeniden yargılama aşamasında ya da bu aşamaya götürecek talebin kabule değer olup olmadığına dair vereceği kararda önceki kanaat ve görüşünün etkisi altında kalabileceği, bu sebeple adil yargılama hakkının bir uzantısı olarak olaya tamamen yabancı, farklı bir heyetin yargılamanın yenilenmesi talebini incelemesi gerektiği, somut olayda ise ilk kararı veren heyette yer alan aynı hakimin yargılamanın yenilenmesi talebini değerlendiren heyete katıldığı cihetle, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir (Y1CD-K.2017/46).
-
+> 5271 Sayılı Ceza Muhakemesi Kanununun 23/3. maddesindeki "Yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz" şeklindeki düzenleme ile aynı Kanunun 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir." şeklindeki düzenlemeler karşısında, ilk kararı veren heyetin olayla ilgili kanaatinin oluştuğu, görüşünün ilk hükümle belirginleştiği, yeniden yargılama aşamasında ya da bu aşamaya götürecek talebin kabule değer olup olmadığına dair vereceği kararda önceki kanaat ve görüşünün etkisi altında kalabileceği, bu sebeple adil yargılama hakkının bir uzantısı olarak olaya tamamen yabancı, farklı bir heyetin yargılamanın yenilenmesi talebini incelemesi gerektiği, somut olayda ise ilk kararı veren heyette yer alan aynı hakimin yargılamanın yenilenmesi talebini değerlendiren heyete katıldığı cihetle, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir (Y1CD-K.2017/46).
 
 Yargılamanın yenilenmesi talebinin kabul edilip edilmeyeceğine ilişkin karar, asıl kararı veren mahkemece alınmalıdır. Fakat, yargılamanın yenilenip yenilenmeyeceğine ilişkin karar asliye ceza mahkemelerinde aynı mahkemeye başka bir hakim getirtilerek, ağır ceza mahkemelerinde ise, asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyet tarafından verilmelidir.
 
-Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında verildiği mahkumiyet kararı, Yargıtay 1. Ceza Dairesinin .....sayılı ilamıyla onanarak kesinleşmiştir. Sanıkların yargılamanın yenilenmesi talebinde bulunmaları üzerine ilk hükmü veren Uşak Ağır Ceza Mahkemesi heyeti talebi yerinde bulmayarak 15.03.2010 tarihinde bu talebi reddetmiş, vaki itiraz üzerine inceleme yapan Alaşehir Ağır Ceza Mahkemesi de ..... d.iş kararıyla itirazı yerinde görmeyerek reddetmiştir. 5271 sayılı CMK.nun 23/3 maddesi uyarınca "Yargılamanın yenilenmesi halinde önceki yargılamada görev yapan hakim aynı işte görev alamaz." Yargılamanın yenilenmesi isteminin kabule değer olup olmadığına ilişkin kararın aynı mahkemece, fakat asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyetçe verilmesi gerekir. Asıl kararı veren heyette başkan ve üye olarak görev yapan hakimlerin yargılamanın yenilenmesi isteminin reddine karar veren heyette de görev alması 23/3 maddesine aykırılık oluşturmaktadır.Bu nedenle yargılamanın yenilenmesi isteminin reddine dair kararın ortadan kaldırılmasına ve talebin kabulüne karar verilmesi yerine itirazın reddine karar verilmesinin usule aykırı olduğu saptanmıştır (Y1CD-K.2011/2610).
-
+> Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında verildiği mahkumiyet kararı, Yargıtay 1. Ceza Dairesinin .....sayılı ilamıyla onanarak kesinleşmiştir. Sanıkların yargılamanın yenilenmesi talebinde bulunmaları üzerine ilk hükmü veren Uşak Ağır Ceza Mahkemesi heyeti talebi yerinde bulmayarak 15.03.2010 tarihinde bu talebi reddetmiş, vaki itiraz üzerine inceleme yapan Alaşehir Ağır Ceza Mahkemesi de ..... d.iş kararıyla itirazı yerinde görmeyerek reddetmiştir. 5271 sayılı CMK.nun 23/3 maddesi uyarınca "Yargılamanın yenilenmesi halinde önceki yargılamada görev yapan hakim aynı işte görev alamaz." Yargılamanın yenilenmesi isteminin kabule değer olup olmadığına ilişkin kararın aynı mahkemece, fakat asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyetçe verilmesi gerekir. Asıl kararı veren heyette başkan ve üye olarak görev yapan hakimlerin yargılamanın yenilenmesi isteminin reddine karar veren heyette de görev alması 23/3 maddesine aykırılık oluşturmaktadır.Bu nedenle yargılamanın yenilenmesi isteminin reddine dair kararın ortadan kaldırılmasına ve talebin kabulüne karar verilmesi yerine itirazın reddine karar verilmesinin usule aykırı olduğu saptanmıştır (Y1CD-K.2011/2610).
 
 ## Reddi Hakim Usulü ve Süresi
 
@@ -10357,8 +10321,7 @@ Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında veri
 
 **Hakimin Reddi Talebinde İzlenecek Usul:** Hâkimin reddi, mensup olduğu mahkemeye verilecek dilekçeyle veya bu hususta zabıt kâtibine bir tutanak düzenlenmesi için başvurulması suretiyle yapılır. Ret isteminde bulunan, öğrendiği ret sebeplerinin tümünü bir defada açıklamak ve süresi içinde olguları ile birlikte ortaya koymakla yükümlüdür. Reddi istenen hâkim, ret sebepleri hakkındaki görüşlerini yazılı olarak bildirir (CMK m.26). Reddi istenen hakimin red talebinin reddine ilişkin kararı da ret sebepleri hakkındaki yazılı görüşleri yerine geçer. Red talebini reddeden hakim görüşünü de açıklamış olur.
 
-Reddi istenen hakimlerin 07.12.2012 tarihli ret kararı CMK'nın 26/3. maddesi kapsamında reddi istenen hakimlerin ret sebepleri hakkındaki yazılı görüşleri niteliğinde kabul edilerek, sanık P. S. müdafilerinin hakimlerin tarafsızlıklarını yitirdikleri gerekçesiyle hakimin reddi taleplerine ilişkin olarak ileri sürdükleri nedenlerin tüm dosya kapsamına göre yerinde olmadığı ve hakimlerin aşağıda bozma nedeni olarak açıklanacak olan hukuki yanılgılarının tarafsızlığı şüpheye düşürecek bir sebep olarak kabul edilemeyecek olduğu anlaşıldığından İstanbul 13. Ağır Ceza Mahkemesinin ret isteminin kabul edilmemesine ilişkin kararına yönelik itirazın REDDİNE, karar verilmiştir (Y9CD-K.2014/6987)
-
+> Reddi istenen hakimlerin 07.12.2012 tarihli ret kararı CMK'nın 26/3. maddesi kapsamında reddi istenen hakimlerin ret sebepleri hakkındaki yazılı görüşleri niteliğinde kabul edilerek, sanık P. S. müdafilerinin hakimlerin tarafsızlıklarını yitirdikleri gerekçesiyle hakimin reddi taleplerine ilişkin olarak ileri sürdükleri nedenlerin tüm dosya kapsamına göre yerinde olmadığı ve hakimlerin aşağıda bozma nedeni olarak açıklanacak olan hukuki yanılgılarının tarafsızlığı şüpheye düşürecek bir sebep olarak kabul edilemeyecek olduğu anlaşıldığından İstanbul 13. Ağır Ceza Mahkemesinin ret isteminin kabul edilmemesine ilişkin kararına yönelik itirazın REDDİNE, karar verilmiştir (Y9CD-K.2014/6987)
 
 ### Hakimin Reddi İsteminin Geri Çevrilmesi (CMK 31)
 
@@ -10376,8 +10339,7 @@ Hakimin reddi talebinin kabulüne ilişkin kararlar kesindir, bu kararlara karş
 
 Reddi hakim talebinin kabul edilmemesine, yani reddi hakim talebinin geri çevrilmesine ilişkin kararlara karşı itiraz kanun yoluna gidilebilir. İtiraz üzerine verilen ret kararının hukuki olup olmadığı hükümle birlikte istinaf veya temyiz kanun yolunda incelenir.
 
-Hakimin çekinme talebi üzerine verilen karar niteliği gereği kesin olsa da, asıl hükümle birlikte temyiz incelemesine tabi tutulacak ve hukuka aykırı olması durumunda olağan kanun yoluyla düzeltilebilecektir (Y9CD-K.2014/158).
-
+> Hakimin çekinme talebi üzerine verilen karar niteliği gereği kesin olsa da, asıl hükümle birlikte temyiz incelemesine tabi tutulacak ve hukuka aykırı olması durumunda olağan kanun yoluyla düzeltilebilecektir (Y9CD-K.2014/158).
 
 ### Hâkimin Reddi İstemine Karar Verecek Mahkeme (Mercii) (CMK 27)
 
@@ -10398,8 +10360,7 @@ Ret isteminin kabulü halinde, davaya bakmakla bir başka hâkim veya mahkeme g�
 
 Reddi istenen hakim, ret hakkında bir karar verilinceye kadar yalnız gecikmesinde sakınca olan işlemleri yapar.
 
-Mahkemece, yargılamanın yenilenmesi talebinin kabule değer olduğuna karar verilmesinden sonra, hükümlünün cezaevinde bulunduğu tarihler araştırılmış, muhatap banka şubesine sunulan nüfus cüzdanının verildiği nüfus müdürlüğünden nüfus cüzdanı kayıp ve değiştirme belgesi getirtilmiş, ayrıca, 5271 sayılı CMK'nın 22. maddesi uyarınca davadan çekilen hakim tarafından, hükümlünün günsüz hazır bulundurulması üzerine imza ve yazı örnekleri alınmıştır. Davadan çekilen hakim tarafından yapılan bu işlemin, gecikmesinde sakınca bulunan durum nedeniyle yapılmış işlemlerden sayılması ve aynı zamanda bir savunma delili niteliğinde olması nedeniyle, aynı Kanun'un 30/3 ve 29/3. maddeleri uyarınca, tekrarlanması gerekmemektedir.(Y10CD-K.2007/14529)
-
+> Mahkemece, yargılamanın yenilenmesi talebinin kabule değer olduğuna karar verilmesinden sonra, hükümlünün cezaevinde bulunduğu tarihler araştırılmış, muhatap banka şubesine sunulan nüfus cüzdanının verildiği nüfus müdürlüğünden nüfus cüzdanı kayıp ve değiştirme belgesi getirtilmiş, ayrıca, 5271 sayılı CMK'nın 22. maddesi uyarınca davadan çekilen hakim tarafından, hükümlünün günsüz hazır bulundurulması üzerine imza ve yazı örnekleri alınmıştır. Davadan çekilen hakim tarafından yapılan bu işlemin, gecikmesinde sakınca bulunan durum nedeniyle yapılmış işlemlerden sayılması ve aynı zamanda bir savunma delili niteliğinde olması nedeniyle, aynı Kanun'un 30/3 ve 29/3. maddeleri uyarınca, tekrarlanması gerekmemektedir.(Y10CD-K.2007/14529)
 
 Ancak, hâkimin duruşma sırasında reddedilmesi hâlinde, bu konuda bir karar verilebilmesi için duruşmaya ara vermek gerekse bile ara vermeksizin devam olunur. Duruşma sırasında reddedilen hakim, gecikmesinde sakınca bulunsun veya bulunmasın duruşma boyunca her türlü usul işlemini yapabilir. Şu kadar ki, duruşmada delillerin tartışılması aşamasına geçilemez. Yani, CMK m.216 gereği tarafların esasa ilişkin iddia ve sözlerinin dinlenilmesine geçilemez. Örneğin, reddedilen hakim, savcılıktan esas hakkında mütalaa veya sanıktan esas hakkında savunma alamaz.
 
@@ -10415,8 +10376,7 @@ Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çeki
 
 Gecikmesinde sakınca bulunan hâllerde yapılan işler hakkında CMK m.29 hükmü uygulanır.
 
-CMK'nın 30. maddesinin 2. fıkrasında, "Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çekindiğinde, merci çekinmenin uygun olup olmadığına karar verir. Çekinmenin uygun bulunması halinde, davaya bakmakla bir başka hâkim veya mahkeme görevlendirilir." hükmü öngörülmüştür. Avrupa İnsan Hakları Sözleşmesinin 6. maddesine göre; " Herkes davasının, medeni hak ve yükümlülükleriyle ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamaların esası konusunda karar verecek olan, yasayla kurulmuş, bağımsız ve tarafsız bir mahkeme tarafından, kamuya açık olarak ve makul bir süre içinde görülmesini isteme hakkına sahiptir. Somut olayda, sanık Y. hakkında suç duyurusunda bulunulmasına dair kararda, adı geçenin "iddianamede anlatılan uyuşturucu ve uyarıcı madde ticareti yapma suçunu işlediğinin anlaşıldığı" belirtilmiştir. Bu kararda imzası bulunan başkan ve üyeler, sanık Y.'un suçlu olduğuna dair önceden görüş açıklamış olduklarından tarafsızlıkları konusunda şüphe oluşmuştur. Suç duyurusu kararında imzaları bulunan ve suç duyurusu üzerine açılan davaya bakan mahkemede görev yapmakta olan başkan ve üyenin, bu gerekçeyle davadan çekinmeleri yerindedir. Van 1. Ağır Ceza Mahkemesi'nce, CMK'nın 30. maddesinin 2. fıkrası uyarınca "çekinmelerin uygun olduğuna karar verilip, davaya bakacak başka hâkimlerin görevlendirilmesi" gerekirken, "çekinmelerin uygun olmadığına" karar verilmesi yasaya aykırıdır (Y10CD-K.2016/1163).
-
+> CMK'nın 30. maddesinin 2. fıkrasında, "Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çekindiğinde, merci çekinmenin uygun olup olmadığına karar verir. Çekinmenin uygun bulunması halinde, davaya bakmakla bir başka hâkim veya mahkeme görevlendirilir." hükmü öngörülmüştür. Avrupa İnsan Hakları Sözleşmesinin 6. maddesine göre; " Herkes davasının, medeni hak ve yükümlülükleriyle ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamaların esası konusunda karar verecek olan, yasayla kurulmuş, bağımsız ve tarafsız bir mahkeme tarafından, kamuya açık olarak ve makul bir süre içinde görülmesini isteme hakkına sahiptir. Somut olayda, sanık Y. hakkında suç duyurusunda bulunulmasına dair kararda, adı geçenin "iddianamede anlatılan uyuşturucu ve uyarıcı madde ticareti yapma suçunu işlediğinin anlaşıldığı" belirtilmiştir. Bu kararda imzası bulunan başkan ve üyeler, sanık Y.'un suçlu olduğuna dair önceden görüş açıklamış olduklarından tarafsızlıkları konusunda şüphe oluşmuştur. Suç duyurusu kararında imzaları bulunan ve suç duyurusu üzerine açılan davaya bakan mahkemede görev yapmakta olan başkan ve üyenin, bu gerekçeyle davadan çekinmeleri yerindedir. Van 1. Ağır Ceza Mahkemesi'nce, CMK'nın 30. maddesinin 2. fıkrası uyarınca "çekinmelerin uygun olduğuna karar verilip, davaya bakacak başka hâkimlerin görevlendirilmesi" gerekirken, "çekinmelerin uygun olmadığına" karar verilmesi yasaya aykırıdır (Y10CD-K.2016/1163).
 
 ### Zabıt Kâtibinin Reddi veya Çekinmesi (CMK 32)
 
@@ -10426,8 +10386,7 @@ Zabıt kâtibinin reddi veya kendisinin reddini gerektiren sebepleri bildirerek 
 
 Aynı işte zabıt kâtibinin hâkim ile birlikte reddi istemi hakkında veya çekinmelerine karar verecek merci, hâkime göre belirlenir.
 
-Yargılama safhasında yapılan keşifte zabıt katibi olarak görev yapan kişinin, aynı zamanda olay yeri fotoğraflarını çekmesi için görevlendirilmesinin, hakimin davaya bakamayacağı hallerin düzenlendiği CMK'nın 22. maddesine aykırılık oluşturup oluşturmadığının belirlenmesine ilişkindir. 5271 sayılı CMK'nın 62 ve 73. maddeleri arasında ise, bilirkişi incelemesine ilişkin hükümlere yer verilmiştir. Bilirkişinin atanmasına ilişkin 63. maddede, "(1) Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir.", hükmü düzenlenmiş, 64. maddede bilirkişinin seçimi ve yemini, 66. maddede atama kararı ve incelemelerin yürütülmesi, 67. maddede bilirkişi raporu, 69 ve 70. maddelerde ise bilirkişinin çekinmesi ve reddi hükümleri açıklanmıştır. Bu hükümlere göre, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde yargılama safhasında hakim bilirkişi atayabilecek ve atanan bilirkişi il adlî yargı adalet komisyonları tarafından her yıl düzenlenen listede yer alıyorsa, komisyon huzurunda yemin ederek, listede yer almıyorsa, atayan merci huzurunda yemin ederek göreve başlayacaktır. Yemin tutanağı hâkim veya Cumhuriyet savcısı, zabıt kâtibi ve bilirkişi tarafından imzalanacaktır. İnceleme konusu somut olayda; kanun yararına bozma istemine konu edilen katip ...'ın duruşmalarda görev almadığı, yalnızca 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yaptığı ve keşif sırasında olay yerinin fotoğraflarının da hakimin talimatı üzerine kendisi tarafından çekilerek, bilahare dosyaya konulduğu görülmektedir. Dosyaya ibraz edilen fotoğrafların, sanık ...'un mağdur ...'un üzerine arabasını sürdüğü yola ilişkin fotoğraflar olduğu ve yargılama konusu suçların mahiyeti itibariyle, hükmü olumlu veya olumsuz anlamda doğrudan etkileyebilecek herhangi bir özelliklerinin bulunmadığı anlaşılmıştır. Kanun yararına bozma istemine konu edilen husus, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, aynı keşifte olay yerinin fotoğrafını çekmesi nedeniyle, CMK'nın hakimin davaya bakamayacağı hallere ilişkin (h) bendinin ihlal edildiği iddiasıdır. Öncelikle, 02.03.2015 tarihinde yapılan keşifte katip ...'ın CMK'nın 63, 64 ve 66. maddelerinde açıklandığı üzere, bilirkişi olarak ataması yapılmamış ve yemin verdirilmemiştir. İkinci olarak, delil toplama ve işleme tarzında icra edilmeyen, bilgi mahiyetindeki olay yeri fotoğraflarının çekilmesi, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren bir husus değildir. Diğer bir deyişle katip ...'ın hakimin talimatıyla olay yeri olan yola ait fotoğrafları çekerek dosyaya ibraz etmesi, klasik anlamda bir bilirkişilik faaliyeti olarak değerlendirilmemiştir. Kaldı ki, tarafların yargılama safhasında veya sonrasında, katip ...'ın düzenlediği keşif zaptına veya dosyaya ibraz edilen fotoğraflara herhangi bir itirazı da olmamıştır. Bu itibarla, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, CMK'nın 63, 64 ve 66. maddelerinde açıklandığı şekilde bilirkişi olarak atanmamış olması, yalnızca olay yerine ait fotoğrafları çekerek dosyaya ibraz etmesinin, klasik anlamda bir bilirkişilik faaliyeti olarak görülmemesi ve tarafların herhangi bir itiraz ileri sürmediği olay yerine ilişkin fotoğrafların, hükmü doğrudan etkileyen bir özelliğinin bulunmaması dikkate alınarak, kanun yararına bozma isteminin reddine karar verilmiştir (Y4CD-K.2016/3665)
-
+> Yargılama safhasında yapılan keşifte zabıt katibi olarak görev yapan kişinin, aynı zamanda olay yeri fotoğraflarını çekmesi için görevlendirilmesinin, hakimin davaya bakamayacağı hallerin düzenlendiği CMK'nın 22. maddesine aykırılık oluşturup oluşturmadığının belirlenmesine ilişkindir. 5271 sayılı CMK'nın 62 ve 73. maddeleri arasında ise, bilirkişi incelemesine ilişkin hükümlere yer verilmiştir. Bilirkişinin atanmasına ilişkin 63. maddede, "(1) Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir.", hükmü düzenlenmiş, 64. maddede bilirkişinin seçimi ve yemini, 66. maddede atama kararı ve incelemelerin yürütülmesi, 67. maddede bilirkişi raporu, 69 ve 70. maddelerde ise bilirkişinin çekinmesi ve reddi hükümleri açıklanmıştır. Bu hükümlere göre, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde yargılama safhasında hakim bilirkişi atayabilecek ve atanan bilirkişi il adlî yargı adalet komisyonları tarafından her yıl düzenlenen listede yer alıyorsa, komisyon huzurunda yemin ederek, listede yer almıyorsa, atayan merci huzurunda yemin ederek göreve başlayacaktır. Yemin tutanağı hâkim veya Cumhuriyet savcısı, zabıt kâtibi ve bilirkişi tarafından imzalanacaktır. İnceleme konusu somut olayda; kanun yararına bozma istemine konu edilen katip ...'ın duruşmalarda görev almadığı, yalnızca 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yaptığı ve keşif sırasında olay yerinin fotoğraflarının da hakimin talimatı üzerine kendisi tarafından çekilerek, bilahare dosyaya konulduğu görülmektedir. Dosyaya ibraz edilen fotoğrafların, sanık ...'un mağdur ...'un üzerine arabasını sürdüğü yola ilişkin fotoğraflar olduğu ve yargılama konusu suçların mahiyeti itibariyle, hükmü olumlu veya olumsuz anlamda doğrudan etkileyebilecek herhangi bir özelliklerinin bulunmadığı anlaşılmıştır. Kanun yararına bozma istemine konu edilen husus, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, aynı keşifte olay yerinin fotoğrafını çekmesi nedeniyle, CMK'nın hakimin davaya bakamayacağı hallere ilişkin (h) bendinin ihlal edildiği iddiasıdır. Öncelikle, 02.03.2015 tarihinde yapılan keşifte katip ...'ın CMK'nın 63, 64 ve 66. maddelerinde açıklandığı üzere, bilirkişi olarak ataması yapılmamış ve yemin verdirilmemiştir. İkinci olarak, delil toplama ve işleme tarzında icra edilmeyen, bilgi mahiyetindeki olay yeri fotoğraflarının çekilmesi, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren bir husus değildir. Diğer bir deyişle katip ...'ın hakimin talimatıyla olay yeri olan yola ait fotoğrafları çekerek dosyaya ibraz etmesi, klasik anlamda bir bilirkişilik faaliyeti olarak değerlendirilmemiştir. Kaldı ki, tarafların yargılama safhasında veya sonrasında, katip ...'ın düzenlediği keşif zaptına veya dosyaya ibraz edilen fotoğraflara herhangi bir itirazı da olmamıştır. Bu itibarla, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, CMK'nın 63, 64 ve 66. maddelerinde açıklandığı şekilde bilirkişi olarak atanmamış olması, yalnızca olay yerine ait fotoğrafları çekerek dosyaya ibraz etmesinin, klasik anlamda bir bilirkişilik faaliyeti olarak görülmemesi ve tarafların herhangi bir itiraz ileri sürmediği olay yerine ilişkin fotoğrafların, hükmü doğrudan etkileyen bir özelliğinin bulunmaması dikkate alınarak, kanun yararına bozma isteminin reddine karar verilmiştir (Y4CD-K.2016/3665)
 
 
 ## Hakimin Çekinmesi ve Reddi Hakim Sebepleri, Süresi ve Usulü Yargıtay Kararları
@@ -12480,8 +12439,7 @@ Kural olarak iletişimin denetlenmesi (iletişimin dinlenmesi, kayda alınması 
 
 Tanıklıktan çekinme hakkına sahip kişiler ile iletişimin kayda alınamaması kuralı ancak tanıklıktan çekinme hakkına sahip kişinin şüpheli veya sanık olmaması halinde mümkündür. Yargıtay'a göre şüpheli veya sanık konumunda olan kişi, tanıklıktan çekinme hakkına sahip kişi sıfatını kaybetmekte ve bu kişinin tanıklıktan çekinme hakkı olduğu akrabalarıyla yaptığı iletişim dinlenerek kayda alınabilmektedir.
 
-Şüpheli ya da sanıkların, birlikte suç işleme şüphesi olmayan tanıklıktan çekinebilecek kişilerle yaptıkları görüşmelerin kayda alınması neticesinde elde edilen delillerin hukuka uygun yöntemlerle elde edilen delil olmadığı konusunda bir tereddüt bulunmamaktadır. Bu konuda sorun, akrabalık ilişkilerinin sağladığı kolaylıktan yararlanarak şüpheli ya da sanıkların birlikte suç işleme şüphesi altında olan kişilerle yaptıkları iletişimin dinlenmesi ve kayda alınmasında doğmaktadır. Öğretide aksine görüşler bulunmakla birlikte, CMK'nun 135/3. maddesi hükmünün birlikte suç işleme şüphesi altında bulunan kişileri kapsamayacağı, tanıklıktan çekinme hakkına sahip olan kişinin suça katıldığı daha önceden başka delillerle belirlenmiş ise artık bu noktada CMK'nun 135/3. maddesi kapsamına giren bir dinleme ve kayıt yasağından söz edilemeyeceği, çünkü konuşması kayıt altına alınan kişinin, tanıklıktan çekinme hakkına sahip kişi sıfatını o kayıttan önce kaybettiği kabul edilmektedir. Nitekim Yargıtay Ceza Genel Kurulunun 19.02.2013 gün ve 137-58 sayılı kararında da aynı sonuca ulaşılmıştır (YCGK-Karar : 2014/302)
-
+> Şüpheli ya da sanıkların, birlikte suç işleme şüphesi olmayan tanıklıktan çekinebilecek kişilerle yaptıkları görüşmelerin kayda alınması neticesinde elde edilen delillerin hukuka uygun yöntemlerle elde edilen delil olmadığı konusunda bir tereddüt bulunmamaktadır. Bu konuda sorun, akrabalık ilişkilerinin sağladığı kolaylıktan yararlanarak şüpheli ya da sanıkların birlikte suç işleme şüphesi altında olan kişilerle yaptıkları iletişimin dinlenmesi ve kayda alınmasında doğmaktadır. Öğretide aksine görüşler bulunmakla birlikte, CMK'nun 135/3. maddesi hükmünün birlikte suç işleme şüphesi altında bulunan kişileri kapsamayacağı, tanıklıktan çekinme hakkına sahip olan kişinin suça katıldığı daha önceden başka delillerle belirlenmiş ise artık bu noktada CMK'nun 135/3. maddesi kapsamına giren bir dinleme ve kayıt yasağından söz edilemeyeceği, çünkü konuşması kayıt altına alınan kişinin, tanıklıktan çekinme hakkına sahip kişi sıfatını o kayıttan önce kaybettiği kabul edilmektedir. Nitekim Yargıtay Ceza Genel Kurulunun 19.02.2013 gün ve 137-58 sayılı kararında da aynı sonuca ulaşılmıştır (YCGK-Karar : 2014/302)
 
 ### Mağdur veya Müştekiye Ait İletişimin Tespiti Yöntemi
 
@@ -12948,8 +12906,7 @@ Sanığın aleyhine yapılacak itirazların Bölge Adliye Mahkemesi (İstinaf)  
 
 Kesinleşmiş Bölge Adliye Mahkemesi kararlarına karşı, *kararın düzeltilmesi* için itiraz başvurusunu düzenleyen 5271 sayılı Ceza Muhakemesi Kanunu (CMK) m.308/A şu şekildedir:
 
-(Değişik cümle: 28/3/2023-7445/22 md.) Bölge adliye mahkemesi ceza dairelerinin kesin nitelikteki kararlarına karşı bölge adliye mahkemesi Cumhuriyet başsavcılığı, re’sen veya istem üzerine, kararın kendisine verildiği tarihten itibaren otuz gün içinde kararı veren daireye itiraz edebilir. Sanığın lehine itirazda süre aranmaz. Sanık aleyhine itiraz edilebilmesi için kararı etkileyecek nitelikte esaslı bir hatanın bulunması zorunlu olup, bu itiraz sanık veya müdafiine daire tarafından tebliğ olunur. Tebligat, ilgililerin dava dosyasından belirlenen son adreslerine yapılmasıyla geçerli olur. İlgililer, tebliğden itibaren yedi gün içinde yazılı olarak cevap verebilir. Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı itirazı incelemek üzere ceza daireleri başkanlar kuruluna gönderir. Kurula gönderilen itiraz hakkında, kararına itiraz edilen dairenin başkanı veya görevlendireceği üye tarafından kurula sunulmak üzere bir rapor hazırlanır. Kurulun itirazın kabulüne ilişkin kararları, gereği için dairesine gönderilir. Kurulun verdiği kararlar kesindir. Dörtten fazla ceza dairesi olan bölge adliye mahkemelerinde Hâkimler ve Savcılar Kurulu tarafından daire başkanları arasından belirlenen ve dört üyeden oluşan başkanlar kurulu bu incelemeyi yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları, Hâkimler ve Savcılar Kurulu tarafından belirlenir.
-
+> (Değişik cümle: 28/3/2023-7445/22 md.) Bölge adliye mahkemesi ceza dairelerinin kesin nitelikteki kararlarına karşı bölge adliye mahkemesi Cumhuriyet başsavcılığı, re’sen veya istem üzerine, kararın kendisine verildiği tarihten itibaren otuz gün içinde kararı veren daireye itiraz edebilir. Sanığın lehine itirazda süre aranmaz. Sanık aleyhine itiraz edilebilmesi için kararı etkileyecek nitelikte esaslı bir hatanın bulunması zorunlu olup, bu itiraz sanık veya müdafiine daire tarafından tebliğ olunur. Tebligat, ilgililerin dava dosyasından belirlenen son adreslerine yapılmasıyla geçerli olur. İlgililer, tebliğden itibaren yedi gün içinde yazılı olarak cevap verebilir. Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı itirazı incelemek üzere ceza daireleri başkanlar kuruluna gönderir. Kurula gönderilen itiraz hakkında, kararına itiraz edilen dairenin başkanı veya görevlendireceği üye tarafından kurula sunulmak üzere bir rapor hazırlanır. Kurulun itirazın kabulüne ilişkin kararları, gereği için dairesine gönderilir. Kurulun verdiği kararlar kesindir. Dörtten fazla ceza dairesi olan bölge adliye mahkemelerinde Hâkimler ve Savcılar Kurulu tarafından daire başkanları arasından belirlenen ve dört üyeden oluşan başkanlar kurulu bu incelemeyi yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları, Hâkimler ve Savcılar Kurulu tarafından belirlenir.
 
 ## 2. Yargıtay Onama veya Bozma Kararına İtiraz
 
@@ -13027,14 +12984,13 @@ Ceza genel Kurulu kararlarına göre aşağıdaki hallerde Yargıtay Cumhuriyet 
 
 Yargıtay kararlarına karşı kararın düzeltilmesi için itiraz yasa yolunu düzenleyen 5271 sayılı Ceza Muhakemesi Kanunu (CMK) m.308 şu şekildedir:
 
-(1) (Değişik:16/7/2026-7589/17 md.) Yargıtay ceza dairelerinin yargı yeri belirlenmesi ve görevsizlik kararları hariç olmak üzere tüm kararlarına karşı Yargıtay Cumhuriyet Başsavcısı, re’sen veya istem üzerine, dosyanın kendisine teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz edebilir. Sanığın lehine itirazda süre aranmaz.
-
-(2) (Ek: 2/7/2012-6352/99 md.) İtiraz üzerine dosya, kararına itiraz edilen daireye gönderilir.
-
-(3) (Ek: 2/7/2012-6352/99 md.) Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir.
-
-(4) (Ek:16/7/2026-7589/17 md.) İstem, sanık veya sanık adına kanun yoluna başvurma hakkı olanlar ile katılan, katılma isteği karara bağlanmamış ya da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar tarafından yapılır.
-
+> (1) (Değişik:16/7/2026-7589/17 md.) Yargıtay ceza dairelerinin yargı yeri belirlenmesi ve görevsizlik kararları hariç olmak üzere tüm kararlarına karşı Yargıtay Cumhuriyet Başsavcısı, re’sen veya istem üzerine, dosyanın kendisine teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz edebilir. Sanığın lehine itirazda süre aranmaz.
+>
+> (2) (Ek: 2/7/2012-6352/99 md.) İtiraz üzerine dosya, kararına itiraz edilen daireye gönderilir.
+>
+> (3) (Ek: 2/7/2012-6352/99 md.) Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir.
+>
+> (4) (Ek:16/7/2026-7589/17 md.) İstem, sanık veya sanık adına kanun yoluna başvurma hakkı olanlar ile katılan, katılma isteği karara bağlanmamış ya da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar tarafından yapılır.
 
 
 ## Yargıtay'ın Onama/Bozma Kararının İtirazen Düzeltilmesi Örnekleri
@@ -14138,15 +14094,14 @@ Sanığın, yurtdışına gönderilmek üzere suç konusu uyuşturucu maddeyi 11
 
 ## Konutu Terk Etmeme (Ev Hapsi) Tedbiri
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir (son güncelleme: 2024-08-06)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir (son güncelleme: 2026-11-02)*
 
 Konutu terk etmeme, diğer bir deyişle ev hapsi; tutuklama kararından sonra kişi özgürlüğüne getirilen en önemli sınırlamadır. Konutu terk etmeme tedbirine itiraz mümkündür.
 
 
 ## Konutu Terk Etmeme (Ev Hapsi) Tedbiri Nedir?
 
-**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan
-bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
+**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
 
 Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli veya sanığın konutunda denetim altında tutulmasıdır. Tedbirin bu amaca uygun bir şekilde konulması gerekir. Bu nedenle öncelikle şüpheli ve sanığın konutu belirlenmeli, konut belirlendikten sonra bir adli kontrol tedbiri olarak konutu terk etmeme (ev hapsi) tedbirine karar verilmelidir. Şüpheli veya sanığın konutu terk etmeme şeklindeki adli kontrol tedbirine uyup uymadığı Denetimli Serbestlik Müdürlüğü görevlileri tarafından şüpheli veya sanığa elektronik kelepçe takılarak denetlenir.
 
@@ -14154,32 +14109,31 @@ Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli
 
 Konutu terk etmeme (ev hapsi) tedbiri soruşturma aşamasında Cumhuriyet savcılığı tarafından kovuşturmaya yer olmadığına dair karar (KYOK) verilmesiyle, kovuşturma aşamasında mahkeme tarafından beraat kararı verilmesiyle kendiliğinden kalkar.
 
-## Mevzuatta Konutu Terk Etmeme (Ev Hapsi)
+## Ev Hapsinin Hukuki Dayanağı
 
 Konutu terk etmeme (ev hapsi), bir adli kontrol tedbiri olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesinin 3. fıkrasının J bendinde şu şekilde düzenlenmiştir:
 
-CMK m.109
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
-
-...
-
-**j) Konutunu terk etmemek.**
-
-k) Belirli bir yerleşim bölgesini terk etmemek.
-
-l) Belirlenen yer veya bölgelere gitmemek.
-
+> CMK m.109
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
+>
+> ...
+>
+> **j) Konutunu terk etmemek.**
+>
+> k) Belirli bir yerleşim bölgesini terk etmemek.
+>
+> l) Belirlenen yer veya bölgelere gitmemek.
 
 ## Konutunu Terk Etmeme (Ev Hapsi) Kararı Vermeye Yetkili ve Görevli Mahkeme
 
@@ -14209,7 +14163,7 @@ Konutunu terk etmeme (ev hapsi) kararı verebilmek için bir tutuklama nedeninin
 
 ## Hangi Suçlarda Konutunu Terk Etmeme (Ev Hapsi) Kararı Verilebilir?
 
-Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2).
+Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2). Kanunda ev hapsi karar verilebilmesi için ceza türü veya ceza alt/üst sınırı  bakımından getirilmiş bir kısıtlama yoktur.
 
 Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebilse de, en çok konutunu terk etmeme (ev hapsi) tedbirine karar verilen suçlar, tutuklamanın katalog suçları olan aşağıdaki suçlardır:
 
@@ -14237,9 +14191,9 @@ Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebi
 - 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanununun 33. maddesinde sayılan suçlar,
 - 3713 sayılı Terörle Mücadele Kanununun md. 7/3'te belirtilen suçlar.
 
-## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi En Fazla Ne Kadardır?
+## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi
 
-Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine göre aşağıdaki şekilde belirlenir:
+Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine tabi olarak aşağıdaki şekilde belirlenir:
 
 1. Ağır ceza mahkemesinin görevine girmeyen işlerde (örneğin, asliye ceza mahkemesinde yapılan yargılamalarda) konutunu terk etmeme (ev hapsi) tedbiri süresi en çok **iki yıldır.** Ancak bu süre, zorunlu hâllerde gerekçesi gösterilerek bir yıl daha uzatılabilir.
 2. Ağır ceza mahkemesinin görevine giren işlerde, adli kontrol süresi en çok **üç yıldır.** Bu süre, zorunlu hâllerde, gerekçesi gösterilerek uzatılabilir; uzatma süresi toplam üç yılı, Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar ile Terörle Mücadele Kanunu kapsamına giren suçlarda dört yılı geçemez. Bu maddede öngörülen adli kontrol süreleri, çocuklar bakımından yarı oranında uygulanır (CMK m.110/A)
@@ -14438,8 +14392,7 @@ Sulh ceza hakimliği önüne gelen itiraz hakkında dosyada mevcut bulunan evrak
 
 Sulh ceza hakimliği kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder; itiraz edeni giderlere mahkûm eder ve dosyayı Cumhuriyet savcısına gönderir. Cumhuriyet savcısı, sulh ceza hakimliğinin kararını kararı itiraz edene ve şüpheliye bildirir (CMK md.173/3).
 
-Kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen Sulh Ceza Hakimliği, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir (Y11CD-K.2024/938)
-
+> Kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen Sulh Ceza Hakimliği, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir (Y11CD-K.2024/938)
 
 Sulh ceza hâkimliği, itiraz edenin itiraz gerekçelerini veya soruşturma dosyasından anlaşılan nedenlerle itirazın haklı olduğu kanaatine varırsa, kovuşturmaya yer olmadığına dair kararı (takipsizlik kararını) kaldırır. Bu halde, Cumhuriyet savcısı iddianame düzenleyerek mahkemeye vermek zorundadır.
 
@@ -14451,8 +14404,7 @@ Kovuşturmaya yer olmadığına dair karar (KYOK), itiraz edilmezse kararın teb
 
 Kovuşturmaya yer olmadığına dair karar (takipsizlik kararı) usulüne uygun bir şekilde kaldırılmadıkça savcılık tarafından kendiliğinden kamu davası açılamaz.
 
-Kovuşturmaya yer olmadığına kararları kesin hüküm niteliğinde değillerdir. Kovuşturmama kararı sanık ve/veya sanıklar için bir baskı aracı da olamaz, o halde gelişi güzel bu karar kaldırılıp dava açılamaz. Ayrıca sanık ve/veya sanıkların, haklarında her aşamada suçları oluşturan hangi eylemlerden usulüne uygun bir yargılama yapıldığını bilme hakkına sahip olduğu da önemsenmelidir. CMK'nın 171. maddesinde Cumhuriyet Savcısının kamu davasını açıp açmayabileceği hususuna yer verilmiştir. Yani her durumda dava açma yetkisi Cumhuriyet Savcısında bulunmaktadır. CMK'nın 174. maddesine göre, “Soruşturma, kovuşturma ve hüküm, yalnız iddianamede beyan olunan suç ve zan altına alınan şahıslara yöneliktir. Hükmün konusu, duruşma sonucuna göre iddianamede gösterilen fiilden ibarettir. İddianamede anlatılan olay hükmün konusudur. Dava konusu yapılmayan bir eylem nedeniyle yargılama yapılması ve açılmayan davadan hüküm kurulması yasaya aykırıdır. Usulüne uygun olarak tanzim edilen iddianame ile açılan kamu davası, bir suç için yargılamanın başlayabilmesini sağlayan dava şartıdır. Somut olayda, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit eylemi nedeniyle verilen 08.02.2008 tarihli kovuşturmaya yer olmadığına dair kararın kesinleşip kesinleşmediği araştırılmadan ve kovuşturmaya yer olmadığına dair kararın CMK'nın 172/2-3, 173. maddeleri uyarınca ortadan kaldırılmadığı gözetilmeden, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit suçundan usulüne uygun olarak açılmış bir kamu davasının bulunmadığı düşünülmeden, yargılamaya devamla yazılı şekilde karar verilmesi hukuka aykırıdır (Y6CD-K.2016/5163).
-
+> Kovuşturmaya yer olmadığına kararları kesin hüküm niteliğinde değillerdir. Kovuşturmama kararı sanık ve/veya sanıklar için bir baskı aracı da olamaz, o halde gelişi güzel bu karar kaldırılıp dava açılamaz. Ayrıca sanık ve/veya sanıkların, haklarında her aşamada suçları oluşturan hangi eylemlerden usulüne uygun bir yargılama yapıldığını bilme hakkına sahip olduğu da önemsenmelidir. CMK'nın 171. maddesinde Cumhuriyet Savcısının kamu davasını açıp açmayabileceği hususuna yer verilmiştir. Yani her durumda dava açma yetkisi Cumhuriyet Savcısında bulunmaktadır. CMK'nın 174. maddesine göre, “Soruşturma, kovuşturma ve hüküm, yalnız iddianamede beyan olunan suç ve zan altına alınan şahıslara yöneliktir. Hükmün konusu, duruşma sonucuna göre iddianamede gösterilen fiilden ibarettir. İddianamede anlatılan olay hükmün konusudur. Dava konusu yapılmayan bir eylem nedeniyle yargılama yapılması ve açılmayan davadan hüküm kurulması yasaya aykırıdır. Usulüne uygun olarak tanzim edilen iddianame ile açılan kamu davası, bir suç için yargılamanın başlayabilmesini sağlayan dava şartıdır. Somut olayda, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit eylemi nedeniyle verilen 08.02.2008 tarihli kovuşturmaya yer olmadığına dair kararın kesinleşip kesinleşmediği araştırılmadan ve kovuşturmaya yer olmadığına dair kararın CMK'nın 172/2-3, 173. maddeleri uyarınca ortadan kaldırılmadığı gözetilmeden, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit suçundan usulüne uygun olarak açılmış bir kamu davasının bulunmadığı düşünülmeden, yargılamaya devamla yazılı şekilde karar verilmesi hukuka aykırıdır (Y6CD-K.2016/5163).
 
 Kovuşturmaya yer olmadığına dair karar kesinleştikten sonra, yeniden soruşturma yapılarak kamu davası açabilmenin iki yolu vardır:
 
@@ -15182,10 +15134,10 @@ hukuka aykırıdır.<sup>7</sup>
 2. Taşdemir ve Özkepir A.g.e., s.794 ↩
 3. Yaşar, A.g.e.s. 992 atıf 341-e ↩
 4. Yaşar, A.g.e.s. 992 ↩
-  1. CD., 28.04.2008, 1414-6472
+   1. CD., 28.04.2008, 1414-6472
 
    ↩
-  1. CD., 3.7.1984, 6575-7140
+   1. CD., 3.7.1984, 6575-7140
 
    ↩
 7. 1.CD., 19.06.2007, 4615-4969 ↩
@@ -15257,6 +15209,11 @@ Madde 202 - (1) Sanık veya mağdur, meramını anlatabilecek ölçüde Türkçe
 
 ## Footnotes
 
+1. Av. Kadir Tunç, İstanbul Üniversitesi Hukuk Fakültesinden 2003 yılında mezun olmuştur. 2005 yılından beri İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. Öztürk ve Erdem, A.g.e., s. 288 ↩
+3. 6.CD., 1.5.1984, 1297-3568 ↩
+4. Yaşar, A.g.e.s. 1055 ↩
+
 
 ---
 
@@ -15293,73 +15250,51 @@ Sanık duruşmada hazır bulunması gereken kişilerden olup, bu durum yargılam
 
 5271 sayılı CMK’nın “Duruşmanın başlaması” başlıklı 191. maddesi uygulanma tarihi itibarıyla;
 
-“(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
+> “(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
 
+> (2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
 
-(2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
+> (3) Duruşmada, sırasıyla;
 
+> a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
 
-(3) Duruşmada, sırasıyla;
+> b) İddianame veya iddianame yerine geçen belge okunur,
 
+> c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
 
-a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
-
-
-b) İddianame veya iddianame yerine geçen belge okunur,
-
-
-c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
-
-
-d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
-
+> d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
 
 Aynı Kanunun “İfade ve sorgunun tarzı” başlıklı 147. maddesi ise;
 
-“(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
+> “(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
 
+> a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
 
-a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
+> b) Kendisine yüklenen suç anlatılır.
 
+> c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
 
-b) Kendisine yüklenen suç anlatılır.
+> d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
 
+> e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
 
-c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
+> f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
 
+> g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
 
-d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
+> h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
 
+> i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
 
-e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
+> 1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
 
+> 2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
 
-f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
+> 3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
 
+> 4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
 
-g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
-
-
-h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
-
-
-i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
-
-
-1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
-
-
-2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
-
-
-3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
-
-
-4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
-
-
-5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
-
+> 5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
 
 Görüldüğü gibi ifade ve sorgu şüpheli ve sanık bakımından bir yükümlülük olmakla beraber aynı zamanda bir haktır. 5271 sayılı CMK'nın 147 ve 191. maddelerinde belirtilen yasal hakları kendisine hatırlatılan ve “açıklamada bulunmama” hakkını kullandığına dair bir beyanda bulunmayan, savunma yapmak için süre isteyen sanığın dinlenmesinin zorunlu olduğu anlaşılmaktadır.(YCGK-K.2019/544).
 
@@ -16595,13 +16530,11 @@ Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğname, hükmü temyi
 
 Ek tebliğname, Yargıtay Cumhuriyet savcısının tebliğnamesinde yer alan eksikliklerin giderilmesi amacıyla düzenlenir. Yargıtay Cumhuriyet başsavcılığının taraflardan herhangi birinin temyiz istemi hakkında görüş bildirmemesi ek tebliğname düzenlenmesini gerektiren bir eksikliktir.
 
-Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
-
+> Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
 
 Temyiz edilen yerel mahkeme veya istinaf mahkemesi (bölge adliye mahkemesi) kararının mahiyeti ne olursa olsun, tarafların temyiz istemine ilişkin Yargıtay Cumhuriyet Başsavcılığı görüş belirtmelidir. Örneğin, beraat veya mahkumiyet kararı dışında bir karar olan ceza verilmesine yer olmadığına dair karar temyiz edildiğinde, savcılık temyiz talebine yönelik görüşünü belirtmemişse, ek tebliğname düzenlenmelidir.
 
-Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
-
+> Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
 
 
 ## Yargıtay Başsavcılığı Tebliğnamesi Yargıtay Kararları
@@ -16758,18 +16691,17 @@ Gizli soruşturmacı, faaliyetlerini izlemekle görevlendirildiği örgüte ili�
 
 Gizli soruşturmacı, ayrıca CMK m.140 gereği teknik araçlarla izleme kararı alınmadan, şüpheli veya sanığın ses ve görüntü kaydını alırsa alınan kayıtlar hukuka aykırı delil mahiyetinde olacaktır. Hukuka aykırı deliller hükme esas alınamaz (CMK m.217/2).
 
-Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
-
-1- Suç kanunda sayılan suçlardan olmalıdır,
-
-2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
-
-3- Başka yolla delil elde edilme imkânının bulunmaması,
-
-4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
-
-Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
-
+> Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
+>
+> 1- Suç kanunda sayılan suçlardan olmalıdır,
+>
+> 2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
+>
+> 3- Başka yolla delil elde edilme imkânının bulunmaması,
+>
+> 4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
+>
+> Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
 
 ### Teknik Araçlarla İzleme (Teknik Takip) Nasıl Yapılır?
 
@@ -16911,8 +16843,7 @@ Fiziki takip ise, Ceza Muhakemesi Kanunu'nda kendine özgü bir düzenleme bulun
 
 Fiziki takip uygulamada en çok uyuşturucu madde ticareti suçunun ortaya çıkarılması için kullanılmaktadır:
 
-18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
-
+> 18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
 
 Fiziki takip, kolluk (polis, jandarma) tarafından çoğu zaman savcıya dahi bilgi verilmeden yapılmaktadır. Suçüstü hallerinde işin aciliyeti nedeniyle ve PVSK'da yer alan yetkileri çerçevesinde kolluğun savcıya bilgi vermeden fiziki takip yapması mümkündür. Ancak işlenmiş bir suçun soruşturulmasına ilişkin delil toplama faaliyeti kapsamında kişinin fiziken takip edilebilmesi savcılığın bu yönde bir emir ve talimat vermesi gerekir. Soruşturmanın yetkili hukukçu kişisi olan Cumhuriyet savcısının emir ve talimatı alınmadan yapılan fiziki takip yoluyla elde edilen delil hukuka aykırı hale gelecektir.
 
@@ -16926,8 +16857,7 @@ Fizki takip faaliyeti kolluk tarafından mutlaka "fiziki takip tutanağı" başl
 
 Fiziki takip tutanağına itiraz edildiğinde, fiziki takibi yapan tutanak imzacısı kolluk görevlileri duruşmada tanık olarak dinlenmelidir:
 
-Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
-
+> Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
 
 ### Teknik Takip Tutanaklarının Delil Değeri
 
@@ -16935,8 +16865,7 @@ Teknik takip kararı, kolluk görevlileri tarafından belli usul kurallarına g�
 
 Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenilmeli, görüntü kayıtları izlenilmeli, teknik takip tutanakları duruşmada okunmalıdır. Teknik takip yapılarak elde edilen deliller duruşmada ortaya konularak tarafların tartışmasına ve itiraz etmesine imkan tanınmalıdır.
 
-...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
-
+> ...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
 
 ### Teknik Takip Kararına Dayanan Fiziki Takip Nedir?
 
@@ -16944,8 +16873,7 @@ Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenil
 
 Fiziki takibin dayandığı teknik takip kararının hukuka aykırı olması halinde, kolluk görevlileri tarafından tutulan fiziki takip tutanakları da hukuka aykırı hale gelir:
 
-...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
-
+> ...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
 
 ### Teknik Takip ve Fiziki Takip Süresi Ne Kadardır?
 
@@ -17196,34 +17124,25 @@ Tesadüfen elde edilen delil ne demek? Tesadüfen elde edilen deliller nelerdir?
 
 Tesadüfen elde edilen deliller, 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 138. maddesinde düzenlenmiştir:
 
-Tesadüfen elde edilen deliller
+> Tesadüfen elde edilen deliller
 
+> MADDE 138 - (1) Arama veya elkoyma koruma tedbirlerinin uygulanması sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
 
-MADDE 138 - (1) Arama veya elkoyma koruma tedbirlerinin uygulanması sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
-
-
-(2) Telekomünikasyon yoluyla yapılan iletişimin denetlenmesi sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ve ancak, 135 inci maddenin altıncı fıkrasında sayılan suçlardan birinin işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
-
+> (2) Telekomünikasyon yoluyla yapılan iletişimin denetlenmesi sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ve ancak, 135 inci maddenin altıncı fıkrasında sayılan suçlardan birinin işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
 
 Adli arama işlemi sırasında tesadüfen elde edilen deliller Adli ve Önleme Aramaları Yönetmeliği'nin 10. maddesinde düzenlenmiştir:
 
-Aramada emir ya da karar kapsamı dışında elde edilen bulgular ve ele geçirilen kişiler
+> Aramada emir ya da karar kapsamı dışında elde edilen bulgular ve ele geçirilen kişiler
 
+> Madde 10 - Usulüne uygun yapılan aramada;
 
-Madde 10 - Usulüne uygun yapılan aramada;
+> a) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmakla birlikte, karar veya yazılı emirde konu edilmeyen,
 
+> b) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil koruma altına alınır ve durum Cumhuriyet başsavcılığına derhâl bildirilerek el koyma işlemini gerçekleştirmek için Cumhuriyet savcısından yeni bir yazılı emir istenir. Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle kolluk görevlileri elkoyma işlemini gerçekleştirebilir.
 
-a) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmakla birlikte, karar veya yazılı emirde konu edilmeyen,
+> Hâkim kararı olmaksızın elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırksekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.
 
-
-b) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil koruma altına alınır ve durum Cumhuriyet başsavcılığına derhâl bildirilerek el koyma işlemini gerçekleştirmek için Cumhuriyet savcısından yeni bir yazılı emir istenir. Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle kolluk görevlileri elkoyma işlemini gerçekleştirebilir.
-
-
-Hâkim kararı olmaksızın elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırksekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.
-
-
-Bu tür aramada, aramanın amacı ve konusu dışında ele geçirilen ve haklarında tutuklama veya yakalama kararı bulunan kişiler, evrakıyla birlikte Cumhuriyet başsavcılığına sevk edilir.
-
+> Bu tür aramada, aramanın amacı ve konusu dışında ele geçirilen ve haklarında tutuklama veya yakalama kararı bulunan kişiler, evrakıyla birlikte Cumhuriyet başsavcılığına sevk edilir.
 
 ## Teasadüfi Deliller Hangi Koruma Tedbirleri Sırasında Elde Edilebilir?
 
@@ -17658,11 +17577,9 @@ Uygulamada, mahkemeler şüpheli veya sanığın gıyabında (yokluğunda) "tutu
 
 Tutuklamaya yönelik yakalama kararalarında itiraz kanun yolunun gösterilmemesi yanıltıcı/hukuka aykırı olmakla birlikte şüpheli veya sanığın bu hakkını kullanmasını engellemez.
 
-Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
+> Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
 
-
-Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
-
+> Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
 
 ### Tutuklama Kararı Verilemeyecek Haller Nelerdir?
 
@@ -18764,40 +18681,39 @@ Yurt dışına çıkış yasağı soruşturma aşamasında Cumhuriyet savcılı�
 
 Yurt dışına çıkış yasağı, bir adli kontrol tedbiri olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesinin 3. fıkrasının a bendinde şu şekilde düzenlenmiştir:
 
-CMK m.109
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-**a) Yurt dışına çıkamamak.**
-
-b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
-
-c) Hâkimin belirttiği merci veya kişilerin çağrılarına ve gerektiğinde meslekî uğraşlarına ilişkin veya eğitime devam konularındaki kontrol tedbirlerine uymak.
-
-d) Her türlü taşıtları veya bunlardan bazılarını kullanamamak ve gerektiğinde kaleme, makbuz karşılığında sürücü belgesini teslim etmek.
-
-e) Özellikle uyuşturucu, uyarıcı veya uçucu maddeler ile alkol bağımlılığından arınmak amacıyla, hastaneye yatmak dahil, tedavi veya muayene tedbirlerine tâbi olmak ve bunları kabul etmek.
-
-f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.
-
-g) Silâh bulunduramamak veya taşıyamamak, gerektiğinde sahip olunan silâhları makbuz karşılığında adlî emanete teslim etmek.
-
-h) Cumhuriyet savcısının istemi üzerine hâkim tarafından miktarı ve ödeme süresi belirlenecek parayı suç mağdurunun haklarını güvence altına almak üzere aynî veya kişisel güvenceye bağlamak.
-
-i) Aile yükümlülüklerini yerine getireceğine ve adlî kararlar gereğince ödemeye mahkûm edildiği nafakayı düzenli olarak ödeyeceğine dair güvence vermek.
-
-j) Konutunu terk etmemek.
-
-k) Belirli bir yerleşim bölgesini terk etmemek.
-
-l) Belirlenen yer veya bölgelere gitmemek.
-
+> CMK m.109
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> **a) Yurt dışına çıkamamak.**
+>
+> b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
+>
+> c) Hâkimin belirttiği merci veya kişilerin çağrılarına ve gerektiğinde meslekî uğraşlarına ilişkin veya eğitime devam konularındaki kontrol tedbirlerine uymak.
+>
+> d) Her türlü taşıtları veya bunlardan bazılarını kullanamamak ve gerektiğinde kaleme, makbuz karşılığında sürücü belgesini teslim etmek.
+>
+> e) Özellikle uyuşturucu, uyarıcı veya uçucu maddeler ile alkol bağımlılığından arınmak amacıyla, hastaneye yatmak dahil, tedavi veya muayene tedbirlerine tâbi olmak ve bunları kabul etmek.
+>
+> f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.
+>
+> g) Silâh bulunduramamak veya taşıyamamak, gerektiğinde sahip olunan silâhları makbuz karşılığında adlî emanete teslim etmek.
+>
+> h) Cumhuriyet savcısının istemi üzerine hâkim tarafından miktarı ve ödeme süresi belirlenecek parayı suç mağdurunun haklarını güvence altına almak üzere aynî veya kişisel güvenceye bağlamak.
+>
+> i) Aile yükümlülüklerini yerine getireceğine ve adlî kararlar gereğince ödemeye mahkûm edildiği nafakayı düzenli olarak ödeyeceğine dair güvence vermek.
+>
+> j) Konutunu terk etmemek.
+>
+> k) Belirli bir yerleşim bölgesini terk etmemek.
+>
+> l) Belirlenen yer veya bölgelere gitmemek.
 
 ## Yurt Dışına Çıkış Yasağı Kararı Vermeye Yetkili ve Görevli Mahkeme
 

@@ -24,20 +24,15 @@ Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını
 
 **Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçu**, 5237 sayılı TCK'nın 301. maddesinde "Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
+> Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
 
+> TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+> (2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
 
+> (3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
 
-(2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
-
-
-(3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
-
-
-(4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> (4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçunun Unsurları
 

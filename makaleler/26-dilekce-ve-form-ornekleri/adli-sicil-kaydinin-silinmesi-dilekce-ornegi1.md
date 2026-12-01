@@ -25,13 +25,12 @@ Adli sicil kaydınızı iki şekilde sildirebilirsiniz:
 1. Adli sicil kaydınızı sildirmek için online olarak E-devlet üzerinden Adli Sicil Silme ve Düzeltme Talebi sekmesinden silme talebinde bulunabilirsiniz.
 2. Adli sicil kaydınızı sildirmek için dilekçeyle Adli Sicil ve İstatistik Genel Müdürlüğü'ne başvurabilirsiniz. *Adli Sicil Kaydının Silinmesi Dilekçe Örneği aşağıdadır. Dilekçe PTT vasıtasıyla iadeli taahhütlü bir şekilde "Adli Sicil ve İstatistik Genel Müdürlüğü -Adres: Devlet Mahallesi, Vekaletler Caddesi, 06420 Çankaya/Ankara" adresine gönderilmelidir.*
 
-**T.C.
-ADALET BAKANLIĞI**
-
-**ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
-
-**ANKARA**
-
+> **T.C.
+> ADALET BAKANLIĞI**
+>
+> **ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
+>
+> **ANKARA**
 
 **İSTEMDE
 BULUNAN         	:** ( İsim-soyad-kısa kimlik-adres bilgileri )
@@ -54,9 +53,9 @@ Yukarıda açıkladığım üzere Adil Sicil Kaydımda yer alan tüm kayıtları
 
 EK : 1- Cumhuriyet Başsavcılığı Sabıka kaydı,
 
-```
-                                                                              İSTEMDE BULUNAN
-```
+> ```
+>                                                                               İSTEMDE BULUNAN
+> ```
 
 ```
                                                                                (İsim ve İmza)

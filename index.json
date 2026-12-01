@@ -146,19 +146,19 @@
   "hukuk_alani": "Ceza Hukuku — Genel Hükümler ve Yaptırımlar",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir",
-  "son_guncelleme": "2024-01-10",
+  "son_guncelleme": "2026-11-30",
   "yayim_tarihi": "2016-12-13",
   "anilan_maddeler": [
    "TCK 54",
    "CMK 256",
    "TCK 55",
+   "TCK 54/1",
    "TCK 54/3",
    "TCK 54/2",
+   "TCK 54/4",
    "TCK 60/2",
-   "TCK 54/1",
    "CMK 259",
-   "TCK 70",
-   "TCK 54/4"
+   "TCK 70"
   ],
   "dosya": "makaleler/01-ceza-genel-hukumler/musadere-nedir.md"
  },
@@ -340,7 +340,7 @@
   "hukuk_alani": "Ceza Hukuku — Genel Hükümler ve Yaptırımlar",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir",
-  "son_guncelleme": "2024-01-23",
+  "son_guncelleme": "2026-11-20",
   "yayim_tarihi": "2020-10-28",
   "anilan_maddeler": [
    "TCK 49",
@@ -881,7 +881,7 @@
   "hukuk_alani": "Hayata ve Vücut Dokunulmazlığına Karşı Suçlar",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi",
-  "son_guncelleme": "2026-09-04",
+  "son_guncelleme": "2026-11-23",
   "yayim_tarihi": "2021-08-20",
   "anilan_maddeler": [
    "TCK 82",
@@ -5699,7 +5699,7 @@
   "hukuk_alani": "Ceza Muhakemesi Hukuku",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri",
-  "son_guncelleme": "2026-09-04",
+  "son_guncelleme": "2026-11-24",
   "yayim_tarihi": "2020-03-13",
   "anilan_maddeler": [
    "TCK 102",
@@ -6318,7 +6318,7 @@
   "hukuk_alani": "Ceza Muhakemesi Hukuku",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir",
-  "son_guncelleme": "2024-08-06",
+  "son_guncelleme": "2026-11-02",
   "yayim_tarihi": "2024-08-06",
   "anilan_maddeler": [
    "CMK 109/3",
@@ -6972,7 +6972,7 @@
   "hukuk_alani": "İnfaz Hukuku",
   "ust_grup": "Ceza ve Ceza Muhakemesi Hukuku",
   "kaynak_url": "https://barandogan.av.tr/blog/ceza-hukuku/mahsup-nedir-baska-suctan-tutuklulugun-gozalti-suresi-ve-cezanin-mahsubu-sartlari",
-  "son_guncelleme": "2026-02-26",
+  "son_guncelleme": "2026-11-30",
   "yayim_tarihi": "2018-04-10",
   "anilan_maddeler": [
    "TCK 63",
@@ -8192,7 +8192,7 @@
   "hukuk_alani": "Eşya ve Gayrimenkul Hukuku",
   "ust_grup": "Özel Hukuk",
   "kaynak_url": "https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi",
-  "son_guncelleme": "2026-09-04",
+  "son_guncelleme": "2026-11-06",
   "yayim_tarihi": "2016-04-25",
   "anilan_maddeler": [
    "TMK 733/1",
@@ -8625,6 +8625,21 @@
   "dosya": "makaleler/19-borclar-ve-tazminat-hukuku/sebepsiz-zenginlesme-davasi-nedir.md"
  },
  {
+  "baslik": "Sözleşmenin Devri Nedir?",
+  "hukuk_alani": "Borçlar ve Tazminat Hukuku",
+  "ust_grup": "Özel Hukuk",
+  "kaynak_url": "https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir",
+  "son_guncelleme": "2026-11-27",
+  "yayim_tarihi": "2026-11-27",
+  "anilan_maddeler": [
+   "TBK 205/1",
+   "TBK 205/2",
+   "TBK 205/3",
+   "TBK 205/4"
+  ],
+  "dosya": "makaleler/19-borclar-ve-tazminat-hukuku/sozlesmenin-devri-nedir.md"
+ },
+ {
   "baslik": "Teslim Fiili/İşleminin İspatı",
   "hukuk_alani": "Borçlar ve Tazminat Hukuku",
   "ust_grup": "Özel Hukuk",
@@ -8785,7 +8800,7 @@
   "hukuk_alani": "İş ve Sosyal Güvenlik Hukuku",
   "ust_grup": "Özel Hukuk",
   "kaynak_url": "https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati",
-  "son_guncelleme": "2026-09-04",
+  "son_guncelleme": "2026-11-23",
   "yayim_tarihi": "2016-04-25",
   "anilan_maddeler": [],
   "dosya": "makaleler/20-is-ve-sosyal-guvenlik-hukuku/kidem-tazminati.md"

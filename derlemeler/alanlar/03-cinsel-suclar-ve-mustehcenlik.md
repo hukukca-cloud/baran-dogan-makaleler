@@ -1244,17 +1244,17 @@ CPS raporuna teknik yönden itiraz edilebileceği gibi içerik açısından da i
 
 CPS raporu nedeniyle ceza davaları TCK m.226/3 veya 5. fıkrası gereği müstehcenlik suçu çerçevesinde açılmaktadır.
 
-**5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
-
-....
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+> **5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
+>
+> ....
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 
 ---
@@ -1297,24 +1297,23 @@ Doktorun mesleki faaliyeti sırasında cinsel taciz suçu işlemesi halinde TCK 
 
 Cinsel taciz suçu, 5237 sayılı TCK'nın 105. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.105 Cinsel Taciz Suçu**
-
-(1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına, fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(2) Suçun;
-
-a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
-
-b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
-
-d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle,
-
-e) Teşhir suretiyle,
-
-işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
-
+> **TCK m.105 Cinsel Taciz Suçu**
+>
+> (1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına, fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Suçun;
+>
+> a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> e) Teşhir suretiyle,
+>
+> işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
 
 **2- Doktorun Cinsel Saldırı Suçu ve Cezası**
 
@@ -1357,30 +1356,29 @@ Sarkıntılık suçu, kesik ve ani bir eylemle işlenen bir fiildir. Doktorun  i
 
 Cinsel saldırı suçu, 5237 sayılı TCK'nın 102. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.102 Cinsel Saldırı Suçu**
-
-(1) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.
-
-(2) Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.
-
-(3) Suçun;
-
-a) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
-
-b) **Kamu görevinin**, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,
-
-c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,
-
-d) Silahla veya birden fazla kişi tarafından birlikte,
-
-e) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
-
-işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır.
-
-(4) Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
-(5) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
+> **TCK m.102 Cinsel Saldırı Suçu**
+>
+> (1) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.
+>
+> (2) Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.
+>
+> (3) Suçun;
+>
+> a) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+>
+> b) **Kamu görevinin**, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,
+>
+> c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,
+>
+> d) Silahla veya birden fazla kişi tarafından birlikte,
+>
+> e) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır.
+>
+> (4) Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+>
+> (5) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
 Yargıtay'ın yerleşik içtihatlarına göre; cinsel saldırı suçunda failin ve mağdurun, kadın ya da erkek, evli veya bekâr olması mümkündür. Fail ile mağdurun farklı ya da aynı cinsiyetten olması da önemli değildir. Ancak, TCK’nın 102. maddesinde düzenlenen cinsel saldırı suçunun mağduru on sekiz yaşını tamamlamış olmalıdır. Cinsel saldırı kasten işlenebilir ve failin kastının suçun kanuni tanımındaki tüm unsurları, yani mağduru, cinsel davranışı, vücut dokunulmazlığının ihlalini ve mağdurun rıza göstermediğini kapsaması gerekir. Bu suçla korunan hukuki yarar üzerinde tasarrufta bulunabilen cinsel özgürlük olduğundan hukuki sınırlar içerisinde kalması şartıyla rızaya ehil mağdurun cinsel davranışa göstereceği rıza, fiili hukuka uygun hâle getirecektir. Maddenin ikinci fıkrasındaki nitelikli halin oluşması için vücuda organ veya sair cismin sokulması gerekir.
 
@@ -1401,34 +1399,33 @@ Doktorun çocuğa karşı cinsel istismar suçu nedeniyle cezalandırılmasına 
 
 Cinsel saldırı suçu, 5237 sayılı TCK'nın 103. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.103 Cinsel İstismar Suçu**
-
-(1) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;
-
-a) On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,
-
-b) Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır.
-
-(2) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.
-
-(3) Suçun;
-
-a) Birden fazla kişi tarafından birlikte,
-
-b) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
-
-c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,
-
-d) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-e) Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
-
-(4) Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
-
-(5) Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
-(6) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
+> **TCK m.103 Cinsel İstismar Suçu**
+>
+> (1) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;
+>
+> a) On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,
+>
+> b) Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır.
+>
+> (2) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.
+>
+> (3) Suçun;
+>
+> a) Birden fazla kişi tarafından birlikte,
+>
+> b) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,
+>
+> d) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> e) Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
+>
+> (4) Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
+>
+> (5) Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+>
+> (6) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
 ### Hekimin Cinsel Suçlarının Şikayet Süresi ve Zamanaşımı
 
@@ -1789,14 +1786,11 @@ Genital muayene suçunun cezası nedir? Yetkili hakim ve savcı kararı olmaksı
 
 **Genital muayene suçu**, 5237 sayılı TCK'nın 287. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Genital muayene suçu
+> Genital muayene suçu
 
+> Madde 287 - (1) Yetkili hakim ve savcı kararı olmaksızın, kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
-Madde 287 - (1) Yetkili hakim ve savcı kararı olmaksızın, kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
-
-(2) Bulaşıcı hastalıklar dolayısıyla kamu sağlığını korumak amacıyla kanun ve yönetmeliklerde öngörülen hükümlere uygun olarak yapılan muayeneler açısından yukarıdaki fıkra hükmü uygulanmaz.
-
+> (2) Bulaşıcı hastalıklar dolayısıyla kamu sağlığını korumak amacıyla kanun ve yönetmeliklerde öngörülen hükümlere uygun olarak yapılan muayeneler açısından yukarıdaki fıkra hükmü uygulanmaz.
 
 ## Genital Muayene Suçunun Unsurları
 
@@ -2033,24 +2027,23 @@ Sosyal medya veya internet üzerinden işlenen cinsel taciz suçu, cinsel arzu v
 
 Cinsel taciz suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü cinsel taciz suçu TCK m.105/1-2-d hükümleri gereği cezalandırılacaktır:
 
-**TCK m.105**
-
-(1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(2) Suçun;
-
-a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
-
-b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
-
-**d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle**,
-
-e) Teşhir suretiyle,
-
-işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
-
+> **TCK m.105**
+>
+> (1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Suçun;
+>
+> a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> **d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle**,
+>
+> e) Teşhir suretiyle,
+>
+> işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
 
 ## İnternet Üzerinden Cinsel Taciz Suçunun Unsurları
 
@@ -2192,32 +2185,31 @@ Müstehcenlik kişiden kişiye toplumdan topluma değişen veya farklı anlamlar
 
 *Müstehcenlik suçu*, TCK md.226’da “Genel Ahlaka Karşı Suçlar” bölümünde düzenlenmiş olup kanunda müstehcenliğin tanımı yapılmadan suçun unsurları ve cezası şu şekilde düzenlenmiştir:
 
-**TCK m.226**
-
-(1) a) Bir çocuğa müstehcen görüntü, yazı veya sözleri içeren ürünleri veren ya da bunların içeriğini gösteren, okuyan, okutan veya dinleten,
-
-b) Bunların içeriklerini çocukların girebileceği veya görebileceği yerlerde ya da alenen gösteren, görülebilecek şekilde sergileyen, okuyan, okutan, söyleyen, söyleten,
-
-c) Bu ürünleri, içeriğine vakıf olunabilecek şekilde satışa veya kiraya arz eden,
-
-d) Bu ürünleri, bunların satışına mahsus alışveriş yerleri dışında, satışa arz eden, satan veya kiraya veren,
-
-e) Bu ürünleri, sair mal veya hizmet satışları yanında veya dolayısıyla bedelsiz olarak veren veya dağıtan,
-
-f) Bu ürünlerin reklamını yapan, Kişi, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.
-
-(2) Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(7) Bu madde hükümleri, bilimsel eserlerle; üçüncü fıkra hariç olmak ve çocuklara ulaşması engellenmek koşuluyla, sanatsal ve edebi değeri olan eserler hakkında uygulanmaz.
-
+> **TCK m.226**
+>
+> (1) a) Bir çocuğa müstehcen görüntü, yazı veya sözleri içeren ürünleri veren ya da bunların içeriğini gösteren, okuyan, okutan veya dinleten,
+>
+> b) Bunların içeriklerini çocukların girebileceği veya görebileceği yerlerde ya da alenen gösteren, görülebilecek şekilde sergileyen, okuyan, okutan, söyleyen, söyleten,
+>
+> c) Bu ürünleri, içeriğine vakıf olunabilecek şekilde satışa veya kiraya arz eden,
+>
+> d) Bu ürünleri, bunların satışına mahsus alışveriş yerleri dışında, satışa arz eden, satan veya kiraya veren,
+>
+> e) Bu ürünleri, sair mal veya hizmet satışları yanında veya dolayısıyla bedelsiz olarak veren veya dağıtan,
+>
+> f) Bu ürünlerin reklamını yapan, Kişi, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.
+>
+> (2) Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (7) Bu madde hükümleri, bilimsel eserlerle; üçüncü fıkra hariç olmak ve çocuklara ulaşması engellenmek koşuluyla, sanatsal ve edebi değeri olan eserler hakkında uygulanmaz.
 
 ## Müstehcenlik Suçunun Unsurları
 
@@ -2582,18 +2574,17 @@ NCMEC raporuna teknik yönden itiraz edilebileceği gibi içerik açısından da
 
 NCMEC raporu nedeniyle ceza davaları TCK m.226/3 veya 5. fıkrası gereği müstehcenlik suçu çerçevesinde açılmaktadır.
 
-**5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
-
-....
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
+> **5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
+>
+> ....
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 ## NCMEC Raporu Yargıtay Kararları
 
@@ -2811,10 +2802,9 @@ Mağdurenin aşamalardaki ifadeleri, savunma, doktor raporları ile tüm dosya i
 
 Çocuk pornografisi suçu, 5237 sayılı TCK'nın 226. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TCK m.226/3**
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/3**
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi suçu oluşturan iki ayrı suç tanımlanmıştır:
 
@@ -2824,10 +2814,9 @@ Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi su
 
 Çocuklara ait pronografik ürünlerin (resim, video vs.) basın yayın yoluyla yayınlanması veya başka çocukların görmesinin, dinlemesinin veya okumasının sağlanması, TCK'nın 226. maddesinin 5. fıkrasında cezayı ağırlaştıran neden olarak düzenlenmiştir:
 
-**TCK m.226/5**
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/5**
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 ## Çocuk Pornografisi Suçunun Unsurları
 

@@ -24,20 +24,15 @@ Muhafaza görevini kötüye kullanma suçunun cezası nedir? Hacizli, rehinli ve
 
 **Muhafaza görevini kötüye kullanma suçu**, diğer bir deyişle yedieminlik görevini suistimal; 5237 sayılı TCK'nın 289. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Muhafaza görevini kötüye kullanma
+> Muhafaza görevini kötüye kullanma
 
+> Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
 
-Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
+> (2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
 
+> (3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
 
-(2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
-
-
-(3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
-
-
-(4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Muhafaza Görevini Kötüye Kullanma Suçunun Unsurları
 

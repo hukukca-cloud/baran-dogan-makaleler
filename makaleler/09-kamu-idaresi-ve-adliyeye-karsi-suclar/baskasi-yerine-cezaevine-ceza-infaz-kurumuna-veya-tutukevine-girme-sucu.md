@@ -24,11 +24,9 @@ Başkası yerine ceza infaz kurumuna veya tutukevine girme suçunun cezası nedi
 
 **Başkası yerine ceza infaz kurumuna veya tutukevine girme suçu**, 5237 sayılı TCK'nın 291. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Başkası yerine ceza infaz kurumuna veya tutukevine girme
+> Başkası yerine ceza infaz kurumuna veya tutukevine girme
 
-
-Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
 
 ## Başkası Yerine Ceza İnfaz Kurumuna veya Tutukevine Girme Suçunun Unsurları
 

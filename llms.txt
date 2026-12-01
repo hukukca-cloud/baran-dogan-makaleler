@@ -1,6 +1,6 @@
 # Av. Baran Doğan — Makale Arşivi
 
-> https://barandogan.av.tr kaynaklı, yazar izniyle atıflı arşiv. 649 yazı, hukuk alanlarına göre sınıflandırılmıştır.
+> https://barandogan.av.tr kaynaklı, yazar izniyle atıflı arşiv. 650 yazı, hukuk alanlarına göre sınıflandırılmıştır.
 
 Tüm yazılar tek dosyada: derlemeler/TUMU.md
 
@@ -608,6 +608,7 @@ Derleme: derlemeler/alanlar/19-borclar-ve-tazminat-hukuku.md
 - [Noterlerin Hukuki Sorumluluğu ve Tazminat Davası](makaleler/19-borclar-ve-tazminat-hukuku/notere-tazminat-davasi-acma-ve-sorumluluk-sartlari.md): https://barandogan.av.tr/blog/tazminat-hukuku/notere-tazminat-davasi-acma-ve-sorumluluk-sartlari
 - [On (10) Yıllık Kiracının Tahliyesi](makaleler/19-borclar-ve-tazminat-hukuku/kiracinin-on-10-yillik-sure-sonunda-tahliyesi-davasi.md): https://barandogan.av.tr/blog/borclar-hukuku/kiracinin-on-10-yillik-sure-sonunda-tahliyesi-davasi
 - [Sebepsiz Zenginleşme Davası (TBK 77)](makaleler/19-borclar-ve-tazminat-hukuku/sebepsiz-zenginlesme-davasi-nedir.md): https://barandogan.av.tr/blog/borclar-hukuku/sebepsiz-zenginlesme-davasi-nedir
+- [Sözleşmenin Devri Nedir?](makaleler/19-borclar-ve-tazminat-hukuku/sozlesmenin-devri-nedir.md): https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir
 - [Teslim Fiili/İşleminin İspatı](makaleler/19-borclar-ve-tazminat-hukuku/teslimin-ispati.md): https://barandogan.av.tr/blog/borclar-hukuku/teslimin-ispati
 - [Trafik Kazası Tazminat Davası](makaleler/19-borclar-ve-tazminat-hukuku/olumlu-ve-yaralamali-trafik-kazasi-tazminat-davasi.md): https://barandogan.av.tr/blog/tazminat-hukuku/olumlu-ve-yaralamali-trafik-kazasi-tazminat-davasi
 - [Trafik Kazasında Olay Yerini Terk Nedeniyle Sigorta Şirketinin Rücu Etmesi](makaleler/19-borclar-ve-tazminat-hukuku/trafik-kazasinda-olay-yerini-terk-nedeniyle-rucu.md): https://barandogan.av.tr/blog/borclar-hukuku/trafik-kazasinda-olay-yerini-terk-nedeniyle-rucu

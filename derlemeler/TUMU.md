@@ -1,6 +1,6 @@
 # Av. Baran Doğan — Makale Arşivi (Tümü)
 
-Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 649 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
+Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 650 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
 
 Yapay zekâ ile kullanırken: yanıtların yalnızca bu metinlere dayanmasını ve her tespitin yanında ilgili yazının kaynak bağlantısının belirtilmesini isteyiniz.
 
@@ -99,16 +99,15 @@ Hükmedilecek adli para cezasının miktarı işlenen suçun kanunda belirlenen 
 
 Bir suçun karşılığı olarak ne kadar adli para cezasına hükmedileceği her suça ilişkin kanun maddesinde ayrı ayrı düzenlenmiştir. Ancak adli para cezasına ilişkin genel hükümler 5237 sayılı TCK'nın 52. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.52**
-
-(1) Adli para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.
-
-(2) En az yüz ve en fazla beşyüz Türk Lirası olan bir gün karşılığı adli para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir.
-
-(3) Kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir.
-
-(4) Hakim, ekonomik ve şahsi hallerini göz önünde bulundurarak, kişiye adlî para cezasını ödemesi için hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verebilir. Taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz. Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceği belirtilir.
-
+> **TCK m.52**
+>
+> (1) Adli para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.
+>
+> (2) En az yüz ve en fazla beşyüz Türk Lirası olan bir gün karşılığı adli para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir.
+>
+> (3) Kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir.
+>
+> (4) Hakim, ekonomik ve şahsi hallerini göz önünde bulundurarak, kişiye adlî para cezasını ödemesi için hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verebilir. Taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz. Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceği belirtilir.
 
 ## Kaç Çeşit Adli Para Cezası Vardır?
 
@@ -1183,22 +1182,21 @@ Belli hakları kullanmaktan yoksun bırakılma tedbirine üç farklı şekilde h
 
 Mahkumiyetin kanuni/zorunlu sonucu olan belli hakları kullanmaktan yoksun bırakılma tedbiri TCK'nın 53. maddesinin 1. fıkrasında düzenlenmiştir:
 
-**TCK m.53/1**
-
-TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
-
-a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
-
-b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
-
-c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
-
-d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
-
-e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
-
-Yoksun bırakılır.
-
+> **TCK m.53/1**
+>
+> TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
+>
+> a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
+>
+> b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
+>
+> c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
+>
+> d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
+>
+> e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
+>
+> Yoksun bırakılır.
 
 Kasten işlenen suçlarda hapis cezası mahkumiyetinin kanuni sonucu olarak bazı hakların kullanılması kendiliğinden yasaklanmış olur. Mahkemenin bir takdir hakkı yoktur, tedbir ceza mahkumiyetinin zorunlu bir sonucu olarak ortaya çıkmaktadır. 5237 sayılı TCK'da güvenlik tedbiri olarak mahkumiyetin doğal sonucu olarak düzenlenen belli hakları kullanmaktan yoksun bırakılma tedbirleri, kararda gösterilmemiş olsa bile hükümlü açısından kazanılmış hakka konu olamazlar, başka bir anlatımla aleyhe bozma yasağı kapsamında değerlendirilemezler (YCGK-K.2016/24). TCK m.51/1'deki güvenlik tedbirlerine mahkemece hükmedilmemiş olsa bile, kararın infazı aşamasında bu tedbirlere hükmedilmiş gibi infaz uygulaması yapılarak sanık hakkında bu tedbirler uygulanır.
 
@@ -1220,10 +1218,9 @@ Hükümlünün koşullu salıverilmesi, hapis cezasının ertelenmesi veya denet
 
 Cezasını cezaevinin dışında infaz eden hükümlünün, TCK 53/1-e maddesi gereği bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etme yasağının uygulanmamasına karar verilebilir.
 
-**TCK m.53/3**
-
-TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
-
+> **TCK m.53/3**
+>
+> TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
 
 Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhalefet edilmek sureti ile, 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılmasının uygulanamayacağı göz ardı edilerek koşullu tahliye tarihine kadar 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılması, bozma nedenidir (Y15CD-K.2020/3945).
 
@@ -1231,30 +1228,25 @@ Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhale
 
 Kanunun kendisine tanıdığı bazı hak ve yetkileri kötüye kullanarak suç işleyen kişi, bu hak veya yetkileri kullanmaktan yasaklanmasına karar verilir. TCK m.53/5'te yer alan düzenleme şu şekildedir:
 
-**TCK m.53/5**
-
-TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
-
+> **TCK m.53/5**
+>
+> TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
 
 Bu fıkranın uygulanabilmesi için TCK m.53/1'de yer alan hak veya yetkilerden birinin kötüye kullanılması suretiyle suçun işlenmesi gerekir. Örneğin, bir avukatın avukatlık yetkisini kötüye kullanması, muhasebecilik, mali müşavirlik, noterlik, mimarlık, mühendislik vb. mesleklerinin veya velayet, vesayet, kayyımlık gibi yetkilerin kötüye kullanılması suretiyle suç işlenmesi halinde, suç işleyen kişinin belli bir süreyle bu meslek veya statülere dair hak veya yetkileri kullanması yasaklanır.
 
-TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
-
+> TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
 
 Bazı hak ve yetkilerin kötüye kullanılması nedeniyle belli hakları kullanmaktan yasaklılık, cezanın infazından sonra, yani bihakkın tahliye tarihinden sonra başlar. Örneğin, mühendislik yetkisini kötüye kullanmak suretiyle resmi evrakta sahtecilik veya özel evrakta sahtecilik suçu nedeniyle hakkında 2 yıl hapis cezası ve TCK m.53/5 gereği 1 yıl mühendislik yapma hakkı yasaklanan kişinin cezasının infazına 01.01.2018 tarihinden başlandığında bihakkın tahliye tarihi 01.01.2020 yılı olacaktır. Bu kişinin mühendislik yetkisini kullanma hakkına getirilen kısıtlama da 01.01.2020 tarihinden itibaren başlayacaktır. Hapis cezasının ertelenmesi halinde, mahkemenin hükmettiği denetim süresi bittikten sonra, belli hakları kullanmaktan yoksun bırakma tedbirinin uygulanması söz konusu olacaktır.
 
 TCK m.53/5 fıkrasındaki yasaklılık halleri hem hapis cezası hem de adli para cezasına hükmedilmesi halinde uygulanır. Ancak, ister hapis cezası isterse adli para cezasına hükmedilsin, suçun kasten işlenen suçlardan olması şarttır.
 
-Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
-
+> Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
 
 Kısa veya uzun süreli hapis cezası ertelense dahi, TCK m.53/1'deki hak ve yetkiler kötüye kullanılmak suretiyle işlenen suçlar nedeniyle TCK m.53/5 gereği yasaklılık kararı verilmelidir.
 
-Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
+> Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
 
-
-Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
-
+> Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
 
 Hakim, hükmettiği hapis veya adli para cezasının yarısından bir katına kadar hak ve yetkinin kullanılmasının yasaklanması konusunda takdir hakkına sahiptir. Yani, hakimin takdir hakkı sadece kanunda belirlenen aralıklarda süreyi belirleme konusundadır.
 
@@ -1264,8 +1256,7 @@ Adli para cezasına hükmedildiğinde yasaklılık süresi, hükümde gösterile
 
 Bazı şartların gerçekleşmesi halinde mahkemenin **takdir hakkını** kullanarak sanık hakkında belli hakları kullanmaktan yoksun bırakma kararı vermesi mümkündür (TCK m.53/6).
 
-TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
-
+> TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
 
 Mahkeme takdir hakkını kullanarak iki şekilde belli hakları kullanmaktan yasaklama kararı verebilir:
 
@@ -1276,8 +1267,7 @@ Her iki yasaklama da ancak taksir veya bilinçli taksirle işlenen suçlar açı
 
 Taksirle veya bilinçli taksirle işlenen suç neticesinde adli para cezası veya hapis cezası verilmesi veya hapis cezasının ertelenmesinin bir önemi yoktur. Tüm bu hallerde, mahkeme, takdir hakkını kullanarak sanığı belli hakları kullanmaktan yasaklayabilir:
 
-Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
-
+> Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
 
 TCK m.53/6'da kastedilen meslek veya sanat, bir kamu kurumunun veya kamu kurumu mahiyetindeki meslek kuruluşunun iznine tabi bir meslek veya sanat olması olabileceği gibi serbest piyasa içinde icra edilen herhangi bir meslek veya sanat da olabilir. Ancak, bir meslek veya sanatın icrasının yasaklanabilmesi için, o meslek veya sanatın bir izne veya ruhsata tabi olarak icra edilmesi şarttır. Örneğin, bir doktorun ameliyat sırasında yaptığı yanlış uygulama yüzünden bir kişi vefat ederse, taksirle öldürme suçu işlenmiş olur. Taksirle ölüme neden olma suçu ile doktorluk mesleğinin ifası arasında illiyet bağı olduğundan, mahkeme, takdir hakkını kullanarak suçu işleyen kişiyi 3 aydan 3 yıla kadar bu mesleği yapmaktan yasaklayabilir.
 
@@ -1440,14 +1430,13 @@ Sadece orman suçları için genel ve özel af çıkarılamaz. Ormanları yakmak
 
 Genel af ve özel af, 5237 sayılı Türk Ceza Kanununun (TCK) 65. maddesinde şu şekilde düzenlenmiştir :
 
-**TCK m.65**
-
-(1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
-
-(2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
-
-(3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
-
+> **TCK m.65**
+>
+> (1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
+>
+> (2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
+>
+> (3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
 
 ## Genel Af ile Özel Af Arasındaki Fark Nedir?
 
@@ -1870,7 +1859,7 @@ Bir karar veya hükme ilişkin kanun yolunun belirlenmesi sırasında öncelikle
 
 ## Ceza Hukukunda Müsadere
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir (son güncelleme: 2024-01-10)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir (son güncelleme: 2026-11-30)*
 
 Müsadere Nedir? Eşya Müsaderesi Şartları, Kazanç Müsaderesi Şartları, Para Müsaderesi, Mal Müsaderesi, Orman Kanunu Müsadere Koşulları, Kaçakçılıkla Mücadele Kanunu Müsadere Kararı, Müsadere Zamanaşımı
 
@@ -1975,6 +1964,10 @@ Suç konusu olmayan eşyanın müsaderesi: Suç konusu olmayıp sadece müsadere
 Müsadere yargılaması dava zamanaşımı itibariyle genel hükümlere tabidir. Ancak, müsadere kararı verildikten sonra bu kararın uygulanabilmesi için TCK’da ayrı bir müsadere kararının infazına dair bir zamanaşımı süresi söz konusudur. Mahkeme tarafından müsadere kararı alındıktan sonra, bu kararın kesinleşmesinden itibaren 20 yıl içinde infaz edilmesi gerekir. Aksi takdirde kararın infaz kabiliyeti kalmaz.
 
 İster eşya müsaderesi olsun ister kazanç müsaderesi olsun müsadere hukuki niteliği itibariyle bir güvenlik tedbiri türüdür. Bu nedenle müsadere hükümleri uygulamasında kazanılmış hak kuralları uygulanmaz.
+
+### Sanığın Ölümü Halinde Müsadere
+
+Sanığın ölümü, niteliği itibarıyla müsadereye tabi olan, yani üretilmesi, bulundurulması, kullanılması, taşınması ve ticareti suç teşkil eden eşya (TCK madde 54/4) ve maddi menfaatler hakkında davaya devam olunarak müsadere kararı verilmesine engel olmaz. Fakat sanığın ölümünden sonra suç ile ilgili eşyanın (TCK madde 54/1-2) müsaderesine karar verilemez (Ceza Genel Kurulu 2024/505 E. , 2026/469 K.).
 
 
 ## Müsadere Yargıtay Kararları
@@ -2096,6 +2089,12 @@ Suçun işlenmesinde kullanılan nakil aracının haricen sanığa ait olduğu a
 Yerel Mahkemece bozma ilamına uyulduktan sonra sanığın sabit bulunan eyleminden ilk hükümdeki gibi mahkûmiyetine, suçta kullanılan nakil aracının ise iadesine karar verildiği, anılan hükmün de sanık ve katılan ... İdaresi tarafından temyiz edilmesi üzerine Özel Dairece sanığın temyizine yönelik yapılan inceleme ile hükmün sonradan yürürlüğe giren lehe yasal düzenlemeler nedeniyle sair yönleri incelenmeksizin bozulmasına; katılan ... İdaresi adına Hazine vekilinin temyizine yönelik nakil aracının iadesi kararıyla sınırlı olarak yapılan incelemede ise hükmün onanmasına karar verildiği anlaşılan olayda;
 
 5237 sayılı TCK'da yaptırımların "ceza" ve "güvenlik tedbirleri" adı altında ayrı ayrı düzenlenmesi, TCK'nın 54. maddesinde hüküm altına alınan eşya müsaderesinin bir güvenlik tedbiri olarak öngörülmesi, 5271 sayılı CMK'nın 223. maddesinin 1. fıkrasında güvenlik tedbirine ilişkin kararların hüküm olduğunun belirtilmesi, 1412 sayılı CMUK\`nın 5320 sayılı Kanun'un 8. maddesi gereğince karar tarihi itibarıyla uygulanması gereken 305. maddesinin 1. fıkrası uyarınca ceza mahkemelerinden verilen ve hüküm niteliğinde olan güvenlik tedbirleri hakkında temyiz kanun yolunun açık olması karşısında, iyi niyetli üçüncü kişi konumundaki araç malikine ait olup bir suçun işlenmesinde kullanılan aracın, suçun işlenmesine tahsis edilen ya da suçtan meydana gelen bir eşya olmadığı gibi üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan bir eşya olmaması ve aracın iadesine ilişkin hükmün katılan vekili tarafından ayrıca temyize konu edilmesi hususları birlikte değerlendirildiğinde, ... plaka sayılı aracın iadesine ilişkin hükmün, mahkûmiyet hükmünden bağımsız bir hüküm olduğunun, temyize konu edilmesi nedeniyle de mahkûmiyet hükmünden ayrı olarak incelenebileceğinin, aksi düşüncenin **mahkûmiyet ve müsaderenin bağımsız birer hüküm** oldukları kuralına aykırılık teşkil edeceğinin kabulünde zorunluluk bulunmaktadır (Yargıtay Ceza Genel Kurulu - Esas : 2021/79, Karar : 2021/397)
+
+### Paranın Ticari Kaynağının Belirlenememiş Olması Tek Başına Müsadere İçin Yeterli Değildir
+
+Sanığın şirketlerinin ve kişisel mal varlığının örgüt faaliyetlerine özgülenmiş olup olmadığı yönünde net bir sonuca ulaşılamamakla birlikte yasal ekonomik faaliyetler sonucunda elde edildiğine ilişkin tespit bulunmayan kaynağı belirsiz nakit varlıklar olarak belirlenen, raporun yazım tarihi itibarıyla nemalandırılmış toplam 2.683.699,35 TL, 192.720,01 Amerikan Doları ve 296.444,50 Euro'nun 31.12.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte TCK'nın 55/2. maddesi uyarınca müsaderesine karar verildiği anlaşılan dosyada;
+
+Suçla ya da örgütle irtibatı somut delillerle kanıtlanmadıkça bir mal varlığının ticari kaynağının belirlenememiş olmasının tek başına müsaderesi için yeterli olmayacağı gözetilmek suretiyle, ikame değer müsaderesine konu paranın, suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddi menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan ekonomik kazanç kapsamında olup olmadığına ilişkin maddi gerçeğin kuşkuya yer bırakmayacak şekilde ortaya konmasını teminen; etkin pişmanlık beyanlarının bu bağlamda da değerlendirilmesi, kovuşturma aşamasında gelen 11.01.2019 tarih ve 2019-ASİR/VM-B-239/2 sayılı rapor ve ekleri ile varsa eksik belgeler de temin edildikten, gerekirse vergi incelemesi de yaptırıldıktan sonra konunun uzmanlarından oluşturulacak bilirkişi heyetinden yeniden ayrıntılı, gerekçeli ve denetime elverişli bir heyet raporu hazırlattırılarak hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yerinde olmayan gerekçeyle yazılı şekilde hüküm kurulması hukuka aykırıdır. Bu itibarla Yargıtay Cumhuriyet Başsavcılığı itirazının her iki sebepten dolayı kabulüne karar verilmelidir (Ceza Genel Kurulu 2022/617 E. , 2026/524 K.).
 
 
 ---
@@ -2308,10 +2307,9 @@ Meşru savunma ceza sorumluluğunu ortadan kaldıran bir nedendir. Hukuka uygunl
 
 Meşru savunma (meşru müdafaa), 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.25/1 - Meşru Savunma
-
-(1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.25/1 - Meşru Savunma
+>
+> (1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **2- Hukuka Uygunluk Nedeni Olarak Kanunun Hükmünü Yerine Getirme**
 
@@ -2319,10 +2317,9 @@ Kanun hükmünü yerine getirme, diğer bir deyişle görevi yerine getirme, cez
 
 Kanun hükmünü yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.24/1 - Kanun Hükmünü Yerine Getirme
-
-(1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
-
+> TCK m.24/1 - Kanun Hükmünü Yerine Getirme
+>
+> (1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
 
 **3- Hukuka Uygunluk Nedeni Olarak Hakkın Kullanılması**
 
@@ -2330,10 +2327,9 @@ Hakkın kullanılması, ceza sorumluluğunu ortadan kaldıran bir hukuka uygunlu
 
 Hakkın kullanılması, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/1 - Hakkın Kullanılması
-
-(1) Hakkını kullanan kimseye ceza verilmez.
-
+> TCK m.26/1 - Hakkın Kullanılması
+>
+> (1) Hakkını kullanan kimseye ceza verilmez.
 
 **4- Hukuka Uygunluk Nedeni Olarak İlgilinin Rızası**
 
@@ -2341,10 +2337,9 @@ TCK m.26/1 - Hakkın Kullanılması
 
 İlgilinin rızası, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/2 - İlgilinin Rızası
-
-(2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
-
+> TCK m.26/2 - İlgilinin Rızası
+>
+> (2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
 
 **5- Kusurluluğu Azaltan Bir Neden Olarak Haksız Tahrik**
 
@@ -2352,10 +2347,9 @@ Haksız tahrik, ceza sorumluluğunu azaltan bir nedendir. Haksız tahrik, failin
 
 Haksız tahrik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.29 - Haksız Tahrik
-
-Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
-
+> TCK m.29 - Haksız Tahrik
+>
+> Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
 
 Haksız tahrikin ceza sorumluluğunu azaltan bir neden olarak unsurları Yargıtay uygulamasında şu şekildedir (CGK-K.2023/109):
 
@@ -2385,14 +2379,13 @@ Hukuka aykırı ancak bağlayıcı olan amirin emrini ifa etmek kusurluluğu ort
 
 Amirin emrini yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
-
-(2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
-
-(3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
-
-(4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
-
+> TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
+>
+> (2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
+>
+> (3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
+>
+> (4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
 
 **7- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Zorunluluk Hali**
 
@@ -2400,10 +2393,9 @@ Zorunluluk hali, kusurluluğu ortadan kaldırdığından ceza sorumluluğunu da 
 
 Zorunluluk hali, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.25/2 - Zorunluluk Hali
-
-(2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.TCK m.25/2 - Zorunluluk Hali
+>
+> (2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **8- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Cebir ve Şiddet, Korkutma ve Tehdit**
 
@@ -2411,10 +2403,9 @@ Cebir ve şiddet, korkutma ve tehdit, kusurluluğu ortadan kaldırdığından fa
 
 Cebir ve şiddet, korkutma ve tehdit, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
-
-Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
-
+> TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
+>
+> Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
 
 **9- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Kusurluluğu Etkileyen Sebeplerde Hata**
 
@@ -2422,10 +2413,9 @@ Kusurluluğu etkileyen sebeplerde hata, bazı hallerde kusurluluğu azaltarak ce
 
 Kusurluluğu etkileyen sebeplerde hata, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **10- Ceza Sorumluluğunu Azaltan veya Ortadan Kaldıran Nedenlerde Hata**
 
@@ -2433,10 +2423,9 @@ Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, bazı ha
 
 Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **11- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -2444,10 +2433,9 @@ TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **12- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -2455,10 +2443,9 @@ TCK m.30/4 - Kaçınılmaz Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **13- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Yaş Küçüklüğü**
 
@@ -2466,14 +2453,13 @@ Yaş küçüklüğü, failin içinde bulunduğu yaş grubuna göre kusurluluğu 
 
 Yaş küçüklüğü, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.31- Yaş Küçüklüğü
-
-(1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
-
-(2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
-
-(3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
-
+> TCK m.31- Yaş Küçüklüğü
+>
+> (1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
+>
+> (2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
+>
+> (3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
 
 **14- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Akıl Hastalığı**
 
@@ -2481,10 +2467,9 @@ Akıl hastalığı, türüne ve derecesine göre kusurluluğu azalttığı halle
 
 Akıl hastalığı, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.32 - Akıl Hastalığı
-
-(1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
-
+> TCK m.32 - Akıl Hastalığı
+>
+> (1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
 
 **15- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Sağır ve Dilsizlik**
 
@@ -2492,10 +2477,9 @@ Sağır ve dilsizlik, kusurluluğu azalttığı hallerde ceza indirimi, kusurlul
 
 Sağır ve dilsizlik konusundaki ceza sorumluluğunu azaltan veya ortadan kaldıran düzenleme, yukarıda açıkladığımız çocuklara ilişkin yaş küçüklüğü nedeniyle belirlenen sorumluluk esas alınarak yapılmıştır. Sağır ve dilsizlik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.33 - Sağır ve Dilsizlik
-
-Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
-
+> TCK m.33 - Sağır ve Dilsizlik
+>
+> Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
 
 **16- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Geçici Nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma**
 
@@ -2503,11 +2487,11 @@ Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, kusurluluğu orta
 
 Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
-
-(1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
-
-(2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
+> TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
+>
+> (1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
+>
+> (2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
 
 
 ---
@@ -2529,55 +2513,39 @@ Cezanın belirlenmesi işlemi, 5237 sayılı TCK m.61/1'de yer alan ölçütler 
 
 1\) Hakim, somut olayda;
 
-a) Suçun işleniş biçimini,
+> a) Suçun işleniş biçimini,
 
+> b) Suçun işlenmesinde kullanılan araçları,
 
-b) Suçun işlenmesinde kullanılan araçları,
+> c) Suçun işlendiği zaman ve yeri,
 
+> d) Suçun konusunun önem ve değerini,
 
-c) Suçun işlendiği zaman ve yeri,
+> e) Meydana gelen zarar veya tehlikenin ağırlığını,
 
+> f) Failin kast veya taksire dayalı kusurunun ağırlığını,
 
-d) Suçun konusunun önem ve değerini,
-
-
-e) Meydana gelen zarar veya tehlikenin ağırlığını,
-
-
-f) Failin kast veya taksire dayalı kusurunun ağırlığını,
-
-
-g) Failin güttüğü amaç ve saiki,
-
+> g) Failin güttüğü amaç ve saiki,
 
 Göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler.
 
-(2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
+> (2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
 
+> (3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
 
-(3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
+> (4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
 
+> (5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
 
-(4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
+> (6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
 
+> (7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
 
-(5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
+> (8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
 
+> (9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
 
-(6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
-
-
-(7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
-
-
-(8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
-
-
-(9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
-
-
-(10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
-
+> (10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
 
 ## Temel Cezanın Belirlenmesi Usulü
 
@@ -2589,8 +2557,7 @@ Hakim, cezayı bireyselleştirerek somut hale getirmelidir. Cezanın bireyselle�
 
 **3-) Temel Cezanın Belirlenmesi:** Temel ceza, suçun kanunda belirlenen cezasının alt ve üst sınırları arasında belirlenen cezadır. Örneğin, TCK m.157'ye göre dolandırıcılık suçunun cezası 1 yıl ile 5 yıl arasındadır. Hakim, fiilin ve failin özelliklerine göre, 1 yıl ile 5 yıl arasında bir ceza miktarı belirledikten sonra arttırım ve indirimleri belirlenen bu temel ceza üzerinden yapacaktır.
 
-Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
-
+> Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
 
 Hakim, temel cezayı bazı kriterlere göre belirler. Örneğin, TCK m.157'de düzenlenen basit dolandırıcılık suçunda hapis cezası yaptırımının 1 yıl ile 5 yıl arasında kaç yıl olarak belirleneceğine hakim bazı kriterleri dikkate alarak karar verir. **Alt sınırdan uzaklaşma**, temel cezanın belirlendiği bu aşamada tartışılacaktır. Hakimin temel cezayı belirlerken göz önünde bulunduracağı bu kriterler şunlardır (TCK m.61/1):
 
@@ -4006,7 +3973,7 @@ Yargıtay Ceza Genel Kurulu, T. 19.11.1990, E. 1990/1-254, K. 1990/277 Aktaran �
 
 ## Hapis Cezası Nedir? | Müebbet ve Ağırlaştırılmış Müebbet Hapis Cezası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir (son güncelleme: 2024-01-23)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir (son güncelleme: 2026-11-20)*
 
 Hapis cezası, kanunda süreli hapis cezası, müebbet hapis cezası ve ağırlaştırılmış müebbet hapis cezası şeklinde hürriyeti kısıtlayıcı bir ceza olarak düzenlenmiştir.
 
@@ -4145,6 +4112,8 @@ Süreli hapis cezasının alt ve üst sınırı kanunda her suç için ayrı ayr
 Suçun hapis cezasının alt sınırının belirlenmediği hallere TCK m.196 metni örnek gösterilebilir: "*Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.*" Madde metninden de anlaşılacağı üzere, suçun cezasının üst sınırı 6 ay olarak belirlenmesine rağmen alt sınırının cezası belirlenmemiştir. Alt sınırı bu şekilde kanunda açıkça belirlenmemiş olan tüm suçların hapis cezasının alt sınırı TCK m.49 gereği **bir ay** olarak kabul edilir.
 
 Suçun hapis cezasının üst sınırının belirlenmediği hallere TCK m.188'de düzenlenen uyuşturucu ticareti suçu örnek verilebilir. Madde metninde uyuşturucu ticareti suçunun cezası "...**on yıldan az olmamak** üzere hapis ve bin günden yirmibin güne kadar adlî para cezası" olarak belirlenmiştir. Görüldüğü üzere bu kez alt sınırı 10 yıl olarak belirlenmesine rağmen suçun hapis cezasının üst sınırı belirlenmemiştir. Üst sınırın kanunda açıkça belirtilmediği hallerde suçun hapis cezasının üst sınırı TCK m.49 gereği **20 yıl** olarak kabul edilecektir.
+
+Kural olarak süreli hapis cezalarına mahkûm edilmiş olanlar cezalarının yarısını infaz kurumunda çektikleri takdirde koşullu salıverilmeden yararlanabilirler (5275 sayılı CGTİHK m.107/2). Birden fazla süreli hapis cezasına mahkûmiyet hâlinde cezaevinde geçirilecek süre en fazla yirmisekiz (28) yıldır (5275 sayılı CGTİHK m.107/3-e). Örneğin, farklı suçlardan toplam 90 yıl hapis cezasına mahkum edilen kişi cezaevinde 28 yıl kaldıktan sonra hakkında koşullu salıverme kararı verilir.
 
 Süreli hapis cezası ikiye ayrılır:
 
@@ -4347,34 +4316,33 @@ Hapis cezasının ertelenmesi, 2 yıl veya daha az hapis cezaları için geçerl
 
 Hapis cezasının ertelenmesi 5237 sayılı TCK'nın 51. maddesinde şu şekilde düzenlenmiştir:
 
-**Hapis Cezasının Ertelenmesi**
-
-**TCK 51** - (1) İşlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş olan kişiler bakımından üç yıldır. Ancak, erteleme kararının verilebilmesi için kişinin;
-
-a) Daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması,
-
-b) Suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması, gerekir.
-
-(2) Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir.
-
-(3) Cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz.
-
-(4) Denetim süresi içinde;
-
-a) Bir meslek veya sanat sahibi olmayan hükümlünün, bu amaçla bir eğitim programına devam etmesine,
-
-b) Bir meslek veya sanat sahibi hükümlünün, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
-
-c) Onsekiz yaşından küçük olan hükümlülerin, bir meslek veya sanat edinmelerini sağlamak amacıyla, gerektiğinde barınma imkanı da bulunan bir eğitim kurumuna devam etmesine, mahkemece karar verilebilir.
-
-(5) Mahkeme, denetim süresi içinde hükümlüye rehberlik edecek bir uzman kişiyi görevlendirebilir. Bu kişi, kötü alışkanlıklardan kurtulmasını ve sorumluluk bilinciyle iyi bir hayat sürmesini temin hususunda hükümlüye öğütte bulunur; eğitim gördüğü kurum yetkilileri veya nezdinde çalıştığı kişilerle görüşerek, istişarelerde bulunur; hükümlünün davranışları, sosyal uyumu ve sorumluluk bilincindeki gelişme hakkında üçer aylık sürelerle rapor düzenleyerek hakime verir.
-
-(6) Mahkeme, hükümlünün kişiliğini ve sosyal durumunu göz önünde bulundurarak, denetim süresinin herhangi bir yükümlülük belirlemeden veya uzman kişi görevlendirmeden geçirilmesine de karar verebilir.
-
-(7) Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen, uymamakta ısrar etmesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir.
-
-(8) Denetim süresi yükümlülüklere uygun veya iyi halli olarak geçirildiği takdirde, ceza infaz edilmiş sayılır.
-
+> **Hapis Cezasının Ertelenmesi**
+>
+> **TCK 51** - (1) İşlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş olan kişiler bakımından üç yıldır. Ancak, erteleme kararının verilebilmesi için kişinin;
+>
+> a) Daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması,
+>
+> b) Suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması, gerekir.
+>
+> (2) Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir.
+>
+> (3) Cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz.
+>
+> (4) Denetim süresi içinde;
+>
+> a) Bir meslek veya sanat sahibi olmayan hükümlünün, bu amaçla bir eğitim programına devam etmesine,
+>
+> b) Bir meslek veya sanat sahibi hükümlünün, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
+>
+> c) Onsekiz yaşından küçük olan hükümlülerin, bir meslek veya sanat edinmelerini sağlamak amacıyla, gerektiğinde barınma imkanı da bulunan bir eğitim kurumuna devam etmesine, mahkemece karar verilebilir.
+>
+> (5) Mahkeme, denetim süresi içinde hükümlüye rehberlik edecek bir uzman kişiyi görevlendirebilir. Bu kişi, kötü alışkanlıklardan kurtulmasını ve sorumluluk bilinciyle iyi bir hayat sürmesini temin hususunda hükümlüye öğütte bulunur; eğitim gördüğü kurum yetkilileri veya nezdinde çalıştığı kişilerle görüşerek, istişarelerde bulunur; hükümlünün davranışları, sosyal uyumu ve sorumluluk bilincindeki gelişme hakkında üçer aylık sürelerle rapor düzenleyerek hakime verir.
+>
+> (6) Mahkeme, hükümlünün kişiliğini ve sosyal durumunu göz önünde bulundurarak, denetim süresinin herhangi bir yükümlülük belirlemeden veya uzman kişi görevlendirmeden geçirilmesine de karar verebilir.
+>
+> (7) Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen, uymamakta ısrar etmesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir.
+>
+> (8) Denetim süresi yükümlülüklere uygun veya iyi halli olarak geçirildiği takdirde, ceza infaz edilmiş sayılır.
 
 Hapis cezasının ertelenmesi, suç işlediği tespit edilen fakat bir daha suç işlemeyeceğine kanaat getirilen şahsın kişiliği dikkate alınarak cezanın belirlenen bir deneme süresi için cezaevinde infaz edilmemesi, deneme süresi “iyi halli” geçtikten sonra cezanın infaz edilmiş sayılmasına yol açan bir ceza hukuku kurumudur.
 
@@ -5550,10 +5518,9 @@ Madde gerekçesine göre; TCK m.25/2'de kusurluluğu ortadan kaldıran bir neden
 
 5237 sayılı TCK'nın 25/2. maddesinde zorunluluk hali şu şekilde düzenlenmiştir:
 
-**TCK m.25/2**
-
-Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> **TCK m.25/2**
+>
+> Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 Yerleşik Yargıtay kararlarında zorunluluk halinin varlığının kabul edilebilmesi için "tehlikeye ve korunmaya ilişkin" şu şartların birlikte gerçekleşmesi aranmaktadır:
 
@@ -6536,8 +6503,7 @@ Dolaylı fail, suçun işlenmesinde kusur yeteneği olmayan kişileri kullandı�
 
 Azmettiren, sadece azmettirdiği fiil nedeniyle sorumlu tutulur:
 
-Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
-
+> Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
 
 Öğretideki görüşler ve Yargıtay'ın yerleşik uygulamalarına göre; kural olarak **azmettiren ancak azmettirdiği fiilden sorumludur. Üzerinde anlaşılan fiile bağlı olmayan neticelerin azmettirene yüklenmesi mümkün değildir.** Fail iştirak iradesine dahil olan suçtan başka bir suç işlerse, işlenen suçun niteliği ile iştirak iradesine konu suçun niteliğine bakmak gerekir. İştirak iradesi dışında kararlaştırılan suçla bağlantılı olan suçtan daha hafifini işlerse (öldürme yerine yaralama gibi) gerçekleşen neticeden sorumlu tutulacaktır. Ancak iştirak iradesi kasten yaralama iken, azmettirilen adam öldürme suçunu işlerse, yani nicelik yönünden sınır aşılmışsa azmettiren, azmettirilenin işlediği kasten öldürme suçundan sorumlu tutulamaz ise de, yaralama sonucu ölümün de meydana gelebileceğini öngörme yükümlülüğü altında bulunduğundan, neticesi sebebiyle ağırlaşmış yaralama suçu (md.87/4) kapsamında sorumlu olacaktır. Zira yaralama suçuna azmettiren kişi, yaralamanın en ağır şekli olan yaralama sonucu ölüme sebebiyet vermek neticesinin meydana gelebileceğini öngörebilecektir. Fail iştirak iradesine dahil olan bu suçun niteliğinden tamamen farklı bir suç işlerse yani iştirak iradesi öldürme iken, fail hırsızlık, yağma, cinsel saldırı gibi suçlar işlerse bu suçlardan azmettiren sorumlu tutulamayacaktır.
 Suçun işlenmesinde kullanılan araçlar kastın belirlenmesinde nazara alınmalıdır. Bomba atma, yangın çıkarma, otomatik silahla tarama, çok sayıda ateş etme, biyolojik ve nükleer silah kullanma yöntemleri ile başka kişilerin de zarar görmeleri mutlak ve muhakkak olduğu eylemlerin olası kast ile işlendiği söylenemez. Eylem neticesinde başkalarının zarar göreceği objektif olarak mutlak ve muhakkak ise, tüm neticelerden doğrudan kast ile sorumlu olunacaktır. Bunun yanında azmettiren azmettirme eylemi sırasında hedef alınan kişi yanında başkalarının da ölebileceğini, zarar göreceğini biliyor, bu neticeyi kabulleniyor ya da başkalarının zarar görmesinde sakınca görmediğini ifade ediyorsa, fail tüm neticelerden olası kast kapsamında sorumlu olacaktır. Mağdurun kimliğinde yanılmış olmak kanuni tanıma uygun haksızlığın gerçekleşmesi bakımından ilke olarak önemsizdir. Sapmanın önemsiz olması durumunda fail tarafından işlenen fiil, arka plandaki kişiye yüklenebilecektir. Zira suçun konusunda yanılma düşünülen ve gerçekte tecavüze uğrayan konunun farklı olmasını ifade etmektedir. Eğer her iki konu aynı değerde ise failin suçun konusu hakkındaki yanılgısı önemsizdir. Buna göre, azmettirmede fail istenilen kişiyi değil de yanılma sonucu farklı bir kişiyi öldürmüş ise bu yanılgı gerek fail gerekse azmettiren bakımından önemsizdir. Şahısta hata halinde ise hata hükümlerinin uygulanması söz konusu olacaktır (CGK-K.2022/211).
@@ -6795,14 +6761,11 @@ Suçun icrasına iştirak etmekle birlikte, işlenişine bulunduğu katkının n
 1. Suçun işlenmesine yardım eden kişiye, işlenen suçun ağırlaştırılmış müebbet hapis cezasını gerektirmesi hâlinde, onbeş yıldan yirmi yıla; müebbet hapis cezasını gerektirmesi hâlinde, on yıldan onbeş yıla kadar hapis cezası verilir. Diğer hâllerde cezanın yarısı indirilir. Ancak, bu durumda verilecek ceza sekiz yılı geçemez.
 2. Aşağıdaki hâllerde kişi işlenen suçtan dolayı yardım eden sıfatıyla sorumlu olur:
 
-a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
+> a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
 
+> b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
 
-b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
-
-
-c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
-
+> c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
 
 **TCK 40. maddesinde ise bağlılık kuralı**;
 
@@ -6815,25 +6778,19 @@ c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak i
 
 1- Bir suçun işlenmesine maddi yardımda bulunma çok çeşitli şekillerde ortaya çıkmakla birlikte anılan maddede maddi yardım;
 
-a) Suçun işlenmesinde kullanılan araçları temin etmek,
+> a) Suçun işlenmesinde kullanılan araçları temin etmek,
 
-
-b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
-
+> b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
 
 2- Manevi yardım ise;
 
-a) Suç işlemeye teşvik,
+> a) Suç işlemeye teşvik,
 
+> b) Suç işleme kararını kuvvetlendirmek,
 
-b) Suç işleme kararını kuvvetlendirmek,
+> c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
 
-
-c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
-
-
-d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
-
+> d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
 
 Görüldüğü üzere, TCK'nın 37 ve 39. maddelerindeki açık düzenlemeler uyarınca suçun kanunî tanımında yer alan fiili gerçekleştirenler "fail" olarak kabul edilirken, suçun kanunî tanımında yer alan fiili gerçekleştirmeyen, ancak suç işlemeye teşvik eden veya suç işleme kararını kuvvetlendiren veya fiilin işlenmesinden sonra yardımda bulunacağını vaat eden, suçun nasıl işleneceği hususunda yol gösteren veya fiilin işlenmesinde kullanılan araçları sağlayan, suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştıran kimseler ise "suça yardım eden" olarak sorumlu tutulmaktadır
 
@@ -7240,8 +7197,7 @@ Suçta tekerrür hükümleri, birinci suç nedeniyle verilen ceza kesinleştikte
 
 Tekerrür uygulanan sonuç cezanın hapis cezası olması gerekir. Adli para cezası hakkında tekerrür hükümleri uygulanamaz.
 
-*Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
-
+> *Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
 
 ### 01.06.2005 Tarihinden Önce ve Sonra İşlenen Suçlarda Tekerrür
 
@@ -7575,43 +7531,35 @@ Takdiri indirim uygulanması halinde failin cezasında hangi oranda ne kadar cez
 
 **Not: 12.05.2022 tarih ve 7406 sayılı kanunla takdiri indirim nedenleri yukarıda belirttiğimiz dört indirim nedeniyle sınırlandırılmıştır.**
 
-TCK'nın 62. maddesinde takdiri indirim nedenleri, "Takdiri indirim nedeni olarak, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulabilir. Takdiri indirim nedenleri kararda gösterilir” şeklinde düzenlenmiştir. 5237 sayılı TCK’nun 62. maddesinin ikinci fıkrasında takdiri indirim nedenleri sayıldıktan sonra “gibi” denilmek suretiyle takdiri indirim nedenlerinin kanunda sayılanlarla sınırlı olmadığı, aksine bunların örnek olarak belirtildiği açıkça vurgulanmıştır. Burada sayılan “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri” gibi nedenler, uygulamada hâkimi sınırlayıcı değil yol gösterici nitelikteki gerekçelerdir. Bunun sonucu olarak da 5237 sayılı TCK’nun, takdiri indirim nedenleri yönünden sınırlayıcı sistemi değil, serbest değerlendirme sistemini benimsediği kabul edilmektedir.
-
-Serbest takdir sisteminin bir gereği olarak da olayda sanık yararına takdiri indirimin uygulanmasını gerektiren nedenlerin varlığını veya yokluğunu belirleme yetkisi yargılamayı yapan hâkime ait olacaktır. Zira yargılama süreci boyunca maddi gerçeğe ulaşma ve adaleti sağlama yolunda çaba harcayan hâkim, sanığı birebir gözlemleyen ve bu bağlamda takdiri indirim nedenlerinin varlığı ya da yokluğunu en iyi tespit edebilecek konumdaki kişidir. Hâkim; “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri”nin yanında, her somut olaya göre değişebilecek ve önceden öngörülemeyecek nedenleri de birlikte değerlendirerek bu hususta hak, adalet ve nasafet kurallarına uygun biçimde uygulama yapacaktır. Ancak hâkimin bu konudaki takdir yetkisi sınırsız değildir. Bütün kararlarda olduğu gibi takdiri indirimin uygulanmasına veya uygulanmamasına ilişkin kararlar da gerekçeli olmalıdır. Bununla birlikte gösterilen gerekçelerin hak, adalet ve nasafet kuralları ile dosya içeriğine uygunluğunun Yargıtay denetimine tâbi olacağında da şüphe bulunmamaktadır. Anayasamızın 141 ve 5271 sayılı CMK'nun 34. maddeleri uyarınca bütün mahkeme kararlarının gerekçeli yazılması zorunludur. Gerekçe, verilen hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun olarak izah edilmesidir. Yasal ve yeterli olmayan, dosya içeriğine uymayan bir gerekçeyle karar verilmesi hem kanun koyucunun amacına uygun düşmeyecek, hem de tarafları tatmin etmeyerek keyfiliğe yol açacaktır. Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde; yerel mahkemece TCK’nun 62. maddesinin uygulanıp uygulanmayacağına ilişkin olarak, sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ve cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar değerlendirilmeden, sadece hüküm fıkrasında yer verilen “başkaca artırıma ve indirime kanunen ve takdiren yer olmadığına” şeklindeki bir açıklamanın, kanun koyucunun aradığı anlamda yasal ve yeterli bir gerekçe niteliğinde olmadığı kabul edilmelidir (CGK-K.2017/22).
-
+> TCK'nın 62. maddesinde takdiri indirim nedenleri, "Takdiri indirim nedeni olarak, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulabilir. Takdiri indirim nedenleri kararda gösterilir” şeklinde düzenlenmiştir. 5237 sayılı TCK’nun 62. maddesinin ikinci fıkrasında takdiri indirim nedenleri sayıldıktan sonra “gibi” denilmek suretiyle takdiri indirim nedenlerinin kanunda sayılanlarla sınırlı olmadığı, aksine bunların örnek olarak belirtildiği açıkça vurgulanmıştır. Burada sayılan “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri” gibi nedenler, uygulamada hâkimi sınırlayıcı değil yol gösterici nitelikteki gerekçelerdir. Bunun sonucu olarak da 5237 sayılı TCK’nun, takdiri indirim nedenleri yönünden sınırlayıcı sistemi değil, serbest değerlendirme sistemini benimsediği kabul edilmektedir.
+>
+> Serbest takdir sisteminin bir gereği olarak da olayda sanık yararına takdiri indirimin uygulanmasını gerektiren nedenlerin varlığını veya yokluğunu belirleme yetkisi yargılamayı yapan hâkime ait olacaktır. Zira yargılama süreci boyunca maddi gerçeğe ulaşma ve adaleti sağlama yolunda çaba harcayan hâkim, sanığı birebir gözlemleyen ve bu bağlamda takdiri indirim nedenlerinin varlığı ya da yokluğunu en iyi tespit edebilecek konumdaki kişidir. Hâkim; “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri”nin yanında, her somut olaya göre değişebilecek ve önceden öngörülemeyecek nedenleri de birlikte değerlendirerek bu hususta hak, adalet ve nasafet kurallarına uygun biçimde uygulama yapacaktır. Ancak hâkimin bu konudaki takdir yetkisi sınırsız değildir. Bütün kararlarda olduğu gibi takdiri indirimin uygulanmasına veya uygulanmamasına ilişkin kararlar da gerekçeli olmalıdır. Bununla birlikte gösterilen gerekçelerin hak, adalet ve nasafet kuralları ile dosya içeriğine uygunluğunun Yargıtay denetimine tâbi olacağında da şüphe bulunmamaktadır. Anayasamızın 141 ve 5271 sayılı CMK'nun 34. maddeleri uyarınca bütün mahkeme kararlarının gerekçeli yazılması zorunludur. Gerekçe, verilen hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun olarak izah edilmesidir. Yasal ve yeterli olmayan, dosya içeriğine uymayan bir gerekçeyle karar verilmesi hem kanun koyucunun amacına uygun düşmeyecek, hem de tarafları tatmin etmeyerek keyfiliğe yol açacaktır. Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde; yerel mahkemece TCK’nun 62. maddesinin uygulanıp uygulanmayacağına ilişkin olarak, sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ve cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar değerlendirilmeden, sadece hüküm fıkrasında yer verilen “başkaca artırıma ve indirime kanunen ve takdiren yer olmadığına” şeklindeki bir açıklamanın, kanun koyucunun aradığı anlamda yasal ve yeterli bir gerekçe niteliğinde olmadığı kabul edilmelidir (CGK-K.2017/22).
 
 **II**- Takdiri indirime ilişkin kanuni nedenler değerlendirilmeden takdiri indirimin (iyi hal indirimi) uygulanmamasına karar verilemez.
 
-TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “lehlerine takdiri indirim nedeni görülmediğinden” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir(Y18CD-K.2020/662).
-
+> TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “lehlerine takdiri indirim nedeni görülmediğinden” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir(Y18CD-K.2020/662).
 
 **III**- Sanığın suçu inkar etmesi, takdiri indirim nedenlerinin (iyi hal indiriminin) uygulanmaması gerekçesi olarak kabul edilemez.
 
-TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “sanığın inkarı nedeniyle” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir (Y18CD-K.2020/2152).
-
+> TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “sanığın inkarı nedeniyle” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir (Y18CD-K.2020/2152).
 
 **IV**- Sanığın lehe hükümlerin uygulanması talebi takdiri indirimi de kapsar.
 
-Sanığın 25/03/2010 tarihli duruşmadaki lehe hükümlerin uygulanması talebinin, TCK'nın 62. maddesindeki takdiri indirim uygulanmasını da kapsadığı gözetilerek, CMK’nın 230/1-d maddesi uyarınca, bu hususta kanuni dayanakları da gösterilerek olumlu veya olumsuz bir karar verilmemesi, bozma nedenidir (Y18CD-K.2020/1997).
-
+> Sanığın 25/03/2010 tarihli duruşmadaki lehe hükümlerin uygulanması talebinin, TCK'nın 62. maddesindeki takdiri indirim uygulanmasını da kapsadığı gözetilerek, CMK’nın 230/1-d maddesi uyarınca, bu hususta kanuni dayanakları da gösterilerek olumlu veya olumsuz bir karar verilmemesi, bozma nedenidir (Y18CD-K.2020/1997).
 
 **V**- Geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında takdiri indirim (iyi hal indirimi) uygulanmalıdır.
 
-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi (Y16CD -K.2019/4776)
+> Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi (Y16CD -K.2019/4776)
 
-
-Takdiri indirim nedeni olarak sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar karar yerinde tartışılıp değerlendirilmeden, soruşturma ve sorgu aşamasındaki verdiği ifadeler ile de mahkemeye yardımcı olduğu anlaşılan, olumsuz kişiliğine yahut davranışına dair dosyaya yansıyan bir tespit bulunmayan, geçmişte de sabıkası olmayan sanık hakkında yerinde olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi, bozma nedenidir (Y16CD-K.2019/4897).
-
+> Takdiri indirim nedeni olarak sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar karar yerinde tartışılıp değerlendirilmeden, soruşturma ve sorgu aşamasındaki verdiği ifadeler ile de mahkemeye yardımcı olduğu anlaşılan, olumsuz kişiliğine yahut davranışına dair dosyaya yansıyan bir tespit bulunmayan, geçmişte de sabıkası olmayan sanık hakkında yerinde olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi, bozma nedenidir (Y16CD-K.2019/4897).
 
 **VI**- Takdiri indirim (iyi hal indirimi) uygulanan sanığa diğer kişiselleştirme kurumları da uygulanmalıdır. Aksi takdirde, kişiselleştirme kurumlarının neden uygulanmadığının gerekçeli bir şekilde izah edilmesi gerekir.
 
-Sanığın fiilden sonraki ve yargılama sürecindeki davranışları olumlu değerlendirilerek hakkında takdiri indirim uygulanmasına karşın, suç tarihinde adli sicil kaydı bulunmayan sanık hakkında yasal koşullar yeterince irdelenmeden, sanığın duruşmadaki hangi tutum ve davranışının ve hangi kişilik özelliklerinin yeniden suç işlemeyeceği kanaatine dayanak olarak görüldüğü, denetime olanak sağlayacak biçimde somut olarak açıklanıp gösterilmeden, sanık hakkında hükmün açıklanmasının geri bırakılmasına, ertelemeye ve seçenek tedbirlere çevrilmesine yer olmadığına karar verilmesi, bozma nedenidir (Y18CD-K.2020/564)
-
+> Sanığın fiilden sonraki ve yargılama sürecindeki davranışları olumlu değerlendirilerek hakkında takdiri indirim uygulanmasına karşın, suç tarihinde adli sicil kaydı bulunmayan sanık hakkında yasal koşullar yeterince irdelenmeden, sanığın duruşmadaki hangi tutum ve davranışının ve hangi kişilik özelliklerinin yeniden suç işlemeyeceği kanaatine dayanak olarak görüldüğü, denetime olanak sağlayacak biçimde somut olarak açıklanıp gösterilmeden, sanık hakkında hükmün açıklanmasının geri bırakılmasına, ertelemeye ve seçenek tedbirlere çevrilmesine yer olmadığına karar verilmesi, bozma nedenidir (Y18CD-K.2020/564)
 
 **VII**- Suç teşkil eden olaydan sonra olumlu davranışlar sergileyen, mahkemeye saygılı bir tutum takınan ve pişmanlığını dile getiren sanığa iyi hal indirimi uygulanmalıdır.
 
-Suç tarihi itibarıyla sabıkası olmayan, olaydan sonra köy muhtarını arayarak olay yerine cankurtaran çağırılmasını isteyen ve suçta kullandığı av tüfeğini yanına alarak aynı gün kolluk kuvvetlerine teslim olan, yargılama aşamasında maktullerin yakınlarından özür dileğini belirterek pişmanlığını dile getiren, 5 celse süren yargılama boyunca Mahkemeye saygılı bir tutum sergileyen ve herhangi olumsuz bir davranışı da dosyaya yansımayan sanık hakkında, cezanın bireyselleştirilmesi kapsamında TCK’nın 62. maddesinde düzenlenen takdiri indirim hükmünün uygulanmasında bir isabetsizlik bulunmadığı kabul edilmelidir (CGK-K.2020/531).
-
+> Suç tarihi itibarıyla sabıkası olmayan, olaydan sonra köy muhtarını arayarak olay yerine cankurtaran çağırılmasını isteyen ve suçta kullandığı av tüfeğini yanına alarak aynı gün kolluk kuvvetlerine teslim olan, yargılama aşamasında maktullerin yakınlarından özür dileğini belirterek pişmanlığını dile getiren, 5 celse süren yargılama boyunca Mahkemeye saygılı bir tutum sergileyen ve herhangi olumsuz bir davranışı da dosyaya yansımayan sanık hakkında, cezanın bireyselleştirilmesi kapsamında TCK’nın 62. maddesinde düzenlenen takdiri indirim hükmünün uygulanmasında bir isabetsizlik bulunmadığı kabul edilmelidir (CGK-K.2020/531).
 
 ## İyi Hal Ceza İndirimi (Takdiri İndirim) Nasıl Hesaplanır?
 
@@ -8625,11 +8573,9 @@ Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu
 
 **Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu**, 5237 sayılı TCK'nın 175. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
+> Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
 
-
-Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Akıl Hastası Üzerindeki Bakım ve Gözetim Yükümlülüğünün İhlali Suçunun Unsurları
 
@@ -8711,62 +8657,59 @@ Yargıtay kararlarına göre, sanık hekim tarafından meslekî özen yükümlü
 
 **1- Doktorun taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.89 Taksirle Yaralama Suçu
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> TCK m.89 Taksirle Yaralama Suçu
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **2- Doktorun taksirle öldürme suçu ve cezası, 5237 sayılı TCK'nın 85. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.85 Taksirle Öldürme Suçu
-
-(1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.85 Taksirle Öldürme Suçu
+>
+> (1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **3- Doktorun görevi kötüye kullanma veya görevi ihmal suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Doktor Hakkında Soruşturma İzni Alınması Zorunluluğu
 
@@ -8776,8 +8719,7 @@ Kamu veya özel hastaneler ile diğer tüm sağlık kurumlarında çalışan hek
 
 3359 sayılı SAĞLIK HİZMETLERİ TEMEL KANUNU aşağıdaki ek 18. maddesi metni aşağıdaki gibidir
 
-"EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
-
+> "EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
 
 Kamu veya özel sağlık kuruluşunda görev yapan sanık hakkında Mesleki Sorumluluk Kurulundan, soruşturma izni istenmesi ve hukuki durumunun buna göre değerlendirilmesi gerekir. Soruşturma izni istenmeden yargılamaya devam edilmesi sanık hakkında yazılı şekilde hüküm kurulması hukuka aykırı olup kararın bozulması nedenidir.
 
@@ -9584,24 +9526,21 @@ Kasten yaralama suçu, serbest hareketli bir suç tipidir. Mağdura acı veren, 
 
 Mağdur ile fiziksel temasa girmeksizin icra edilen bazı eylemler kasten yaralama suçuna teşebbüs olarak nitelenir:
 
-Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
+> Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
 
 Bir kimseye tokat atmak **kasten yaralama suçu** oluşturur:
 
-Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
+> Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
 
 Tırnak ile mağdurun vücudunu çizmek kasten yaralama suçu teşkil eder:
 
-Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
-
+> Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
 
 Mağdurun iteklenerek vücut dokunulmazlığının ihlali kasten yaralama suçu olarak kabul edilir:
 
-Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
+> Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
 
-
-Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
-
+> Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
 
 ## Kasten Yaralama Suçu Şikayet, Zamanaşımı ve Uzlaştırma
 
@@ -9621,23 +9560,17 @@ Basit kasten yaralama suçu (TCK md.86/1-2) ve kasten yaralamanın ihmali davran
 
 (3) Kasten yaralama suçunun;
 
-a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
+> a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
 
+> b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
 
-b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+> c) Kişinin yerine getirdiği kamu görevi nedeniyle,
 
+> d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
 
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
+> e) Silahla,
 
-
-d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
-
-
-e) Silahla,
-
-
-f) "Canavarca hisle"
-
+> f) "Canavarca hisle"
 
 İşlenmesi halinde, şikâyet aranmaksızın, verilecek ceza yarı oranında, (f) bendi bakımından ise bir kat artırılır.
 
@@ -9645,39 +9578,29 @@ f) "Canavarca hisle"
 
 (1) Kasten yaralama fiili, mağdurun;
 
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
 
+> b) Konuşmasında sürekli zorluğa,
 
-b) Konuşmasında sürekli zorluğa,
+> c) Yüzünde sabit ize,
 
+> d) Yaşamını tehlikeye sokan bir duruma,
 
-c) Yüzünde sabit ize,
-
-
-d) Yaşamını tehlikeye sokan bir duruma,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde dört yıldan, üçüncü fıkraya giren hallerde altı yıldan az olamaz.
 
 (2) Kasten yaralama fiili, mağdurun;
 
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
 
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
 
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
 
+> d) Yüzünün sürekli değişikliğine,
 
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-
-d) Yüzünün sürekli değişikliğine,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, iki kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde altı yıldan, üçüncü fıkraya giren hallerde dokuz yıldan az olamaz.
 
@@ -9754,7 +9677,7 @@ Kasten yaralama suçunda kemik kırığı veya çıkığı meydana gelmişse 1. 
 
 Diş, bilimsel açıdan kemik olmadığından kemik kırıklarına ilişkin nitelikli hal uygulanmaz. Diş kırıkları, kasten yaralama suçunun basit tıbbi müdahale ile giderilmeyecek basit hali ile (TCK m.86/1) cezalandırılır.
 
-Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
+> Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
 
 ### Kasten Yaralama Suçu Neticesinde Ölüm Meydana Gelmesi (TCK 87/4)
 
@@ -10226,8 +10149,7 @@ Hemen belirtmek gerekir ki herhangi bir insan da olayın özelliklerine göre be
 
 Bazı durumlarda, mağdurun beden ve ruh bakımından kendisini savunamayacak durumda olup olmadığı Adli Tıp Kurumu'nun raporuyla tespit edilmelidir:
 
-Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
-
+> Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
 
 ### Kasten Adam Öldürme Suçunun Üstsoy veya Altsoydan Birine veya Eş, Boşandığı Eşe veya Kardeşe Karşı İşlenmesi ve Cezası
 
@@ -10397,7 +10319,7 @@ Kasten adam öldürme suçu, ister bıçakla veya herhangi bir silahla isterse s
 
 ## Kasten Öldürmeye Teşebbüs ve Cezası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-11-23)*
 
 Kasten öldürme suçuna teşebbüsün unsurları Yargıtay tarafından belirlenmiş olup; taraflar arasında husumet olup olmadığı, olayda kullanılan aletin elverişli olup olmadığı, darbelerin sayısı ve şiddeti, hayati bölgeye isabet edip etmedikleri, hedef gözetilip gözetilmediği vb. hususlar kriter olarak kabul edilmiştir.
 
@@ -10715,6 +10637,10 @@ Sanık hakkında katılanlar ve müştekilere yönelik kişiyi yerine getirdiği
 
 Sanığın 22.06.2016 tarihli olay tarihinden önce örgüt mensuplarına saldırı eylemini gerçekleştirmeleri için araç temin ettiği, saldırı yapılacak olan yere ilişkin görüntüler ile birlikte aracı ... Kod adlı örgüt mensubuna teslim ettiği, dört terör örgütü mensubu tarafından Tatvan Van Karayolu üzerinde bulunan polis noktasına saldırı yapıldığı, yaşanan çatışmada üç örgüt mensubunun ölü olarak ele geçirildiği, üç sivil vatandaşın hayatını kaybettiği, bir sivil vatandaşın yaralandığı olayda eylemin gerçekleştiriliş biçimi itibariyle kaç kişiye karşı gerçekleştirileceğinin kesin olarak tespit edilememesi ve olayda yaralanan ya da şehit olan güvenlik görevlisi olmaması, hedef olarak seçilen mağdur sayısının sanık tarafından bilindiğine/bilinebilir olduğuna dair delil bulunmaması gözetilmek suretiyle, ölüm veya yaralanmaların da vuku bulmadığı olayda yalnızca bir kez öldürmeye teşebbüs niteliğinde olduğu kabul edilerek "en az bir kişiyi nitelikli öldürmeye teşebbüse yardım" suçundan cezalandırılması gerekirken, yazılı şekilde 9 kez nitelikli kasten öldürmeye teşebbüse yardım etme suçundan cezalandırılması, bozma nedenidir (Yargıtay 3. Ceza Dairesi 2023/22549 E. , 2025/14660 K.).
 
+**Kasten Öldürmeye Teşebbüste Cezanın Belirlenmesi**
+
+Sanığın suça konu eyleminden dolayı teşebbüs nedeniyle takdir edilecek cezanın belirlenmesinde gözetilmesi gereken kriterler dikkate alındığında ise; katılanın batın içi kanama, mide ve bağırsak hasarına yol açacak şekilde kesici delici aletle hayati tehlike geçirecek nitelikte yaralanması sonucu acil ameliyata ve yoğun bakıma alındıktan sonra toplamda bir haftayı hastanede geçirerek taburcu edilmesi nedeniyle cezasında teşdit yapılması gerektiği izahtan varestedir. Ancak katılanın yaralanmasının; TCK'nın 87/1. maddesinde yer alan duyu veya organlarından birinin sürekli olarak zayıflamasına, konuşmasında sürekli zayıflığa veya yüzünde sabit ize ve TCK'nın 87/2. maddesinde yer alan vücudunda iyileşmesi olanağı bulunmayan bir hastalık veya bitkisel hayata girmesine, duyu veya organlarından birinin sürekli işlevini yitirmesine veya yüzünün sürekli değişmesine neden olmaması, TCK'nın 87/3. maddesinde yer alan yaşam fonksiyonlarını etkileyecek düzeyde bir kemik kırık veya çıkığına sebebiyet verecek durumda da olmayıp şifa ile taburcu edilmesi karşısında; sanık hakkında hükmedilecek ceza miktarının, teşebbüs nedeniyle daha vahim olaylarda uygulama imkânı doğabilecek en üst hadden veya üst sınıra yakın şekilde belirlenmesini gerektiren daha ağır bir neticenin oluştuğuna ilişkin başkaca delil veya tespit bulunmadığı da göz önüne alınarak TCK'nın 35/2. maddesi uyarınca müebbet hapis cezası yerine 9 ila 15 yıl arasında makul düzeyde belirlenmesi gerekirken, Bölge Adliye Mahkemesince üst hadde yakın şekilde 13 yıl ... ay hapis cezası olarak belirlenmesinde isabet bulunmadığı ve Özel Dairenin bozma gerekçesinin yerinde olduğu kabul edilmelidir (Ceza Genel Kurulu 2024/503 E. , 2026/451 K.).
+
 
 ---
 
@@ -10731,14 +10657,11 @@ Kötü Muamele Suçu Nedir? Kötü Muamele Suçu Cezası, Şartları ve Unsurlar
 
 *Kötü muamele suçu*, TCK m. 232’de “Aile Düzenine Karşı Suçlar” bölümünde düzenlenmiştir. Bu nedenle, TCK m.232’de düzenlenen kötü muamele suçu ile Avrupa İnsan Hakları Sözleşmesi’nin 3. maddesinde yer alan kötü muamele kavramlarının kısmi bir benzerliği vardır. AİHS m.3’te yer alan kötü muamele kavramı, kamu görevlisi tarafından görevinden dolayı işlenen fiilleri tarif etmek üzere kullanılmaktadır.
 
-Kötü muamele
+> Kötü muamele
 
+> Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
-
+> (2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
 
 ## Kötü Muamele Suçunun Unsurları ve Şartları
 
@@ -11352,40 +11275,39 @@ Ceza Genel Kurulunun birçok kararında vurgulandığı ve öğretide de benimse
 
 Taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.89 Taksirle Yaralama Suçu**
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> **TCK m.89 Taksirle Yaralama Suçu**
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 ### Yaralama Suçunda Basit Taksir ve Bilinçli Taksir Ayrımı
 
@@ -13618,17 +13540,17 @@ CPS raporuna teknik yönden itiraz edilebileceği gibi içerik açısından da i
 
 CPS raporu nedeniyle ceza davaları TCK m.226/3 veya 5. fıkrası gereği müstehcenlik suçu çerçevesinde açılmaktadır.
 
-**5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
-
-....
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+> **5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
+>
+> ....
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 
 ---
@@ -13671,24 +13593,23 @@ Doktorun mesleki faaliyeti sırasında cinsel taciz suçu işlemesi halinde TCK 
 
 Cinsel taciz suçu, 5237 sayılı TCK'nın 105. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.105 Cinsel Taciz Suçu**
-
-(1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına, fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(2) Suçun;
-
-a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
-
-b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
-
-d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle,
-
-e) Teşhir suretiyle,
-
-işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
-
+> **TCK m.105 Cinsel Taciz Suçu**
+>
+> (1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına, fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Suçun;
+>
+> a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> e) Teşhir suretiyle,
+>
+> işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
 
 **2- Doktorun Cinsel Saldırı Suçu ve Cezası**
 
@@ -13731,30 +13652,29 @@ Sarkıntılık suçu, kesik ve ani bir eylemle işlenen bir fiildir. Doktorun  i
 
 Cinsel saldırı suçu, 5237 sayılı TCK'nın 102. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.102 Cinsel Saldırı Suçu**
-
-(1) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.
-
-(2) Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.
-
-(3) Suçun;
-
-a) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
-
-b) **Kamu görevinin**, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,
-
-c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,
-
-d) Silahla veya birden fazla kişi tarafından birlikte,
-
-e) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
-
-işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır.
-
-(4) Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
-(5) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
+> **TCK m.102 Cinsel Saldırı Suçu**
+>
+> (1) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.
+>
+> (2) Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.
+>
+> (3) Suçun;
+>
+> a) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+>
+> b) **Kamu görevinin**, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,
+>
+> c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,
+>
+> d) Silahla veya birden fazla kişi tarafından birlikte,
+>
+> e) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır.
+>
+> (4) Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+>
+> (5) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
 Yargıtay'ın yerleşik içtihatlarına göre; cinsel saldırı suçunda failin ve mağdurun, kadın ya da erkek, evli veya bekâr olması mümkündür. Fail ile mağdurun farklı ya da aynı cinsiyetten olması da önemli değildir. Ancak, TCK’nın 102. maddesinde düzenlenen cinsel saldırı suçunun mağduru on sekiz yaşını tamamlamış olmalıdır. Cinsel saldırı kasten işlenebilir ve failin kastının suçun kanuni tanımındaki tüm unsurları, yani mağduru, cinsel davranışı, vücut dokunulmazlığının ihlalini ve mağdurun rıza göstermediğini kapsaması gerekir. Bu suçla korunan hukuki yarar üzerinde tasarrufta bulunabilen cinsel özgürlük olduğundan hukuki sınırlar içerisinde kalması şartıyla rızaya ehil mağdurun cinsel davranışa göstereceği rıza, fiili hukuka uygun hâle getirecektir. Maddenin ikinci fıkrasındaki nitelikli halin oluşması için vücuda organ veya sair cismin sokulması gerekir.
 
@@ -13775,34 +13695,33 @@ Doktorun çocuğa karşı cinsel istismar suçu nedeniyle cezalandırılmasına 
 
 Cinsel saldırı suçu, 5237 sayılı TCK'nın 103. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.103 Cinsel İstismar Suçu**
-
-(1) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;
-
-a) On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,
-
-b) Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır.
-
-(2) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.
-
-(3) Suçun;
-
-a) Birden fazla kişi tarafından birlikte,
-
-b) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
-
-c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,
-
-d) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-e) Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
-
-(4) Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
-
-(5) Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
-(6) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
+> **TCK m.103 Cinsel İstismar Suçu**
+>
+> (1) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;
+>
+> a) On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,
+>
+> b) Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır.
+>
+> (2) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.
+>
+> (3) Suçun;
+>
+> a) Birden fazla kişi tarafından birlikte,
+>
+> b) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> c) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,
+>
+> d) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya **sağlık hizmeti veren** ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> e) Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
+>
+> (4) Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.
+>
+> (5) Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
+>
+> (6) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
 ### Hekimin Cinsel Suçlarının Şikayet Süresi ve Zamanaşımı
 
@@ -14163,14 +14082,11 @@ Genital muayene suçunun cezası nedir? Yetkili hakim ve savcı kararı olmaksı
 
 **Genital muayene suçu**, 5237 sayılı TCK'nın 287. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Genital muayene suçu
+> Genital muayene suçu
 
+> Madde 287 - (1) Yetkili hakim ve savcı kararı olmaksızın, kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
-Madde 287 - (1) Yetkili hakim ve savcı kararı olmaksızın, kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
-
-(2) Bulaşıcı hastalıklar dolayısıyla kamu sağlığını korumak amacıyla kanun ve yönetmeliklerde öngörülen hükümlere uygun olarak yapılan muayeneler açısından yukarıdaki fıkra hükmü uygulanmaz.
-
+> (2) Bulaşıcı hastalıklar dolayısıyla kamu sağlığını korumak amacıyla kanun ve yönetmeliklerde öngörülen hükümlere uygun olarak yapılan muayeneler açısından yukarıdaki fıkra hükmü uygulanmaz.
 
 ## Genital Muayene Suçunun Unsurları
 
@@ -14407,24 +14323,23 @@ Sosyal medya veya internet üzerinden işlenen cinsel taciz suçu, cinsel arzu v
 
 Cinsel taciz suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü cinsel taciz suçu TCK m.105/1-2-d hükümleri gereği cezalandırılacaktır:
 
-**TCK m.105**
-
-(1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(2) Suçun;
-
-a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
-
-b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
-
-c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
-
-**d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle**,
-
-e) Teşhir suretiyle,
-
-işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
-
+> **TCK m.105**
+>
+> (1) Bir kimseyi cinsel amaçlı olarak taciz eden kişi hakkında, mağdurun şikayeti üzerine, üç aydan iki yıla kadar hapis cezasına veya adlî para cezasına fiilin çocuğa karşı işlenmesi hâlinde altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Suçun;
+>
+> a) Kamu görevinin veya hizmet ilişkisinin ya da aile içi ilişkinin sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> b) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,
+>
+> c) Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle,
+>
+> **d) Posta veya elektronik haberleşme araçlarının sağladığı kolaylıktan faydalanmak suretiyle**,
+>
+> e) Teşhir suretiyle,
+>
+> işlenmesi hâlinde yukarıdaki fıkraya göre verilecek ceza yarı oranında artırılır. Bu fiil nedeniyle mağdur; işi bırakmak, okuldan veya ailesinden ayrılmak zorunda kalmış ise verilecek ceza bir yıldan az olamaz.
 
 ## İnternet Üzerinden Cinsel Taciz Suçunun Unsurları
 
@@ -14566,32 +14481,31 @@ Müstehcenlik kişiden kişiye toplumdan topluma değişen veya farklı anlamlar
 
 *Müstehcenlik suçu*, TCK md.226’da “Genel Ahlaka Karşı Suçlar” bölümünde düzenlenmiş olup kanunda müstehcenliğin tanımı yapılmadan suçun unsurları ve cezası şu şekilde düzenlenmiştir:
 
-**TCK m.226**
-
-(1) a) Bir çocuğa müstehcen görüntü, yazı veya sözleri içeren ürünleri veren ya da bunların içeriğini gösteren, okuyan, okutan veya dinleten,
-
-b) Bunların içeriklerini çocukların girebileceği veya görebileceği yerlerde ya da alenen gösteren, görülebilecek şekilde sergileyen, okuyan, okutan, söyleyen, söyleten,
-
-c) Bu ürünleri, içeriğine vakıf olunabilecek şekilde satışa veya kiraya arz eden,
-
-d) Bu ürünleri, bunların satışına mahsus alışveriş yerleri dışında, satışa arz eden, satan veya kiraya veren,
-
-e) Bu ürünleri, sair mal veya hizmet satışları yanında veya dolayısıyla bedelsiz olarak veren veya dağıtan,
-
-f) Bu ürünlerin reklamını yapan, Kişi, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.
-
-(2) Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(7) Bu madde hükümleri, bilimsel eserlerle; üçüncü fıkra hariç olmak ve çocuklara ulaşması engellenmek koşuluyla, sanatsal ve edebi değeri olan eserler hakkında uygulanmaz.
-
+> **TCK m.226**
+>
+> (1) a) Bir çocuğa müstehcen görüntü, yazı veya sözleri içeren ürünleri veren ya da bunların içeriğini gösteren, okuyan, okutan veya dinleten,
+>
+> b) Bunların içeriklerini çocukların girebileceği veya görebileceği yerlerde ya da alenen gösteren, görülebilecek şekilde sergileyen, okuyan, okutan, söyleyen, söyleten,
+>
+> c) Bu ürünleri, içeriğine vakıf olunabilecek şekilde satışa veya kiraya arz eden,
+>
+> d) Bu ürünleri, bunların satışına mahsus alışveriş yerleri dışında, satışa arz eden, satan veya kiraya veren,
+>
+> e) Bu ürünleri, sair mal veya hizmet satışları yanında veya dolayısıyla bedelsiz olarak veren veya dağıtan,
+>
+> f) Bu ürünlerin reklamını yapan, Kişi, altı aydan iki yıla kadar hapis ve adlî para cezası ile cezalandırılır.
+>
+> (2) Müstehcen görüntü, yazı veya sözleri basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden kişi altı aydan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (7) Bu madde hükümleri, bilimsel eserlerle; üçüncü fıkra hariç olmak ve çocuklara ulaşması engellenmek koşuluyla, sanatsal ve edebi değeri olan eserler hakkında uygulanmaz.
 
 ## Müstehcenlik Suçunun Unsurları
 
@@ -14956,18 +14870,17 @@ NCMEC raporuna teknik yönden itiraz edilebileceği gibi içerik açısından da
 
 NCMEC raporu nedeniyle ceza davaları TCK m.226/3 veya 5. fıkrası gereği müstehcenlik suçu çerçevesinde açılmaktadır.
 
-**5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
-
-....
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
-(6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
+> **5237 sayılı TCK (Türk Ceza Kanunu) m.226 - Müstehcenlik Suçu**
+>
+> ....
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) Şiddet kullanılarak, hayvanlarla, ölmüş insan bedeni üzerinde veya doğal olmayan yoldan yapılan cinsel davranışlara ilişkin yazı, ses veya görüntüleri içeren ürünleri üreten, ülkeye sokan, satışa arz eden, satan, nakleden, depolayan, başkalarının kullanımına sunan veya bulunduran kişi, bir yıldan dört yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (6) Bu suçlardan dolayı, tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 ## NCMEC Raporu Yargıtay Kararları
 
@@ -15185,10 +15098,9 @@ Mağdurenin aşamalardaki ifadeleri, savunma, doktor raporları ile tüm dosya i
 
 Çocuk pornografisi suçu, 5237 sayılı TCK'nın 226. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TCK m.226/3**
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/3**
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi suçu oluşturan iki ayrı suç tanımlanmıştır:
 
@@ -15198,10 +15110,9 @@ Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi su
 
 Çocuklara ait pronografik ürünlerin (resim, video vs.) basın yayın yoluyla yayınlanması veya başka çocukların görmesinin, dinlemesinin veya okumasının sağlanması, TCK'nın 226. maddesinin 5. fıkrasında cezayı ağırlaştıran neden olarak düzenlenmiştir:
 
-**TCK m.226/5**
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/5**
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 ## Çocuk Pornografisi Suçunun Unsurları
 
@@ -15593,20 +15504,15 @@ Birden çok evlilik, hileli evlenme, dinsel tören suçunun cezası nedir? TCK 2
 
 **Birden çok evlilik ve hileli evlenme suçu**, 5237 sayılı TCK'nın 230. maddesinde "Aile Düzenine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Birden çok evlilik, hileli evlenme, dinsel tören suçu
+> Birden çok evlilik, hileli evlenme, dinsel tören suçu
 
+> Madde 230- (1) Evli olmasına rağmen, başkasıyla evlenme işlemi yaptıran kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 230- (1) Evli olmasına rağmen, başkasıyla evlenme işlemi yaptıran kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+> (2) Kendisi evli olmamakla birlikte, evli olduğunu bildiği bir kimse ile evlilik işlemi yaptıran kişi de yukarıdaki fıkra hükmüne göre cezalandırılır.
 
+> (3) Gerçek kimliğini saklamak suretiyle bir başkasıyla evlenme işlemi yaptıran kişi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-(2) Kendisi evli olmamakla birlikte, evli olduğunu bildiği bir kimse ile evlilik işlemi yaptıran kişi de yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-
-(3) Gerçek kimliğini saklamak suretiyle bir başkasıyla evlenme işlemi yaptıran kişi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(4) Yukarıdaki fıkralarda tanımlanan suçlardan dolayı zamanaşımı, evlenmenin iptali kararının kesinleştiği tarihten itibaren işlemeye başlar.
-
+> (4) Yukarıdaki fıkralarda tanımlanan suçlardan dolayı zamanaşımı, evlenmenin iptali kararının kesinleştiği tarihten itibaren işlemeye başlar.
 
 ## Birden Çok Evlilik ve Hileli Evlenme Suçunun Unsurları
 
@@ -15745,11 +15651,9 @@ Dilekçe hakkının kullanılmasının engellenmesi suçunun cezası nedir? Dile
 
 **Dilekçe hakkının kullanılmasının engellenmesi suçu**, 5237 sayılı TCK'nın 121. maddesinde "Hürriyete Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Dilekçe Hakkının Kullanılmasının Engellenmesi
+> Dilekçe Hakkının Kullanılmasının Engellenmesi
 
-
-Madde 121 - (1) Kişinin belli bir hakkı kullanmak için yetkili kamu makamlarına verdiği dilekçenin hukuki bir neden olmaksızın kabul edilmemesi halinde, fail hakkında altı aya kadar hapis cezasına hükmolunur.
-
+> Madde 121 - (1) Kişinin belli bir hakkı kullanmak için yetkili kamu makamlarına verdiği dilekçenin hukuki bir neden olmaksızın kabul edilmemesi halinde, fail hakkında altı aya kadar hapis cezasına hükmolunur.
 
 ## Dilekçe Hakkının Kullanılmasının Engellenmesi Suçunun Unsurları
 
@@ -15824,29 +15728,23 @@ Dilencilik suçu cezası nedir? Dilencilik yapmak suç mu? Dilencilik yaptırma 
 
 **Dilencilik yaptırma suçu**, 5237 sayılı TCK'nın 229. maddesinde "Genel Ahlaka Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Dilencilik Suçu
+> Dilencilik Suçu
 
+> Madde 217- (1) Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilencilikte araç olarak kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 217- (1) Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilencilikte araç olarak kullanan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu suçun üçüncü derece dahil kan veya kayın hısımları ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır.
 
-
-(2) Bu suçun üçüncü derece dahil kan veya kayın hısımları ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır.
-
-
-(3) (3) Bu suçun örgüt faaliyeti çerçevesinde işlenmiş olması halinde, verilecek ceza bir kat artırılır.
-
+> (3) (3) Bu suçun örgüt faaliyeti çerçevesinde işlenmiş olması halinde, verilecek ceza bir kat artırılır.
 
 Dilencilik yaptırtmak suç iken, dilencilik yapmak suç olarak değil, 5326 sayılı Kabahatlar Kanunu m.33'te kabahat olarak düzenlenmiştir:
 
-Dilencilik
+> Dilencilik
 
-
-Madde 33 - (1) Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir. Ayrıca, dilencilikten
-elde edilen gelire elkonularak mülkiyetin kamuya geçirilmesine karar verilir.
-
-(2) Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk veya belediye zabıta görevlileri,
-mülkiyetin kamuya geçirilmesine mülkî amir veya belediye encümeni karar verir.
-
+> Madde 33 - (1) Dilencilik yapan kişiye, elli Türk Lirası idarî para cezası verilir. Ayrıca, dilencilikten
+> elde edilen gelire elkonularak mülkiyetin kamuya geçirilmesine karar verilir.
+>
+> (2) Bu kabahat dolayısıyla idarî para cezasına ve elkoymaya kolluk veya belediye zabıta görevlileri,
+> mülkiyetin kamuya geçirilmesine mülkî amir veya belediye encümeni karar verir.
 
 ## Dilencilik Yaptırma Suçunun Unsurları
 
@@ -15854,8 +15752,7 @@ Madde gerekçesine göre; çocukları, fiziksel veya zihinsel engellileri dilenc
 
 Çocukları, beden veya ruh bakımından kendini idare edemeyecek durumda bulunan kimseleri dilendirmek maddenin birinci fıkrasında suç olarak tanımlanmıştır. 5237 sayılı TCK'nın 6. maddesine göre çocuk; "henüz onsekiz yaşını doldurmamış kişi" olarak kabul edilmektedir. Örneğin, çocuğuna mendil sattırarak gelir elde etmeye çalışan anne baba kötü muamele suçu işlemiş olur. Oysa, çocuğunu trafik ışıklarında tutarak geçen araçlardan para isteten anne baba dilencilik suçu işlemiş olur.
 
-Dilencilik yapan tanık Ş.T.'nin dosyada mevcut onaysız fotokopiden ibaret özürlü kimlik belgesine göre, %80 oranında ortopedik özürlü olduğunun belirtilmesine göre, TCK'nın 229/1. maddesi uyarınca beden veya ruh bakımından kendini idare edip edemediğinin tespiti bakımından yöntemince sağlık kurulu raporu alınmadan, eksik inceleme ile karar verilmesi, bozma nedenidir (Y2CD-K.2013/17198)
-
+> Dilencilik yapan tanık Ş.T.'nin dosyada mevcut onaysız fotokopiden ibaret özürlü kimlik belgesine göre, %80 oranında ortopedik özürlü olduğunun belirtilmesine göre, TCK'nın 229/1. maddesi uyarınca beden veya ruh bakımından kendini idare edip edemediğinin tespiti bakımından yöntemince sağlık kurulu raporu alınmadan, eksik inceleme ile karar verilmesi, bozma nedenidir (Y2CD-K.2013/17198)
 
 Suçun üçüncü derece dahil kan (anne, baba, amca, dayı vs.) veya kayın hısımları (kayınbirader, kaynana, gelin vs.) ya da eş tarafından işlenmesi halinde verilecek ceza yarı oranında artırılır. Örneğin; çocuğunu dilendiren anne babanın cezası 1/2 oranında arttırılarak verilecektir.
 
@@ -16340,17 +16237,13 @@ Hak kullanımını ve beslenmeyi engelleme suçu suçunun cezası nedir? Dışar
 
 **Hak kullanımını ve beslenmeyi engelleme suçu**, 5237 sayılı TCK'nın 298. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hak kullanımını ve beslenmeyi engelleme
+> Hak kullanımını ve beslenmeyi engelleme
 
+> Madde 298 - (1) Ceza infaz kurumları ve tutukevlerinde bulunan hükümlü ve tutukluların haberleşmelerini, ziyaretçileriyle görüşmelerini, iyileştirme ve eğitim programları çerçevesinde eğitim ve spor, meslek kazandırma ve işyurdu çalışmaları ile diğer sosyal ve kültürel faaliyetlere katılmalarını, kurum tabibince muayene ve tedavi edilmelerini, müdafi veya avukat tayin etmelerini, bunlarla görüşmelerini, mahkemelere veya Cumhuriyet başsavcılıklarına gitmelerini, kurum görevlileri ile görüşmelerini, salıverilenlerin kurum dışına çıkmalarını her ne suretle olursa olsun engelleyenler, hükümlü ve tutukluları bu fiillere teşvik edenler, bu yolda talimat verenler, mevzuatın hükümlü ve tutuklulara tanıdığı sair her türlü görüşme ve temas olanağını engelleyenler, bir yıldan üç yıla kadar hapis cezasıyla cezalandırılırlar.
 
-Madde 298 - (1) Ceza infaz kurumları ve tutukevlerinde bulunan hükümlü ve tutukluların haberleşmelerini, ziyaretçileriyle görüşmelerini, iyileştirme ve eğitim programları çerçevesinde eğitim ve spor, meslek kazandırma ve işyurdu çalışmaları ile diğer sosyal ve kültürel faaliyetlere katılmalarını, kurum tabibince muayene ve tedavi edilmelerini, müdafi veya avukat tayin etmelerini, bunlarla görüşmelerini, mahkemelere veya Cumhuriyet başsavcılıklarına gitmelerini, kurum görevlileri ile görüşmelerini, salıverilenlerin kurum dışına çıkmalarını her ne suretle olursa olsun engelleyenler, hükümlü ve tutukluları bu fiillere teşvik edenler, bu yolda talimat verenler, mevzuatın hükümlü ve tutuklulara tanıdığı sair her türlü görüşme ve temas olanağını engelleyenler, bir yıldan üç yıla kadar hapis cezasıyla cezalandırılırlar.
+> (2) Hükümlü ve tutukluların beslenmesini engelleyenler hakkında iki yıldan dört yıla kadar hapis cezası verilir. Hükümlü ve tutukluların açlık grevine veya ölüm orucuna teşvik veya ikna edilmeleri ya da bu yolda kendilerine talimat verilmesi de beslenmenin engellenmesi sayılır.
 
-
-(2) Hükümlü ve tutukluların beslenmesini engelleyenler hakkında iki yıldan dört yıla kadar hapis cezası verilir. Hükümlü ve tutukluların açlık grevine veya ölüm orucuna teşvik veya ikna edilmeleri ya da bu yolda kendilerine talimat verilmesi de beslenmenin engellenmesi sayılır.
-
-
-(3) Beslenmenin engellenmesi nedeniyle kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinden biri veya ölüm meydana gelmiş ise, ayrıca kasten yaralama veya kasten öldürme suçlarına ilişkin hükümlere göre cezaya hükmolunur.
-
+> (3) Beslenmenin engellenmesi nedeniyle kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinden biri veya ölüm meydana gelmiş ise, ayrıca kasten yaralama veya kasten öldürme suçlarına ilişkin hükümlere göre cezaya hükmolunur.
 
 ## Hak Kullanımını ve Beslenmeyi Engelleme Suçunun Unsurları
 
@@ -16678,26 +16571,25 @@ TCK’nın 125. maddesinde düzenlenen hakaret suçunun mağdurunun ancak gerçe
 
 Hakaret suçu ve cezası, 5237 sayılı TCK'nın 125. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.125**
-
-(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
-
-(2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
-
-(3) Hakaret suçunun;
-
-a) Kamu görevlisine karşı görevinden dolayı,
-
-b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
-
-c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle,
-
-İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
-
-(4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
-
-(5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
-
+> **TCK m.125**
+>
+> (1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
+>
+> (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
+>
+> (3) Hakaret suçunun;
+>
+> a) Kamu görevlisine karşı görevinden dolayı,
+>
+> b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
+>
+> c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle,
+>
+> İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
+>
+> (4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
+>
+> (5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
 
 ## Hakaret Suçu Şikayet ve Zamanaşımı
 
@@ -17142,17 +17034,15 @@ Hakaret suçunda İddia ve savunma dokunulmazlığı nedir? Avukatın duruşmada
 
 **İddia ve savunma dokunulmazlığı**, bir yargılama sürecine katılan tüm tarafların özgürce iddia ve savunmalarını ortaya koymasını sağlayan hukuksal bir güvence mekanizmasıdır. İddia ve savunma dokunulmazlığı kapsamındaki söz ve davranışlar *hakaret suçu* teşkil etmez (TCK m.128). Hakaret suçu unsurlarının oluşup oluşmadığı değerlendirilirken iddia ve savunma dokunulmazlığı kapsamındaki fiiller bir hukuka uygunluk sebebi olarak kabul edilir. Örneğin, avukatın duruşmada söylediği sözler veya dilekçesinde ileri sürdüğü iddia ve savunmalar dokunulmazlık kapsamındadır.
 
-İddia ve savunma dokunulmazlığı
-
-TCK MADDE 128 -  (1) Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez. Ancak, bunun için isnat ve değerlendirmelerin, gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir.
-
+> İddia ve savunma dokunulmazlığı
+>
+> TCK MADDE 128 -  (1) Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez. Ancak, bunun için isnat ve değerlendirmelerin, gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir.
 
 Davada taraf olan; davalı, davacı, şahsi davacı, katılan, sanık ve savcının iddianın ve savunmanın gerektiği şekilde yapılabilmesi için belirli koşullar dahilinde bazı isnadlarda bulunabilecekleri, bunu yaparken de bazen muhataplarını küçük düşürücü ifadeler kullanabilecekleri öngörülmekle, iddia ve savunmanın gerekliliği ile orantılı olmak şartıyla bu şekilde ortaya çıkan eylemleri hukuka uygun sayılır (Y18CD-K.2017/7314).
 
 İddia ve savunma dokunulmazlığı hakaret suçu açısından hukuka uygunluk nedeni olarak düzenlendiğinden, bu kapsamda sanık hakkında "ceza verilmesine yer olmadığı" kararı değil, beraat kararı verilmelidir.
 
-İddia ve savunma dokunulmazlığını, hakaret suçunda hukuka uygunluk sebebi olarak düzenleyen TCK'nın 128. maddesi ile CMK'nın 223/2-d maddesi uyarınca sanığın beraatine karar verilmesi gerektiği gözetilmeden, ceza verilmesine yer olmadığına hükmedilmesi hukuka aykırıdır (Y18CD-K.2017/2946).
-
+> İddia ve savunma dokunulmazlığını, hakaret suçunda hukuka uygunluk sebebi olarak düzenleyen TCK'nın 128. maddesi ile CMK'nın 223/2-d maddesi uyarınca sanığın beraatine karar verilmesi gerektiği gözetilmeden, ceza verilmesine yer olmadığına hükmedilmesi hukuka aykırıdır (Y18CD-K.2017/2946).
 
 ## Hakaret Suçunda İddia ve Savunma Dokunulmazlığının Kapsamı
 
@@ -17353,26 +17243,25 @@ Israrlı takip suçu, fiziken takip etmek veya telefon, e-mail gibi iletişim ar
 
 **Israrlı takip suçu**, 5237 sayılı TCK'nın 123/A maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.123/A Israrlı Takip**
-
-(1) Israrlı bir şekilde; fiziken takip etmek ya da haberleşme ve iletişim araçlarını, bilişim sistemlerini veya üçüncü kişileri kullanarak temas kurmaya çalışmak suretiyle bir kimse üzerinde ciddi bir huzursuzluk oluşmasına ya da kendisinin veya yakınlarından birinin güvenliğinden endişe duymasına neden olan faile altı aydan iki yıla kadar hapis cezası verilir.
-
-(2) Suçun;
-
-a) Çocuğa ya da ayrılık karan verilen veya boşandığı eşe karşı işlenmesi,
-
-b) Mağdurun okulunu, işyerini, konutunu değiştirmesine ya da okulunu veya işini
-
-bırakmasına neden olması,
-
-c) Hakkında uzaklaştırma ya da konuta, okula veya iş yerine yaklaşmama tedbirine karar
-
-verilen fail tarafından işlenmesi,
-
-halinde faile bir yıldan üç yıla kadar hapis cezası verilir.
-
-(3) Bu maddede düzenlenen suçun soruşturulması ve kovuşturulması şikâyete bağlıdır.
-
+> **TCK m.123/A Israrlı Takip**
+>
+> (1) Israrlı bir şekilde; fiziken takip etmek ya da haberleşme ve iletişim araçlarını, bilişim sistemlerini veya üçüncü kişileri kullanarak temas kurmaya çalışmak suretiyle bir kimse üzerinde ciddi bir huzursuzluk oluşmasına ya da kendisinin veya yakınlarından birinin güvenliğinden endişe duymasına neden olan faile altı aydan iki yıla kadar hapis cezası verilir.
+>
+> (2) Suçun;
+>
+> a) Çocuğa ya da ayrılık karan verilen veya boşandığı eşe karşı işlenmesi,
+>
+> b) Mağdurun okulunu, işyerini, konutunu değiştirmesine ya da okulunu veya işini
+>
+> bırakmasına neden olması,
+>
+> c) Hakkında uzaklaştırma ya da konuta, okula veya iş yerine yaklaşmama tedbirine karar
+>
+> verilen fail tarafından işlenmesi,
+>
+> halinde faile bir yıldan üç yıla kadar hapis cezası verilir.
+>
+> (3) Bu maddede düzenlenen suçun soruşturulması ve kovuşturulması şikâyete bağlıdır.
 
 TCK'daki "ısrarlı takip suçu" düzenlemesinin temel amacı, özellikle kadına yönelik şiddet içeren fiiller henüz işlenmeden failin cezalandırılarak mağdurun korunmasıdır. Ancak, ısrarlı takip suçu TCK 123/A maddesinde failin ve mağdurun cinsiyetinden bağımsız bir şekilde herkesin herkese karşı işleyebileceği bir suç olarak düzenlenmiştir.
 
@@ -18048,8 +17937,7 @@ Kişisel verileri hukuka aykırı olarak verme veya ele geçirme suçu; kişinin
 
 5237 sayılı TCK'nın 136. maddesinde "Verileri Hukuka Aykırı Olarak Verme veya Ele Geçirme" başlığıyla düzenlenen suçun madde metni şu şekildedir :
 
-**Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır (TCK m.136/1).**
-
+> **Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır (TCK m.136/1).**
 
 Kişisel verileri hukuka aykırı olarak verme veya ele geçirme suçu, seçimlik hareketli bir suç olarak düzenlenmiştir. Bu nedenle, aşağıdaki üç seçimlik hareketten herhangi birinin hukuka aykırı bir şekilde yapılmasıyla failin cezalandırılması gerekir:
 
@@ -18597,32 +18485,31 @@ Kişiyi hürriyetinden yoksun kılma, bir kimsenin *"bir yere gitmek"* veya *"bi
 
 Kişiyi hürriyetinden yoksun bırakma suçu, bireylerin kendi istekleri ve serbest iradeleriyle hareket etme özgürlüğünü güvence altına alan bir suç tipidir.  **Kişiyi hürriyetinden yoksun kılma suçu,** diğer adıyla **hürriyeti tahdit suçu**, kişi özgürlüğü ve güvenliğini koruyan bir suç olarak TCK md.109'da “hürriyete karşı suçlar” bölümü altında şu şekilde düzenlenmiştir:
 
-**TCK m.109**
-
-(1) Bir kimseyi hukuka aykırı olarak bir yere gitmek veya bir yerde kalmak hürriyetinden yoksun bırakan kişiye, bir yıldan beş yıla kadar hapis cezası verilir.
-
-(2) Kişi, fiili işlemek için veya işlediği sırada cebir, tehdit veya hile kullanırsa, iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Bu suçun;
-
-a) Silahla,
-
-b) Birden fazla kişi tarafından birlikte,
-
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
-
-d) Kamu görevinin sağladığı nüfuz kötüye kullanılmak suretiyle,
-
-e) Üstsoy, altsoy veya eşe ya da boşandığı eşe karşı,
-
-f) Çocuğa ya da beden veya ruh bakımından kendini savunamayacak durumda bulunan kişiye karşı, İşlenmesi halinde, yukarıdaki fıkralara göre verilecek ceza bir kat artırılır.
-
-(4) Bu suçun mağdurun ekonomik bakımdan önemli bir kaybına neden olması halinde, ayrıca bin güne kadar adlî para cezasına hükmolunur.
-
-(5) Suçun cinsel amaçla işlenmesi halinde, yukarıdaki fıkralara göre verilecek cezalar yarı oranında artırılır.
-
-(6) Bu suçun işlenmesi amacıyla veya sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> **TCK m.109**
+>
+> (1) Bir kimseyi hukuka aykırı olarak bir yere gitmek veya bir yerde kalmak hürriyetinden yoksun bırakan kişiye, bir yıldan beş yıla kadar hapis cezası verilir.
+>
+> (2) Kişi, fiili işlemek için veya işlediği sırada cebir, tehdit veya hile kullanırsa, iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Bu suçun;
+>
+> a) Silahla,
+>
+> b) Birden fazla kişi tarafından birlikte,
+>
+> c) Kişinin yerine getirdiği kamu görevi nedeniyle,
+>
+> d) Kamu görevinin sağladığı nüfuz kötüye kullanılmak suretiyle,
+>
+> e) Üstsoy, altsoy veya eşe ya da boşandığı eşe karşı,
+>
+> f) Çocuğa ya da beden veya ruh bakımından kendini savunamayacak durumda bulunan kişiye karşı, İşlenmesi halinde, yukarıdaki fıkralara göre verilecek ceza bir kat artırılır.
+>
+> (4) Bu suçun mağdurun ekonomik bakımdan önemli bir kaybına neden olması halinde, ayrıca bin güne kadar adlî para cezasına hükmolunur.
+>
+> (5) Suçun cinsel amaçla işlenmesi halinde, yukarıdaki fıkralara göre verilecek cezalar yarı oranında artırılır.
+>
+> (6) Bu suçun işlenmesi amacıyla veya sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Kişiyi Hürriyetinden Yoksun Kılma Suçunun Unsurları
 
@@ -19059,16 +18946,15 @@ Konut dokunulmazlığının ihlali suçu TCK md.116’da “Hürriyete Karşı S
 
 Konut dokunulmazlığının ihlali suçu ve cezası, 5237 sayılı TCK'nın 116. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.116**
-
-(1) Bir kimsenin konutuna, konutunun eklentilerine rızasına aykırı olarak giren veya rıza ile girdikten sonra buradan çıkmayan kişi, mağdurun şikayeti üzerine, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Birinci fıkra kapsamına giren fiillerin, açık bir rızaya gerek duyulmaksızın girilmesi mutat olan yerler dışında kalan işyerleri ve eklentileri hakkında işlenmesi hâlinde, mağdurun şikâyeti üzerine altı aydan bir yıla kadar hapis veya adlî para cezasına hükmolunur.
-
-(3) Evlilik birliğinde aile bireylerinden ya da konutun veya işyerinin birden fazla kişi tarafından ortak kullanılması durumunda, bu kişilerden birinin rızası varsa, yukarıdaki fıkralar hükümleri uygulanmaz. Ancak bunun için rıza açıklamasının meşru bir amaca yönelik olması gerekir.
-
-(4) Fiilin, cebir veya tehdit kullanılmak suretiyle ya da gece vakti işlenmesi halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
-
+> **TCK m.116**
+>
+> (1) Bir kimsenin konutuna, konutunun eklentilerine rızasına aykırı olarak giren veya rıza ile girdikten sonra buradan çıkmayan kişi, mağdurun şikayeti üzerine, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Birinci fıkra kapsamına giren fiillerin, açık bir rızaya gerek duyulmaksızın girilmesi mutat olan yerler dışında kalan işyerleri ve eklentileri hakkında işlenmesi hâlinde, mağdurun şikâyeti üzerine altı aydan bir yıla kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (3) Evlilik birliğinde aile bireylerinden ya da konutun veya işyerinin birden fazla kişi tarafından ortak kullanılması durumunda, bu kişilerden birinin rızası varsa, yukarıdaki fıkralar hükümleri uygulanmaz. Ancak bunun için rıza açıklamasının meşru bir amaca yönelik olması gerekir.
+>
+> (4) Fiilin, cebir veya tehdit kullanılmak suretiyle ya da gece vakti işlenmesi halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
 
 ## Ceza Hukukunda Konut Nedir?
 
@@ -19368,7 +19254,7 @@ Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçunun ce
 
 ## Kişiler Arasındaki Konuşmaların Dinlenmesi ve Kayda Alınması Suçu Nedir? (TCK md.133)
 
-*Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu*,   iki veya daha fazla kişinin, başkalarının bilmeyeceği ve sınırlı bir dinleyici çevresi dışına çıkmayacağı inancıyla yaptığı konuşmaların dinlenmesi, kayda alınması veya kaydedilen verilerin hukuka aykırı olarak ifşa edilmesi ile oluşur.
+*Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu*,   iki veya daha fazla kişinin, başkalarının bilmeyeceği ve sınırlı bir dinleyici çevresi dışına çıkmayacağı inancıyla yaptığı konuşmaların bir aletle dinlenmesi veya bunları bir ses alma cihazı ile kayda alınması veya kaydedilen verilerin hukuka aykırı olarak ifşa edilmesi ile oluşur.
 
 Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu, “Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar” arasında TCK md. 133’de düzenlenmiştir.
 
@@ -19653,27 +19539,21 @@ Ses veya görüntülerin kayda alınması suçunun cezası nedir? Soruşturma ve
 
 **Ses veya görüntülerin kayda alınması suçu**, 5237 sayılı TCK'nın 286. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Ses veya görüntülerin kayda alınması suçu
+> Ses veya görüntülerin kayda alınması suçu
 
-
-Madde 286 - (1) Soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri yetkisiz olarak kayda alan veya nakleden kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 286 - (1) Soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri yetkisiz olarak kayda alan veya nakleden kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 Sadece ceza soruşturmaları ve kovuşturmaları açısından değil, 6100 sayılı HMK kapsamında gerçekleştirilen duruşmaların ses veya görüntü kaydına alınması açısından da TCK m.286'daki ses veya görüntülerin kayda alınması suçu hükümleri uygulanır:
 
-6100 sayılı HMK
+> 6100 sayılı HMK
 
+> Kayıt ve Yayın Yasağı
+>
+> Madde 153 (1) Duruşma sırasında fotoğraf çekilemez ve hiçbir şekilde ses ve görüntü kaydı yapılamaz. Ancak, dava dosyasında saklı kalmak kaydıyla, yargılamanın zorunlu kıldığı hâllerde, mahkemece çekim yapılabilir ve kayıt alınabilir. Bu şekilde yapılan çekim ve kayıtlar ile kişilik haklarını ilgilendiren konuları içeren dava dosyası içindeki her türlü belge ve tutanak, mahkemenin ve ilgili kişilerin açık izni olmadıkça hiçbir yerde yayımlanamaz.
 
-Kayıt ve Yayın Yasağı
+> ........
 
-Madde 153 (1) Duruşma sırasında fotoğraf çekilemez ve hiçbir şekilde ses ve görüntü kaydı yapılamaz. Ancak, dava dosyasında saklı kalmak kaydıyla, yargılamanın zorunlu kıldığı hâllerde, mahkemece çekim yapılabilir ve kayıt alınabilir. Bu şekilde yapılan çekim ve kayıtlar ile kişilik haklarını ilgilendiren konuları içeren dava dosyası içindeki her türlü belge ve tutanak, mahkemenin ve ilgili kişilerin açık izni olmadıkça hiçbir yerde yayımlanamaz.
-
-
-........
-
-
-(3) Kayıt ve yayın yasağına aykırı davranan kişi hakkında, ayrıca Türk Ceza Kanununun 286 ncı maddesi hükümleri uygulanır.
-
+> (3) Kayıt ve yayın yasağına aykırı davranan kişi hakkında, ayrıca Türk Ceza Kanununun 286 ncı maddesi hükümleri uygulanır.
 
 ## Ses veya Görüntülerin Kayda Alınması Suçunun Unsurları
 
@@ -19859,24 +19739,23 @@ Tehdit suçunda korunan hukuki değer, kişilerin iç barışı, karar verme ve 
 
 Tehdit suçu, 5237 sayılı TCK'nın 106. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.106**
-
-1\) Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Bu suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı dokuz aydan az olamaz. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, iki aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında **iki yıldan yedi yıla kadar hapis cezasına** hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1\) Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Bu suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı dokuz aydan az olamaz. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, iki aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında **iki yıldan yedi yıla kadar hapis cezasına** hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## Tehdit Suçu Kimler Aleyhine İşlenebilir?
 
@@ -19995,8 +19874,7 @@ TCK'nın 106. maddesinin 2. fıkrasının (b) bendinde düzenlenen “Kişinin k
 
 Suçun birden fazla kişi tarafından birlikte işlenmesi halinde mağdur üzerinde korkuyu arttıran bir faktördür. Bu nedenle kanun, birden fazla kişiyle birlikte işlenen tehdit suçuna daha ağır ceza verilmesine gerek görmüştür. Tehdit fiilini işleyen kişi sayısının en az 2 veya daha fazla kişi olması gerekir.
 
-Maddede geçen birden fazla kişi teriminden anlaşılması gereken iki ve daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icra hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde birlikte gerçekleştirmiş olması gerekir. Birlikte ifadesiyle her ikisinin de bu olaya asli fail olarak katılması ve birlikteliğin korkutucu gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin de bizzat olay yerinde olması gerekir. (YCGK-K.2017/35).
-
+> Maddede geçen birden fazla kişi teriminden anlaşılması gereken iki ve daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icra hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde birlikte gerçekleştirmiş olması gerekir. Birlikte ifadesiyle her ikisinin de bu olaya asli fail olarak katılması ve birlikteliğin korkutucu gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin de bizzat olay yerinde olması gerekir. (YCGK-K.2017/35).
 
 TCK 106/2-c maddesinde yazılı suçun **birden fazla kişiyle** işlenmesi halinde, sanıkların daha önceden fikir ve irade birliği içinde ve birlikte tehdit kastıyla hareket etmeleri gerekmektedir. Bu durumda bir yandan mağdura yönelik tehditin yoğunluğu artarken diğer yandan mağdurun kendini savunma olanağının ortadan kalkması nedeniyle kanun koyucu tarafından nitelikli hal olarak kabul edilmiştir. Madde de geçen birden fazla kişi teriminden anlaşılması gereken iki veya daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icrai hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde işlemiş olması
 gerekmektedir. Suçu birlikte işleme ifadesi her iki failin suça asli olarak katılmasını birlikte olmanın yarattığı korkutuculuk gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin bizzat suç yerinde olması ve birlikte hareket etmeleri gerekmektedir (Y4CD-K.2017/990).
@@ -20562,14 +20440,11 @@ Oluşa ve dosya kapsamına göre; sanık …'nin, 15 yaşından küçük mağdur
 
 **Çocuğun soybağını değiştirme suçu**, 5237 sayılı TCK'nın 231. maddesinde "Aile Düzenine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Çocuğun soybağını değiştirme suçu
+> Çocuğun soybağını değiştirme suçu
 
+> Madde 231- (1) Bir çocuğun soybağını değiştiren veya gizleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 231- (1) Bir çocuğun soybağını değiştiren veya gizleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) Özen yükümlülüğüne aykırı davranarak, sağlık kurumundaki bir çocuğun başka bir çocukla karışmasına neden olan kişi, bir yıla kadar hapis cezası ile cezalandırılır.
-
+> (2) Özen yükümlülüğüne aykırı davranarak, sağlık kurumundaki bir çocuğun başka bir çocukla karışmasına neden olan kişi, bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Çocuğun Soybağını Değiştirme Suçunun Unsurları
 
@@ -20678,12 +20553,11 @@ Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 2015/11-412 Esas, 2015/286 Karar 
 
 Özel hayatın gizliğini ihlal suçu, 5237 sayılı TCK'nın 134. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.134**
-
-1\) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-2\) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> 1\) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> 2\) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 TCK md.134'te düzenlenen özel hayatın gizliliğini ihlal suçu; hayatın özel alanına ilişkin değerleri koruyan genel norm niteliğinde bir suç olup özel norm niteliğindeki aşağıdaki benzer suçlarla karıştırılmamalıdır:
 
@@ -20722,13 +20596,11 @@ Bir kimsenin açık alandaki alelade resimlerinin sık sık çekilmesi halinde �
 
 **Özel hayatın gizliliğini ihlal suçu,** insanların birbirinin gizli yaşam alanlarına girerek başkalarının görmesi mümkün olmayan bir özel yaşam olayını saptaması, kaydetmesi veya ifşa etmesi fiillerini cezalandırmaktadır. Örneğin, internet üzerinden görüntülü görüştüğü bir kimsenin çıplak görüntüsünü rızası dışında kaydetmek özel hayatın gizliliğini ihlal suçu oluşturur.
 
-Sanığın internet ortamında görüştüğü mağdurenin görüntülerini cep telefonuna kaydettiğini ikrar etmesi karşısında; eylemin TCK'nın 134. maddesinde düzenlenen özel hayatın gizliliğini ihlal suçunu oluşturup oluşturmadığı tartışılmadan yetersiz gerekçe ile hüküm kurulması, bozma nedenidir (Y4CD-K.2019/15132).
-
+> Sanığın internet ortamında görüştüğü mağdurenin görüntülerini cep telefonuna kaydettiğini ikrar etmesi karşısında; eylemin TCK'nın 134. maddesinde düzenlenen özel hayatın gizliliğini ihlal suçunu oluşturup oluşturmadığı tartışılmadan yetersiz gerekçe ile hüküm kurulması, bozma nedenidir (Y4CD-K.2019/15132).
 
 İnternet veya sosyal medya araçları (youtube, instagram, twitter, facebook, whatsapp vb.) üzerinden görüşenlerden bir tarafın rızaya dayalı olarak cinsel içerikli sohbet, fotoğraf veya video paylaşması, diğer tarafın ise bu içerikleri kaydetmesi halinde özel hayatın gizliliğini ihlal suçu oluşmaz. Ancak, kaydedilen ses, fotoğraf veya videonun üçünçü kişilerle paylaşılması özel hayatının gizliliğini ifşa suçu (TCK m.134/2) olarak kabul edilmektedir.
 
-Şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesine gelince; sanığın internet üzerinden tanışıp arkadaş olduğu mağdur ile baş başa yaptıkları cinsel içerikli sohbetleri, onun bilgisi ve rızası dahilinde kaydettikten sonra, mağdura, 2.000,00 - 2.500,00 TL parayı vermemesi halinde, bu kayıtları, yakınlarına gönderip, internette yayımlayacağı tehdidiyle şantajda bulunduğu ve istediği paranın kendisine verilmemesinin ardından mağdurun özel yaşam alanına ilişkin konuşmalarını internet ortamında başkalarına ifşa ettiği iddialarına konu olayda; sanığın kısmi ikrarı, kovuşturma evresinde düzenlenen 30.04.2015 tarihli bilirkişi raporu, mağdurun aşamalarda özde değişmeyen ve tanık anlatımlarıyla doğrulanan beyanları ile dosya kapsamına göre; sanığa yüklenen şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarının sübut bulduğuna dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.(Y12CD-2019/9756 K.).
-
+> Şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesine gelince; sanığın internet üzerinden tanışıp arkadaş olduğu mağdur ile baş başa yaptıkları cinsel içerikli sohbetleri, onun bilgisi ve rızası dahilinde kaydettikten sonra, mağdura, 2.000,00 - 2.500,00 TL parayı vermemesi halinde, bu kayıtları, yakınlarına gönderip, internette yayımlayacağı tehdidiyle şantajda bulunduğu ve istediği paranın kendisine verilmemesinin ardından mağdurun özel yaşam alanına ilişkin konuşmalarını internet ortamında başkalarına ifşa ettiği iddialarına konu olayda; sanığın kısmi ikrarı, kovuşturma evresinde düzenlenen 30.04.2015 tarihli bilirkişi raporu, mağdurun aşamalarda özde değişmeyen ve tanık anlatımlarıyla doğrulanan beyanları ile dosya kapsamına göre; sanığa yüklenen şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarının sübut bulduğuna dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.(Y12CD-2019/9756 K.).
 
 Özel hayatın gizliliğini ihlal suçu, genel kastla işlenen bir suçtur. Özel hayatın gizliliğini ihlal suçunu işleyen kişinin başkasının özel hayatına müdahale ettiğini bilmesi ve istemesi suçun oluşumu için yeterlidir.
 
@@ -21324,12 +21196,11 @@ Mağaza içerisinde mağazada bulunan kişilerin kişisel eşyalarının (çanta
 
 Mağazalardan hırsızlık suçunun cezası TCK 142/2-h maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.142/2-h**
-
-(2) Suçun;
-
-h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
-
+> **TCK m.142/2-h**
+>
+> (2) Suçun;
+>
+> h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
 
 Özellikle belirtelim ki, AVM ve cadde mağazalarının eklentisi mahiyetindeki depo, otopark vb. yerlerde hırsızlık suçunun işlenmesi halinde de 5237 sayılı TCK'nın 142/2-h maddesi hükümleri uygulanacaktır.
 
@@ -21954,16 +21825,15 @@ Banka veya kredi kurumlarının araç olarak kullanılması suretiyle nitelikli 
 
 Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-f bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Banka veya Kredi Kurumlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 
@@ -21981,8 +21851,7 @@ Nitelikli dolandırıcılık suçunun bu şeklinde, dikkat edilmesi gereken husu
 
 Failin aldatma teşkil eden eylemi işledikten sonra bankayı bir ödeme aracı olarak kullanması halinde banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Örneğin, facebook, twitter, instagram vb. sosyal medya uygulamaları üzerinden ulaştığı mağdura "bana 1000 tl gönderirsen sana iphone telefon gönderirim" diyerek mağduru aldatan fail, mağduru ikna ettikten sonra, mağdurun parayı banka üzerinden kendisine göndermesini sağladığında banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Çünkü, banka bir aldatma aracı olarak kullanılmamış, sadece ödeme aracı olarak kullanılmıştır.
 
-Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
-
+> Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
 
 Başkasına ait banka veya kredi kartının haksız bir şekilde ele geçirilerek hesaplardan para çekilmesi TCK m.158/1-f'de düzenlenen nitelikli dolandırıcılık suçu değil, TCK 245. maddede düzenlenen Banka veya Kredi Kartının İzinsiz Kullanılması suçu oluşur.
 
@@ -22133,10 +22002,9 @@ Hile, maddi olmayan yollarla karşısındakini aldatan, hataya düşüren, düze
 
 Basit dolandırıcılık suçu ve cezası, TCK'nın 157. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.157**
-
-1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
+> **TCK m.157**
+>
+> 1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
 
 Basit dolandırıcılık suçu, failin hileli davranışlarla mağduru aldatarak, mağdurun zararına kendi yararına haksız menfaat temin etmesiyle oluşur. Basit dolandırıcılık suçunda da failin hileli davranışları belli oranda ağır, yoğun ve ustacadır. Fail hileli hareketleri öyle bir şekilde sergiler ki mağdurun hareketlerin doğruluğunu denetleme veya inceleme olanağı ortadan kalkar. Ancak, basit dolandırıcılık suçunda fail hileli hareketi karmaşıklaştıran araçlar kullanmadan dolandırıcılık teşkil eden fiilleri daha çok yeteneklerini kullanarak basit bir şekilde sergiler. Örneğin, fiilin basit dolandırıcılık suçu olarak kabul edilebilmesi için failin hileli hareketleri yaparken bilişim sistemlerini, dini duyguları, banka veya kredi kurumlarını araç olarak kullanmaması veya kendisini polis, savcı vb. bir kamu görevlisi olarak tanıtmaması gerekir. Çünkü bu fiillerin hileli hareket yapılırken kullanılması halinde TCK m.158'deki açık düzenleme nedeniyle nitelikli dolandırıcılık suçu oluşur.
 
@@ -22171,40 +22039,39 @@ Yargıtay uygulamasında göre basit dolandırıcılık suçu oluşturan fiiller
 
 Nitelikli dolandırıcılık suçu ve cezası, 5237 sayılı TCK'nın 158. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
-
-b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
-
-c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
-
-d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
-
-g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
-
-j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
-
-k) Sigorta bedelini almak maksadıyla,
-
-l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
+>
+> b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
+>
+> c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
+>
+> d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
+>
+> g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
+>
+> j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
+>
+> k) Sigorta bedelini almak maksadıyla,
+>
+> l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 **Nitelikli dolandırıcılık suçları aşağıda ayrı ayrı açıklanmıştır:**
 
@@ -22214,8 +22081,7 @@ Din, bir inanç sistemi; dini inanç ise bir dine inanan ve o dine üye olan ki�
 
 TCK'nın 158. maddesinin birinci fıkrasının (a) bendinde, dolandırıcılık suçunun dini inanç ve duyguların istismar edilmesi suretiyle işlenmesi nitelikli hâl olarak kabul edilirken, dinin, dini inanç ve duyguların ya da başkaları için iyilik yapma hislerinin bir aldatma aracı olarak kullanılması aranmıştır. Önemli olan, dini inanç ve duyguların kötüye kullanılması suretiyle insanların aldatılması olup aldatma aracı olarak kullanılan din veya mezhebin hangi din veya mezhep olduğunun bir önemi bulunmamaktadır. Örneğin, fitre ya da zekat verileceğinden bahisle para toplanması, gerçekte cami yaptırma niyetinde olmayan bir kimsenin cami yaptıracağından veya yarım kalan camiyi bitireceğinden bahisle izinsiz olarak yardım toplaması ya da cemevi ya da kiliseye yardım duyurusuyla para istenmesi veya Hz. İsa'nın dünyaya dönüşünü sağlamak için altyapı oluşturmak üzere para toplanması, cenaze için Kur'an-ı Kerim okunacağı ve ardından zekat verileceğinden ya da söz konusu okumanın değerli bir ziynet eşyası üzerine yapılacağından bahisle yardım toplanması gibi durumlarda bir kısım dini inanç ve duyguların istismar edildiğinden söz edilebilecektir (CGK-K.2021/111).
 
-*"... Sanık hayali bir yaratıkla işbirliği yaptığını, kendisine verilen paranın Allah'a verildiğini, yabancı istihbarat birimlerinin peşinde olduğu gibi yalanlarla mağdurları aldattığından TCK'nın 158/1-a maddesinde düzenlenen dini inanç ve duyguların İstismar edilmesi suretiyle nitelikli dolandırıcılık suçu meydana gelmiştir* (Yargıtay 15. Ceza Dairesi - 2012/39544 karar).
-
+> *"... Sanık hayali bir yaratıkla işbirliği yaptığını, kendisine verilen paranın Allah'a verildiğini, yabancı istihbarat birimlerinin peşinde olduğu gibi yalanlarla mağdurları aldattığından TCK'nın 158/1-a maddesinde düzenlenen dini inanç ve duyguların İstismar edilmesi suretiyle nitelikli dolandırıcılık suçu meydana gelmiştir* (Yargıtay 15. Ceza Dairesi - 2012/39544 karar).
 
 ### Kişinin İçinde Bulunduğu Tehlikeli Durum veya Zor Şartlardan Yararlanarak Nitelikli Dolandırıcılık Suçu (TCK 158/1-b)
 
@@ -22227,8 +22093,7 @@ TCK 158/1 maddenin (b) bendinin uygulanabilmesi için, mağdurun içinde bulundu
 
 Mağdurun algılama yeteneği yaşlılık, sarhoşluk, akıl zayıflığı, akıl hastalığı nedenleriyle veya şok geçirdiği bir kaza anında zayıflamış olabilir. Aynı şekilde mağdurun yaş küçüklüğü nedeniyle algılama yeteneği zayıflamış olabilir. Mağdurun algılama yeteneğinin zayıflığından yararlanılarak dolandırılması TCK 158/1-c’de düzenlenen nitelikli dolandırıcılık suçu şartlarının gerçekleşmesine neden olur.
 
-*...Sanığın, suç tarihinde, daha önceden tanıdığı olan, algılama yeteneği zayıf ve %99 oranında özürlü olan mağdurun yanına gelerek, Selma isminde bir dul bayan olduğunu ve bu bayan ile kendisini evlendirebileceğini, bunun içinde yüzük almaları gerektiğini söyleyerek mağdurun inanmasını sağladıktan sonra, mağdur  adına Bakanlık tarafından yatırılan özürlü maaşını PTT şubesinden çektirerek aldığı, sanığın bu surette hileli eylemlerle mağdurun algılama yeteneği zayıflığından faydalanarak haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan, mağdur ve tanık beyanı, rapor, kamera kayıt görüntüleri ve tüm dosya kapsamından anlaşıldığından, nitelikli dolandırıcılık suçunun oluşmuştur* (Yargıtay 23. Ceza Dairesi - Karar :2016/11042).
-
+> *...Sanığın, suç tarihinde, daha önceden tanıdığı olan, algılama yeteneği zayıf ve %99 oranında özürlü olan mağdurun yanına gelerek, Selma isminde bir dul bayan olduğunu ve bu bayan ile kendisini evlendirebileceğini, bunun içinde yüzük almaları gerektiğini söyleyerek mağdurun inanmasını sağladıktan sonra, mağdur  adına Bakanlık tarafından yatırılan özürlü maaşını PTT şubesinden çektirerek aldığı, sanığın bu surette hileli eylemlerle mağdurun algılama yeteneği zayıflığından faydalanarak haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan, mağdur ve tanık beyanı, rapor, kamera kayıt görüntüleri ve tüm dosya kapsamından anlaşıldığından, nitelikli dolandırıcılık suçunun oluşmuştur* (Yargıtay 23. Ceza Dairesi - Karar :2016/11042).
 
 ### Kamu Kurum ve Kuruluşları Araç Yapılarak Nitelikli Dolandırıcılık Suçu (TCK 158/1-d)
 
@@ -22236,11 +22101,9 @@ Mağdurun algılama yeteneği yaşlılık, sarhoşluk, akıl zayıflığı, akı
 
 Kamu kurumu niteliğinde meslek kuruluşları kullanılarak, örneğin barolar, odalar, sendikalar araç olarak kullanılarak dolandırıcılık suçu işlenmesi halinde de TCK 158/1-d uygulanır. Siyasi partiler, dernekler veya vakıflar araç olarak kullanılarak nitelikli dolandırıcılık suçu işlenmesi halinde yine TCK 158/1-d maddesi uygulanır. Bu kurum veya kuruluşların araç olarak kullanılması, isimlerinin kullanılması şeklinde değil, bu kuruluş veya kurumlara ait basılı kağıt, evrak, tanıtım kartı, kıyafetler vb. maddi varlıklarının kullanılması şeklinde mümkündür. TCK 158/1-d fıkrasındaki suç, ancak söz konusu kurumların bu "maddi varlıkları" kullanılarak işlenebilir.
 
-*"...Sanık, mağdurun hesabından para çekmek için mağdura ait sahte nüfus cüzdanı ibraz etmiş, fotokopi çeken banka görevlisi şüphelenerek ilgili şubeden teyit aldığında nüfus cüzdanının sahte olduğu ortaya çıkmıştır. Sanık, resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçu nedeniyle cezalandırılmıştır. Hükmün, sanığın resmi evrakta sahtecilik suçu nedeniyle cezalandırılmasına ilişkin kısmı yerindedir. Ancak, banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu nedeniyle TCK 158/1-f maddesi gereği sanığa verilen ceza yerinde değildir. Sanık, bankanın maddi varlıklarını değil, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanını kullanmıştır. Bu nedenle sanığın TCK 158/1-d maddesi gereği kamu kurum ve kuruluşlarının araç yapılarak nitelikli dolandırıcılık suçu nedeniyle cezalandırılması gerekir* (Y15CD- K.2014/13241).
+> *"...Sanık, mağdurun hesabından para çekmek için mağdura ait sahte nüfus cüzdanı ibraz etmiş, fotokopi çeken banka görevlisi şüphelenerek ilgili şubeden teyit aldığında nüfus cüzdanının sahte olduğu ortaya çıkmıştır. Sanık, resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçu nedeniyle cezalandırılmıştır. Hükmün, sanığın resmi evrakta sahtecilik suçu nedeniyle cezalandırılmasına ilişkin kısmı yerindedir. Ancak, banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu nedeniyle TCK 158/1-f maddesi gereği sanığa verilen ceza yerinde değildir. Sanık, bankanın maddi varlıklarını değil, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanını kullanmıştır. Bu nedenle sanığın TCK 158/1-d maddesi gereği kamu kurum ve kuruluşlarının araç yapılarak nitelikli dolandırıcılık suçu nedeniyle cezalandırılması gerekir* (Y15CD- K.2014/13241).
 
-
-*Sanıkların  dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması* (Y14. CD-K.2014/15973).
-
+> *Sanıkların  dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması* (Y14. CD-K.2014/15973).
 
 ### Kamu Kurum ve Kuruluşları Zararına Nitelikli Dolandırıcılık Suçu (TCK 158/1-e)
 
@@ -22250,8 +22113,7 @@ Kamu kurum ve kuruluşları zararına dolandırıcılık suçunun oluşabilmesi 
 
 TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir. Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır. Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir (Y15CD-2014/15897 K.).
 
-*"... Sanık sosyal güvenceden yararlanmak için kendisini gerçekte çalışmadığı bir işyerinde çalışıyormuş gibi göstermiş, ancak sosyal güvenlik kumununun (SGK) sağladığı sağlık hizmetinden yararlanmak için kuruma  başvurmamıştır. Kurumun herhangi bir zararı oluşmadığından, sanık nitelikli dolandırıcılık suçundan değil özel evrakta sahtecilik suçundan cezalandırılmalıdır* (Yargıtay 23. Ceza Dairesi - 2015/149 karar).
-
+> *"... Sanık sosyal güvenceden yararlanmak için kendisini gerçekte çalışmadığı bir işyerinde çalışıyormuş gibi göstermiş, ancak sosyal güvenlik kumununun (SGK) sağladığı sağlık hizmetinden yararlanmak için kuruma  başvurmamıştır. Kurumun herhangi bir zararı oluşmadığından, sanık nitelikli dolandırıcılık suçundan değil özel evrakta sahtecilik suçundan cezalandırılmalıdır* (Yargıtay 23. Ceza Dairesi - 2015/149 karar).
 
 ### Bilişim Sistemlerinin Kullanılması Suretiyle Nitelikli Dolandırıcılık Suçu (TCK 158/1-f)
 
@@ -22259,8 +22121,7 @@ Bilişim sistemleri kullanılarak dolandırıcılık suçu işlenmesi halinde fa
 
 Günümüzde bilişim sistemleri ile sesli-görüntülü haberleşme, elektronik imzanın kabulü, yeni ticari ilişkiler, internet bankacılığı hizmeti ile para transferleri ve bunlar gibi pek çok yenilik toplumsal hayata girmiş, bilişim gerek iş gerekse günlük hayatta vazgeçilemeyecek kadar önemli bir noktaya ulaşmış, bilişim teknolojileri daha hızlı ve ucuz bir nitelik arz etmesi nedeniyle, klasik yöntemlere nazaran daha fazla tercih edilir duruma gelmiştir. Bu sistemlerin güvenle kullanılması, aynı anda hızlı ve kolayca birçok kişiye ulaşılması ve diğer taraftaki failin kontrol imkanını azaltması nedeniyle nitelikli hal sayılmıştır. Bilişim sisteminin aldatılmasından söz edilemeyeceği için, ancak bu sistemin araç olarak kullanılarak bir insanın aldatılması yani dolandırılması halinde bu TCK 158/1-f gereği nitelikli dolandırıcılık suçu oluşacaktır. Aksi halde yani sisteme girilerek bir kişi aldatılmayıp sistemden yararlanılarak çıkar sağlanmışsa bilişim suçu veya bilişim sistemi kullanılmak suretiyle nitelikli hırsızlık suçunun oluşması sözkonusu olacaktır (CGK-K.2022/506).
 
-*"...Sanık, bir internet sitesi üzerinden araç satışı için ilan vermiş, mağdurun alıcı olarak araması üzerine önce kapora bedeli adı altında bir miktar parayı hesabına yatırtmış, daha sonra eşinin hastanede olması nedeniyle acil paraya ihtiyacı olduğunu söyleyerek mağdurdan tekrar para almış ancak daha sonra ortadan kaybolmuştur. Sanığın eylemi bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu teşkil etmektedir...*(Yargıtay 15. Ceza Dairesi -  2012/31436 karar).
-
+> *"...Sanık, bir internet sitesi üzerinden araç satışı için ilan vermiş, mağdurun alıcı olarak araması üzerine önce kapora bedeli adı altında bir miktar parayı hesabına yatırtmış, daha sonra eşinin hastanede olması nedeniyle acil paraya ihtiyacı olduğunu söyleyerek mağdurdan tekrar para almış ancak daha sonra ortadan kaybolmuştur. Sanığın eylemi bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu teşkil etmektedir...*(Yargıtay 15. Ceza Dairesi -  2012/31436 karar).
 
 ### Banka veya Kredi Kurumunun Araç Olarak Kullanılması Suretiyle Nitelikli Dolandırıcılık Suçu (TCK 158/1-f)
 
@@ -22272,15 +22133,13 @@ Nitelikli dolandırıcılık suçunun bu şeklinde, dikkat edilmesi gereken husu
 
 Failin aldatma teşkil eden eylemi işledikten sonra bankayı bir ödeme aracı olarak kullanması halinde banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Örneğin, facebook, twitter, instagram vb. sosyal medya uygulamaları üzerinden ulaştığı mağdura "bana 1000 tl gönderirsen sana iphone telefon gönderirim" diyerek mağduru aldatan fail, mağduru ikna ettikten sonra, mağdurun parayı banka üzerinden kendisine göndermesini sağladığında banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Çünkü, banka bir aldatma aracı olarak kullanılmamış, sadece ödeme aracı olarak kullanılmıştır.
 
-Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
-
+> Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
 
 Başkasına ait banka veya kredi kartının haksız bir şekilde ele geçirilerek hesaplardan para çekilmesi nitelikli dolandırıcılık suçu değil, TCK 245. maddede düzenlenen Banka veya Kredi Kartının İzinsiz Kullanılması suçu oluşur.
 
 Banka görevlisinin ihmali, kusuru veya görevi kapsamında uygulaması gereken prosedürü uygulamaması nedeniyle bir kredi açılması veya bankanın herhangi bir nedenle zarar görmesi halinde TCK m.158/1-f'deki nitelikli dolandırıcılık suçunun unsurları meydana gelmez:
 
-Banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun oluşabilmesi için kredi alan şahsın banka veya diğer kredi kuruluşu görevlisini hileyle kandırıması gerekir. Krediyi alan kişinin aldatıcı herhangi bir eylemi yoksa, sırf banka görevlisinin kendi görevini gereği gibi yerine getirmemesi sebebiyle bir kredi açılmışsa, nitelikli dolandırıcılık suçu oluşmaz. Sanık, suça konu karşılıksız çekleri kredinin teminatı olarak vermiştir. Sanık, çekleri kredi sözleşmesi imzalandıktan sonra bankaya teminat olarak vermişse nitelikli dolandırıcılık suçunun hile unsuru gerçekleşmediğinden beraatine karar verilmesi gerekir (Y15CD-K.2015/22518).
-
+> Banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun oluşabilmesi için kredi alan şahsın banka veya diğer kredi kuruluşu görevlisini hileyle kandırıması gerekir. Krediyi alan kişinin aldatıcı herhangi bir eylemi yoksa, sırf banka görevlisinin kendi görevini gereği gibi yerine getirmemesi sebebiyle bir kredi açılmışsa, nitelikli dolandırıcılık suçu oluşmaz. Sanık, suça konu karşılıksız çekleri kredinin teminatı olarak vermiştir. Sanık, çekleri kredi sözleşmesi imzalandıktan sonra bankaya teminat olarak vermişse nitelikli dolandırıcılık suçunun hile unsuru gerçekleşmediğinden beraatine karar verilmesi gerekir (Y15CD-K.2015/22518).
 
 Banka veya kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili gerçekleştirilirken, banka veya diğer kredi kurumlarının olağan faaliyetleri ya da bu faaliyetleri yürüten sujelerinden yararlanılması veya banka ve kredi kurumlarının mutad faaliyetleri nedeniyle ürettikleri maddi varlıklarının suçta araç olarak kullanılması gerekmektedir. Banka ve diğer kredi kurumlarının olağan faaliyet konuları 5411 sayılı Bankacılık Kanununun 4. maddesinde sayılmış olup bunlara; mevduat kabul etmek, kredi vermek, çek ve diğer kambiyo senetlerinin iştirası, alım satımı, kredi kartları, banka kartları ve seyahat çekleri gibi ödeme vasıtalarının ihracı ve bunlarla ilgili faaliyetlerin yürütülmesi işlemlerini örnek göstermek mümkündür. Banka ve diğer kredi kurumlarının maddi varlıkları ise; bu kurumlara ait olan dekont, teminat mektubu, basılı evrak, kimlik belgesi, giriş kartı, banka cüzdanı, çek, kredi kartı gibi, ilgili kurumda etkin bir işlevi bulunan maddi varlıklardır. Kullanılan maddi varlığın belge niteliğinde bulunması şart olmayıp, belge niteliğinde olanların da özel belge vasfını taşıması ile resmi belge niteliğinde olması arasında bir fark bulunmamaktadır (YCGK-K.2014/434).
 
@@ -22298,8 +22157,7 @@ TCK'nun 158. maddesinin birinci fıkrasının (h) bendi uyarınca tacir veya şi
 
 Şahıs işletmesi işleten kişinin ticari faaliyetleri nedeniyle icra ettiği hileli hareketler TCK 158/1-h kapsamında nitelikli dolandırıcılık suçu teşkil etmez. Çünkü, şahıs işletmesi ticari şirket niteliğinde olmadığı gibi şahıs işletmesi işleten kişi de tacir sayılamaz.
 
-5237 sayılı TCK’nın 158/1-h maddesinde düzenlenen suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiğinden hareketle, sanık savunmaları, tanık anlatımı, müşteki beyanları, Maslak Vergi Dairesi Müdürlüğü’nün cevabi yazısı ve tüm dosya kapsamından, sanık …’ın işlettiği iş yerinin TCK’nin 158/1-h maddesi kapsamında ticari şirket olmayıp, şahıs işletmesi olması karşısında, sanıkların eylemlerinin TCK'nin 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı kabul edilmelidir (Y11CD-K.2022/265)
-
+> 5237 sayılı TCK’nın 158/1-h maddesinde düzenlenen suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiğinden hareketle, sanık savunmaları, tanık anlatımı, müşteki beyanları, Maslak Vergi Dairesi Müdürlüğü’nün cevabi yazısı ve tüm dosya kapsamından, sanık …’ın işlettiği iş yerinin TCK’nin 158/1-h maddesi kapsamında ticari şirket olmayıp, şahıs işletmesi olması karşısında, sanıkların eylemlerinin TCK'nin 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı kabul edilmelidir (Y11CD-K.2022/265)
 
 ### Serbest Meslek Sahibi Kişilerin İşlediği Nitelikli Dolandırıcılık Suçu (TCK 158/1-i)
 
@@ -22313,8 +22171,7 @@ Banka veya kredi kurumlarından kredi almak için belli prosedürlerin yerine ge
 
 Uygulamada sahte nüfus cüzdanı, ehliyet veya geçerli diğer kimlik belgelerinin önce sahte olarak üretildiği, daha sonra bu belgelerle kredi temini için bankalara başvurulduğu görülmektedir. Aynı şekilde bazı şirketler, yüksek miktarlarda kredi alabilmek için aktiflerinde mevcut olmayan malvarlığı değerlerine sahip olduklarına dair defter veya evrak tanzim etmekte, sahte bilançolar düzenleyerek kredi başvurusunda bulunmaktadır. Tüm bu haller TCK 158/1-j maddesinde düzenlenen suçun nitelikli halinin meydana gelmesine yol açar.
 
-"*...Sanığın, katılan Ünal İbrahim Ölmez'e ait nüfus cüzdanı üzerine kendisine ait fotoğrafı yapıştırmak suretiyle, 11/06/2013 tarihinde ING Bank Karşıyaka Bostanlı şubesine müracaat edip 20.000 TL tüketici kredisi talebinde bulunduğu, bankanın müracaatı kabul etmesi üzerine, katılan adına düzenlenmiş tüketici kredisi kullanım sözleşmesi, başvuru formu ve ekli belgeleri imzalayarak krediyi çektiği, ayrıca bu kredi sözleşmesine istinaden açılan hesapla ilişkili olarak yine katılan adına kredi kartı talebinde bulunduğu, düzenlenen kredi kartının katılanın MERNİS adresine gönderilmesi üzerine katılanın olaydan haberdar olduğu anlaşılmakla; sanığın eyleminin TCK'nın 158/1-j maddesinde düzenlenen tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.*" (Y15CD-K.2017/11558).
-
+> "*...Sanığın, katılan Ünal İbrahim Ölmez'e ait nüfus cüzdanı üzerine kendisine ait fotoğrafı yapıştırmak suretiyle, 11/06/2013 tarihinde ING Bank Karşıyaka Bostanlı şubesine müracaat edip 20.000 TL tüketici kredisi talebinde bulunduğu, bankanın müracaatı kabul etmesi üzerine, katılan adına düzenlenmiş tüketici kredisi kullanım sözleşmesi, başvuru formu ve ekli belgeleri imzalayarak krediyi çektiği, ayrıca bu kredi sözleşmesine istinaden açılan hesapla ilişkili olarak yine katılan adına kredi kartı talebinde bulunduğu, düzenlenen kredi kartının katılanın MERNİS adresine gönderilmesi üzerine katılanın olaydan haberdar olduğu anlaşılmakla; sanığın eyleminin TCK'nın 158/1-j maddesinde düzenlenen tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.*" (Y15CD-K.2017/11558).
 
 ### Sigorta Bedelini Almak Amacıyla Nitelikli Dolandırıcılık Suçu (TCK 158/1-k)
 
@@ -22324,8 +22181,7 @@ Kanun koyucu hangi tür sigorta olursa olsun, ayrım yapmadan sigorta bedelinin 
 
 Hemen belirtelim ki; sigorta bedelini almak amacıyla nitelikli dolandırıcılık suçunun faili sadece "sigorta ettiren" olmak zorunda değildir. Sigorta eden şirketten haksız yarar sağlamak isteyen "herkes" bu suçun faili olabilir. Örneğin; ortada bir trafik kazası olmadığı halde, trafik kazası tutanağı düzenleyerek sigorta şirketinden maddi zarar teminatını almaya çalışan üçüncü kişi de sigorta bedelini almak amacıyla nitelikli dolandırıcılık suçu işlemiş olur.
 
-*"... Sanık, trafik kazası yaptığı gerekçesiyle olay mahaline polis çağırmış, polis trafik kazasının gerçekleşip gerçekleşmediği konusunda şüphe duyduğu için trafik kazası tespit tutanağı tutmamıştır. Sanık, bunun üzerine kasko şirketine aynı içerikli beyanda bulunarak hasarı talep etmiş ve hasar bedeli kendisine ödenmiştir. Polisin trafik kazasının şüpheli olduğunu beyan ederek trafik kazası tespit tutanağı düzenlememesi, sanığın tek başına sigorta bedelini almak maksadıyla nitelikli dolandırıcılık suçunu işlediğini ispatlamaz..."* (YCGK-K.2015/42).
-
+> *"... Sanık, trafik kazası yaptığı gerekçesiyle olay mahaline polis çağırmış, polis trafik kazasının gerçekleşip gerçekleşmediği konusunda şüphe duyduğu için trafik kazası tespit tutanağı tutmamıştır. Sanık, bunun üzerine kasko şirketine aynı içerikli beyanda bulunarak hasarı talep etmiş ve hasar bedeli kendisine ödenmiştir. Polisin trafik kazasının şüpheli olduğunu beyan ederek trafik kazası tespit tutanağı düzenlememesi, sanığın tek başına sigorta bedelini almak maksadıyla nitelikli dolandırıcılık suçunu işlediğini ispatlamaz..."* (YCGK-K.2015/42).
 
 ### Kamu Görevlisi, Banka, Sigorta veya Kredi Kurumları ile İrtibatı Olduğunu Söyleyerek Dolandırıcılık Suçu (TCK 158/1-L)
 
@@ -22333,8 +22189,7 @@ Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumların�
 
 TCK md.158/1-l hükümleri, 6763 sayılı kanun ile nitelikli dolandırıcılık suçunun bir unsuru haline gelmiş olup, 24.11.2016 tarihinden itibaren işlenen fiillere uygulanacaktır.
 
-"*...Sanığın şikayetçiyi telefon ile arayarak kendisini polis memuru olarak tanıttığı ve telefonu “savcı bey” diyerek birisine verdiği, arkadan telsiz seslerinin geldiği, şikayetçiye “sizin telefon numarasına 28-29 tane telefon açılmış sizi dolandırıyorlar, bu hatları kullanan şahısları yakalamamız için size vereceğim hesap numaralarına para yatırın, parayı çekerken şahısları yakalayacağız” dediği, şikayetçinin de 15.925 TL ve 15.800 TL’yi sanığın adına olan hesap numarasına yatırdığı, paranın sanık tarafından çekildiği iddia olunan olayda; kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK’nın 158. maddesine “l” bendi olarak eklenmiş olması, 5235 sayılı Kanunun 11. maddesi gereğince bu maddede yazılı suçlarla ilgili davaya bakma görevinin asliye ceza mahkemesine ait olmayıp üst dereceli ağır ceza mahkemesine ait ve bu düzenlemenin sanık lehine olması karşısında, görevsizlik kararı verilmesi gerekir.*" (Y23CD-K:2016/11250).
-
+> "*...Sanığın şikayetçiyi telefon ile arayarak kendisini polis memuru olarak tanıttığı ve telefonu “savcı bey” diyerek birisine verdiği, arkadan telsiz seslerinin geldiği, şikayetçiye “sizin telefon numarasına 28-29 tane telefon açılmış sizi dolandırıyorlar, bu hatları kullanan şahısları yakalamamız için size vereceğim hesap numaralarına para yatırın, parayı çekerken şahısları yakalayacağız” dediği, şikayetçinin de 15.925 TL ve 15.800 TL’yi sanığın adına olan hesap numarasına yatırdığı, paranın sanık tarafından çekildiği iddia olunan olayda; kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK’nın 158. maddesine “l” bendi olarak eklenmiş olması, 5235 sayılı Kanunun 11. maddesi gereğince bu maddede yazılı suçlarla ilgili davaya bakma görevinin asliye ceza mahkemesine ait olmayıp üst dereceli ağır ceza mahkemesine ait ve bu düzenlemenin sanık lehine olması karşısında, görevsizlik kararı verilmesi gerekir.*" (Y23CD-K:2016/11250).
 
 Kişinin kendisini kamu görevlisi olarak tanıtması, banka veya kredi kurumu çalışanı olarak göstermesi ya da bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi muhatabın kendisinden talep edilen hususu ciddi bir şekilde sorgulamasının önüne geçmekte, olayın inandırıcılığını artırmaktadır. Böylelikle dolandırıcılık kamu görevlilerine, sigorta veya kredi kurumlarına olan güvenin istismarı suretiyle kolaylıkla işlenmiş olmaktadır. Kanun koyucu bu suiistimali önleyebilmek ve bu tür dolandırıcılıkla etkin bir şekilde mücadele edebilmek için bu nitelikli hali ihdas etmiştir (Mahmut Koca/İlhan Üzülmez, Türk Ceza Hukuku Özel Hükümler, ... Yayınevi, 7. Baskı, ... 2020, s. 755.).
 
@@ -22358,8 +22213,7 @@ Hukuki ilişkiye dayanan herhangi bir alacağı tahsil amacıyla dolandırıcıl
 
 Mağdurun bu fiil nedeniyle şikayetçi olması halinde, faile 6 aydan 1 yıla kadar hapis cezası veya adli para cezası verilir. Bu maddedeki cezalar seçimliktir, yani mahkeme ya hapis cezası vermeli ya da adli para cezası vermelidir. Suçu işleyen kişiye her iki cezanın aynı anda verilmesi mümkün değildir.
 
-"*...Sanığın aşamalarda değişmeyen ifadesinde, yaptıkları iş nedeniyle katılandan alacağı olduğunu savunması, katılanın ise sanıkla ortak iş yaptıklarını ancak herhangi bir borcu olmadığını belirtmesi, tanıkların da tarafların ortak iş yaptıklarını beyan etmeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, alacak iddiaları ile ilgili olarak sanığın ve katılanın birbirlerine karşı açmış oldukları hukuk davalarının olup olmadığının taraflara sorularak tespit edilmesi, sanığın alacağı olduğu yönündeki iddiasını doğrular mahiyette belge ve kayıtların bulunup bulunmadığının araştırılması, gerekli görüldüğü takdirde toplanan delillerle dosyanın bilirkişiye tevdiinin sağlanarak sanığın katılandan icra takibine konu ettiği tutarda alacağının olup olmadığının kesin olarak tespitinden sonra eylemin TCK'nın 159. maddesi kapsamında bir hukuki ilişkiye dayanan alacağı tahsil amacıyla dolandırıcılık suçu oluşturup oluşturmadığının tartışılmaması bozma nedenidir.*" (Y11CD-K:2017/1907).
-
+> "*...Sanığın aşamalarda değişmeyen ifadesinde, yaptıkları iş nedeniyle katılandan alacağı olduğunu savunması, katılanın ise sanıkla ortak iş yaptıklarını ancak herhangi bir borcu olmadığını belirtmesi, tanıkların da tarafların ortak iş yaptıklarını beyan etmeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, alacak iddiaları ile ilgili olarak sanığın ve katılanın birbirlerine karşı açmış oldukları hukuk davalarının olup olmadığının taraflara sorularak tespit edilmesi, sanığın alacağı olduğu yönündeki iddiasını doğrular mahiyette belge ve kayıtların bulunup bulunmadığının araştırılması, gerekli görüldüğü takdirde toplanan delillerle dosyanın bilirkişiye tevdiinin sağlanarak sanığın katılandan icra takibine konu ettiği tutarda alacağının olup olmadığının kesin olarak tespitinden sonra eylemin TCK'nın 159. maddesi kapsamında bir hukuki ilişkiye dayanan alacağı tahsil amacıyla dolandırıcılık suçu oluşturup oluşturmadığının tartışılmaması bozma nedenidir.*" (Y11CD-K:2017/1907).
 
 ## Dolandırıcılık Suçuna Teşebbüs
 
@@ -23836,16 +23690,15 @@ Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandır�
 
 Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-d bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 
@@ -23970,16 +23823,15 @@ Kamu kurum ve kuruluşlarının zararına olarak işlenen dolandırıcılık su�
 
 Kamu kurum ve kuruluşlarının zararına olarak işlenen nitelikli dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-e-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Zararına Nitelikli Dolandırıcılık Suçunun Unsurları
 
@@ -24350,11 +24202,9 @@ Kişilerin malları üzerinde usulsüz tasarruf suçunun cezası nedir? Kamulaş
 
 **Kişilerin malları üzerinde usulsüz tasarruf suçu**, 5237 sayılı TCK'nın 261. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kişilerin malları üzerinde usulsüz tasarruf
+> Kişilerin malları üzerinde usulsüz tasarruf
 
-
-Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
 ## Kişilerin Malları Üzerinde Usulsüz Tasarruf Suçunun Unsurları
 
@@ -24435,16 +24285,15 @@ Kooperatif dolandırıclığı suçu; yalnızca kooperatif yöneticileri tarafı
 
 Kooperatif dolandırıcılığı suçu, 5237 sayılı TCK'nın 158/1-h-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; **kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında**,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; **kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında**,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kooperatif Dolandırıcılığı Suçunun Unsurları
 
@@ -24888,12 +24737,11 @@ Market içerisinde yapılan alışveriş sırasında markette bulunan diğer ki�
 
 Marketten hırsızlık yapma suçunun cezası, TCK 142/2-h maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.142/2-h**
-
-(2) Suçun;
-
-h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
-
+> **TCK m.142/2-h**
+>
+> (2) Suçun;
+>
+> h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
 
 Özellikle belirtelim ki, marketlerin **eklentisi** mahiyetindeki depo, otopark vb. yerlerde hırsızlık suçunun işlenmesi halinde de fail hakkında 5237 sayılı TCK'nın 142/2-h maddesi hükümleri uygulanacaktır.
 
@@ -25028,16 +24876,15 @@ Sigorta dolandırıcılığı suçunun cezası, **4 yıldan 10 yıla kadar** hap
 
 *Sigorta dolandırıcılığı suçu*, TCK 158/1-k ve TCK 158/1-L bentlerinde nitelikli dolandırıcılık suçu olarak şu şekilde düzenlenmiştir:
 
-**TCK m.158/1**
-
-(1) Dolandırıcılık suçunun;
-
-k) Sigorta bedelini almak maksadıyla
-
-L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
+> **TCK m.158/1**
+>
+> (1) Dolandırıcılık suçunun;
+>
+> k) Sigorta bedelini almak maksadıyla
+>
+> L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
 
 ## Sigorta Dolandırıcılığı Suçunun Unsurları
 
@@ -25315,16 +25162,15 @@ Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin
 
 Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında işledikleri nitelikli dolandırıcılık suçu ve cezası, 5237 sayılı TCK'nın 158/1-h-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 TCK m.158/1-h'de düzenlenenen diğer bir suç olan kooperatif dolandırıcılığı suçu ayrı bir yazıda değerlendirildiğinden, bu yazımızda kooperatif dolandırıcılığı suçuna değinilmeyecektir.
 
@@ -25686,47 +25532,45 @@ Telefonla dolandırıcılık suçu, diğer bir deyişle **telefon dolandırıcı
 
 **1. Telefonla Basit Dolandırıcılık Suçu:** Telefon dolandırıcılığı suçunda sergilenen hareketlerin basit dolandırıcılık kapsamında kalması halinde fail TCK m.157 gereği basit dolandırıcılık suçu nedeniyle cezalandırılacaktır. Telefonla basit dolandırıcılık suçunun cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.157**
-
-1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
+> **TCK m.157**
+>
+> 1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
 
 **2. Telefonla Nitelikli Dolandırıcılık Suçu:** Telefonla dolandırıcılık suçunun aşağıdaki nitelikli dolandırıcılık fiilleri kapsamında kalması halinde fail  TCK m.158 gereği nitelikli dolandırıcılık suçunun cezasıyla cezalandırılacaktır. Telefonla nitelikli dolandırıcılık suçunun unsurları ve cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
-
-b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
-
-c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
-
-d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
-
-g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
-
-j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
-
-k) Sigorta bedelini almak maksadıyla,
-
-l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
+>
+> b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
+>
+> c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
+>
+> d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
+>
+> g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
+>
+> j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
+>
+> k) Sigorta bedelini almak maksadıyla,
+>
+> l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Telefonla Dolandırıcılık Suçunun Unsurları ve Örnekler
 
@@ -26969,14 +26813,13 @@ Sanığın eylemini internet ilanı vererek gerçekleştirmesi karşısında, ey
 
 İnternet ve sosyal medya üzerinden işlenen her türlü dolandırıcılık suçu, TCK m.158/1-f maddesine göre bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu hükümleri gereği cezalandırılacaktır:
 
-**TCK m.158/1-f**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
-
+> **TCK m.158/1-f**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
 
 ## Bilişim Yoluyla İnternet Üzerinden Nitelikli Dolandırıcılık Suçunun Unsurları
 
@@ -27832,24 +27675,23 @@ Sosyal medya veya internet üzerinden işlenen hakaret suçu iki farklı eylem b
 
 Hakaret suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka yöntemlerle de internet üzerinden işlenebilmektedir. İnternet üzerinden hakaret suçu işleyen kişi TCK m.125 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.125**
-
-(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
-
-(2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
-
-(3) Hakaret suçunun;
-
-a) Kamu görevlisine karşı görevinden dolayı,
-
-b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
-
-c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
-
-(4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
-
-(5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
-
+> **TCK m.125**
+>
+> (1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
+>
+> (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
+>
+> (3) Hakaret suçunun;
+>
+> a) Kamu görevlisine karşı görevinden dolayı,
+>
+> b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
+>
+> c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
+>
+> (4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
+>
+> (5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
 
 ## Hangi Sözlerle İnternetten Hakaret Suçu İşlenebilir?
 
@@ -27938,8 +27780,7 @@ Genel bir ceza hukuku kurumu olan haksız tahrik, hakaret suçunda özel bir şe
 
 Sosyal medya veya internet üzerinden hakaret suçunun kasten yaralama, tehdit, şantaj vb. **haksız bir fiile tepki olarak işlenmesi halinde** faile ceza verilmeyebilir:
 
-Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
-
+> Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
 
 ### İnternet Yoluyla Hakaret Suçunda Mağdurun Belirlenmesi (TCK m.126)
 
@@ -28092,24 +27933,23 @@ Sosyal medya veya internet üzerinden işlenen tehdit suçunun temel şekli; fai
 
 Tehdit suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü tehdit suçu TCK m.106 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.106**
-
-1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## İnternet Üzerinden Tehdit Suçunun Unsurları
 
@@ -28236,12 +28076,11 @@ Sosyal medya veya internet üzerinden işlenen şantaj suçu, facebook üzerinde
 
 Şantaj suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen şantaj suçu TCK m.107 hükümleri gereği cezalandırılmaktadır:
 
-**TCK m.107**
-
-(1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
-
-(2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
-
+> **TCK m.107**
+>
+> (1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
+>
+> (2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
 
 ## İnternet Üzerinden Şantaj Suçunun Unsurları
 
@@ -28391,12 +28230,11 @@ Sosyal medya veya internet üzerinden işlenen özel hayatın gizliliğini ihlal
 
 Özel hayatın gizliliğini ihlal suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet ve sosyal medya üzerinden işlenen her türlü özel hayatın gizliliğini ihlal suçu TCK m.134 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.134**
-
-(1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-(2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> (1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 ## İnternet Üzerinden Özel Hayatın Gizliliğini İhlal Suçunun Unsurları
 
@@ -28662,18 +28500,17 @@ Dosyanın incelenmesinde; olay gecesi yapılan isimsiz ihbar sonrasında kolluk 
 
 7258 sayılı kanunun 5. maddesi, yurtiçinde ve yurtdışında yasadışı bahis veya şans oyunu oynatılmasını, oynanmasına yer ve imkan sağlanmasını cezalandırmaktadır.
 
-**7258 sayılı Kanun m.5**
-
-a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
-
-b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
-
-c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
-
-ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
-
-d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
-
+> **7258 sayılı Kanun m.5**
+>
+> a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
+>
+> c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
 
 7258 sayılı kanunun 5. maddesine göre *yasadışı bahis suçu* ve kabahati teşkil eden fiiller şunlardır:
 
@@ -28700,8 +28537,7 @@ Türkiye'de spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis ve
 
 Yasadışı bahis oynatma suçlarına ilişkin soruşturmalarda şüphelilerin zilyetliğindeki yerlerde arama işlemi yapılmakta, arama neticesinde suçta kullanıldığı şüphesiyle elde edilen materyallere el konulmaktadır. Şüpheli veya sanığa ait bilgisayar, cep telefonu, tablet vb. araçlara el konulduğunda mutlaka uzman bir bilirkişi marifetiyle incelenmek suretiyle rapor hazırlanmalıdır:
 
-Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
-
+> Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
 
 **Yasadışı bahis oynatma suçunun cezası**,  üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıdır (7258 sayılı kanun m.5/1-a).
 
@@ -30032,38 +29868,37 @@ Denetimli serbestlik tedbiri, soruşturma aşamasında savcılık tarafından ka
 
 Uyuşturucu madde kullanma veya bulundurma suçlarında denetimli serbestlik tedbiri, 5237 sayılı TCK'nın 191/3. maddesinde düzenlenmiştir:
 
-**TCK m.191**
-
-1\) Kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran ya da uyuşturucu veya uyarıcı madde kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Bu suçtan dolayı başlatılan soruşturmada şüpheli hakkında 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 171 inci maddesindeki şartlar aranmaksızın, beş yıl süreyle kamu davasının açılmasının ertelenmesine karar verilir. Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır.(Ek cümle:28/3/2023-7445/18 md.) Erteleme kararı kolluk birimlerine de bildirilir.
-
-(3) (Değişik:28/3/2023-7445/18 md.) Erteleme süresi zarfında şüpheli hakkında asgari bir yıl süreyle denetimli serbestlik tedbiri uygulanır. Bu süre denetimli serbestlik müdürlüğünün teklifi üzerine veya resen Cumhuriyet savcısının kararı ile altışar aylık sürelerle en fazla iki yıl daha uzatılabilir. Hakkında denetimli serbestlik tedbiri verilen kişi, gerek görülmesi hâlinde denetimli serbestlik süresi içinde tedaviye tabi tutulabilir. Cumhuriyet savcısı, erteleme süresi zarfında uyuşturucu veya uyarıcı madde kullanıp kullanmadığını tespit etmek için yılda en az iki defa şüphelinin ilgili kuruma sevkine karar verir.
-
-(4) Kişinin, erteleme süresi zarfında;
-
-a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
-
-b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
-
-c) Uyuşturucu veya uyarıcı madde kullanması, hâlinde, hakkında kamu davası açılır.
-
-(5) Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.
-
-(6) Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez.
-
-(7) Şüpheli erteleme süresi zarfında dördüncü fıkrada belirtilen yükümlülüklere aykırı davranmadığı ve yasakları ihlal etmediği takdirde, hakkında kovuşturmaya yer olmadığı kararı verilir.
-
-(8) Bu Kanunun;
-
-a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
-
-b) 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.
-
-(9) Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır.
-
-(10) Birinci fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi hâlinde verilecek ceza yarı oranında artırılır.
-
+> **TCK m.191**
+>
+> 1\) Kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran ya da uyuşturucu veya uyarıcı madde kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Bu suçtan dolayı başlatılan soruşturmada şüpheli hakkında 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 171 inci maddesindeki şartlar aranmaksızın, beş yıl süreyle kamu davasının açılmasının ertelenmesine karar verilir. Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır.(Ek cümle:28/3/2023-7445/18 md.) Erteleme kararı kolluk birimlerine de bildirilir.
+>
+> (3) (Değişik:28/3/2023-7445/18 md.) Erteleme süresi zarfında şüpheli hakkında asgari bir yıl süreyle denetimli serbestlik tedbiri uygulanır. Bu süre denetimli serbestlik müdürlüğünün teklifi üzerine veya resen Cumhuriyet savcısının kararı ile altışar aylık sürelerle en fazla iki yıl daha uzatılabilir. Hakkında denetimli serbestlik tedbiri verilen kişi, gerek görülmesi hâlinde denetimli serbestlik süresi içinde tedaviye tabi tutulabilir. Cumhuriyet savcısı, erteleme süresi zarfında uyuşturucu veya uyarıcı madde kullanıp kullanmadığını tespit etmek için yılda en az iki defa şüphelinin ilgili kuruma sevkine karar verir.
+>
+> (4) Kişinin, erteleme süresi zarfında;
+>
+> a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
+>
+> b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
+>
+> c) Uyuşturucu veya uyarıcı madde kullanması, hâlinde, hakkında kamu davası açılır.
+>
+> (5) Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.
+>
+> (6) Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez.
+>
+> (7) Şüpheli erteleme süresi zarfında dördüncü fıkrada belirtilen yükümlülüklere aykırı davranmadığı ve yasakları ihlal etmediği takdirde, hakkında kovuşturmaya yer olmadığı kararı verilir.
+>
+> (8) Bu Kanunun;
+>
+> a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
+>
+> b) 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.
+>
+> (9) Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır.
+>
+> (10) Birinci fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi hâlinde verilecek ceza yarı oranında artırılır.
 
 ### Soruşturma Aşamasında Kamu Davası Açılmasının Ertelenmesi ve Denetimli Serbestlik Tedbiri
 
@@ -30293,22 +30128,21 @@ Esrar, eroin, kokain, metamfetamin vb. uyuşturucu maddelerin ticareti suçunun 
 
 Uyuşturucu veya uyarıcı madde imal ve ticareti suçu ve cezası 5237 sayılı TCK'nın 188. maddesinde düzenlenmiştir.  Uyuşturucu madde ticareti suçunun **üç veya daha fazla kişi tarafından birlikte işlenmesi** hali,  TCK'nın 188. maddesinin **5. fıkrasında** cezanın arttırılması nedeni olarak düzenlenmiştir:
 
-**Uyuşturucu veya Uyarıcı Madde İmal ve Ticareti Suçu**
-
-**TCK m.188**
-
-(1) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(2) Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye’de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.
-
-(3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,
-
-b) Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır.
-
-(5) Yukarıdaki fıkralarda gösterilen suçların, **üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında**, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.
-
+> **Uyuşturucu veya Uyarıcı Madde İmal ve Ticareti Suçu**
+>
+> **TCK m.188**
+>
+> (1) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (2) Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye’de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.
+>
+> (3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,
+>
+> b) Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır.
+>
+> (5) Yukarıdaki fıkralarda gösterilen suçların, **üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında**, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.
 
 ## Uyuşturucu Madde Ticareti Suçunun Üç veya Daha Fazla Kişi Tarafından İşlenmesi Halinde Ceza Arttırımı Şartları
 
@@ -30422,14 +30256,11 @@ Atom enerjisi ile patlamaya sebebiyet verme suçunun cezası nedir? Atom enerjis
 
 **Atom enerjisi ile patlamaya sebebiyet verme suçu**, 5237 sayılı TCK'nın 173. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
+> Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
 
+> Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
 
-Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
-
-
-(2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
 
 ## Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçunun Unsurları
 
@@ -30571,11 +30402,9 @@ TCK 195'te yer alan bulaşıcı hastalıklara ilişkin tedbirlere aykırı davra
 
 **Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma suçu**, 5237 sayılı TCK'nın 195. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
+> Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
 
-
-Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Bulaşıcı Hastalıklara İlişkin Tedbirlere Aykırı Davranma Suçunun Unsurları
 
@@ -30798,8 +30627,7 @@ Maddede somut tehlike objektif cezalandırma şartı olarak kabul edilmiştir. Y
 
 Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halinde genel güvenliği kasten tehlikeye sokma suçu oluşmaz:
 
-5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
-
+> 5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
 
 **Soyut tehlike suçu niteliğinde genel güvenliği kasten tehlikeye düşürme (TCK m.170/2):** Soyut tehlike suçları, fiiilin cezalandırılabilmesi için somut bir tehlikenin varlığının aranmadığı, kanundaki hareketin yapılmasının yeterli görüldüğü suçlardır. Bu fıkradaki suçun cezalandırılabilmesi için, kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlike yaratması şart değildir. TCK m.170/2'ye göre soyut tehlike yaratarak genel güvenliği kasten tehlikeye düşürme suçu şu şekilde oluşur:
 
@@ -30813,10 +30641,9 @@ Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halin
 
 **Molotof Kokteyli Atma (Patlayıcı Madde Kullanma):** Molotof kokteyli, benzin, fitil ve şişe kullanılarak herkes tarafından yapılabilecek patlayıcı bir maddedir. Herhangi bir yere molotof kokteyli atılması halinde, yangın meydana geldği takdirde, fail TCK m.170/1-c maddesi, yangın meydana gelmediği takdirde TCK m.170/2 gereği tehlike hali nedeniyle cezalandırılmalıdır.
 
-...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
-
-26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
-
+> ...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
+>
+> 26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
 
 ### Genel Güvenliği Tehlikeye Sokma ile Diğer Suçlar Arasında İçtima
 
@@ -30826,8 +30653,7 @@ Genel güvenliği tehlikeye düşürme suçu ile başka suçlar arasındaki bağ
 
 - Maçtan çıktıktan sonra silahla havaya ateş etme halinde genel güvenliği kasten tehlikeye sokma suçu (TCK m.170/1); "çık ulan öldüreceğim seni" diyerek bir kimsenin evinin önünde havaya ateş etme halinde ise, genel güvenliği kasten tehlikeye sokma suçuyla birlikte aynı zamanda silahla tehdit suçu oluşur. Tek fiil ile birden fazla suç meydana geldiğinden ve silahla tehdit suçunun cezası daha ağır olduğu için, fail, sadece silahla tehdit suçu nedeniyle cezalandırılır.
 
-Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
-
+> Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
 
 - Bir kimseyi silahla yaralamak istemesine rağmen, yaralama fiili teşebbüs aşamasında kalsa bile fail, kasten yaralamaya teşebbüs suçu nedeniyle cezalandırılır. Çünkü, genel güvenliği kasten tehlikeye düşürme tehlike suçunun cezası, kasten yaralamaya teşebbüs suçundan daha azdır.
 - Eşine kızıp evi yakan kişi, TCK m.170/1'deki genel güvenliği kasten tehlikeye sokma suçu nedeniyle değil, daha fazla cezayı gerektirem kasten mala zarar verme suçu nedeniyle (TCK m.152/2-a) cezalandırılmalıdır.
@@ -31110,11 +30936,9 @@ Gürültüye neden olma suçunun cezası nedir? Gürültü kirliliği veya gür�
 
 **Gürültüye neden olma suçu**, 5237 sayılı TCK'nın 183. maddesinde "Çevreye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gürültüye Neden Olma Suçu
+> Gürültüye Neden Olma Suçu
 
-
-Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Gürültüye Neden Olma Suçunun Unsurları
 
@@ -31249,11 +31073,9 @@ Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçunun cezası
 
 **Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçu**, 5237 sayılı TCK'nın 177. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+> Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
 
-
-Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Hayvanın Tehlike Yaratabilecek Şekilde Serbest Bırakılması Suçunun Unsurları
 
@@ -31354,20 +31176,19 @@ Sanığa ait bulunan ineğin aniden yola çıkması üzerine maddi hasarlı traf
 
 İmar kirliliği suçunu düzenleyen TCK'nın 184. maddesi şu şekildedir:
 
-TCK m.184
-
-(1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
-
-(5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
-
-(6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
-
+> TCK m.184
+>
+> (1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
+>
+> (5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
+>
+> (6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
 
 ## İmar Kirliliği Suçunun Unsurları Nelerdir?
 
@@ -31658,11 +31479,9 @@ Sanığın adına kayıtlı binanın önüne ruhsat almaksızın profil ayaklar 
 
 **İnşaat veya yıkımla ilgili emniyet kurallarına uymama suçu**, 5237 sayılı TCK'nın 176. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnşaat veya yıkımla ilgili emniyet kurallarına uymama
+> İnşaat veya yıkımla ilgili emniyet kurallarına uymama
 
-
-Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İnşaat veya Yıkımla İlgili Emniyet Kurallarına Uymama Suçunun Unsurları
 
@@ -31753,11 +31572,9 @@ Sanığın kendisine ait inşaatta bulunan mağdurun düşerek yaralanmasıyla s
 
 **İşaret ve engel koymama suçu**, 5237 sayılı TCK'nın 178. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İşaret ve engel koymama suçu
+> İşaret ve engel koymama suçu
 
-
-Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İşaret ve Engel Koymama Suçunun Unsurları
 
@@ -32213,20 +32030,15 @@ Radyasyon yayma suçunun cezası nedir? Radyasyon yayma suçunun unsurları nele
 
 **Radyasyon yayma suçu**, 5237 sayılı TCK'nın 172. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Radyasyon yayma suçu
+> Radyasyon yayma suçu
 
+> Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
 
+> (3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
 
-(2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
-
-
-(3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-
-(4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Radyasyon Yayma Suçunun Unsurları
 
@@ -33348,11 +33160,9 @@ TCK 194'te yer alan sağlık için tehlikeli madde temini suçunun cezası nedir
 
 **Sağlık için tehlikeli madde temini suçu**, 5237 sayılı TCK'nın 194. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Sağlık için tehlikeli madde temini suçu
+> Sağlık için tehlikeli madde temini suçu
 
-
-Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
-
+> Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
 
 ## Sağlık İçin Tehlikeli Madde Temini Suçunun Unsurları
 
@@ -33431,30 +33241,27 @@ Ulaşımının güven içinde akışını sağlamak için konulmuş her türlü 
 
 Trafik güvenliğini **kasten** tehlikeye düşürme suçu TCK m.179'da düzenlenmiştir:
 
-**TCK m.179**
-
-(1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
-
-(2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
-
+> **TCK m.179**
+>
+> (1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
+>
+> (2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
 
 Karayolları Trafik Kanunu'na (KTK) göre, 1 promilin üzerinde alkollü araç sevk ve idare eden sürücüler, TCK md.179’da belirlenen **kasten** trafik güvenliğini tehlikeye düşürme suçunu işlemiş olur (Karayolları Trafik Kanunu md.48/6).
 
-**Karayolları Trafik Kanunu m.48/6-7**
-
-Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
-
-Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
-
+> **Karayolları Trafik Kanunu m.48/6-7**
+>
+> Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
+>
+> Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
 
 Trafik güvenliğini **taksirle** tehlikeye sokma suçu; dikkat ve özen yükümlülüğüne aykırı bir davranışla işlenebilen bir suçtur:
 
-Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
-
-(1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
-
+> Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
+>
+> (1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
 
 ## Trafik Güvenliğini Tehlikeye Düşürme Suçunun Unsurları
 
@@ -33644,11 +33451,9 @@ TCK 196'da yer alan usulsüz ölü gömülmesi suçunun cezası nedir? Habersiz,
 
 **Usulsüz Ölü Gömülmesi Suçu**, 5237 sayılı TCK'nın 196. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Usulsüz Ölü Gömülmesi
+> Usulsüz Ölü Gömülmesi
 
-
-Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 ## Usulsüz Ölü Gömülmesi Suçunun Unsurları
 
@@ -33700,14 +33505,11 @@ Yiyeceklere, içeceklere ve sulara zehirli madde katma veya bozma suçunun cezas
 
 **Yiyecek, içecek ve suları bozma veya zehirli madde katma suçu**, 5237 sayılı TCK'nın 185. maddesinde "Kamunun Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde katma suçu
+> Zehirli madde katma suçu
 
+> Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
 
-Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
 ## Yiyecek, İçecek ve Suları Bozma veya Zehirli Madde Katma Suçunun Unsurları
 
@@ -33788,11 +33590,9 @@ Sanıklara atılı zehirli madde katma suçunun niteliği itibariyle suçtan do�
 
 **Zehirli madde imal ve ticareti suçu**, 5237 sayılı TCK'nın 193. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde imal ve ticareti suçu
+> Zehirli madde imal ve ticareti suçu
 
-
-Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Zehirli Madde İmal ve Ticareti Suçunun Unsurları
 
@@ -34511,11 +34311,9 @@ Adil yargılamayı etkilemeye teşebbüs suçunun cezası nedir? Bir davada veya
 
 **Adil yargılamayı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 288. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Adil yargılamayı etkilemeye teşebbüs suçu
+> Adil yargılamayı etkilemeye teşebbüs suçu
 
-
-Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
-
+> Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
 
 ## Adil Yargılamayı Etkilemeye Teşebbüs Suçunun Unsurları
 
@@ -34585,11 +34383,9 @@ Başkası yerine ceza infaz kurumuna veya tutukevine girme suçunun cezası nedi
 
 **Başkası yerine ceza infaz kurumuna veya tutukevine girme suçu**, 5237 sayılı TCK'nın 291. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Başkası yerine ceza infaz kurumuna veya tutukevine girme
+> Başkası yerine ceza infaz kurumuna veya tutukevine girme
 
-
-Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
 
 ## Başkası Yerine Ceza İnfaz Kurumuna veya Tutukevine Girme Suçunun Unsurları
 
@@ -35028,12 +34824,11 @@ Gerçeğe aykırı bilirkişilik veya tercümanlık suçunun cezası nedir? Mahk
 
 **Gerçeğe aykırı bilirkişilik veya tercümanlık suçu**, 5237 sayılı TCK'nın 276. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gerçeğe Aykırı Bilirkişilik veya Tercümanlık
-
-Madde 276 - (1) Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(2) Birinci fıkrada belirtilen kişi veya kurullar tarafından görevlendirilen tercümanın ifade veya belgeleri gerçeğe aykırı olarak tercüme etmesi halinde, birinci fıkra hükmü uygulanır.
-
+> Gerçeğe Aykırı Bilirkişilik veya Tercümanlık
+>
+> Madde 276 - (1) Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Birinci fıkrada belirtilen kişi veya kurullar tarafından görevlendirilen tercümanın ifade veya belgeleri gerçeğe aykırı olarak tercüme etmesi halinde, birinci fıkra hükmü uygulanır.
 
 ## Gerçeğe Aykırı Bilirkişilik veya Tercümanlık Suçunun Unsurları
 
@@ -35246,23 +35041,17 @@ Görev sırasında din hizmetlerini kötüye kullanma suçu cezası nedir? İmam
 
 **Görev sırasında din hizmetlerini kötüye kullanma suçu**, 5237 sayılı TCK'nın 219. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçu
+> Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçu
 
+> Madde 219- (1) İmam, hatip, vaiz, rahip, haham gibi dini reislerden biri vazifesini ifa sırasında alenen hükümet idaresini ve Devlet kanunlarını ve hükümet icraatını takbih ve tezyif ederse bir aydan bir seneye kadar hapis ve adlî para cezası ile cezalandırılır veya bunlardan birine hükmolunabilir.
 
-Madde 219- (1) İmam, hatip, vaiz, rahip, haham gibi dini reislerden biri vazifesini ifa sırasında alenen hükümet idaresini ve Devlet kanunlarını ve hükümet icraatını takbih ve tezyif ederse bir aydan bir seneye kadar hapis ve adlî para cezası ile cezalandırılır veya bunlardan birine hükmolunabilir.
+> (2) Yukarıdaki fıkrada gösterilen kimselerden biri işbu sıfattan bilistifade hükümetin idaresini ve kanun ve nizam ve emirleri ve dairelerden birine ait olan vazife ve salahiyeti takbih ve tezyife veya halkı kanunlara yahut hükümet emirlerini icraya veya memuru memuriyetinin vazifesi icabına karşı itaatsizliğe tahrik ve teşvik edecek olursa üç aydan iki seneye kadar hapse ve adlî para cezası ve müebbeden veya muvakkaten bilfiil o vazifeyi icradan ve onun menfaat ve aidatını almaktan memnuiyetine hükmolunur.
 
+> (3) Kendi sıfatlarından istifade ederek kanuna göre kazanılmış olan haklara muhalif iş ve sözlerde bulunmaya, bir kimseyi icbar ve ikna eden din reis ve memurları hakkında dahi baladaki fıkrada yazılı ceza tertip olunur.
 
-(2) Yukarıdaki fıkrada gösterilen kimselerden biri işbu sıfattan bilistifade hükümetin idaresini ve kanun ve nizam ve emirleri ve dairelerden birine ait olan vazife ve salahiyeti takbih ve tezyife veya halkı kanunlara yahut hükümet emirlerini icraya veya memuru memuriyetinin vazifesi icabına karşı itaatsizliğe tahrik ve teşvik edecek olursa üç aydan iki seneye kadar hapse ve adlî para cezası ve müebbeden veya muvakkaten bilfiil o vazifeyi icradan ve onun menfaat ve aidatını almaktan memnuiyetine hükmolunur.
+> (4) Bunlardan biri dini sıfatından istifade ederek, birinci fıkrada yazılı fiillerden başka bir cürüm işlerse altıda bir miktarı çoğaltılmak şartıyla o cürüm için kanunda yazılı olan ceza ile mahkûm olur.
 
-
-(3) Kendi sıfatlarından istifade ederek kanuna göre kazanılmış olan haklara muhalif iş ve sözlerde bulunmaya, bir kimseyi icbar ve ikna eden din reis ve memurları hakkında dahi baladaki fıkrada yazılı ceza tertip olunur.
-
-
-(4) Bunlardan biri dini sıfatından istifade ederek, birinci fıkrada yazılı fiillerden başka bir cürüm işlerse altıda bir miktarı çoğaltılmak şartıyla o cürüm için kanunda yazılı olan ceza ile mahkûm olur.
-
-
-(5) Şu kadar ki kanun işbu sıfatı esasen nazarı itibara almış ise cezayı çoğaltmaya mahal yoktur.
-
+> (5) Şu kadar ki kanun işbu sıfatı esasen nazarı itibara almış ise cezayı çoğaltmaya mahal yoktur.
 
 ## Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçunun Unsurları
 
@@ -35310,12 +35099,11 @@ Görevi Kötüye Kullanma Nedir? Görevi Kötüye Kullanma Suçunun Şartları, 
 
 **Görevi kötüye kullanma suçu,** kamu görevlisinin görevi kapsamındaki bir işi yapmaması, ihmal etmesi veya geciktirmesi suretiyle  görevinin gereklerine aykırı hareket etmesidir. Görevi kötüye kullanma suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.257**
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> **TCK m.257**
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 Kanun maddesindeki düzenlemeye göre *görevi kötüye kullanma suçu* iki farklı şekilde meydana gelebilir:
 
@@ -35824,14 +35612,11 @@ Hükümlü veya tutukluların ayaklanması suçunun cezası nedir? Hükümlü ve
 
 **Hükümlü veya tutukluların ayaklanması suçu**, 5237 sayılı TCK'nın 296. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hükümlü veya tutukluların ayaklanması
+> Hükümlü veya tutukluların ayaklanması
 
+> Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
 
-Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
-
-
-(2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
+> (2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
 
 ## Hükümlü veya Tutukluların Ayaklanması Suçunun Unsurları
 
@@ -35968,21 +35753,17 @@ Usulüne uygun bir şekilde hakim veya mahkemece verilmiş bir tutuklama kararı
 
 Şüpheli veya sanık hakkında yakalama kararı olsa bile, bu yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespit edilmesi gerekir. Yakalama kararı, tutukluluk veya hükümlülükten kaynaklanmıyorsa, kaçan kişi hakkında hükümlü veya tutuklunun kaçması suçu nedeniyle soruşturma ve kovuşturma yapılmaz.
 
-Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
-
+> Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
 
 Ancak, Yargıtay sanığın savunmasının alınmasına yönelik mahkeme tarafından verilmiş yakalama kararına dayanılarak yakalanan kişinin gözaltındayken kaçmasını tutuklu veya hükümlünün kaçması suçu olarak değerlendirmektedir:
 
-Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
-
+> Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
 
 Gözaltına alma, daha çok soruşturma aşamasında başvurulan bir koruma tedbiridir. Gözaltına alınan kişinin kaçması halinde tutuklu veya hükümlünün kaçması suçu hükümleri uygulanamaz. Çünkü, tutuklanma ihtimali yüksek olsa bile gözaltındaki kişi hakkında henüz bir tutuklama kararı mevcut değildir.
 
-Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
+> Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
 
-
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
 
 Adli kontrol veya hastanede gözlem altında bulunan kişilerin yükümlülükleri yerine getirmemesi veya ilgili kurumdan kaçması *firar suçu* olarak nitelendirilemez.
 
@@ -36588,44 +36369,31 @@ Sanığın İstanbul Kantinciler Esnaf Odası başkanı olduğu, suç tarihinde 
 
 Suç, 5237 sayılı TCK'nın 297. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnfaz kurumuna veya tutukevine yasak eşya sokmak
+> İnfaz kurumuna veya tutukevine yasak eşya sokmak
 
+> Madde 297 - (1) İnfaz kurumuna veya tutukevine silah, uyuşturucu veya uyarıcı madde veya elektronik haberleşme aracı sokan veya bulunduran kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Bu suçun konusunu oluşturan eşyanın, temin edilmesi veya bulundurulması ayrı bir suç oluşturduğu takdirde; fikri içtima hükümlerine göre belirlenecek ceza yarı oranında artırılır.
 
-Madde 297 - (1) İnfaz kurumuna veya tutukevine silah, uyuşturucu veya uyarıcı madde veya elektronik haberleşme aracı sokan veya bulunduran kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Bu suçun konusunu oluşturan eşyanın, temin edilmesi veya bulundurulması ayrı bir suç oluşturduğu takdirde; fikri içtima hükümlerine göre belirlenecek ceza yarı oranında artırılır.
+> (2) Birinci fıkra kapsamı dışında kalan;
 
+> a) Firarı kolaylaştırıcı her türlü alet ve malzemeyi,
 
-(2) Birinci fıkra kapsamı dışında kalan;
+> b) Her türlü saldırı ve savunma araçları ile yangın çıkarmaya yarayan malzemeyi,
 
+> c) Alkol içeren her türlü içeceği,
 
-a) Firarı kolaylaştırıcı her türlü alet ve malzemeyi,
+> d) Kumar oynanmasına olanak sağlayan eşya ve malzemeyi,
 
+> e) 188 inci maddede tanımlanan suçlar saklı kalmak üzere, yeşil reçeteye tabi ilaçları,
 
-b) Her türlü saldırı ve savunma araçları ile yangın çıkarmaya yarayan malzemeyi,
+> f) Kurum idaresince incelenmek üzere alınanlar hariç, mahkemelerce yasaklanmış veya suç örgütlerini temsil eden yayın, afiş, pankart, resim, sembol, işaret, doküman ve benzeri malzemeler ile örgütsel haberleşme araçlarını,
 
+> g) Yetkili makamlarca izin verilenler hariç, ses ve görüntü almaya yarayan araçları,
 
-c) Alkol içeren her türlü içeceği,
+> ceza infaz kurumuna veya tutukevine sokan, buralarda bulunduran veya kullanan kişi bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
+> (3) Bir ve ikinci fıkralarda tanımlanan suçların hükümlü veya tutukluların muhafazasıyla görevli kişiler tarafından işlenmesi halinde, verilecek ceza bir kat artırılır.
 
-d) Kumar oynanmasına olanak sağlayan eşya ve malzemeyi,
-
-
-e) 188 inci maddede tanımlanan suçlar saklı kalmak üzere, yeşil reçeteye tabi ilaçları,
-
-
-f) Kurum idaresince incelenmek üzere alınanlar hariç, mahkemelerce yasaklanmış veya suç örgütlerini temsil eden yayın, afiş, pankart, resim, sembol, işaret, doküman ve benzeri malzemeler ile örgütsel haberleşme araçlarını,
-
-
-g) Yetkili makamlarca izin verilenler hariç, ses ve görüntü almaya yarayan araçları,
-
-
-ceza infaz kurumuna veya tutukevine sokan, buralarda bulunduran veya kullanan kişi bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Bir ve ikinci fıkralarda tanımlanan suçların hükümlü veya tutukluların muhafazasıyla görevli kişiler tarafından işlenmesi halinde, verilecek ceza bir kat artırılır.
-
-
-(4) Bir ve ikinci fıkralarda tanımlanan suçların konusunu oluşturan eşyayı yanında bulunduran veya kullanan hükümlü veya tutuklu, bunu kimden ve ne suretle elde ettiği hususunda bilgi verirse, verilecek ceza yarı oranında indirilir.
-
+> (4) Bir ve ikinci fıkralarda tanımlanan suçların konusunu oluşturan eşyayı yanında bulunduran veya kullanan hükümlü veya tutuklu, bunu kimden ve ne suretle elde ettiği hususunda bilgi verirse, verilecek ceza yarı oranında indirilir.
 
 ## İnfaz Kurumuna veya Tutukevine Yasak Eşya Sokmak Suçunun Unsurları
 
@@ -36788,16 +36556,15 @@ TCK md.250’de düzenlenen irtikap suçu, seçimlik hareketli bir suç olup kam
 
 İrtikap suçu ve cezası, 5237 sayılı TCK'nın 250. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m. 250**
-
-(1) Görevinin sağladığı nüfuzu kötüye kullanmak suretiyle kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi icbar eden kamu görevlisi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Kamu görevlisinin haksız tutum ve davranışları karşısında, kişinin haklı bir işinin gereği gibi, hiç veya en azından vaktinde görülmeyeceği endişesiyle, kendisini mecbur hissederek, kamu görevlisine veya yönlendireceği kişiye menfaat temin etmiş olması halinde, icbarın varlığı kabul edilir.
-
-(2) Görevinin sağladığı güveni kötüye kullanmak suretiyle gerçekleştirdiği hileli davranışlarla, kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi ikna eden kamu görevlisi, üç yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(3) İkinci fıkrada tanımlanan suçun kişinin hatasından yararlanarak işlenmiş olması halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
-
-(4) İrtikap edilen menfaatin değeri ve mağdurun ekonomik durumu göz önünde bulundurularak, yukarıdaki fıkralara göre verilecek ceza yarısına kadar indirilebilir.
-
+> **TCK m. 250**
+>
+> (1) Görevinin sağladığı nüfuzu kötüye kullanmak suretiyle kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi icbar eden kamu görevlisi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Kamu görevlisinin haksız tutum ve davranışları karşısında, kişinin haklı bir işinin gereği gibi, hiç veya en azından vaktinde görülmeyeceği endişesiyle, kendisini mecbur hissederek, kamu görevlisine veya yönlendireceği kişiye menfaat temin etmiş olması halinde, icbarın varlığı kabul edilir.
+>
+> (2) Görevinin sağladığı güveni kötüye kullanmak suretiyle gerçekleştirdiği hileli davranışlarla, kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi ikna eden kamu görevlisi, üç yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) İkinci fıkrada tanımlanan suçun kişinin hatasından yararlanarak işlenmiş olması halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (4) İrtikap edilen menfaatin değeri ve mağdurun ekonomik durumu göz önünde bulundurularak, yukarıdaki fıkralara göre verilecek ceza yarısına kadar indirilebilir.
 
 ## İrtikap Suçu Şikayet Süresi ve Dava Zamanaşımı
 
@@ -37000,11 +36767,9 @@ Kamu görevine ait araç ve gereçleri suçta kullanma suçunun cezası nedir? G
 
 **Kamu görevine ait araç ve gereçleri suçta kullanma suçu**, 5237 sayılı TCK'nın 266. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevine ait araç ve gereçleri suçta kullanma
+> Kamu görevine ait araç ve gereçleri suçta kullanma
 
-
-Madde 266 - (1) Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisi hakkında, ilgili suçun tanımında kamu görevlisi sıfatı esasen göz önünde bulundurulmamış ise, verilecek ceza üçte biri oranında artırılır.
-
+> Madde 266 - (1) Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisi hakkında, ilgili suçun tanımında kamu görevlisi sıfatı esasen göz önünde bulundurulmamış ise, verilecek ceza üçte biri oranında artırılır.
 
 ## Kamu Görevine Ait Araç ve Gereçleri Suçta Kullanma Suçunun Unsurları
 
@@ -37077,14 +36842,11 @@ Kamu görevinin terki veya yapılmaması suçunun cezası nedir? Kamu görevinin
 
 **Kamu görevinin terki veya yapılmaması suçu**, 5237 sayılı TCK'nın 260. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevinin terki veya yapılmaması
+> Kamu görevinin terki veya yapılmaması
 
+> Madde 260 - 1) Hukuka aykırı olarak ve toplu biçimde, görevlerini terk eden, görevlerine gelmeyen, görevlerini geçici de olsa kısmen veya tamamen yapmayan veya yavaşlatan kamu görevlilerinin her biri hakkında üç aydan bir yıla kadar hapis cezası verilir. Kamu görevlisi sayısının üçten fazla olmaması halinde cezaya hükmolunmaz.
 
-Madde 260 - 1) Hukuka aykırı olarak ve toplu biçimde, görevlerini terk eden, görevlerine gelmeyen, görevlerini geçici de olsa kısmen veya tamamen yapmayan veya yavaşlatan kamu görevlilerinin her biri hakkında üç aydan bir yıla kadar hapis cezası verilir. Kamu görevlisi sayısının üçten fazla olmaması halinde cezaya hükmolunmaz.
-
-
-(2) Kamu görevlilerinin mesleki ve sosyal hakları ile ilgili olarak, hizmeti aksatmayacak biçimde, geçici ve kısa süreli iş bırakmaları veya yavaşlatmaları halinde, verilecek cezada indirim yapılabileceği gibi, ceza da verilmeyebilir.
-
+> (2) Kamu görevlilerinin mesleki ve sosyal hakları ile ilgili olarak, hizmeti aksatmayacak biçimde, geçici ve kısa süreli iş bırakmaları veya yavaşlatmaları halinde, verilecek cezada indirim yapılabileceği gibi, ceza da verilmeyebilir.
 
 ## Kamu Görevinin Terki veya Yapılmaması Suçunun Unsurları
 
@@ -37147,11 +36909,9 @@ Kamu görevinin usulsüz olarak üstlenilmesi suçunun cezası nedir? Kendini po
 
 Kamu görevinin usulsüz olarak üstlenilmesi suçu 5237 sayılı TCK'nın 262. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevinin usulsüz olarak üstlenilmesi
+> Kamu görevinin usulsüz olarak üstlenilmesi
 
-
-Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
 
 ## Kamu Görevinin Usulsüz Olarak Üstlenilmesi Suçunun Unsurları
 
@@ -37286,11 +37046,9 @@ Kamu görevlisinin ticareti suçunun cezası nedir? Memurun ticareti suçunun ce
 
 **Kamu görevlisinin ticareti suçu**, 5237 sayılı TCK'nın 259. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevlisinin ticareti
+> Kamu görevlisinin ticareti
 
-
-Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Kamu Görevlisinin Ticareti Suçunun Unsurları
 
@@ -37377,8 +37135,7 @@ Hükümlüler açısından TCK'nın 294/2. maddesinde düzenlenen hükümlünün
 
 Gözaltına alınan kişinin kendisinin kolluğun gözetimi altındayken kaçması herhangi bir suç teşkil etmez. Gözaltındaki kişinin kendi çabası ile kaçması kanunda suç olarak tanımlanmamıştır. Ancak, kaçma fiiline bir kimse yardım ettiği takdirde gözaltına alınan kaçmasına imkan sağlama suçu oluşur.
 
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
 
 Tutuklu veya hükümlünün; kolluğun, adli veya idari merciilerin egemenliği altındayken kendi çabası ile kaçması halinde tutuklu veya hükümlünün kaçması suçu unsurları oluşur.
 
@@ -37478,20 +37235,15 @@ Muhafaza görevini kötüye kullanma suçunun cezası nedir? Hacizli, rehinli ve
 
 **Muhafaza görevini kötüye kullanma suçu**, diğer bir deyişle yedieminlik görevini suistimal; 5237 sayılı TCK'nın 289. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Muhafaza görevini kötüye kullanma
+> Muhafaza görevini kötüye kullanma
 
+> Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
 
-Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
+> (2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
 
+> (3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
 
-(2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
-
-
-(3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
-
-
-(4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Muhafaza Görevini Kötüye Kullanma Suçunun Unsurları
 
@@ -37682,17 +37434,13 @@ Muhafızın görevini kötüye kullanması suçu suçunun cezası nedir? Gözalt
 
 **Muhafızın görevini kötüye kullanması suçu**, 5237 sayılı TCK'nın 295. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Muhafızın görevini kötüye kullanması
+> Muhafızın görevini kötüye kullanması
 
+> Madde 295 - (1) Gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile görevli kişilerin, görevlerinin gereklerine aykırı hareket etmeleri halinde, görevi kötüye kullanma suçuna ilişkin hükümler uygulanır.
 
-Madde 295 - (1) Gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile görevli kişilerin, görevlerinin gereklerine aykırı hareket etmeleri halinde, görevi kötüye kullanma suçuna ilişkin hükümler uygulanır.
+> (2) Muhafaza veya nakli ile görevli olan kimse, görevinin gereklerine aykırı olarak gözaltına alınan, tutuklu veya hükümlünün bulunduğu yerden geçici bir süreyle uzaklaşmasına izin verirse; altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) Muhafaza veya nakli ile görevli olan kimse, görevinin gereklerine aykırı olarak gözaltına alınan, tutuklu veya hükümlünün bulunduğu yerden geçici bir süreyle uzaklaşmasına izin verirse; altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Gözaltına alınan, tutuklu veya hükümlünün bu fırsattan yararlanarak kaçması halinde, kaçmaya kasten imkan sağlama suçuna ilişkin hükümler uygulanır.
-
+> (3) Gözaltına alınan, tutuklu veya hükümlünün bu fırsattan yararlanarak kaçması halinde, kaçmaya kasten imkan sağlama suçuna ilişkin hükümler uygulanır.
 
 ## Muhafızın Görevini Kötüye Kullanması Suçunun Unsurları
 
@@ -37960,14 +37708,11 @@ Resmen teslim olunan mala elkonulması ve bozulması suçunun cezası nedir? Tes
 
 **Resmen teslim olunan mala elkonulması ve bozulması suçu**, 5237 sayılı TCK'nın 290. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Resmen teslim olunan mala elkonulması ve bozulması suçu
+> Resmen teslim olunan mala elkonulması ve bozulması suçu
 
+> Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
-
+> (2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
 
 ## Resmen Teslim Olunan Mala Elkonulması ve Bozulması Suçunun Unsurları
 
@@ -38086,36 +37831,35 @@ Kamu görevlisinin görevinin gereklerine uygun davranması için kişilerden ke
 
 Rüşvet suçu ve cezası, 5237 sayılı TCK'nın 252. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.252**
-
-(1) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, bir kamu görevlisine veya göstereceği bir başka kişiye menfaat sağlayan kişi, dört yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, kendisine veya göstereceği bir başka kişiye menfaat sağlayan kamu görevlisi de birinci fıkrada belirtilen ceza ile cezalandırılır.
-
-(3) Rüşvet konusunda anlaşmaya varılması halinde, suç tamamlanmış gibi cezaya hükmolunur.
-
-(4) Kamu görevlisinin rüşvet talebinde bulunması ve fakat bunun kişi tarafından kabul edilmemesi ya da kişinin kamu görevlisine menfaat temini konusunda teklif veya vaatte bulunması ve fakat bunun kamu görevlisi tarafından kabul edilmemesi hâllerinde fail hakkında, birinci ve ikinci fıkra hükümlerine göre verilecek ceza yarı oranında indirilir.
-
-(5) Rüşvet teklif veya talebinin karşı tarafa iletilmesi, rüşvet anlaşmasının sağlanması veya rüşvetin temini hususlarında aracılık eden kişi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
-
-(6) Rüşvet ilişkisinde dolaylı olarak kendisine menfaat sağlanan üçüncü kişi veya tüzel kişinin menfaati kabul eden yetkilisi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
-
-(7) Rüşvet alan veya talebinde bulunan ya da bu konuda anlaşmaya varan kişinin; yargı görevi yapan, hakem, bilirkişi, noter veya yeminli mali müşavir olması halinde, verilecek ceza üçte birden yarısına kadar artırılır.
-
-(8) Bu madde hükümleri;
-
-a) Kamu kurumu niteliğindeki meslek kuruluşları,
-
-b) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının iştirakiyle kurulmuş şirketler,
-
-c) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının bünyesinde faaliyet icra eden vakıflar,
-
-d) Kamu yararına çalışan dernekler,
-
-e) Kooperatifler,
-
-f) Halka açık anonim şirketler, adına hareket eden kişilere, kamu görevlisi sıfatını taşıyıp taşımadıklarına bakılmaksızın, görevlerinin ifasıyla ilgili bir işin yapılması veya yapılmaması amacıyla doğrudan veya aracılar vasıtasıyla, menfaat temin, teklif veya vaat edilmesi; bu kişiler tarafından talep veya kabul edilmesi; bunlara aracılık edilmesi; bu ilişki dolayısıyla bir başkasına menfaat temin edilmesi halinde de uygulanır.
-
+> **TCK m.252**
+>
+> (1) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, bir kamu görevlisine veya göstereceği bir başka kişiye menfaat sağlayan kişi, dört yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, kendisine veya göstereceği bir başka kişiye menfaat sağlayan kamu görevlisi de birinci fıkrada belirtilen ceza ile cezalandırılır.
+>
+> (3) Rüşvet konusunda anlaşmaya varılması halinde, suç tamamlanmış gibi cezaya hükmolunur.
+>
+> (4) Kamu görevlisinin rüşvet talebinde bulunması ve fakat bunun kişi tarafından kabul edilmemesi ya da kişinin kamu görevlisine menfaat temini konusunda teklif veya vaatte bulunması ve fakat bunun kamu görevlisi tarafından kabul edilmemesi hâllerinde fail hakkında, birinci ve ikinci fıkra hükümlerine göre verilecek ceza yarı oranında indirilir.
+>
+> (5) Rüşvet teklif veya talebinin karşı tarafa iletilmesi, rüşvet anlaşmasının sağlanması veya rüşvetin temini hususlarında aracılık eden kişi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
+>
+> (6) Rüşvet ilişkisinde dolaylı olarak kendisine menfaat sağlanan üçüncü kişi veya tüzel kişinin menfaati kabul eden yetkilisi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
+>
+> (7) Rüşvet alan veya talebinde bulunan ya da bu konuda anlaşmaya varan kişinin; yargı görevi yapan, hakem, bilirkişi, noter veya yeminli mali müşavir olması halinde, verilecek ceza üçte birden yarısına kadar artırılır.
+>
+> (8) Bu madde hükümleri;
+>
+> a) Kamu kurumu niteliğindeki meslek kuruluşları,
+>
+> b) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının iştirakiyle kurulmuş şirketler,
+>
+> c) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının bünyesinde faaliyet icra eden vakıflar,
+>
+> d) Kamu yararına çalışan dernekler,
+>
+> e) Kooperatifler,
+>
+> f) Halka açık anonim şirketler, adına hareket eden kişilere, kamu görevlisi sıfatını taşıyıp taşımadıklarına bakılmaksızın, görevlerinin ifasıyla ilgili bir işin yapılması veya yapılmaması amacıyla doğrudan veya aracılar vasıtasıyla, menfaat temin, teklif veya vaat edilmesi; bu kişiler tarafından talep veya kabul edilmesi; bunlara aracılık edilmesi; bu ilişki dolayısıyla bir başkasına menfaat temin edilmesi halinde de uygulanır.
 
 ## Rüşvet Alma Suçu ve Cezası
 
@@ -38937,20 +38681,15 @@ Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu cezası nedir? Tutuk
 
 **Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu**, 5237 sayılı TCK'nın 284. maddesinde şu şekilde düzenlenmiştir:
 
-Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
+> Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
 
+> Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
+> (2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
 
+> (3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
-(2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-
-(3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-
-(4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
-
+> (4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
 
 ## Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme Suçunun Unsurları
 
@@ -39194,17 +38933,13 @@ Yalan yere yemin suçu suçunun cezası nedir? Hukuk davalarında yalan yere yem
 
 **Yalan yere yemin suçu**, 5237 sayılı TCK'nın 275. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yalan yere yemin
+> Yalan yere yemin
 
+> Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
+> (2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
 
-
-(2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
-
-
-(3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
-
+> (3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
 
 ## Yalan Yere Yemin Suçunun Unsurları
 
@@ -39277,14 +39012,11 @@ Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçun
 
 **Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 277. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
+> Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
 
+> Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
 
-Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
-
-
-(2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
-
+> (2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
 
 ## Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs Suçunun Unsurları
 
@@ -39421,14 +39153,13 @@ Zimmet suçu, ancak kamu görevlisi (devlet memuru, avukat, bilirkişi vs.) tara
 
 Zimmet suçu ve cezası, 5237 sayılı TCK'nın 247. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.247**
-
-(1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-(3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
-
+> **TCK m.247**
+>
+> (1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+>
+> (3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
 
 TCK md.247'de düzenlenen zimmet suçu; rüşvet suçu (TCK md.252), irtikap suçu (TCK md.250) ve görevi kötüye kullanma suçu (TCK md.257) ile karıştırılmamalıdır.
 
@@ -39653,11 +39384,9 @@ Zor kullanma yetkisine ilişkin sınırın aşılması suçunun cezası nedir? J
 
 **Zor kullanma yetkisine ilişkin sınırın aşılması suçu**; 5237 sayılı TCK'nın 256. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
+> Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
 
-
-Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Zor Kullanma Yetkisine İlişkin Sınırın Aşılması Suçunun Unsurları
 
@@ -39872,14 +39601,11 @@ Polis memuru olarak görev yapan sanığın, yapılan ihbar üzerine olay yerine
 
 **Özel işaret ve kıyafetleri usulsüz kullanma suçu**, 5237 sayılı TCK'nın 264. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Özel işaret ve kıyafetleri usulsüz kullanma
+> Özel işaret ve kıyafetleri usulsüz kullanma
 
+> Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
-
+> (2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
 
 ## Özel İşaret ve Kıyafetleri Usulsüz Kullanma Suçunun Unsurları
 
@@ -39911,8 +39637,7 @@ Uzlaşma, suç isnadı altındaki şahıs ile suçun mağduru olan şahsın bir 
 
 Özel işaret ve kıyafetleri usulsüz kullanma suçu, önödeme kapsamında olan suçlardandır.
 
-Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
-
+> Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
 
 ### Görevli Mahkeme
 
@@ -40855,14 +40580,11 @@ Askeri yasak bölgelere girme suçunun cezası nedir? TCK 332. madde metni, dava
 
 **Askerî yasak bölgelere girme suçu**, 5237 sayılı TCK'nın 332. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî Yasak Bölgelere Girme
+> Askerî Yasak Bölgelere Girme
 
+> Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Askeri Yasak Bölgelere Girme Suçunun Unsurları
 
@@ -40912,17 +40634,13 @@ Askerleri itaatsizliğe teşvik suçunun cezası nedir? TCK 319. madde metni, da
 
 **Askerleri itaatsizliğe teşvik suçu**, 5237 sayılı TCK'nın 319. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerleri İtaatsizliğe Teşvik Suçu
+> Askerleri İtaatsizliğe Teşvik Suçu
 
+> Madde 319 - (1) Askerleri veya askerî idareye bağlı olarak görev yapan diğer kişileri kanunlara karşı itaatsizliğe veya yeminlerini bozmaya veya askerî disiplini veya askerlik hizmetine ilişkin görevlerini ihlale yönelten ve tahrik edenler ile kanunlara, yeminlere veya disiplin veya diğer görevlere aykırı hareketleri askerler önünde öven veya iyi gördüğünü söyleyen kimselere, bir yıldan üç yıla kadar hapis cezası verilir.
 
-Madde 319 - (1) Askerleri veya askerî idareye bağlı olarak görev yapan diğer kişileri kanunlara karşı itaatsizliğe veya yeminlerini bozmaya veya askerî disiplini veya askerlik hizmetine ilişkin görevlerini ihlale yönelten ve tahrik edenler ile kanunlara, yeminlere veya disiplin veya diğer görevlere aykırı hareketleri askerler önünde öven veya iyi gördüğünü söyleyen kimselere, bir yıldan üç yıla kadar hapis cezası verilir.
+> (2) Fiil, aleni olarak işlenmişse iki yıldan beş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, aleni olarak işlenmişse iki yıldan beş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, savaş zamanında işlenmiş ise ceza bir katı oranında artırılır.
-
+> (3) Fiil, savaş zamanında işlenmiş ise ceza bir katı oranında artırılır.
 
 ## Askerleri İtaatsizliğe Teşvik Suçunun Unsurları
 
@@ -40966,14 +40684,11 @@ Askeri Komutanlıkların Gasbı suçunun cezası nedir? TCK 317. madde metni, za
 
 **Askerî Komutanlıkların Gasbı Suçu**, 5237 sayılı TCK'nın 317. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî Komutanlıkların Gasbı
+> Askerî Komutanlıkların Gasbı
 
+> Madde 317 - (1) Kanunen yetkili olmadıkları veya Devlet tarafından memur edilmedikleri halde, bir asker kıtasının veya donanmasının veya savaş gemisinin veya savaş hava filosunun veya bir kale veya müstahkem mevkiin veya bir asker üssün veya tesisin, bir liman veya şehrin komutasını alanlara müebbet hapis cezası verilir.
 
-Madde 317 - (1) Kanunen yetkili olmadıkları veya Devlet tarafından memur edilmedikleri halde, bir asker kıtasının veya donanmasının veya savaş gemisinin veya savaş hava filosunun veya bir kale veya müstahkem mevkiin veya bir asker üssün veya tesisin, bir liman veya şehrin komutasını alanlara müebbet hapis cezası verilir.
-
-
-(2) Kanunen yetkili olmaları veya Devlet tarafından görevlendirilmeleri suretiyle yukarıda gösterilen yerlerin komutanı bulunanlardan, yetkili makamlarca komutanlığı terk etmeleri için verilen emirlere uymayanlara da aynı ceza verilir.
-
+> (2) Kanunen yetkili olmaları veya Devlet tarafından görevlendirilmeleri suretiyle yukarıda gösterilen yerlerin komutanı bulunanlardan, yetkili makamlarca komutanlığı terk etmeleri için verilen emirlere uymayanlara da aynı ceza verilir.
 
 ## Askerî Komutanlıkların Gasbı Suçunun Unsurları
 
@@ -41001,35 +40716,25 @@ Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma suç
 
 **Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma suçu**, 5237 sayılı TCK'nın 307. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma
+> Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma
 
+> Madde 305 - (1) Devletin silahlı kuvvetlerine ait olan veya hizmetine verilmiş bulunan kara, deniz ve hava ulaşım araçlarını, yolları, müesseseleri, depoları ve diğer askerî tesisleri, bunlar henüz tamamlanmamış bulunsalar bile, kısmen veya tamamen tahrip eden veya geçici bir süre için olsa bile kullanılmayacak hale getiren kişiye, altı yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 305 - (1) Devletin silahlı kuvvetlerine ait olan veya hizmetine verilmiş bulunan kara, deniz ve hava ulaşım araçlarını, yolları, müesseseleri, depoları ve diğer askerî tesisleri, bunlar henüz tamamlanmamış bulunsalar bile, kısmen veya tamamen tahrip eden veya geçici bir süre için olsa bile kullanılmayacak hale getiren kişiye, altı yıldan oniki yıla kadar hapis cezası verilir.
+> (2) Suçun;
 
+> a) Türkiye ile savaş halinde bulunan bir devletin çıkarı için işlenmiş olması,
 
-(2) Suçun;
+> b) Devletin savaş hazırlıklarını veya savaş kudret ve yeteneğini veya askerî hareketlerini tehlikeye koymuş olması, Halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
+> (3) Tahrip veya kullanılamaz hale gelme, birinci fıkrada belirtilen bina, tesis veya eşyayı elinde bulunduran veya korumak ve gözetlemekle yükümlü olan kimsenin taksiri sonucunda meydana gelmiş veya bu nedenle suçun işlenmesi kolaylaşmış ise, bu kişi hakkında bir yıldan beş yıla kadar hapis cezasına hükmolunur.
 
-a) Türkiye ile savaş halinde bulunan bir devletin çıkarı için işlenmiş olması,
+> (4) Savaş zamanında Türkiye Devleti zararına olmak üzere, düşman askerî hareketlerini kolaylaştırmak veya Türkiye Devletinin askerî hareketlerine zarar vermek maksadıyla yabancıyla anlaşan veya anlaşma olmasa da aynı sonuçları meydana getirmeye yönelik fiilleri işleyen kişiye on yıldan onbeş yıla kadar hapis cezası verilir.
 
+> (5) Dördüncü fıkrada tanımlanan fiil sonucunda, düşman askerî hareketleri fiilen kolaylaşmış veya Türk Devletinin askerî hareketleri zarar görmüş ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
-b) Devletin savaş hazırlıklarını veya savaş kudret ve yeteneğini veya askerî hareketlerini tehlikeye koymuş olması, Halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
+> (6) Dört ve beşinci fıkralarda yazılı suçları işleyen kimse ile anlaşan yabancıya da aynı ceza verilir.
 
-
-(3) Tahrip veya kullanılamaz hale gelme, birinci fıkrada belirtilen bina, tesis veya eşyayı elinde bulunduran veya korumak ve gözetlemekle yükümlü olan kimsenin taksiri sonucunda meydana gelmiş veya bu nedenle suçun işlenmesi kolaylaşmış ise, bu kişi hakkında bir yıldan beş yıla kadar hapis cezasına hükmolunur.
-
-
-(4) Savaş zamanında Türkiye Devleti zararına olmak üzere, düşman askerî hareketlerini kolaylaştırmak veya Türkiye Devletinin askerî hareketlerine zarar vermek maksadıyla yabancıyla anlaşan veya anlaşma olmasa da aynı sonuçları meydana getirmeye yönelik fiilleri işleyen kişiye on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(5) Dördüncü fıkrada tanımlanan fiil sonucunda, düşman askerî hareketleri fiilen kolaylaşmış veya Türk Devletinin askerî hareketleri zarar görmüş ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
-
-(6) Dört ve beşinci fıkralarda yazılı suçları işleyen kimse ile anlaşan yabancıya da aynı ceza verilir.
-
-
-(7) Yukarıdaki fıkralarda yazılı fiillerin Türkiye Devleti ile aralarında savaş için ittifak veya iştirak olan devlet zararına olarak Türkiye'de işlenmesi halinde de bu madde hükümleri uygulanır.
-
+> (7) Yukarıdaki fıkralarda yazılı fiillerin Türkiye Devleti ile aralarında savaş için ittifak veya iştirak olan devlet zararına olarak Türkiye'de işlenmesi halinde de bu madde hükümleri uygulanır.
 
 ## Askerî Tesisleri Tahrip ve Düşman Askerî Hareketleri Yararına Anlaşma Suçunun Unsurları
 
@@ -41084,26 +40789,25 @@ Mustafa Kemal Atatürk aleyhine işlenen tüm suçlar, özel bir kanun olan 5816
 
 Atatürk'e hakaret suçu en çok internetten sosyal medya (twitter, facebook, instagram vb.) üzerinden işlenmektedir.
 
-**5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
-
-Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
-
-cezalandırılır.
-
-Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
-
-kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
-
-Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
-
-Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
-
-umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
-
-Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
-
-verilecek ceza bir misli artırılır.
-
+> **5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
+>
+> Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
+>
+> cezalandırılır.
+>
+> Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
+>
+> kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
+>
+> Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
+>
+> Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
+>
+> umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
+>
+> Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
+>
+> verilecek ceza bir misli artırılır.
 
 ## Atatürk'ün Hatırasına Hakaret Suçu ve Cezası
 
@@ -41226,14 +40930,13 @@ Cumhurbaşkanına hakaret suçu nedeniyle kovuşturma yapılması Adalet Bakanl�
 
 Cumhurbaşkanına hakaret suçu, 5237 sayılı TCK'nın 299. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.299**
-
-(1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
-
-(3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> **TCK m.299**
+>
+> (1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
+>
+> (3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Cumhurbaşkanına Hakaret Suçunun Unsurları
 
@@ -41501,14 +41204,11 @@ Cumhurbaşkanına suikast ve fiilî saldırı (tehdit, yaralama, şantaj, özel 
 
 **Cumhurbaşkanına suikast ve fiili saldırı suçu**, 5237 sayılı TCK'nın 310. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Cumhurbaşkanına suikast ve fiilî saldırı
+> Cumhurbaşkanına suikast ve fiilî saldırı
 
+> Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
 
-Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
-
-
-(2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
-
+> (2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
 
 ## Cumhurbaşkanına Suikast ve Fiili Saldırı (Tehdit, Yaralama vb.) Suçunun Unsurları
 
@@ -41918,14 +41618,11 @@ Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçunun cezası nedir
 
 **Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçu**, 5237 sayılı TCK'nın 339. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devlet güvenliği ile ilgili belgeleri elinde bulundurma
+> Devlet güvenliği ile ilgili belgeleri elinde bulundurma
 
+> Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Devlet Güvenliği ile İlgili Belgeleri Elinde Bulundurma Suçunun Unsurları
 
@@ -41959,20 +41656,15 @@ Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik suçunun cez
 
 **Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik Suçu**, 5237 sayılı TCK'nın 333. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik
+> Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik
 
+> Madde 333 - (1) Görevi dolayısıyla öğrendiği ve Devletin güvenliğinin gizli kalmasını gerektirdiği fenni keşif veya yeni buluşları veya sınai yenilikleri kendisinin veya başkasının yararına kullanan veya kullanılmasını sağlayan kişi, beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılır.
 
-Madde 333 - (1) Görevi dolayısıyla öğrendiği ve Devletin güvenliğinin gizli kalmasını gerektirdiği fenni keşif veya yeni buluşları veya sınai yenilikleri kendisinin veya başkasının yararına kullanan veya kullanılmasını sağlayan kişi, beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılır.
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenir veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokacak olursa, faile müebbet hapis cezası verilir.
 
+> (3) Türkiye Devleti tarafından yabancı bir memlekette Devlete ait belirli bir işi görmek için görevlendirilen kimse, bu görevi sadakatle yerine getirmediği ve bu fiilden dolayı zarar meydana gelebildiği takdirde faile beş yıldan on yıla kadar hapis cezası verilir.
 
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenir veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokacak olursa, faile müebbet hapis cezası verilir.
-
-
-(3) Türkiye Devleti tarafından yabancı bir memlekette Devlete ait belirli bir işi görmek için görevlendirilen kimse, bu görevi sadakatle yerine getirmediği ve bu fiilden dolayı zarar meydana gelebildiği takdirde faile beş yıldan on yıla kadar hapis cezası verilir.
-
-
-(4) Bu maddede tanımlanan suçların işleneceğini haber alıp da bunları zamanında yetkililere ihbar etmeyenlere, suç teşebbüs derecesinde kalmış olsa bile altı aydan iki yıla kadar hapis cezası verilir.
-
+> (4) Bu maddede tanımlanan suçların işleneceğini haber alıp da bunları zamanında yetkililere ihbar etmeyenlere, suç teşebbüs derecesinde kalmış olsa bile altı aydan iki yıla kadar hapis cezası verilir.
 
 ## Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik Suçunun Unsurları
 
@@ -42014,17 +41706,13 @@ Devlete karşı savaşa tahrik suçunun cezası nedir? Türkiye Cumhuriyeti Devl
 
 **Devlete karşı savaşa tahrik suçu**, 5237 sayılı TCK'nın 304. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Devlete karşı savaşa tahrik suçu
+> Devlete karşı savaşa tahrik suçu
 
+> Madde 304 - (1) Türkiye Cumhuriyeti Devletine karşı savaş açması veya hasmane hareketlerde bulunması için yabancı devlet yetkililerini tahrik eden veya bu amaca yönelik olarak yabancı devlet yetkilileri ile işbirliği yapan kişi, on yıldan yirmi yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 304 - (1) Türkiye Cumhuriyeti Devletine karşı savaş açması veya hasmane hareketlerde bulunması için yabancı devlet yetkililerini tahrik eden veya bu amaca yönelik olarak yabancı devlet yetkilileri ile işbirliği yapan kişi, on yıldan yirmi yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu madde uygulamasında, Türkiye Cumhuriyeti Devletinin güvenliğine karşı suç işlemek üzere oluşturulmuş örgütlerin doğrudan veya dolaylı olarak desteklenmesi, hasmane hareket olarak kabul edilir.
 
-
-(2) Bu madde uygulamasında, Türkiye Cumhuriyeti Devletinin güvenliğine karşı suç işlemek üzere oluşturulmuş örgütlerin doğrudan veya dolaylı olarak desteklenmesi, hasmane hareket olarak kabul edilir.
-
-
-(3) Bu maddede tanımlanan suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
+> (3) Bu maddede tanımlanan suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 ## Devlete Karşı Savaşa Tahrik Suçunun Unsurları
 
@@ -42236,17 +41924,13 @@ Devletin egemenlik alametlerini aşağılama suçunun cezası nedir? TC Bayrağ�
 
 **Devletin egemenlik alametlerini aşağılama suçu**, 5237 sayılı TCK'nın 300. maddesinde "Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Egemenlik Alametlerini Aşağılama
+> Devletin Egemenlik Alametlerini Aşağılama
 
+> Madde 300 - (1) Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen aşağılayan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Anayasada belirlenen beyaz ay yıldızlı al bayrak özelliklerini taşıyan ve Türkiye Cumhuriyeti Devletinin egemenlik alameti olarak kullanılan her türlü işaret hakkında uygulanır.
 
-Madde 300 - (1) Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen aşağılayan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Anayasada belirlenen beyaz ay yıldızlı al bayrak özelliklerini taşıyan ve Türkiye Cumhuriyeti Devletinin egemenlik alameti olarak kullanılan her türlü işaret hakkında uygulanır.
+> (2) İstiklal Marşını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) İstiklal Marşını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Bu maddede tanımlanan suçların yabancı bir ülkede bir Türk vatandaşı tarafından işlenmesi halinde, verilecek ceza üçte bir oranında artırılır.
-
+> (3) Bu maddede tanımlanan suçların yabancı bir ülkede bir Türk vatandaşı tarafından işlenmesi halinde, verilecek ceza üçte bir oranında artırılır.
 
 ## Devletin Egemenlik Alametlerini Aşağılama Suçunun Unsurları
 
@@ -42341,14 +42025,11 @@ Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik 
 
 **Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik yapma suçu**, 5237 sayılı TCK'nın 326. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin güvenliğine ilişkin belgeler
+> Devletin güvenliğine ilişkin belgeler
 
+> Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
-
+> (2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Belgeleri Yok Etme, Tahrip Etme veya Sahtecilik Suçunun Unsurları
 
@@ -42386,14 +42067,11 @@ Devletin güvenliğine ilişkin bilgileri temin etme suçu suçunun cezası nedi
 
 **Devletin güvenliğine ilişkin bilgileri temin etme suçu**, 5237 sayılı TCK'nın 327. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Güvenliğine İlişkin Bilgileri Temin Etme
+> Devletin Güvenliğine İlişkin Bilgileri Temin Etme
 
+> Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
 
-Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Bilgileri Temin Etme Suçunun Unsurları
 
@@ -42431,17 +42109,13 @@ Devletin güvenliğine ve siyasal yararlarına ilişkin bilgileri açıklama su�
 
 **Devletin güvenliğine ve siyasal yararlarına ilişkin bilgileri açıklama suçu**, 5237 sayılı TCK'nın 329. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama
+> Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama
 
+> Madde 329 - 1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri açıklayan kimseye beş yıldan on yıla kadar hapis cezası verilir.
 
-Madde 329 - 1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri açıklayan kimseye beş yıldan on yıla kadar hapis cezası verilir.
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa, faile on yıldan onbeş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa, faile on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, failin taksiri sonucu meydana gelmiş ise birinci fıkrada yazılı olan halde, faile altı aydan iki yıla, ikinci fıkrada yazılı hallerden birinin varlığı halinde ise üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (3) Fiil, failin taksiri sonucu meydana gelmiş ise birinci fıkrada yazılı olan halde, faile altı aydan iki yıla, ikinci fıkrada yazılı hallerden birinin varlığı halinde ise üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama Suçunun Unsurları
 
@@ -42477,20 +42151,15 @@ Düşman devlete maddi ve mali yardım suçunun cezası nedir? TCK 308. madde me
 
 **Düşman devlete maddi ve mali yardım suçu**, 5237 sayılı TCK'nın 308. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşman Devlete Maddi ve Mali Yardım
+> Düşman Devlete Maddi ve Mali Yardım
 
+> Madde 308 - (1) Türkiye Cumhuriyeti Devletinin savaş halinde olduğu devlete, savaşta Türkiye Cumhuriyeti Devletinin aleyhine kullanılabilecek her türlü eşyayı karşılıklı veya karşılıksız, doğrudan veya dolaylı olarak veren vatandaş, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Türkiye'de oturan yabancı hakkında da uygulanır.
 
-Madde 308 - (1) Türkiye Cumhuriyeti Devletinin savaş halinde olduğu devlete, savaşta Türkiye Cumhuriyeti Devletinin aleyhine kullanılabilecek her türlü eşyayı karşılıklı veya karşılıksız, doğrudan veya dolaylı olarak veren vatandaş, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Türkiye'de oturan yabancı hakkında da uygulanır.
+> (2) Savaş zamanında, düşman devlet yararına yapılan borçlanmalara veya her ne nedenle olursa olsun ödemelere katılan veya bunlara ilişkin işlemleri kolaylaştıran vatandaşa veya Türkiye'de oturan yabancıya aynı ceza verilir.
 
+> (3) Savaştan evvel başlamış olsa bile, birinci fıkrada yazılı haller dışında, nerede bulunursa bulunsun düşman devlet vatandaşıyla veya düşman devlet topraklarında oturan diğer kimselerle Türkiye Devleti zararına veya düşman devletin savaş gücüne olumlu etki yapacak nitelikte doğrudan doğruya veya dolaylı olarak ticaret yapan vatandaşa veya Türkiye'de oturan yabancıya iki yıldan beş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
-(2) Savaş zamanında, düşman devlet yararına yapılan borçlanmalara veya her ne nedenle olursa olsun ödemelere katılan veya bunlara ilişkin işlemleri kolaylaştıran vatandaşa veya Türkiye'de oturan yabancıya aynı ceza verilir.
-
-
-(3) Savaştan evvel başlamış olsa bile, birinci fıkrada yazılı haller dışında, nerede bulunursa bulunsun düşman devlet vatandaşıyla veya düşman devlet topraklarında oturan diğer kimselerle Türkiye Devleti zararına veya düşman devletin savaş gücüne olumlu etki yapacak nitelikte doğrudan doğruya veya dolaylı olarak ticaret yapan vatandaşa veya Türkiye'de oturan yabancıya iki yıldan beş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
-
-
-(4) Yukarıdaki fıkralarda yazılı fiillerin düşman devletle aralarında savaş için ittifak veya iştirak olan devlet yararına işlenmesi halinde de bu madde hükümleri uygulanır.
-
+> (4) Yukarıdaki fıkralarda yazılı fiillerin düşman devletle aralarında savaş için ittifak veya iştirak olan devlet yararına işlenmesi halinde de bu madde hükümleri uygulanır.
 
 ## Düşman Devlete Maddi ve Mali Yardım Suçunun Unsurları
 
@@ -42530,11 +42199,9 @@ Düşmandan Unvan ve Benzeri Payeler Kabulü suçunun cezası nedir? TCK 325. ma
 
 **Düşmandan Unvan ve Benzeri Payeler Kabulü Suçu**, 5237 sayılı TCK'nın 325. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşmandan Unvan ve Benzeri Payeler Kabulü
+> Düşmandan Unvan ve Benzeri Payeler Kabulü
 
-
-Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Düşmandan Unvan ve Benzeri Payeler Kabulü Suçunun Unsurları
 
@@ -42570,20 +42237,15 @@ Düşmanla işbirliği yapma suçunun cezası nedir? Düşmanla işbirliği yapm
 
 **Düşmanla işbirliği yapma suçu**, 5237 sayılı TCK'nın 303. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşmanla işbirliği yapma
+> Düşmanla işbirliği yapma
 
+> Madde 303 - (1) Türkiye Cumhuriyeti Devleti ile savaş halinde olan devletin ordusunda hizmet kabul eden, düşman devletin yanında Türkiye Cumhuriyeti Devletine karşı silahlı mücadeleye giren vatandaş, müebbet hapis cezası ile cezalandırılır.
 
-Madde 303 - (1) Türkiye Cumhuriyeti Devleti ile savaş halinde olan devletin ordusunda hizmet kabul eden, düşman devletin yanında Türkiye Cumhuriyeti Devletine karşı silahlı mücadeleye giren vatandaş, müebbet hapis cezası ile cezalandırılır.
+> (2) Düşman devlet ordusunda herhangi bir komuta görevi üstlenen vatandaş, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
 
+> (3) Bir ve ikinci fıkralarda tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
 
-(2) Düşman devlet ordusunda herhangi bir komuta görevi üstlenen vatandaş, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
-
-
-(3) Bir ve ikinci fıkralarda tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
-
-
-(4) Savaş zamanında düşman devlet toprağında bulunup da bu devlet ordusunda hizmete alınmak mecburiyetinde kalan vatandaş hakkında, bu nedenle cezaya hükmolunmaz.
-
+> (4) Savaş zamanında düşman devlet toprağında bulunup da bu devlet ordusunda hizmete alınmak mecburiyetinde kalan vatandaş hakkında, bu nedenle cezaya hükmolunmaz.
 
 ## Düşmanla İşbirliği Yapma Suçunun Unsurları
 
@@ -42623,14 +42285,11 @@ Gizli kalması gereken bilgileri açıklama suçunun cezası nedir? TCK 330. mad
 
 **Gizli kalması gereken bilgileri açıklama suçu**, 5237 sayılı TCK'nın 330. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Gizli Kalması Gereken Bilgileri Açıklama
+> Gizli Kalması Gereken Bilgileri Açıklama
 
+> Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
 
-Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Gizli Kalması Gereken Bilgileri Açıklama Suçunun Unsurları
 
@@ -42662,14 +42321,11 @@ Halk arasında korku ve panik yaratmak amacıyla tehdit suçunun cezası nedir? 
 
 **Halk arasında korku ve panik yaratmak amacıyla tehdit suçu**, 5237 sayılı TCK'nın 213. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
+> Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
 
+> Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
-
+> (2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
 
 ## Halk Arasında Korku ve Panik Yaratmak Amacıyla Tehdit Suçunun Unsurları
 
@@ -42765,14 +42421,11 @@ Halkı Askerlikten Soğutma suçunun cezası nedir? TCK 318. madde metni, zamana
 
 **Halkı askerlikten soğutma suçu**, 5237 sayılı TCK'nın 318. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halkı Askerlikten Soğutma Suçu
+> Halkı Askerlikten Soğutma Suçu
 
+> Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
 
-Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
-
+> (2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
 
 ## Halkı Askerlikten Soğutma Suçunun Unsurları
 
@@ -42814,14 +42467,13 @@ Halkı kin ve düşmanlığa tahrik veya aşağılama suçunun cezası nedir? Ha
 
 **Halkı kin ve düşmanlığa tahrik veya aşağılama suçu**, 5237 sayılı TCK'nın 216. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçu
-
-Madde 216 (1) Halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik eden kimse, bu nedenle kamu güvenliği açısından açık ve yakın bir tehlikenin ortaya çıkması halinde, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Halkın bir kesimini, sosyal sınıf, ırk, din, mezhep, cinsiyet veya bölge farklılığına dayanarak alenen aşağılayan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Halkın bir kesiminin benimsediği dini değerleri alenen aşağılayan kişi, fiilin kamu barışını bozmaya elverişli olması halinde, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçu
+>
+> Madde 216 (1) Halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik eden kimse, bu nedenle kamu güvenliği açısından açık ve yakın bir tehlikenin ortaya çıkması halinde, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Halkın bir kesimini, sosyal sınıf, ırk, din, mezhep, cinsiyet veya bölge farklılığına dayanarak alenen aşağılayan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) Halkın bir kesiminin benimsediği dini değerleri alenen aşağılayan kişi, fiilin kamu barışını bozmaya elverişli olması halinde, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçunun Unsurları
 
@@ -43022,11 +42674,9 @@ Halkı kanunlara uymamaya tahrik suçunun cezası nedir? Kanunlara uymamaya tahr
 
 **Halkı kanunlara uymamaya tahrik suçu**, 5237 sayılı TCK'nın 217. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kanunlara Uymamaya Tahrik Suçu
+> Kanunlara Uymamaya Tahrik Suçu
 
-
-Madde 217- (1) Halkı kanunlara uymamaya alenen tahrik eden kişi, tahrikin kamu barışını bozmaya elverişli olması halinde, altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 217- (1) Halkı kanunlara uymamaya alenen tahrik eden kişi, tahrikin kamu barışını bozmaya elverişli olması halinde, altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Kanunlara Uymamaya Tahrik Suçunun Unsurları
 
@@ -43123,17 +42773,13 @@ Kıta sahanlığında veya münhasır ekonomik bölgedeki sabit platformların i
 
 **Kıt'a sahanlığında veya münhasır ekonomik bölgedeki sabit platformların işgali suçu**; 5237 sayılı TCK'nın 223. maddesinde "Ulaşım Araçlarına veya Sabit Platformlara Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali
+> Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali
 
+> Madde 224 - (1) Kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit bir platformu cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla ele geçiren, zapteden veya kontrolü altına alan kişi, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 224 - (1) Kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit bir platformu cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla ele geçiren, zapteden veya kontrolü altına alan kişi, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu suçun işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
 
-
-(2) Bu suçun işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
-
-
-(3) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> (3) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali Suçunun Unsurları
 
@@ -43183,23 +42829,17 @@ Nefret ve ayırımcılık suçunun cezası nedir? Dil, ırk, milliyet, renk, cin
 
 **Nefret ve ayırımcılık suçu**, 5237 sayılı TCK'nın 122. maddesinde "Hürriyete Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Nefret ve Ayırımcılık
+> Nefret ve Ayırımcılık
 
+> Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
 
-Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
+> a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
 
+> b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
 
-a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
+> c) Bir kişinin işe alınmasını,
 
-
-b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
-
-
-c) Bir kişinin işe alınmasını,
-
-
-d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Nefret ve Ayırımcılık Suçunun Unsurları
 
@@ -43320,11 +42960,9 @@ Savaş zamanında emirlere uymama suçunun cezası nedir? TCK 321. madde metni, 
 
 **Savaş zamanında emirlere uymama suçu**, 5237 sayılı TCK'nın 321. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaş zamanında emirlere uymama
+> Savaş zamanında emirlere uymama
 
-
-Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
-
+> Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
 
 ## Savaş Zamanında Emirlere Uymama Suçunun Unsurları
 
@@ -43358,20 +42996,15 @@ Savaş zamanında yükümlülüklere aykırılık suçunun cezası nedir? TCK 32
 
 **Savaş zamanında yükümlülüklere aykırılık suçu**, 5237 sayılı TCK'nın 322. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaş zamanında yükümlülükler
+> Savaş zamanında yükümlülükler
 
+> Madde 322- (1) Savaş zamanında, Devletin silahlı kuvvetlerinin veya halkın ihtiyaçları için Devlet veya bir kamu kuruluşu veya kamu hizmetleri yapan veya kamu ihtiyaçlarını sağlayan bir kuruluş ile iş yapmak veya eşya vermek üzere yaptıkları sözleşmedeki yükümlülükleri kısmen veya tamamen yerine getirmeyen kimseye üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
-Madde 322- (1) Savaş zamanında, Devletin silahlı kuvvetlerinin veya halkın ihtiyaçları için Devlet veya bir kamu kuruluşu veya kamu hizmetleri yapan veya kamu ihtiyaçlarını sağlayan bir kuruluş ile iş yapmak veya eşya vermek üzere yaptıkları sözleşmedeki yükümlülükleri kısmen veya tamamen yerine getirmeyen kimseye üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
+> (2) Yükümlülüklerin kısmen veya tamamen yerine getirilmemesi taksirden ileri gelmişse, cezanın dörtte üçüne kadarı indirilebilir.
 
+> (3) Yükümlülüğün kısmen veya tamamen yerine getirilmemesine asıl yükümlüler ile aralarında sözleşme bulunan aracılar veya bunların temsilcileri neden olmuşsa, bunlar hakkında da aynı cezalar uygulanır.
 
-(2) Yükümlülüklerin kısmen veya tamamen yerine getirilmemesi taksirden ileri gelmişse, cezanın dörtte üçüne kadarı indirilebilir.
-
-
-(3) Yükümlülüğün kısmen veya tamamen yerine getirilmemesine asıl yükümlüler ile aralarında sözleşme bulunan aracılar veya bunların temsilcileri neden olmuşsa, bunlar hakkında da aynı cezalar uygulanır.
-
-
-(4) Savaş zamanında yükümlülüklerin yerine getirilmesinde hile yapan yukarıdaki fıkralarda yazılı kişilere on yıldan onbeş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
-
+> (4) Savaş zamanında yükümlülüklerin yerine getirilmesinde hile yapan yukarıdaki fıkralarda yazılı kişilere on yıldan onbeş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
 ## Savaş Zamanında Yükümlülüklere Aykırılık Suçunun Unsurları
 
@@ -43411,32 +43044,23 @@ Savaşta yalan haber yayma suçunun cezası nedir? TCK 323. madde metni, dava za
 
 **Savaşta yalan haber yayma suçu**, 5237 sayılı TCK'nın 323. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaşta yalan haber yayma
+> Savaşta yalan haber yayma
 
+> Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
 
-Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
+> (2) Eğer fiil;
 
+> a) Propagandayla,
 
-(2) Eğer fiil;
+> b) Askerlere yönelik olarak,
 
+> c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
 
-a) Propagandayla,
+> (3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
 
+> (4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
 
-b) Askerlere yönelik olarak,
-
-
-c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
-
-
-(3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
-
-
-(4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
-
-
-(5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
-
+> (5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
 
 ## Savaşta Yalan Haber Yayma Suçunun Unsurları
 
@@ -43488,11 +43112,9 @@ Seferberlikle ilgili görevin ihmali suçunun cezası nedir? TCK 324. madde metn
 
 **Seferberlikle ilgili görevin ihmali suçu**, 5237 sayılı TCK'nın 324. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Seferberlikle İlgili Görevin İhmali
+> Seferberlikle İlgili Görevin İhmali
 
-
-Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
 
 ## Seferberlikle İlgili Görevin İhmali Suçunun Unsurları
 
@@ -43528,20 +43150,15 @@ Siyasal veya askeri casusluk suçunun cezası nedir? TCK 328. madde metni, dava 
 
 **Siyasal veya askeri casusluk suçu**, 5237 sayılı TCK'nın 328. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Siyasal veya Askerî Casusluk
+> Siyasal veya Askerî Casusluk
 
+> Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
 
-Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
+> (2) Fiil;
 
+> a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
 
-(2) Fiil;
-
-
-a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
-
-
-b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
-
+> b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
 
 ## Siyasal veya Askerî Casusluk Suçunun Unsurları
 
@@ -43733,14 +43350,11 @@ Suç için anlaşma suçunun cezası nedir? TCK 316. madde metni, zamanaşımı 
 
 **Suç için anlaşma suçu**, 5237 sayılı TCK'nın 316. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İçin Anlaşma
+> Suç İçin Anlaşma
 
+> Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
-
+> (2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
 
 ## Suç İçin Anlaşma Suçunun Unsurları
 
@@ -43784,17 +43398,13 @@ Suç işlemeye tahrik etme suçunun cezası nedir? Halkı, insanları suç işle
 
 **Suç işlemeye tahrik suçu**, 5237 sayılı TCK'nın 214. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İşlemeye Tahrik Suçu
+> Suç İşlemeye Tahrik Suçu
 
+> Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
-
+> (3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
 
 ## Suç İşlemeye Tahrik Suçunun Unsurları
 
@@ -43930,15 +43540,13 @@ Yasadışı PKK örgütünün simgesinin veya liderinin resminin taşınması Ya
 
 5237 sayılı TCK'da "aleniyet" pek çok suçun unsuru olduğu gibi suçu ve suçluyu övmenin de unsuru olarak düzenlenmiştir. Aleniyet unsurunun gerçekleştiğinden bahsedebilmek için başkalarının fiilin işlendiği yerde bulunması yeterli olmayıp, övme fiilinin belirlenemeyen sayıda kişi tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekir. Örneğin, youtube, twitter, facebook, instagram gibi sosyal medya hesapları üzerinden hesap ayarları herkese açık bir şekilde işlenen övme fiilleri suça vücut verir. Ayrıca, gazete köşesi, internet sitesi vb. üzerinden yazılan yazılar, sokakta açılan pankartlar, hoparlör kullanarak vb. yollarla yapılan övme fiillerinde de aleniyetin gerçekleştiği kabul edilmektedir. Yargıtay da dar bir çerçevede kalan fiillerin aleniyet şartını içermemesi nedeniyle suç teşkil etmeyeceğine karar vermektedir:
 
-Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
-
+> Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
 
 **3. Açık ve Yakın Tehlike:**
 
 Suç ve suçluyu övme, somut bir tehlike suçudur. Çünkü, kamu düzeni açısından açık ve yakın bir tehlikenin ortaya çıkması şartı, suçun "objektif cezalandırılabilme şartı" olarak kabul edilmiştir. Yargıtay kararlarında da "objektif cezalandırma şartı"na değinilmektedir:
 
-Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
-
+> Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
 
 Açık ve yakın tehlike kavramı, unsurları tamamlanan suçun cezalandırılabilmesi için zorunlu bir şart olduğu halde; yargı uygulamasında açık ve yakın tehlikenin teorik bir tanımından kaçınılmaktadır. Suç özgülünde açıklık, kamu düzenini bozacak derecede bir tehlikenin mevcudiyetini; yakınlık ise, tehlikenin kamu düzenine zarar verme ihtimalinin yakın olması anlamına gelir.
 
@@ -44089,14 +43697,11 @@ Taksir sonucu casusluk fiillerinin işlenmesi suçunun cezası nedir? TCK 338. m
 
 **Taksir sonucu casusluk fiillerinin işlenmesi suçu**, 5237 sayılı TCK'nın 338. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Taksir Sonucu Casusluk Fiillerinin İşlenmesi
+> Taksir Sonucu Casusluk Fiillerinin İşlenmesi
 
+> Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
 
-Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Taksir Sonucu Casusluk Fiillerinin İşlenmesi Suçunun Unsurları
 
@@ -44142,16 +43747,15 @@ Türkiye’de **spor alanlarında veya çevresinde tehdit veya hakaret içeren t
 
 Makalemizde 6222 sayılı kanunun 14. maddesindedüzenlenen "tehdit veya hakaret içeren tezahürat" başlıklı suç tipini inceleyeceğiz. Kanunun 14.maddesi, ilk fıkrasıyla tehdit veya hakaret içeren tezahüratı, ikinci fıkrasıyla halkı aşağılama suçu olarak adlandırabileceğimiz suç tipini şu şekilde düzenlemiştir:
 
-**Tehdit veya hakaret içeren tezahürat**
-
-MADDE 14 – (1) Spor alanlarında taraftarların grup halinde veya münferiden belirli bir kişiyi hedef veya muhatap alıp almadığına bakılmaksızın duyan veya gören kişiler tarafından tehdit veya hakaret olarak algılanacak tarzda aleni olarak söz ve davranışlarda bulunmaları halinde, fiilleri daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, şikayet şartı aranmaksızın, failler hakkında elli günden az olmamak üzere adli para cezasına hükmolunur.
-
-(2) Spor alanlarında toplum kesimlerini din, dil, ırk, etnik köken, cinsiyet veya mezhep farkı gözeterek hakaret oluşturan söz ve davranışlarda bulunan kişi, fiili daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, bir yıldan üç yıla hapis cezası ile cezalandırılır.
-
-(3) Birinci ve ikinci fıkralarda tanımlanan suçların yazılı pankart taşınması veya asılması ya da duvarlara yazı yazılması suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-(4) Birinci ve ikinci fıkralarda belirtilen fiillerin; her türlü yazılı, görsel, işitsel veya elektronik kitle iletişim aracıyla işlenmesi hâlinde de bu madde hükümleri uygulanır.
-
+> **Tehdit veya hakaret içeren tezahürat**
+>
+> MADDE 14 – (1) Spor alanlarında taraftarların grup halinde veya münferiden belirli bir kişiyi hedef veya muhatap alıp almadığına bakılmaksızın duyan veya gören kişiler tarafından tehdit veya hakaret olarak algılanacak tarzda aleni olarak söz ve davranışlarda bulunmaları halinde, fiilleri daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, şikayet şartı aranmaksızın, failler hakkında elli günden az olmamak üzere adli para cezasına hükmolunur.
+>
+> (2) Spor alanlarında toplum kesimlerini din, dil, ırk, etnik köken, cinsiyet veya mezhep farkı gözeterek hakaret oluşturan söz ve davranışlarda bulunan kişi, fiili daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, bir yıldan üç yıla hapis cezası ile cezalandırılır.
+>
+> (3) Birinci ve ikinci fıkralarda tanımlanan suçların yazılı pankart taşınması veya asılması ya da duvarlara yazı yazılması suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+>
+> (4) Birinci ve ikinci fıkralarda belirtilen fiillerin; her türlü yazılı, görsel, işitsel veya elektronik kitle iletişim aracıyla işlenmesi hâlinde de bu madde hükümleri uygulanır.
 
 **a-Fail**:
 
@@ -44249,8 +43853,7 @@ TCK m.174'de yer alan seçimlik hareketlerden bazıları özellik arz etmektedir
 
 **Tehlikeli Madde İmal Etme:** Tehlikeli madde imal etme fiili, tehlikeli maddenin elle veya makine kullanılarak üretilmesidir. Bu bağlamda el ile molotof kokteyli hazırlamak veya bazı kimyasalları karıştırarak patlayıcı madde üretmek de "tehlikeli madde imal etme" fiili olarak kabul edilir. Fail, bir kereye mahsus olarak ürettiği patlayıcı madde nedeniyle imal etme fiilinden sorunlu tutulamaz. Fail bu fiil  yerine patlayıcı madde bulundurma veya şartları varsa patlayıcı nakletme suçu nedeniyle cezalandırlabilir.  Failin "imal etme" fiili nedeniyle cezalandırılabilmesi için imalata yönelik bir alt yapı ve sistem kurduğu ispatlanmalıdır.
 
-Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
-
+> Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
 
 **Tehlikeli Madde Nakletme:** Nakletme fiili, tehlikeli maddenin bir yerden başka bir yere taşınmasıdır. Tehlikeli maddenin taşınacağı mesafenin uzunluğunun hiçbi önemi yoktur. Örneğin, bir yerde imal edilen molotof kokteyllerinin 100 metre ilerideki bir binaya çuval içerisinde taşınması sırasında yakalanan fail, tehlikeli madde nakletme seçimlik hareketi nedeniyle cezalandırılır.
 
@@ -44266,8 +43869,7 @@ Tehlikeli maddeleri izinsiz olarak bulundurma, el değiştirme veya nakletme su�
 
 Tehlikeli maddeleri izinsiz bulundurma veya el değiştirme suçu, 3713 sayılı Terörle Mücadele Kanunu'nun ihlali yoluyla işlendiği takdirde infaz oranı 2/3 ve denetimli serbestlik süresi 1 yıl olarak uygulanmalıdır:
 
-Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
-
+> Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
 
 ### Suçun Şikayet Süresi ve Zamanaşımı
 
@@ -44398,20 +44000,15 @@ Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçunun
 
 **Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçu**, 5237 sayılı TCK'nın 305. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
+> Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
 
+> Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
 
-Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
+> (2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
 
+> (3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
 
-(2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
-
-
-(3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
-
-
-(4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
-
+> (4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
 
 ## Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama Suçunun Unsurları
 
@@ -44937,6 +44534,9 @@ Yukarıda alıntıladığımız ve burada yer veremediğimiz pek çok AİHM, Ana
 
 ## Footnotes
 
+1. **Avukat Yıldız İmrek**, İstanbul Üniversitesi Hukuk Fakültesinden mezun olmuştur. İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Murat Arksak**, İstanbul Üniversitesi Hukuk Fakültesinde hukuk eğitimi almıştır. İstanbul Barosu'na kayıtlı olarak serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -44951,20 +44551,15 @@ Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını
 
 **Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçu**, 5237 sayılı TCK'nın 301. maddesinde "Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
+> Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
 
+> TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+> (2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
 
+> (3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
 
-(2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
-
-
-(3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
-
-
-(4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> (4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçunun Unsurları
 
@@ -45069,20 +44664,15 @@ Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan suçunun cezası nedi
 
 **Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan Suçu**, 5237 sayılı TCK'nın 313. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
+> Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
 
+> (1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
 
-(1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
+> (2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
 
+> (3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-(2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
-
-
-(3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
-
+> (4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
 
 ## Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan Suçunun Unsurları
 
@@ -45142,19 +44732,18 @@ Ulaşım araçlarının kaçırılması veya alıkonulması suçunun cezası ned
 
 **Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması**; konusu tüm kara, deniz, hava ulaşım araçları olan bir suç tipidir. Suç, 5237 sayılı TCK'nın 223. maddesinde "Ulaşım Araçlarına veya Sabit Platformlara Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-**Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması
-TCK m.223**
-
-(1) Hukuka aykırı bir davranışla kara ulaşım aracının hareket etmesini engelleyen veya bu aracı hareket halinde iken durduran kişi, bir yıldan üç yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun konusunun deniz veya demiryolu ulaşım aracı olması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Hukuka aykırı bir davranışla hava ulaşım aracının hareket etmesini engelleyen kişi, beş yıldan on yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, yedi yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(4) Yukarıdaki fıkralarda tanımlanan suçların işlenmesi amacıyla veya sırasında başka bir suçun işlenmesi halinde ayrıca bu suçtan dolayı ceza verilir.
-
-(5) Kanunda öngörülen şekil, şart ve usullere uygun olarak düzenlenen toplantı ve gösteri yürüyüşleri esnasında birinci ve ikinci fıkrada belirtilen fillerin işlenmesi halinde bu fıkralardaki suç oluşmaz.
-
+> **Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması
+> TCK m.223**
+>
+> (1) Hukuka aykırı bir davranışla kara ulaşım aracının hareket etmesini engelleyen veya bu aracı hareket halinde iken durduran kişi, bir yıldan üç yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun konusunun deniz veya demiryolu ulaşım aracı olması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Hukuka aykırı bir davranışla hava ulaşım aracının hareket etmesini engelleyen kişi, beş yıldan on yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, yedi yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (4) Yukarıdaki fıkralarda tanımlanan suçların işlenmesi amacıyla veya sırasında başka bir suçun işlenmesi halinde ayrıca bu suçtan dolayı ceza verilir.
+>
+> (5) Kanunda öngörülen şekil, şart ve usullere uygun olarak düzenlenen toplantı ve gösteri yürüyüşleri esnasında birinci ve ikinci fıkrada belirtilen fillerin işlenmesi halinde bu fıkralardaki suç oluşmaz.
 
 ## Ulaşım Araçlarının Hareketinin Engellenmesi, Kaçırılması veya Alıkonulması Suçunun Unsurları
 
@@ -45249,11 +44838,9 @@ Uluslararası casusluk suçunun cezası nedir? TCK 331. madde metni, dava zamana
 
 **Uluslararası casusluk suçu**, 5237 sayılı TCK'nın 331. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Uluslararası casusluk suçu
+> Uluslararası casusluk suçu
 
-
-Madde 331 - (1) Yabancı bir devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri, diğer bir yabancı devlet lehine siyasal veya askerî casusluk maksadıyla temin eden vatandaşa veya bunu Türkiye'de temin etmiş bulunan yabancıya bir yıldan dört yıla kadar hapis cezası verilir.
-
+> Madde 331 - (1) Yabancı bir devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri, diğer bir yabancı devlet lehine siyasal veya askerî casusluk maksadıyla temin eden vatandaşa veya bunu Türkiye'de temin etmiş bulunan yabancıya bir yıldan dört yıla kadar hapis cezası verilir.
 
 ## Uluslararası Casusluk Suçunun Unsurları
 
@@ -45285,26 +44872,19 @@ Yabancı devlet aleyhine asker toplama suçunun cezası nedir? TCK 306. madde me
 
 **Yabancı devlet aleyhine asker toplama suçu**, 5237 sayılı TCK'nın 306. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Aleyhine Asker Toplama
+> Yabancı Devlet Aleyhine Asker Toplama
 
+> Madde 306 - (1) Türkiye Devletini savaş tehlikesi ile karşı karşıya bırakacak şekilde, yetkisiz olarak, yabancı bir devlete karşı asker toplayan veya diğer hasmane hareketlerde bulunan kimseye beş yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 306 - (1) Türkiye Devletini savaş tehlikesi ile karşı karşıya bırakacak şekilde, yetkisiz olarak, yabancı bir devlete karşı asker toplayan veya diğer hasmane hareketlerde bulunan kimseye beş yıldan oniki yıla kadar hapis cezası verilir.
+> (2) Fiil sonucu savaş meydana gelirse faile müebbet hapis cezası verilir.
 
+> (3) Fiil, sadece yabancı devletle siyasal ilişkileri bozacak veya Türkiye Devleti veya Türk vatandaşlarını misilleme tehlikesi ile karşı karşıya bırakacak nitelikte ise faile iki yıldan sekiz yıla kadar hapis cezası verilir.
 
-(2) Fiil sonucu savaş meydana gelirse faile müebbet hapis cezası verilir.
+> (4) Siyasal ilişki kesilir veya misilleme meydana gelirse üç yıldan on yıla kadar hapis cezasına hükmolunur.
 
+> (5) Bu maddede yer alan suçun kovuşturulması Adalet Bakanının iznine bağlıdır.
 
-(3) Fiil, sadece yabancı devletle siyasal ilişkileri bozacak veya Türkiye Devleti veya Türk vatandaşlarını misilleme tehlikesi ile karşı karşıya bırakacak nitelikte ise faile iki yıldan sekiz yıla kadar hapis cezası verilir.
-
-
-(4) Siyasal ilişki kesilir veya misilleme meydana gelirse üç yıldan on yıla kadar hapis cezasına hükmolunur.
-
-
-(5) Bu maddede yer alan suçun kovuşturulması Adalet Bakanının iznine bağlıdır.
-
-
-(6) Bu madde hükümleri, fiili savaş halinde ülke topraklarının tamamını veya bir kısmını işgal eden yabancı devlet kuvvetlerine karşı meşru müdafaa amaçlı direniş hareketleri hakkında uygulanmaz.
-
+> (6) Bu madde hükümleri, fiili savaş halinde ülke topraklarının tamamını veya bir kısmını işgal eden yabancı devlet kuvvetlerine karşı meşru müdafaa amaçlı direniş hareketleri hakkında uygulanmaz.
 
 ## Yabancı Devlet Aleyhine Asker Toplama Suçunun Unsurları
 
@@ -45348,14 +44928,11 @@ Yabancı Devlet Bayrağına Karşı Hakaret Suçunun cezası nedir? Başka ülke
 
 **Yabancı Devlet Bayrağına Karşı Hakaret Suçu**, 5237 sayılı TCK'nın 341. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Bayrağına Karşı Hakaret Suçu
+> Yabancı Devlet Bayrağına Karşı Hakaret Suçu
 
+> Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
-
+> (2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 
@@ -45393,14 +44970,11 @@ Yabancı devlet başkanına karşı suçun cezası nedir? TCK 340. madde metni, 
 
 **Yabancı devlet başkanına karşı suç**, 5237 sayılı TCK'nın 340. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Başkanına Karşı Suç
+> Yabancı Devlet Başkanına Karşı Suç
 
+> Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
-
+> (2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 
@@ -45436,14 +45010,11 @@ Yabancı Devlet Temsilcilerine Karşı Suçun cezası nedir? Yabancı devlet gö
 
 **Yabancı Devlet Temsilcilerine Karşı Suç**, 5237 sayılı TCK'nın 342. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Temsilcilerine Karşı Suç
+> Yabancı Devlet Temsilcilerine Karşı Suç
 
+> Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
 
-Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
-
-
-(2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
-
+> (2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır. (TCK m.443).
 
@@ -45477,17 +45048,13 @@ Yabancı hizmetine asker yazma, yazılma suçunun cezası nedir? TCK 320. madde 
 
 **Yabancı hizmetine asker yazma, yazılma suçu**, 5237 sayılı TCK'nın 320. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı hizmetine asker yazma, yazılma
+> Yabancı hizmetine asker yazma, yazılma
 
+> Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
 
-Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
+> (2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
 
-
-(2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
-
-
-(3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
+> (3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Yabancı Hizmetine Asker Yazma, Yazılma Suçunun Unsurları
 
@@ -45531,17 +45098,13 @@ Yasaklanan bilgileri açıklama suçunun cezası nedir? TCK 336. madde metni, da
 
 **Yasaklanan bilgileri açıklama suçu**, 5237 sayılı TCK'nın 336. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgileri Açıklama Suçu
+> Yasaklanan Bilgileri Açıklama Suçu
 
+> Madde 335 - 1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri açıklayan kimseye üç yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 335 - 1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri açıklayan kimseye üç yıldan beş yıla kadar hapis cezası verilir.
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuş ise faile on yıldan onbeş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuş ise faile on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, failin taksiri sonucu meydana gelmiş ise, birinci fıkrada yazılı olan halde faile altı aydan iki yıla, ikinci fıkrada yazılı halde üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (3) Fiil, failin taksiri sonucu meydana gelmiş ise, birinci fıkrada yazılı olan halde faile altı aydan iki yıla, ikinci fıkrada yazılı halde üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Açıklama Suçunun Unsurları
 
@@ -45573,14 +45136,11 @@ Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçunu
 
 **Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçu**, 5237 sayılı TCK'nın 337. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
+> Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
 
+> Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama Suçunun Unsurları
 
@@ -45612,14 +45172,11 @@ Yasaklanan bilgileri temin suçunun cezası nedir? TCK 334. madde metni, dava za
 
 **Yasaklanan bilgileri temin etme suçu**, 5237 sayılı TCK'nın 334. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan bilgileri temin suçu
+> Yasaklanan bilgileri temin suçu
 
+> Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
-Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
-
+> (2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Temin Suçunun Unsurları
 
@@ -45655,14 +45212,11 @@ Yasaklanan bilgilerin casusluk maksadıyla temini suçunun cezası nedir? TCK 33
 
 **Yasaklanan bilgilerin casusluk maksadıyla temini suçu**, 5237 sayılı TCK'nın 335. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçu
+> Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçu
 
+> Madde 335 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 335 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçunun Unsurları
 
@@ -46242,23 +45796,19 @@ Propaganda yapma suçunun unsurları, siyasal iktidarların suç politikalarına
 
 3713 sayılı Terörle Mücadele Kanunu'nun 7/2 maddesinin son haliyle Yargıtay uygulamasına göre yasadışı örgüt propagandası suçunun unsurları şu şekilde ifade edilmiştir:
 
-3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
+> 3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
 
+> Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
 
-Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
+> 1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
+>
+> 2- Slogan atılması,
+>
+> 3- Ses cihazları ile yayın yapılması,
+>
+> 4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
 
-
-1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
-
-2- Slogan atılması,
-
-3- Ses cihazları ile yayın yapılması,
-
-4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
-
-
-şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
-
+> şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
 
 ## Örgüt Propagandası Suçu Teşkil Etmeyen Fiiller Nelerdir?
 
@@ -46328,8 +45878,7 @@ Dava zamanaşımı, suçun işlendiği tarihten itibaren belli bir süre geçti�
 - **Denetimli Serbestlik Uygulaması:** Propaganda suçunun infazı sırasında koşullu salıverilmeye bir yıl kala hükümlünün denetimli serbestlik  uygulamasından yararlanması mümkündür. Ancak,  Yargıtay kararlarının aksine uygulamada hükümlülerin açık cezaevine geçişleri idare ve gözlem kurulu kararıyla zorlaştırılmakta, böylece hükümlünün denetimli serbestlikten yararlanma imkanını ortadan kaldırılmaktadır.
 - **Mükerrirlere Özgü İnfaz Rejimi:** Örgüt propagandası suçu nedeniyle mükerrirlere özgü infaz rejimi ve cezanın tamamen infazından sonra bu rejim nedeniyle uygulanması gereken denetimli serbestlik tedbiri uygulanamaz.
 
-Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
-
+> Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
 
 
 ## Terörle Mücadele Kanunu (TMK 7) Silahlı Örgüt Propagandası Suçu Yargıtay Kararları
@@ -46892,12 +46441,11 @@ Tankerde ele geçirilen mazotla ilgili olarak Tüpraş tarafından düzenlenen 2
 
 *Bankacılık zimmeti suçu*, 5411 sayılı Bankacılık Kanunu'nun 160. maddesinde şu şekilde düzenlenmiştir:
 
-**5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
-
-Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
-
-Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
-
+> **5411 Sayılı Bankacılık Kanunu 160. Maddesi Metni (Bankacılık Zimmeti Suçu):**
+>
+> Görevi nedeniyle zilyetliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu para veya para yerine geçen evrak veya senetleri veya diğer malları kendisinin ya da başkasının zimmetine geçiren banka yönetim kurulu başkan ve üyeleri ile diğer mensupları, altı yıldan oniki yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılacakları gibi bankanın uğradığı zararı tazmine mahkûm edilirler.
+>
+> Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi hâlinde faile on iki yıldan az olmamak üzere hapis ve yirmibin güne kadar adli para cezası verilir; ancak, adli para cezasının miktarı bankanın uğradığı zararın üç katından az olamaz. Ayrıca meydana gelen zararın ödenmemesi hâlinde mahkemece re'sen ödettirilmesine hükmolunur.
 
 5411 sayılı Bankacılık Kanunundaki bankacılık zimmeti suçu özel hüküm niteliğindedir. TCK m.247'de düzenlenen genel zimmet suçu, bankacılık zimmeti suçuna göre genel hüküm niteliğindedir. Bu nedenle, bankacılık zimmeti suçu açısından TCK m.247'nin genel hükümleri değil, 5411 sayılı kanununun 160. maddesinin özel hükümleri uygulanır.
 
@@ -47292,17 +46840,16 @@ Defter ve belgeleri gizleme suçu, varlığı noter tasdik kayıtları veya sair
 
 213 sayılı Vergi Usul Kanunu (VUK) 359. maddesinde; “Defter, Kayıt ve Belgeleri Gizleme (İbraz Etmeme) Suçu” şu şekilde düzenlenmiştir:
 
-**Kaçakçılık Suçları ve Cezaları**
-
-**VUK Madde 359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
-
+> **Kaçakçılık Suçları ve Cezaları**
+>
+> **VUK Madde 359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve **saklanma ve ibraz mecburiyeti bulunan**;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. **Defter, kayıt ve belgeleri** tahrif edenler veya **gizleyenler** veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere **defter ve belgelerin ibraz edilmemesi**, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir.
 
 ## Defter, Kayıt veya Belgeleri Gizleme (İbraz Etmeme) Suçu Unsurları ve Cezası
 
@@ -47335,18 +46882,17 @@ Defter, kayıt ve belgeleri gizleme (ibraz etmeme) suçunun vücut bulması içi
 
 Vergi müfettişlerinin vergi incelemesini nerde yapacağı, yani defter, kayıt ve belgeleri nerde inceleyeceği 213 sayılı VUK'nin 139. maddesinde düzenlenmiştir:
 
-**VUK Madde 139**
-
-Vergi incelemeleri, esas itibariyle dairede yapılır.
-
-İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
-
-İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
-
-İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
-
-Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
-
+> **VUK Madde 139**
+>
+> Vergi incelemeleri, esas itibariyle dairede yapılır.
+>
+> İncelemeye tabi olanın lüzumlu defter ve vesikalarını daireye getirmesi kendisinden yazılı olarak istenilir.
+>
+> İstenilen defter veya vesikaları belli edilen zamanda mazeretsiz olarak getirmiyenler, bunları ibraz etmemiş sayılırlar. Haklı bir mazeret gösterenlere, defter ve vesikalarını ibraz etmesi için münasip bir mühlet verilir.
+>
+> İncelemenin dairede yapılması, incelemeye tabi olanın iş yerinde tespit yapılmasına ve çalışmalarda bulunulmasına mani değildir.
+>
+> Mükellef ve vergi sorumlusunun talep etmesi ve iş yerinin müsait olması halinde inceleme iş yerinde de yapılabilir.
 
 Defter, kayıt veya belgelerin ibraz edilmesi için vergi mükellefine 15 günden aşağı olmamak şartıyla bir süre verilir. Bu süreyi, tebliği yapacak olan vergi idaresi belirler ve ilgiliye tebliğ eder (VUK m.14).
 
@@ -47467,17 +47013,13 @@ Fiyatları etkileme suçunun cezası nedir? İşçi ücretlerinin veya besin (yi
 
 **Fiyatları etkileme suçu**, 5237 sayılı TCK'nın 237. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Fiyatları etkileme suçu
+> Fiyatları etkileme suçu
 
+> Madde 237- (1) İşçi ücretlerinin veya besin veya malların değerlerinin artıp eksilmesi sonucunu doğurabilecek bir şekilde ve bu maksatla yalan haber veya havadis yayan veya sair hileli yollara başvuran kimseye bir yıldan üç yıla kadar hapis ve adlî para cezası verilir.
 
-Madde 237- (1) İşçi ücretlerinin veya besin veya malların değerlerinin artıp eksilmesi sonucunu doğurabilecek bir şekilde ve bu maksatla yalan haber veya havadis yayan veya sair hileli yollara başvuran kimseye bir yıldan üç yıla kadar hapis ve adlî para cezası verilir.
+> (2) Fiil sonucu besin veya malların değerleri veya işçi ücretleri artıp eksildiği takdirde ceza yarısı oranında artırılır.
 
-
-(2) Fiil sonucu besin veya malların değerleri veya işçi ücretleri artıp eksildiği takdirde ceza yarısı oranında artırılır.
-
-
-(3) Fail, ruhsatlı simsar veya borsa tellalı ise ceza ayrıca yarısı oranında artırılır.
-
+> (3) Fail, ruhsatlı simsar veya borsa tellalı ise ceza ayrıca yarısı oranında artırılır.
 
 ## Fiyatları Etkileme Suçunun Unsurları
 
@@ -47715,11 +47257,9 @@ Kamuya gerekli şeylerin yokluğuna neden olma suçu cezası nedir? Kamu kurum v
 
 **Kamuya gerekli şeylerin yokluğuna neden olma suçu**, 5237 sayılı TCK'nın 238. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamuya gerekli şeylerin yokluğuna neden olma suçu
+> Kamuya gerekli şeylerin yokluğuna neden olma suçu
 
-
-Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
-
+> Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
 
 ## Kamuya Gerekli Şeylerin Yokluğuna Neden Olma Suçunun Unsurları
 
@@ -48062,8 +47602,7 @@ Kaçakçılık suçu teşkil eden fiiller derli toplu bir şekilde 5607 sayılı
 
 Buna göre, ithalat kaçakçılığı şeklindeki gümrük kaçakçılığı suçunun temel cezası şu şekildedir:
 
-Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
-
+> Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
 
 Failin ithalat kaçakçılığı suçu nedeniyle md.3/1 gereği cezalandırılabilmesi için, ithal edilen eşyanın “ithali yasak olmayan eşyalardan” olması gerekir. Fail, ithali serbest olan ancak gümrük işlemlerine tabi tutulmayan eşyayı ülkeye sokmaya çalışmaktadır. Örneğin, cep telefonlarının Türkiye’ye ithal edilmesi serbesttir. Ancak, gümrük işlemlerini tabi tutulmadan ülkeye cep telefonu sokmak ithalat kaçakçılığı suçunu meydana getirir.
 
@@ -48338,11 +47877,9 @@ Mal veya hizmet satımından kaçınma suçunun cezası nedir? Belli bir mal vey
 
 **Mal veya hizmet satımından kaçınma suçu**, 5237 sayılı TCK'nın 240. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Mal veya hizmet satımından kaçınma suçu
+> Mal veya hizmet satımından kaçınma suçu
 
-
-Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 240 - (1) Belli bir mal veya hizmeti satmaktan kaçınarak kamu için acil bir ihtiyacın ortaya çıkmasına neden olan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Mal veya Hizmet Satımından Kaçınma Suçunun Unsurları
 
@@ -48402,43 +47939,42 @@ Marka hakkına tecavüz fiili, bir markanın sahibi olmaksızın veyahut marka s
 
 Marka hakkına tecavüz suçu 6769 sayılı yasanın 30/1. maddesinde düzenlenmiştir:
 
-**6769 sayılı Kanun m.30**
-
-Madde 30- (1) **Başkasına ait marka hakkına iktibas veya iltibas suretiyle tecavüz
-ederek mal üreten veya hizmet sunan, satışa arz eden veya satan, ithal ya da ihraç eden, ticari
-amaçla satın alan, bulunduran, nakleden veya depolayan kişi bir yıldan üç yıla kadar hapis ve
-yirmi bin güne kadar adli para cezası ile cezalandırılır.**
-
-(2) Marka koruması olduğunu belirten işareti mal veya ambalaj üzerinden yetkisi
-
-olmadan kaldıran kişi, bir yıldan üç yıla kadar hapis ve beş bin güne kadar adli para cezası ile
-
-cezalandırılır.
-
-(3) Yetkisi olmadığı hâlde başkasına ait marka hakkı üzerinde devretmek, lisans veya
-
-rehin vermek suretiyle tasarrufta bulunan kişi iki yıldan dört yıla kadar hapis ve beş bin güne
-
-kadar adli para cezası ile cezalandırılır.
-
-(4) Bu maddede yer alan suçların bir tüzel kişinin faaliyeti çerçevesinde işlenmesi
-
-hâlinde ayrıca bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(5) Bu maddede yer alan suçlardan dolayı cezaya hükmedebilmek için markanın
-
-Türkiye’de tescilli olması şarttır.
-
-(6) Bu maddede yer alan suçların soruşturulması ve kovuşturulması şikâyete bağlıdır.
-
-(7) Başkasının hak sahibi olduğu marka taklit edilerek üretilmiş malı, satışa arz eden
-
-veya satan kişinin bu malı nereden temin ettiğini bildirmesi ve bu suretle üretenlerin ortaya
-
-çıkarılmasını ve üretilmiş mallara elkonulmasını sağlaması hâlinde hakkında cezaya
-
-hükmolunmaz.
-
+> **6769 sayılı Kanun m.30**
+>
+> Madde 30- (1) **Başkasına ait marka hakkına iktibas veya iltibas suretiyle tecavüz
+> ederek mal üreten veya hizmet sunan, satışa arz eden veya satan, ithal ya da ihraç eden, ticari
+> amaçla satın alan, bulunduran, nakleden veya depolayan kişi bir yıldan üç yıla kadar hapis ve
+> yirmi bin güne kadar adli para cezası ile cezalandırılır.**
+>
+> (2) Marka koruması olduğunu belirten işareti mal veya ambalaj üzerinden yetkisi
+>
+> olmadan kaldıran kişi, bir yıldan üç yıla kadar hapis ve beş bin güne kadar adli para cezası ile
+>
+> cezalandırılır.
+>
+> (3) Yetkisi olmadığı hâlde başkasına ait marka hakkı üzerinde devretmek, lisans veya
+>
+> rehin vermek suretiyle tasarrufta bulunan kişi iki yıldan dört yıla kadar hapis ve beş bin güne
+>
+> kadar adli para cezası ile cezalandırılır.
+>
+> (4) Bu maddede yer alan suçların bir tüzel kişinin faaliyeti çerçevesinde işlenmesi
+>
+> hâlinde ayrıca bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (5) Bu maddede yer alan suçlardan dolayı cezaya hükmedebilmek için markanın
+>
+> Türkiye’de tescilli olması şarttır.
+>
+> (6) Bu maddede yer alan suçların soruşturulması ve kovuşturulması şikâyete bağlıdır.
+>
+> (7) Başkasının hak sahibi olduğu marka taklit edilerek üretilmiş malı, satışa arz eden
+>
+> veya satan kişinin bu malı nereden temin ettiğini bildirmesi ve bu suretle üretenlerin ortaya
+>
+> çıkarılmasını ve üretilmiş mallara elkonulmasını sağlaması hâlinde hakkında cezaya
+>
+> hükmolunmaz.
 
 ## Marka Hakkına Tecavüz Suçunun Unsurları
 
@@ -49401,49 +48937,48 @@ Vergi suçları arasında VUK md.359/b’de yer alan **sahte belge düzenleme ve
 
 213 sayılı Vergi Usul Kanunu (VUK) 359. maddesinde; "sahte belge düzenleme ve kullanma suçu" ile "muhteviyatı itibariyle yanıltıcı belge düzenleme ve kullanma suçu" şu şekilde düzenlenmiştir:
 
-**Kaçakçılık Suçları ve Cezaları**
-
-Madde 359
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti
-
-bulunan;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya
-
-kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı
-
-gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen
-
-veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-
-1. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya **muhteviyatı itibariyle
-yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar**,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter
-
-tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine
-
-yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında
-
-gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu
-
-muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge
-
-ise, muhteviyatı itibariyle yanıltıcı belgedir.
-
-b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti
-
-bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka
-
-yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini
-
-tamamen veya kısmen **sahte olarak düzenleyenler veya bu belgeleri kullananlar**, üç yıldan sekiz
-
-yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde
-
-bunlar varmış gibi düzenlenen belge, sahte belgedir.
-
+> **Kaçakçılık Suçları ve Cezaları**
+>
+> Madde 359
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti
+>
+> bulunan;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya
+>
+> kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı
+>
+> gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen
+>
+> veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+>
+> 1. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya **muhteviyatı itibariyle
+> yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar**,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter
+>
+> tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine
+>
+> yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında
+>
+> gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu
+>
+> muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge
+>
+> ise, muhteviyatı itibariyle yanıltıcı belgedir.
+>
+> b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti
+>
+> bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka
+>
+> yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini
+>
+> tamamen veya kısmen **sahte olarak düzenleyenler veya bu belgeleri kullananlar**, üç yıldan sekiz
+>
+> yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde
+>
+> bunlar varmış gibi düzenlenen belge, sahte belgedir.
 
 ## Sahte Belge Düzenleme veya Kullanma Suçu Unsurları ve Cezası
 
@@ -50118,22 +49653,21 @@ Suçtan kaynaklanan malvarlığı değerlerini aklama suçu (kara para aklama su
 
 Kara para aklama suçu, 5237 sayılı TCK'nın 282. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.282**
-
-**Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçu**
-
-(1) Alt sınırı altı ay veya daha fazla hapis cezasını gerektiren bir suçtan kaynaklanan malvarlığı değerlerini, yurt dışına çıkaran veya bunların gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi, üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(2) Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Bu suçun, kamu görevlisi tarafından veya belli bir meslek sahibi kişi tarafından bu mesleğin icrası sırasında işlenmesi halinde, verilecek hapis cezası yarı oranında artırılır.
-
-(4) Bu suçun, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.
-
-(5) Bu suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
-(6) Bu suç nedeniyle kovuşturma başlamadan önce suç konusu malvarlığı değerlerinin ele geçirilmesini sağlayan veya bulunduğu yeri yetkili makamlara haber vererek ele geçirilmesini kolaylaştıran kişi hakkında bu maddede tanımlanan suç nedeniyle cezaya hükmolunmaz.
-
+> **TCK m.282**
+>
+> **Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçu**
+>
+> (1) Alt sınırı altı ay veya daha fazla hapis cezasını gerektiren bir suçtan kaynaklanan malvarlığı değerlerini, yurt dışına çıkaran veya bunların gayrimeşru kaynağını gizlemek veya meşru bir yolla elde edildiği konusunda kanaat uyandırmak maksadıyla, çeşitli işlemlere tâbi tutan kişi, üç yıldan yedi yıla kadar hapis ve yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (2) Birinci fıkradaki suçun işlenmesine iştirak etmeksizin, bu suçun konusunu oluşturan malvarlığı değerini, bu özelliğini bilerek satın alan, kabul eden, bulunduran veya kullanan kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) Bu suçun, kamu görevlisi tarafından veya belli bir meslek sahibi kişi tarafından bu mesleğin icrası sırasında işlenmesi halinde, verilecek hapis cezası yarı oranında artırılır.
+>
+> (4) Bu suçun, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (5) Bu suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
+>
+> (6) Bu suç nedeniyle kovuşturma başlamadan önce suç konusu malvarlığı değerlerinin ele geçirilmesini sağlayan veya bulunduğu yeri yetkili makamlara haber vererek ele geçirilmesini kolaylaştıran kişi hakkında bu maddede tanımlanan suç nedeniyle cezaya hükmolunmaz.
 
 ## Suçtan Kaynaklanan Malvarlığı Değerlerini Aklama Suçunda Öncül Suç Kavramı
 
@@ -50397,19 +49931,18 @@ Vergi kaçakçılığı suçları, 213 sayılı Vergi Usul Kanunu'nun (VUK) 359.
 
 Vergi kaçakçılığı suçları, Vergi Usul Kanunu'nun (VUK) 359. maddesinde şu şekilde düzenlenmiştir:
 
-**VUK m.359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
-
-b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
-
-c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
-
+> **VUK m.359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
+>
+> b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
+>
+> c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
 
 ### Vergi Kaçakçılığı Suçunda Etkin Pişmanlık Ceza İndirimi
 
@@ -51100,48 +50633,46 @@ Suç tarihinde "15" yaşından küçük olan mağdurları ikna edip hırsızlık
 
 **İnsanlığa karşı suçlar**, 5237 sayılı TCK'nın 77. maddesinde şu şekilde düzenlenmiştir:
 
-İnsanlığa karşı suçlar
-
-Madde 77- (1) Aşağıdaki fiillerin, siyasal, felsefi, ırki veya dini saiklerle toplumun bir kesimine karşı bir plan
-doğrultusunda sistemli olarak işlenmesi, insanlığa karşı suç oluşturur:
-
-a) Kasten öldürme.
-
-b) Kasten yaralama.
-
-c) İşkence, eziyet veya köleleştirme.
-
-d) Kişi hürriyetinden yoksun kılma.
-
-e) Bilimsel deneylere tabi kılma.
-
-f) Cinsel saldırıda bulunma, çocukların cinsel istismarı.
-
-g) Zorla hamile bırakma.
-
-h) Zorla fuhşa sevketme.
-
-(2) Birinci fıkranın (a) bendindeki fiilin işlenmesi halinde, fail hakkında ağırlaştırılmış müebbet hapis cezasına; diğer
-bentlerde tanımlanan fiillerin işlenmesi halinde ise, sekiz yıldan az olmamak üzere hapis cezasına hükmolunur. Ancak,
-birinci fıkranın (a) ve (b) bentleri kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen
-mağdur sayısınca gerçek içtima hükümleri uygulanır.
-
-(3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(4) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> İnsanlığa karşı suçlar
+>
+> Madde 77- (1) Aşağıdaki fiillerin, siyasal, felsefi, ırki veya dini saiklerle toplumun bir kesimine karşı bir plan
+> doğrultusunda sistemli olarak işlenmesi, insanlığa karşı suç oluşturur:
+>
+> a) Kasten öldürme.
+>
+> b) Kasten yaralama.
+>
+> c) İşkence, eziyet veya köleleştirme.
+>
+> d) Kişi hürriyetinden yoksun kılma.
+>
+> e) Bilimsel deneylere tabi kılma.
+>
+> f) Cinsel saldırıda bulunma, çocukların cinsel istismarı.
+>
+> g) Zorla hamile bırakma.
+>
+> h) Zorla fuhşa sevketme.
+>
+> (2) Birinci fıkranın (a) bendindeki fiilin işlenmesi halinde, fail hakkında ağırlaştırılmış müebbet hapis cezasına; diğer
+> bentlerde tanımlanan fiillerin işlenmesi halinde ise, sekiz yıldan az olmamak üzere hapis cezasına hükmolunur. Ancak,
+> birinci fıkranın (a) ve (b) bentleri kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen
+> mağdur sayısınca gerçek içtima hükümleri uygulanır.
+>
+> (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (4) Bu suçlardan dolayı zamanaşımı işlemez.
 
 5237 sayılı TCK'da insanlığa karşı işlenen suçların örgütlü işlenmesi halinde aşağıdaki şekilde cezalandırılacağı kabul edilmiştir:
 
-Örgüt
-
-Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
-onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
-
-(2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(3) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Örgüt
+>
+> Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
+> onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
+>
+> (2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (3) Bu suçlardan dolayı zamanaşımı işlemez.
 
 ## Uluslararası Ceza Hukukunda İnsanlığa Karşı Suçlar
 
@@ -51185,41 +50716,38 @@ Soykırım suçu nedir? 5237 sayılı TCK'da soykırım suçunun cezası nedir? 
 
 **Soykırım suçu**, 5237 sayılı TCK'nın 76. maddesinde şu şekilde düzenlenmiştir:
 
-Soykırım Suçu
+> Soykırım Suçu
 
-
-Madde 78 - (1) Bir planın icrası suretiyle, milli, etnik, ırki veya dini bir grubun tamamen veya kısmen yokedilmesi
-maksadıyla, bu grupların üyelerine karşı aşağıdaki fiillerden birinin işlenmesi, soykırım suçunu oluşturur:
-
-a) Kasten öldürme.
-
-b) Kişilerin bedensel veya ruhsal bütünlüklerine ağır zarar verme.
-
-c) Grubun, tamamen veya kısmen yokedilmesi sonucunu doğuracak koşullarda yaşamaya zorlanması.
-
-d) Grup içinde doğumlara engel olmaya yönelik tedbirlerin alınması.
-
-e) Gruba ait çocukların bir başka gruba zorla nakledilmesi.
-
-(2) Soykırım suçu failine ağırlaştırılmış müebbet hapis cezası verilir. Ancak, soykırım kapsamında işlenen kasten
-öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
-
-(3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(4) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Madde 78 - (1) Bir planın icrası suretiyle, milli, etnik, ırki veya dini bir grubun tamamen veya kısmen yokedilmesi
+> maksadıyla, bu grupların üyelerine karşı aşağıdaki fiillerden birinin işlenmesi, soykırım suçunu oluşturur:
+>
+> a) Kasten öldürme.
+>
+> b) Kişilerin bedensel veya ruhsal bütünlüklerine ağır zarar verme.
+>
+> c) Grubun, tamamen veya kısmen yokedilmesi sonucunu doğuracak koşullarda yaşamaya zorlanması.
+>
+> d) Grup içinde doğumlara engel olmaya yönelik tedbirlerin alınması.
+>
+> e) Gruba ait çocukların bir başka gruba zorla nakledilmesi.
+>
+> (2) Soykırım suçu failine ağırlaştırılmış müebbet hapis cezası verilir. Ancak, soykırım kapsamında işlenen kasten
+> öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
+>
+> (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (4) Bu suçlardan dolayı zamanaşımı işlemez.
 
 Soykırım suçunun örgütlü işlenmesi halinde aşağıdaki şekilde cezalandırılacağı kabul edilmiştir:
 
-Örgüt
-
-Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
-onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
-
-(2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(3) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Örgüt
+>
+> Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
+> onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
+>
+> (2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (3) Bu suçlardan dolayı zamanaşımı işlemez.
 
 ## Uluslararası Ceza Hukukunda Soykırım Suçu
 
@@ -52277,14 +51805,11 @@ Durdurma süresi, durdurma sebebine esas teşkil eden işlemin gerçekleştirilm
 
 Adli ve Önleme Aramaları Yönetmeliği'nin suç tarihinde yürürlükte bulunan "Durdurma ve kontrol işlemleri" başlıklı 27. maddesi ise;
 
-“Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
+> “Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
 
+> Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
 
-Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
-
-
-Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
-
+> Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
 
 *Durdurma* üzerine aşağıdaki işlemler yapılır:
 
@@ -52296,8 +51821,7 @@ Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durduru
 - Yapılan kontrolün neticesinde suça ilişkin iz, eser, emare ve delil elde edilirse, kişi yakalanır.
 - Uyuşturucu gibi belirli bir şeyin, kişinin herhangi bir yerinde gizlendiği düşünülüyorsa, daha geniş çaplı kontrol yapılabilir.
 
-Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
-
+> Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
 
 şeklindedir.
 
@@ -52311,8 +51835,7 @@ Yönetmeliğin 27. maddesinin (g) ve (i) fıkraları gereğince kollukça durdur
 
 Yönetmeliğin 5. maddesinde;
 
-"bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
-
+> "bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
 
 şeklinde tanımlanmıştır.
 
@@ -52338,8 +51861,7 @@ CMK'nın 116. maddesinin suç tarihinde yürürlükte bulunan haline göre şüp
 
 Makul şüphe Yönetmeliğin 6. maddesinde şöyle tanımlanmıştır;
 
-"Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
-
+> "Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
 
 Bu düzenlemenin getirdiği en büyük yenilik, makul şüphe sebeplerinin somut olgulara dayanması gerektiğinin açıkça belirtilmesi ve arama sonucunda belirli bir şeyin bulunacağının veya belirli bir kişinin yakalanacağının öngörülmesi gerektiğidir.
 
@@ -52386,38 +51908,31 @@ Bu aşamada soruşturma işlemleri ve hukuka aykırı aramaya ilişkin düzenlem
 
 5271 sayılı CMK'nın 2. maddesinin (e) bendinde soruşturma;
 
-"Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
-
+> "Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
 
 şeklinde tanımlanmış,
 
 “İhbar ve şikayet” başlığını taşıyan 158. maddesi;
 
-"(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
+> "(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
 
-
-Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
-
+> Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
 
 “Bir suçun işlendiğini öğrenen Cumhuriyet savcısının görevi” başlığını taşıyan 160. maddesi;
 
-"(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
+> "(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
 
-
-(2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
-
+> (2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
 
 "Cumhuriyet savcısının görev ve yetkileri" başlığını taşıyan 161. maddesi;
 
-"(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
-
+> "(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
 
 "Adli kolluk ve görevi" başlığını taşıyan 164. maddesi;
 
-"...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
-
-şeklinde düzenlenmiştir.
-
+> "...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
+>
+> şeklinde düzenlenmiştir.
 
 Ceza muhakemesinin kurallarının uygulanmaya başlaması "başlangıç şüphesi" ile olmaktadır. Başlangıç şüphesinin, dayandığı deliller basit, diğer aşamalarda elde edilebilecek delillere göre yetersiz ve/veya sayıca az olmakla birlikte en azından belirti düzeyinde delillere dayanıyor olması ve bir suçun işlendiği yolunda akla ve mantığa uygun bir şüphe ortaya koyması gerekmektedir.
 
@@ -52429,8 +51944,7 @@ Ortada bu nitelikte bir şüphe yokken ceza muhakemesi soruşturmasının başla
 
 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 4. maddesinin 3 ve 4. fıkralarında;
 
-"Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
-
+> "Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
 
 şeklinde ayrıntılı düzenlemeye yer verilmiştir.
 
@@ -52454,11 +51968,9 @@ Aramanın hukuka aykırı olmasının ceza muhakemesi açısından sonucu arama 
 
 5271 sayılı CMK'nın 217. maddesinde;
 
-"1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
+> "1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
 
-
-(2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
-
+> (2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
 
 şeklindeki düzenlemeyle, hakimin ancak hukukun izin verdiği yöntemlerle elde edilen delilleri dikkate alabileceği hüküm altına alınmıştır.
 
@@ -52908,20 +52420,19 @@ Adli kontrol tedbiri olarak imza yükümlülüğü, suç şüphesi altındaki ki
 
 Adli kontrol tedbiri olarak imza yükümlülüğü, CMK m.109/3-b'de "*Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak*" şeklinde bir yükümlülük olarak düzenlenmiştir.
 
-CMK m.109/3-b İmza Yükümlülüğü
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
-
+> CMK m.109/3-b İmza Yükümlülüğü
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
 
 İmza yükümlülüğü, şüpheli veya sanığın belli aralıklarla ikametgahının yakınında bulunan polis merkezine (karakol) giderek imza atması ve karakolda hazır bulunmasıdır. Mahkeme adli kontrol kararında karakola imza atma saatlerini ve günlerini açıkça belirtmelidir. Örneğin, mahkeme tarafından tahliye kararı verilen sanığın haftada iki gün, Pazartesi ve Perşembe günleri, saat 08.00-22.00 arası polis karakoluna giderek imza atması şeklinde adli kontrol yükümlülüğüne tabi tutulmasına karar verilebilir. İmza yükümlülüğünün yerine getirilebilmesi için imza atılacak saatler oldukça geniş tutulmalıdır. Ayrıca imza yükümlüsü imza atmak dışında herhangi başka bir işlem yapılmadan karakoldan (polis merkezi, jandarma komutanlığı karakolu) ayrılabilmelidir. Hükümlü, imza atma yükümlülüğünü **ikametgahına en yakın** polis merkezi/karakolu veya jandarma karakoluna giderek yerine getirir.
 
@@ -53680,8 +53191,7 @@ Bilirkişi, raporunda ve sözlü açıklamaları sırasında çözümü uzmanlı
 
 Daha önce açıkladığımız üzere hakimin belli teknik konularda bilirkişiye başvurma zorunluluğu vardır. Bilirkişi raporları mahkemeler için bağlayıcı mahiyette deliller olmayıp delilleri değerlendirme araçlarıdır. Hakim gerekçesini göstermek kaydıyla bilirkişi raporunun aksine de hüküm verebilir. Bilirkişi raporları arasında çelişki olsa bile çelişki esasalı noktalara ilişkin değilse yeniden rapor alınmasına gerek yoktur. Ancak bilirkişi raporundaki çelişki çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlara ilişkin ise yeniden bilirkişi raporu alınması zorunluluktur.
 
-Hâkim, çözümü ancak özel veya teknik bir bilgi gerektiren hallerde bilirkişi dinleyebilecek veya rapor isteyebilecektir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bir bilgi ile çözümü mümkün bulunan konularda ise bilirkişiye başvurmayacaktır. Kanun koyucunun uzmanlığa, özel veya teknik bir bilgiye ihtiyaç bulunduğunu baştan kabul ettiği akıl hastalığı, parada sahtecilik, moleküler genetik inceleme gibi hususlar dışında hâkimin bilirkişi raporu alması zorunluluğu bulunmadığı gibi, bilirkişi raporları da mahkemeleri bağlayıcı nitelikte değildir. İcabında gerekçesi gösterilerek bilirkişi raporunun aksine karar verilmesi de mümkündür. Dosyada mevcut birden çok rapor arasında bariz çelişki bulunması durumunda bu çelişkinin giderilmesi gerekir. Ancak, her çelişkinin giderilmesi için yeni bir bilirkişi incelemesi yapılması zorunlu değildir. Buradaki kıstas maddi gerçeğin hiçbir şüpheye yer verilmeyecek biçimde ortaya çıkarılmasıdır. Bilirkişiye başvurulma nedeni olan çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar yeterince açıklığa kavuştuğu ahvalde, artık yeni bir bilirkişi incelemesi yapılmasına gerek yoktur. (YCGK-K.2016/182)
-
+> Hâkim, çözümü ancak özel veya teknik bir bilgi gerektiren hallerde bilirkişi dinleyebilecek veya rapor isteyebilecektir. Hakimlik mesleğinin gerektirdiği genel ve hukuki bir bilgi ile çözümü mümkün bulunan konularda ise bilirkişiye başvurmayacaktır. Kanun koyucunun uzmanlığa, özel veya teknik bir bilgiye ihtiyaç bulunduğunu baştan kabul ettiği akıl hastalığı, parada sahtecilik, moleküler genetik inceleme gibi hususlar dışında hâkimin bilirkişi raporu alması zorunluluğu bulunmadığı gibi, bilirkişi raporları da mahkemeleri bağlayıcı nitelikte değildir. İcabında gerekçesi gösterilerek bilirkişi raporunun aksine karar verilmesi de mümkündür. Dosyada mevcut birden çok rapor arasında bariz çelişki bulunması durumunda bu çelişkinin giderilmesi gerekir. Ancak, her çelişkinin giderilmesi için yeni bir bilirkişi incelemesi yapılması zorunlu değildir. Buradaki kıstas maddi gerçeğin hiçbir şüpheye yer verilmeyecek biçimde ortaya çıkarılmasıdır. Bilirkişiye başvurulma nedeni olan çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar yeterince açıklığa kavuştuğu ahvalde, artık yeni bir bilirkişi incelemesi yapılmasına gerek yoktur. (YCGK-K.2016/182)
 
 ### Bilirkişi Raporuna İtiraz
 
@@ -54304,7 +53814,7 @@ CYUY’un 251. maddesindeki sıralama gözetilmek suretiyle taraflara görüşle
 9. CGK., 24.11.1984, 2/292-376 ↩
 10. CGK., 27.11.1972, 67-384 ↩
 11. Parlar ve Hatipoğlu, A.g.e, s. 1108 ↩
-  1. CD., 09.04.2008, 1578-5819
+    1. CD., 09.04.2008, 1578-5819
 
     ↩
 13. Yaşar, A.g.e.s 1112 ↩
@@ -54897,15 +54407,13 @@ Arama işlemine dair tüm bu kurallar, konut ve işyeri dokunulmazlığını ihl
 
 a-) 5237 sayılı TCK'nın 158/1-d maddesinde yer alan suçun işlenebilmesi için, kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması gerekir. Bu kurum veya kuruluşların araç olarak kullanılması, isimlerinin kullanılması şeklinde değil, bu kuruluş veya kurumlara ait basılı kağıt, evrak, tanıtım kartı, kıyafetlerin kullanılması vb. şeklinde mümkündür. TCK 158/1-d fıkrasındaki suç, ancak söz konusu kurumların yukarıda sayılan "maddi varlıkları" kullanılarak işlenebilir. Mevcut dosyada bulunan TOKİ antetli evrakların TOKİ'ye ait olmadığı, TOKİ'nin böyle bir maddi varlığı olmadığı, mahkemenin yazmış olduğu müzekerreye cevaben TOKİ tarafından bildirilmiştir. Suçta kullanıldığı iddia edilen bu belgeler bir kamu kurumunun maddi varlığı olmadığına göre fiilin ne şekilde TCK m.158/1-d fıkrasında yer alan suçu oluşturduğu mütalaada açıklanmamıştır.Yerleşik tüm Yargıtay içtihatları, TCK m.158/1-d fıkrasındaki suçun, ancak kamu kurum veya kuruluşlarının maddi varlıkları kullanılarak işlenebileceğini kabul etmektedir:
 
-Sanıkların dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması (Yargıtay 14. Ceza Dairesi - Esas: 2013/4016 - Karar: 2014/15973).
-
+> Sanıkların dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması (Yargıtay 14. Ceza Dairesi - Esas: 2013/4016 - Karar: 2014/15973).
 
 b-) Suç vasfı belirlenirken icra hareketlerinin tamamlandığı ana kadar yapılan hareketler dikkat alınır. Mahkemenin gerekçeli kararına göre, mağdurların parayı teslim etmesiyle suç tamamlanmıştır. Dolandırıcılık suçunda mağdurun zarara uğraması ile suç tüm unsurlarıyla vücut bulur. Mevcut dosyamızdaki deliller incelendiğinde görüleceği üzere, zararın gerçekleştiği ana kadar icra edildiği iddia edilen hareketler basit dolandırıcılık suçu olarak nitelenebilir. Hatta, diğer sanık açısında hizmet ilişkisi nedeniyle "hizmet nedeniyle güveni kötüye kullanma suçu" söz konusu olabilir. Savcılık bile mütalaasında bazı mağdurların parayı verdikten belli bir süre sonra kendilerine bazı evraklar geldiğini kabul etmiştir. Esasen mağdurların olay anlatımına göre, parayı verdikten sonra bazı mağdurlar kendilerine TOKİ antetli kağıt verildiğini, bazı mağdurlar ise hiçbir belge almadıklarını ifade etmişlerdir.
 
 Olayda TOKİ'nin maddi varlığı olan belgeler kullanılmamış, kullanıldığı iddia edilen adi belgelerin ise olay içinde ne şekilde, nasıl ve ne zaman kullanıldığı suç vasfı belirlenirken esas hakkında mütalaada tartışılmamıştır. Halbuki Yargıtay'ın yerleşik içtihatlarına göre, belgenin haksız menfaatin temininden önce mi sonra mı kullanıldığı suç vasfının belirlenmesinde dikkate alınır:
 
-Katılanın ibraz ettiği ve sanık tarafından kendisine verildiğini beyan ettiği PTT Genel Müdürlüğü antetli, katılanın işe alındığını bildiren, genel müdür ve genel müdür yardımcılarının imzalarının bulunduğu belgenin, haksız menfaatin temininden önce mi sonra mı verildiği tespit edildikten sonra, eylemin 158/1-d maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağının karar yerinde tartışılmaması, (Yargıtay 15. Ceza Dairesi - Esas: 2012/19013 Karar: 2014/12351)
-
+> Katılanın ibraz ettiği ve sanık tarafından kendisine verildiğini beyan ettiği PTT Genel Müdürlüğü antetli, katılanın işe alındığını bildiren, genel müdür ve genel müdür yardımcılarının imzalarının bulunduğu belgenin, haksız menfaatin temininden önce mi sonra mı verildiği tespit edildikten sonra, eylemin 158/1-d maddesinde belirtilen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağının karar yerinde tartışılmaması, (Yargıtay 15. Ceza Dairesi - Esas: 2012/19013 Karar: 2014/12351)
 
 SONUÇ VE İSTEM: Yukarıda arz ve izah edildiği üzere;
 
@@ -57423,21 +56931,21 @@ Kapalı duruşmanın içeriği hiçbir iletişim aracıyla da yayımlanamaz
 Delillerin tartışılmasından sonra duruşmanın sona erdiği taraflara açıklanır ve hüküm verilmek üzere mahkeme hakimleri müzakereye çekilir. Müzakereden sonra açık duruşmada hüküm, yani son karar açıklanır. Mahkeme son kararıyla beraat, ceza verilmesine yer olmadığı, mahkûmiyet, güvenlik tedbirine hükmedilmesi, davanın reddi ve düşmesi kararlarından birini verebilir.
 
 1. Beraat kararı türleri şu şekildedir (CMK m.223): 
-  - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
-  - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
-  - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
-  - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
-  - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
+   - Yüklenen fiilin kanunda suç olarak tanımlanmamış olması,
+   - Yüklenen suçun sanık tarafından işlenmediğinin sabit olması,
+   - Yüklenen suç açısından failin kast veya taksirinin bulunmaması,
+   - Yüklenen suçun sanık tarafından işlenmesine rağmen, olayda bir hukuka uygunluk nedeninin bulunması
+   - Yüklenen suçun sanık tarafından işlendiğinin sabit olmaması.
 2. Sanık hakkında ceza verilmesine yer olmadığı kararı şu hallerde verilir: 
-  - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
-  - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
-  - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
-  - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
+   - Yüklenen suçla bağlantılı olarak yaş küçüklüğü, akıl hastalığı veya sağır ve dilsizlik hali ya da geçici nedenlerin bulunması,
+   - Yüklenen suçun hukuka aykırı fakat bağlayıcı emrin yerine getirilmesi suretiyle veya zorunluluk hali ya da cebir veya tehdit etkisiyle işlenmesi,
+   - Meşru savunmada sınırın heyecan, korku ve telaş nedeniyle aşılması,
+   - Kusurluluğu ortadan kaldıran hataya düşülmesi, hallerinde, kusurunun bulunmaması.
 3. İşlenen fiilin suç olma özelliğini devam ettirmesine rağmen, ceza verilmesine yer olmadığı kararı verilir: 
-  - Etkin pişmanlık,
-  - Şahsî cezasızlık sebebinin varlığı,
-  - Karşılıklı hakaret,
-  - İşlenen fiilin haksızlık içeriğinin azlığı.
+   - Etkin pişmanlık,
+   - Şahsî cezasızlık sebebinin varlığı,
+   - Karşılıklı hakaret,
+   - İşlenen fiilin haksızlık içeriğinin azlığı.
 4. Yüklenen suçu işlediğinin sabit olması halinde, sanık hakkında mahkûmiyet kararı verilir.
 5. Yüklenen suçu işlediğinin sabit olması halinde, belli bir cezaya mahkûmiyet yerine veya mahkûmiyetin yanı sıra güvenlik tedbirine hükmolunur.
 6. Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa davanın reddine karar verilir.
@@ -59036,8 +58544,7 @@ Tanığın dinlenmesi sırasında elde edilen ses ve görüntü kayıtları, sad
 
 Mahkeme başkanı veya hâkim, sanığın veya katılanın gösterdiği tanık veya uzman kişinin çağrılması hakkındaki dilekçeyi reddettiğinde, sanık veya katılan o kişileri mahkemeye getirebilir. Bu kişiler duruşmada dinlenir (CMK m.178).
 
-Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
-
+> Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
 
 ### Devlet Sırrı Niteliğindeki Bilgilerle İlgili Tanıklık (md.47)
 
@@ -59750,7 +59257,7 @@ Kanun'un açık düzenlemesinden de anlaşılacağı üzere yaptırımı ve sonu
 
 ## Cinsel Suçlarda İspat ve Mağdur Beyanının Delil Değeri
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri (son güncelleme: 2026-11-24)*
 
 Basit ve nitelikli cinsel saldırı suçunun (tecavüz suçunun) ispatlanması ve mağdur beyanının delil değeri nedir? Cinsel taciz, cinsel saldırı, cinsel istismar, reşit olmayanla cinsel ilişki suçları nasıl ispatlanır? Deliller Nelerdir?
 
@@ -59902,6 +59409,16 @@ Katılanın ilk beyanında sadece oral ve vajinal ilişki tarif edip daha sonrak
 ### Kovuşturma Aşamasında Mğadurenin Çelişkili Beyanları
 
 Mağdurenin kovuşturma aşamasında cinsel birlikteliğin rızası ile olduğuna ve sonrasında sanık ile aralarında tartışma çıktığına dair beyanı, sanığın cinsel ilişkinin rıza ile olduğuna dair savunması ve tüm dosya kapsamı nazara alındığında; sanığın eylemini zor kullanmak suretiyle gerçekleştirdiğine dair mağdurenin aşamalarda çelişen soyut beyanları dışında cezalandırılmasına yeter, her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gözetilerek sanığın müsnet suçtan beraati yerine, mahkûmiyetine karar verilmesinin dosya kapsamıyla çeliştiği anlaşılmakla sanık hakkında kurulan hükme yönelik istinaf başvurusunun kabulü yerine esastan reddedilmesi hukuka aykırı bulunmuştur (Yargıtay 9. Ceza Dairesi 2024/6902 E. , 2024/9386 K.).
+
+### Mağdurun Beyanını (İfadesini) Geri Alması
+
+Sanık ile mağdur arasında cinsel ilişki gerçekleştiğinin sabit olduğu olayda uyuşmazlık, söz konusu ilişkinin mağdurun rızasına dayalı olarak gerçekleşip gerçekleşmediğine yöneliktir. Sanık, aşamalardaki savunmalarında yaklaşık üç yıldır duygusal ilişki yaşadığı mağdurla olay günü de rızaya dayalı olarak cinsel ilişkiye girdiklerini savunmuştur. Mağdurun olayın hemen ardından başvurduğu hastanede yapılan muayenesi üzerine düzenlenen adli raporun "olayın öyküsü" bölümünde darbedildiğine ilişkin anlatımına yer verildiği hâlde, aynı başvuru sırasında cinsel ilişkinin rızası dışında gerçekleştirildiğine, cinsel saldırıya maruz kaldığına yönelik herhangi bir beyanının rapora yansımadığı görülmüştür. Mağdurun bu başvuru üzerine hakkında darp raporu düzenlenmesine karşın olaydan bir gün sonra sanıktan şikâyetçi olduğu; sanığın, mağdurun kendisini evlenmeye ikna edebileceği düşüncesiyle hemen şikâyetçi olmayıp evlenmeyi kabul etmesini beklediğini savunduğu, mağdurun ise şikâyetteki gecikmenin nedenine ilişkin herhangi bir açıklamada bulunmadığı anlaşılmaktadır.
+
+Mağdurun şikâyetçi olduğu gün alınan iç beden muayene raporunda cinsel saldırı bulgusuna rastlanmamıştır.
+
+Öte yandan mağdur, istinaf aşamasında şikâyetinden vazgeçmiş, sunduğu dilekçede önceki suçlayıcı beyanından dönerek olay günü sanıkla yaşadığı cinsel ilişkinin zorla gerçekleşmediğini bildirmiş, sanığın olay günü kendisini darp etmesi ve canını yakması nedeniyle ona kızdığını, yaşadığı kırgınlığı sanığa da yaşatmak amacıyla amacıyla onu itham eder şekilde beyanda bulunduğunu ifade etmiştir. Bu suretle mağdur yalnızca şikâyetinden vazgeçmekle yetinmemiş, cinsel ilişkinin rızası dışında gerçekleştiğine ilişkin önceki suçlayıcı anlatımından da dönerek bu anlatımının nedenine ilişkin açıklamalarda bulunmuş, bu hâliyle sanığın eyleminin rızası dışında gerçekleşip gerçekleşmediğine ilişkin mağdurun anlatımında esaslı bir farklılık ortaya çıkmıştır.
+
+Sanığın aşamalardaki istikrarlı savunmaları, mağdurun olayın hemen ardından sağlık kuruluşuna başvurarak aynı olaya ilişkin darp iddiasını bildirmesine rağmen cinsel ilişkinin rızası dışında gerçekleştirildiğine dair bir anlatımının rapora yansımaması, şikâyetin ortaya çıkış biçimi, muayene bulguları ve özellikle mağdurun istinaf aşamasında önceki suçlayıcı beyanından dönerek cinsel ilişkinin zorla gerçekleşmediğini açıkça belirtmesi, hususları bir bütün olarak değerlendirildiğinde; mahallinde ikame olunan ve tartışılan delillerin, gerekçeli/muhtemel şüphenin tamamen ortadan kaldırılması ve cinsel ilişkinin mağdurun rızası hilafına gerçekleştirildiği yönünde vicdani kanaat oluşması için yeterli olmadığı anlaşılmakla in dubio reo/şüpheden sanık yararlanır ilkesi gereğince nitelikli cinsel saldırı suçundan beraat kararı verilmesi gerektiği kabul edilmelidir (Yargıtay Ceza Genel Kurulu, 2026/224 Esas, 2026/487 Karar, 16/09/2026 tarihli karar).
 
 
 ---
@@ -60466,7 +59983,7 @@ Açık yapılan duruşmalar için de, yayım yasağı konulabilir. Mahkemenin du
 2. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 3. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
 4. Parlar ve Hatipoğlu, A.g.e. s.978 (1 CD., 01.05.2008, 8064-3070 ) ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩
@@ -60577,7 +60094,7 @@ C. savcısının suçtan zarar gören sıfatı ile duruşmada bulunmasına yasal
 2. Parlar ve Hatipoğlu, A.g.e.s. 984 ↩
 3. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 4. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩
@@ -61022,8 +60539,7 @@ Gizli soruşturmacı görevlendirilebilmesi için şu şartların bir arada ger�
 
 Gizli soruşturmacı kamu görevlileri arasından seçilebilir. Ancak, görevlendirme kararında usulsüzlük bulunması veya görevlendirme kararının olmaması halinde dahi adli kolluk görevlisi olan gizli soruşturmacılar CMK m.160 vd. hükümleri gereği delil toplayabileceğinden tanık olarak dinlenebilirler. Adli kolluk görevlisi olmayan kamu görevlisi gizli soruşturmacıların görevlendirme kararlarında usule aykırılık varsa, Yargıtay'a göre "suçu ve faili belirleme, suçla ilgili delilleri toplama" yetkileri olmadığından toplanan deliller hukuka aykırı kabul edilecektir.
 
-Gizli soruşturmacıların adli kolluk görevlisi olmadığının tespiti halinde “suçu ve faili belirleme, suçla ilgili delilleri toplama” konusunda faaliyette bulunamayacaklarından bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği (Y20CD-K.2019/3929).
-
+> Gizli soruşturmacıların adli kolluk görevlisi olmadığının tespiti halinde “suçu ve faili belirleme, suçla ilgili delilleri toplama” konusunda faaliyette bulunamayacaklarından bu yöntemle elde edilen bilgilerin delil olarak değerlendirilemeyeceği (Y20CD-K.2019/3929).
 
 Hâkim, soruşturmacının uyuşturucu veya uyarıcı madde imal ve ticareti bakımından kamuya açık yerlerde ve işyerlerinde delil toplamak amacıyla ses veya görüntü kaydı yapmasına izin verebilir (TCK m.188/4).
 
@@ -61069,8 +60585,7 @@ Koruma tedbirleri uygulanırken genel ilkeler olan orantılılık, geçicilik ve
 
 Gizli soruşturmacı, görevi süresinde elde ettiği her türlü delil, bilgi ve belgeyi soruşturma makamı olan savcılığa iletmelidir. Gizli soruşturmacının tuttuğu tutanak, rapor ve diğer kayıtların da soruşturma dosyasına ibraz edilmesi gerekir. Yargılamayı yapan mahkeme bu belge ve delilleri değerlendirerek karar verecektir. Ancak, yargılamada tartışılmayan bir delil hükme esas alınamaz. Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hâkimin vicdanî kanaatiyle serbestçe takdir edilir. (CMK m.217). Bu nedenle, gizli soruşturmacının elde ettiği her türlü delil, düzenlediği tutanak veya rapor mahkeme huzurunda taraflarca tartışılmadıkça hükme esas alınamaz.
 
-Gizli soruşturmacı görevlendirilmesine ilişkin kararları ile gizli soruşturmacılar tarafından yapılan güven alımına ilişkin tutanağın, gizli soruşturmacı raporunun ve sesli kayıt var ise kayıt dökümünün dosya içerisinde bulunmadığı anlaşıldığından, anılan kararların, tutanak ve raporların aslı ya da onaylı örneklerinin denetime olanak verecek şekilde dosya içerisine konularak okunup diyecekleri sorulduktan sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırmaya dayalı olarak yazılı şekilde hüküm kurulması, bozma nedenidir (Y20CD-K.2019/4051).
-
+> Gizli soruşturmacı görevlendirilmesine ilişkin kararları ile gizli soruşturmacılar tarafından yapılan güven alımına ilişkin tutanağın, gizli soruşturmacı raporunun ve sesli kayıt var ise kayıt dökümünün dosya içerisinde bulunmadığı anlaşıldığından, anılan kararların, tutanak ve raporların aslı ya da onaylı örneklerinin denetime olanak verecek şekilde dosya içerisine konularak okunup diyecekleri sorulduktan sonra sanıkların hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırmaya dayalı olarak yazılı şekilde hüküm kurulması, bozma nedenidir (Y20CD-K.2019/4051).
 
 Gizli soruşturmacı raporunun veya tuttuğu tutanakların sanıklar tarafından kabul edilmemesi halinde gizli soruşturmacının tanık olarak dinlenmesi gerekir. Gizli soruşturmacının dinlenmesi gereken hallerde, beyanı gizli tanık olarak alınabilir. Kimliğinin açığa çıkmaması için gerekli önlemler alınır. Ancak, tarafların soru sorma hakkı güvenceye alınır.
 
@@ -61080,13 +60595,11 @@ Gizli soruşturmacı raporunun veya tuttuğu tutanakların sanıklar tarafından
 
 *Gizli soruşturma yapan kolluk görevlileri* ise, CMK m.160 ve devamı maddeleri gereğince kolluğun genel yetkileri kapsamında Cumhuriyet savcısının emirlerini yerine getirir. Cumhuriyet savcısına bilgi verilmeden icra edilen her türlü gizli kolluk faaliyeti hukuka aykırıdır.
 
-Kolluk görevlilerinin, CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delilleri toplamak amacıyla, alıcı rolüne girerek, suça azmettirmeden veya teşvik etmeden sanığın kendisine kadın temin etmesini istemesi mümkündür. Bu durumlarda adli kolluk görevlisinin 5271 sayılı CMK'nun 139. maddesi uyarınca değil, 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Gizli görevlinin işlenen veya işlenmek üzere olan suçu ortaya çıkartmak için şüphelilerle temas kurarak suçüstü yakalanmalarını sağlaması Avrupa İnsan Hakları Mahkemesi tarafından da Avrupa İnsan Hakları Sözleşmesine uygun bulunmuştur. (AİHM Ludi/İsviçre) Ancak görevlinin suç işlemeye niyeti olmayan kişileri suç işlemeye teşvik ve azmettirmesi AİHS’nin ihlali olarak kabul edilmiştir. (AİHM Teixeira de Castro/Portekiz) (Y18CD K.2018/7717)
-
+> Kolluk görevlilerinin, CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delilleri toplamak amacıyla, alıcı rolüne girerek, suça azmettirmeden veya teşvik etmeden sanığın kendisine kadın temin etmesini istemesi mümkündür. Bu durumlarda adli kolluk görevlisinin 5271 sayılı CMK'nun 139. maddesi uyarınca değil, 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Gizli görevlinin işlenen veya işlenmek üzere olan suçu ortaya çıkartmak için şüphelilerle temas kurarak suçüstü yakalanmalarını sağlaması Avrupa İnsan Hakları Mahkemesi tarafından da Avrupa İnsan Hakları Sözleşmesine uygun bulunmuştur. (AİHM Ludi/İsviçre) Ancak görevlinin suç işlemeye niyeti olmayan kişileri suç işlemeye teşvik ve azmettirmesi AİHS’nin ihlali olarak kabul edilmiştir. (AİHM Teixeira de Castro/Portekiz) (Y18CD K.2018/7717)
 
 Kolluk, savcılığın yazılı ve acele hallerde sözlü emriyle, suç failini belirlemek ve suç delillerini elde etmek için uygun bir kılığa girerek görev icra edebilir. Örneğin, uyuşturucu satıcısı olan kişinin yakalanması için alıcı kılığına girerek alım-satım ilişkisi kuran kolluk görevlisi "gizli soruşturma yapan kolluk görevlisi", uyuşturucu satıcısını yakalamak için örgüt içine sızarak güvenlerini kazanıp delil toplayan kolluk görevlisi "gizli soruşturmacı" olan kolluk görevlisidir.
 
-Gizli soruşturmacı kanundaki şartlara uyarak örgüt faaliyeti çerçevesinde veya örgütlü olup olmadığına bakılmaksızın uyuşturucu ticareti suçlarında görev yapan kişilerdir. Somut olayda sanıklara atılı fuhuş suçunun örgüt faaliyeti çerçevesinde işlenmemiş olması nedeniyle gizli soruşturmacı görevlendirilmesi mümkün değildir. Ancak bu durum kolluk görevlisinin resmi sıfatını gizleyerek işlenen suçun tespiti, önlenmesi ve delillerin toplanması amacıyla soruşturma yapmasını da engellemeyecek, kolluk görevlisi 5271 sayılı CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delil toplamak için suça azmettirmeden veya teşvik etmeden bilgi toplayabilecektir. Bu durumlarda adli kolluk görevlisinin CMK'nun 139. maddesi gereğince değil, aynı kanunun 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Nitekim bu husus Yargıtay Ceza Genel Kurulunun 13.03.2018 gün ve 207-96 ile 09.06.2015 gün ve 313-195 sayılı kararları başta olmak üzere pek çok kararında vurgulanmıştır....Kolluk görevlilerinin, sanıkları suça azmettirmeden veya teşvik etmeden, 5271 sayılı CMK`nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suçu önlemek, suç ve failini belirlemek için hukuka uygun şekilde delil topladıkları, kolluk tarafından düzenlenen tutanakta CMK`nun 139. maddesindeki koruma tedbirine münhasıran kullanılan "gizli soruşturmacı" kavramına yer verilmesinin bu koruma tedbirine başvurulduğu anlamına gelmeyeceği gibi Cumhuriyet savcısı tarafından CMK\`nun 160. maddesi uyarınca yapılan görevlendirmeyi de usule aykırı hâle getirmeyeceği ve bu kapsamda sanıklar hakkında toplanan delilleri, sanık ... hakkındaki hukuka aykırı şekilde elde edilmiş görüntü kayıtlarını değerlendirme dışında bırakarak karar yerinde gösterip tartışan yerel mahkeme hükmünün, Özel Dairece yapılacak temyiz incelemesinde suçların sübutunu değerlendirme bakımından yasal ve yeterli gerekçeye sahip olduğu kabul edilmelidir.(YCGK-K.2018/319).
-
+> Gizli soruşturmacı kanundaki şartlara uyarak örgüt faaliyeti çerçevesinde veya örgütlü olup olmadığına bakılmaksızın uyuşturucu ticareti suçlarında görev yapan kişilerdir. Somut olayda sanıklara atılı fuhuş suçunun örgüt faaliyeti çerçevesinde işlenmemiş olması nedeniyle gizli soruşturmacı görevlendirilmesi mümkün değildir. Ancak bu durum kolluk görevlisinin resmi sıfatını gizleyerek işlenen suçun tespiti, önlenmesi ve delillerin toplanması amacıyla soruşturma yapmasını da engellemeyecek, kolluk görevlisi 5271 sayılı CMK'nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suç ve failini belirlemek ve suçla ilgili delil toplamak için suça azmettirmeden veya teşvik etmeden bilgi toplayabilecektir. Bu durumlarda adli kolluk görevlisinin CMK'nun 139. maddesi gereğince değil, aynı kanunun 160 ve devamı maddeleri uyarınca görevlendirilmesi yeterlidir. Nitekim bu husus Yargıtay Ceza Genel Kurulunun 13.03.2018 gün ve 207-96 ile 09.06.2015 gün ve 313-195 sayılı kararları başta olmak üzere pek çok kararında vurgulanmıştır....Kolluk görevlilerinin, sanıkları suça azmettirmeden veya teşvik etmeden, 5271 sayılı CMK`nun 160 ve devamı maddeleri uyarınca Cumhuriyet savcısının emri doğrultusunda ve genel yetkileri ile görevleri kapsamında, suçu önlemek, suç ve failini belirlemek için hukuka uygun şekilde delil topladıkları, kolluk tarafından düzenlenen tutanakta CMK`nun 139. maddesindeki koruma tedbirine münhasıran kullanılan "gizli soruşturmacı" kavramına yer verilmesinin bu koruma tedbirine başvurulduğu anlamına gelmeyeceği gibi Cumhuriyet savcısı tarafından CMK\`nun 160. maddesi uyarınca yapılan görevlendirmeyi de usule aykırı hâle getirmeyeceği ve bu kapsamda sanıklar hakkında toplanan delilleri, sanık ... hakkındaki hukuka aykırı şekilde elde edilmiş görüntü kayıtlarını değerlendirme dışında bırakarak karar yerinde gösterip tartışan yerel mahkeme hükmünün, Özel Dairece yapılacak temyiz incelemesinde suçların sübutunu değerlendirme bakımından yasal ve yeterli gerekçeye sahip olduğu kabul edilmelidir.(YCGK-K.2018/319).
 
 Yargıtay Ceza Genel Kurulu kararı, Avrupa İnsan Hakları Mahkemesi kararları ve CMK'daki düzenlemeler uyarınca, "gizli soruşturma yapan adli kolluk görevlisi"nin elde ettiği delillerin hukuka uygun kabul edilebilmesi için aşağıda belirtilen koşulların varlığı aranmalıdır (Y18CD-K.2019/11113):
 
@@ -61856,11 +61369,10 @@ Gözlem altına alma kararı verilebilmesinin şartları şunlardır:
 
 **II-** Gözlem altına alma kararı verilmeden önce bilirkişi niteliğinde olan uzman hekimin gözlem altına almayı önermesi gerekir. Uzman hekim görüşünü bizzat şüpheli veya sanığı muayene ederek açıklamalı, evrak üzerinden sanık veya şüpheliyi görmeden gözlem altına alınma önerisinde bulunmamalıdır. Uzman hekim önerisi olmadan şüpheli veya sanık gözlem altına alınamaz.
 
-Kişinin akıl hastası olup olmadığının sağlık kuruluşlarınca saptanması işlemi sırasında gözlem altına alınması da zorunlu değildir. CMK'nın 74. maddesinde düzenlenen ve özgürlüğü kısıtlayan bir işlem olan gözlem altına alma, ancak bilirkişinin uygun görüşü doğrultusunda ve gerektiğinde başvurulabilecek bir kontrol yöntemidir.
-
-Öte yandan, soruşturma sırasında şüphelinin kusur yeteneği ve ceza sorumluluğu bulunmadığını saptayan Cumhuriyet Savcısı, şüpheli hakkında CMK'nın 171. maddesine göre kovuşturmaya yer olmadığına karar verebilecek, ayrıca şüpheli hakkında koruma ve tedavi kararı verilmesi bakımından Sulh Ceza Hakimliği'ne de başvurabilecektir.
-Akı hastaları hakkındaki güvenlik tedbiri yargılamasının nasıl yürütüleceği hususunda Ceza Muhakemesi Kanunu'nda açık bir hüküm bulunmamakla birlikte, bu yargılamada fiilin akı hastası fail tarafından işlenip işlenmediği, yasada öngörülen suç tiplerinden birine uyup uymadığı, ayrıca kişinin kusur yeteneği ve sorumluluğunun bulunup bulunmadığı gibi hususların çözüme kavuşturulması gerekeceğinden, Ceza Muhakemesi Kanunu'nun yargılamaya ilişkin hükümlerinin gerekli görüldüğü ölçüde uygulanması da zorunludur. Başvuruya konu olayda, Karadeniz Teknik Üniversitesi Farabi Hastanesi Başhekimliği'nin 22.11.2007 tarihli ve 2007/2828 sayılı sağlık kurulu raporunda; şüpheliye "psikotik bozukluk" tanısı konulmuş ve "işlediği suçu tamamen rahatsızlığının neticesinde meydana geldiğinde 5237 sayılı Kanun'un 32/1. maddesinden değerlendirilmesi gerektiği" kanaatine varıldığı bildirilmiştir. Cumhuriyet Savcısının, bu rapora dayanarak kovuşturmaya yer olmadığına karar vermesi ve ardından şüpheli Yahya hakkında koruma ve tedavi tedbiri kararı verilmesi istemiyle Sulh Ceza Mahkemesine başvurmasında bir isabetsizlik bulunmadığı gibi, adı geçen kurumdan rapor aldırılırken şüphelinin gözlem altına alınması da zorunlu değildir. Kaldı ki, kişinin gözlem altına alınması gerektiğine ilişkin bir uzman hekim görüşü de bulunmamaktadır. Öte yandan, güvenlik tedbiri istemini inceleyip karara bağlayacak olan mahkemenin gerektiğinde yeniden başka kurumlardan rapor aldırmasına da hukuken olanak bulunduğu dikkate alındığında, istemi çözüme bağlamak yerine, evrakın işlem yapılmaksızın Cumhuriyet Savcılığı'na iadesi ile kişinin gözlem altına alınıp yeniden rapor aldırılması yolundaki karar ve uygulaması da isabetsiz görülmüştür (Y9CD-K.2009/1).
-
+> Kişinin akıl hastası olup olmadığının sağlık kuruluşlarınca saptanması işlemi sırasında gözlem altına alınması da zorunlu değildir. CMK'nın 74. maddesinde düzenlenen ve özgürlüğü kısıtlayan bir işlem olan gözlem altına alma, ancak bilirkişinin uygun görüşü doğrultusunda ve gerektiğinde başvurulabilecek bir kontrol yöntemidir.
+>
+> Öte yandan, soruşturma sırasında şüphelinin kusur yeteneği ve ceza sorumluluğu bulunmadığını saptayan Cumhuriyet Savcısı, şüpheli hakkında CMK'nın 171. maddesine göre kovuşturmaya yer olmadığına karar verebilecek, ayrıca şüpheli hakkında koruma ve tedavi kararı verilmesi bakımından Sulh Ceza Hakimliği'ne de başvurabilecektir.
+> Akıl hastaları hakkındaki güvenlik tedbiri yargılamasının nasıl yürütüleceği hususunda Ceza Muhakemesi Kanunu'nda açık bir hüküm bulunmamakla birlikte, bu yargılamada fiilin akıl hastası fail tarafından işlenip işlenmediği, yasada öngörülen suç tiplerinden birine uyup uymadığı, ayrıca kişinin kusur yeteneği ve sorumluluğunun bulunup bulunmadığı gibi hususların çözüme kavuşturulması gerekeceğinden, Ceza Muhakemesi Kanunu'nun yargılamaya ilişkin hükümlerinin gerekli görüldüğü ölçüde uygulanması da zorunludur. Başvuruya konu olayda, Karadeniz Teknik Üniversitesi Farabi Hastanesi Başhekimliği'nin 22.11.2007 tarihli ve 2007/2828 sayılı sağlık kurulu raporunda; şüpheliye "psikotik bozukluk" tanısı konulmuş ve "işlediği suçu tamamen rahatsızlığının neticesinde meydana geldiğinde 5237 sayılı Kanun'un 32/1. maddesinden değerlendirilmesi gerektiği" kanaatine varıldığı bildirilmiştir. Cumhuriyet Savcısının, bu rapora dayanarak kovuşturmaya yer olmadığına karar vermesi ve ardından şüpheli Yahya hakkında koruma ve tedavi tedbiri kararı verilmesi istemiyle Sulh Ceza Mahkemesine başvurmasında bir isabetsizlik bulunmadığı gibi, adı geçen kurumdan rapor aldırılırken şüphelinin gözlem altına alınması da zorunlu değildir. Kaldı ki, kişinin gözlem altına alınması gerektiğine ilişkin bir uzman hekim görüşü de bulunmamaktadır. Öte yandan, güvenlik tedbiri istemini inceleyip karara bağlayacak olan mahkemenin gerektiğinde yeniden başka kurumlardan rapor aldırmasına da hukuken olanak bulunduğu dikkate alındığında, istemi çözüme bağlamak yerine, evrakın işlem yapılmaksızın Cumhuriyet Savcılığı'na iadesi ile kişinin gözlem altına alınıp yeniden rapor aldırılması yolundaki karar ve uygulaması da isabetsiz görülmüştür (Y9CD-K.2009/1).
 
 **III-**  Şüpheli veya sanığın gözlem altına alınmasına, soruşturma evresinde sulh ceza hâkimi, kovuşturma evresinde yargılandığı mahkeme tarafından karar verilebilir.
 
@@ -61898,57 +61410,53 @@ Güvence bedeli yatırılması şeklindeki adli kontrol tedbirine uygulamada mah
 
 Güvence bedeli (kefalet) şeklindeki adli kontrol tedbiri 5271 sayılı Ceza Muhakemesi Kanunu'nun CMK m.109/3-f, CMK m.113, m.114 ve m.115'te şu şekilde düzenlenmiştir:
 
-**CMK m.109**
+> **CMK m.109**
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> ...
+>
+> **f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
 
-Adli kontrol
+> **CMK m.113**
+>
+> **Güvence**
+>
+> (1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
+>
+> a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
+>
+> b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
+>
+> 1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
+> 2. Kamusal giderler.
+> 3. Para cezaları.
+>
+> (2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
 
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+> **CMK m.114**
+>
+> **Önceden ödetme**
+>
+> (1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
+>
+> (2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
 
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-...
-
-**f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
-
-
-**CMK m.113**
-
-**Güvence**
-
-(1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
-
-a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
-
-b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
-
-1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
-2. Kamusal giderler.
-3. Para cezaları.
-
-(2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
-
-
-**CMK m.114**
-
-**Önceden ödetme**
-
-(1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
-
-(2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
-
-
-**CMK m.115**
-
-**Güvencenin geri verilmesi**
-
-(1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
-
-(2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
-
-(3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
-
+> **CMK m.115**
+>
+> **Güvencenin geri verilmesi**
+>
+> (1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
+>
+> (2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
+>
+> (3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
 
 ## Güvence (Kefalet) Bedeline Hangi Mahkeme Hükmeder?
 
@@ -61988,23 +61496,17 @@ Güvence (kefalet) bedeli aşağıdaki hususlarda bir güvence sağlar (CMK m.11
 
 **4. Güvence (kefalet) bedeli alınarak sırasıyla aşağıda gösterilen ödemelerin yapılması sağlanır:**
 
-**a.** Katılanın yaptığı masraflar,
+> **a.** Katılanın yaptığı masraflar,
 
+> **b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
-**b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
+> **d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
 
-**c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **e.** Kamusal giderler,
 
-
-**d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
-
-
-**e.** Kamusal giderler,
-
-
-**f.** Para Cezaları.
-
+> **f.** Para Cezaları.
 
 ## Hangi Suçlarda Kefalet (Güvence) Bedeli Yatırılması Kararı Verilebilir?
 
@@ -62195,8 +61697,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 **b-  Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi**
 
@@ -62218,14 +61719,11 @@ Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis ceza
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ## Hükmün Açıklanmasının Geri Bırakılması ve Cezanın Ertelenmesinin Ortak Yönleri
 
@@ -62359,18 +61857,15 @@ Hakimin davaya bakamayacağı, yani hakimlik görevi yapamayacağı ve bu nedenl
 
 **7) Cumhuriyet Savcılığı, Adli Kolluk Görevi veya Avukatlık:**  Hakimin aynı davada, Cumhuriyet savcılığı, adli kolluk görevi, şüpheli veya sanık müdafiliği veya mağdur vekilliği yapmış olması halinde davaya bakması mümkün değildir (CMK m.22/1-g). "Aynı dava" teriminden  kastedilen  soruşturma ve kovuşturma evrelerini içine alan yargılamanın tüm aşamalarıdır. Hakimin geçmişte avukatlık yaptıktan sonra hakimlik mesleğine geçmesi de mümkündür. Böyle durumlarda daha önce avukatlığını yaptığı kişilerle ilgili aynı davaya bakamaması doğaldır. Aynı şekilde, hakimin aynı davada daha önce Cumhuriyet savcısı olması halinde, şüpheli veya sanık veya mağdur aleyhine taraf olarak görüş açıklamış olması mümkündür, bu nedenle aynı davaya hakim olarak bakamaz. Adli kolluk; gümrük kolluğu, sahil güvenlik, jandarma veya polis taarfından yerine getirilen bir faaliyettir. Hakimin adli kolluk görevlisi olarak aynı davanın soruşturma veya kovuşturma aşamalarında daha önce görev almış olması bir davaya bakma yasağı halidir.
 
-Yargıtay Cumhuriyet savcısı olarak görev yaptığı sırada 13.3.2007 tarihli tebliğnameyi düzenleyip görüş bildiren .....'ın, daha sonra aynı hükmün temyiz incelemesi sırasında Yargıtay üyesi olarak görevli olduğu Yargıtay 13. Ceza Dairesinde müzakerede oy kullanmak suretiyle 21.7.2011 tarihli karara katılmasının 5271 Sayılı C.M.K.nın 22/1-g maddesine aykırılık oluşturduğunda ve Anayasa'nın 90. maddesi uyarınca bir iç hukuk normu haline gelen AİHS'nin 6/1. maddesinde düzenlenen "adil yargılanma hakkının" ihlali niteliğinde olacağında kuşku yoktur. O halde, ......'ın Yargıtay Cumhuriyet Savcısı olarak tebliğname düzenleyip görüş bildirdiği somut olayda, Özel Dairede işin müzakeresine katılıp oy kullanarak kararın oluşmasını sağladığı anlaşıldığından, açıklanan ilkeler doğrultusunda Özel Dairenin 21.7.2011 gün ve 293-63 Sayılı kararı hukuken yok hükmünde olup sonuç doğurması olanaksızdır. (YCGK-K.2011/190).
-
+> Yargıtay Cumhuriyet savcısı olarak görev yaptığı sırada 13.3.2007 tarihli tebliğnameyi düzenleyip görüş bildiren .....'ın, daha sonra aynı hükmün temyiz incelemesi sırasında Yargıtay üyesi olarak görevli olduğu Yargıtay 13. Ceza Dairesinde müzakerede oy kullanmak suretiyle 21.7.2011 tarihli karara katılmasının 5271 Sayılı C.M.K.nın 22/1-g maddesine aykırılık oluşturduğunda ve Anayasa'nın 90. maddesi uyarınca bir iç hukuk normu haline gelen AİHS'nin 6/1. maddesinde düzenlenen "adil yargılanma hakkının" ihlali niteliğinde olacağında kuşku yoktur. O halde, ......'ın Yargıtay Cumhuriyet Savcısı olarak tebliğname düzenleyip görüş bildirdiği somut olayda, Özel Dairede işin müzakeresine katılıp oy kullanarak kararın oluşmasını sağladığı anlaşıldığından, açıklanan ilkeler doğrultusunda Özel Dairenin 21.7.2011 gün ve 293-63 Sayılı kararı hukuken yok hükmünde olup sonuç doğurması olanaksızdır. (YCGK-K.2011/190).
 
 **8) Tanıklık veya Bilirkişilik:** Hakim, aynı davada tanık veya bilirkişi sıfatıyla dinlenmişse, hâkimlik görevini yapamaz (CMK m.22/1-h). "Aynı dava" terimi, soruşturma ve kovuşturma aşamalarını kapsamaktadır. Hakimin aynı davada bilirkişi olarak yazılı mütalaa vermesi de davaya bakma yasağı için yeterlidir.
 
-Ceza Genel Kurulu'nun 23.10.2001 gün ve 9MD-229/230 Sayılı ve 03.12.2002 gün ve 4MD-291/422 Sayılı kararlarında da, aynı davada soruşturma veya koğuşturma aşamalarında tanık olarak dinlenmiş bulunanların o davada hakimlik yapmalarının yargılama yöntemine kesin biçimde aykırılık oluşturduğu ve bu halin mutlak bozma nedeni olduğu vurgulanmıştır. İncelemeye konu olayda kararı veren hakimin taraflarca tanık olarak gösterildiği anlaşılmakla, mahkeme hakiminin aynı zamanda olayın tanığı olması sebebiyle hakimlik görevini yapamayacağı halde yargılamaya katılarak, hüküm kurulması suretiyle CMK'nın 22/1-h maddesine aykırı davranılması, bozma nedenidir (Y18CD-K.2017/345).
-
+> Ceza Genel Kurulu'nun 23.10.2001 gün ve 9MD-229/230 Sayılı ve 03.12.2002 gün ve 4MD-291/422 Sayılı kararlarında da, aynı davada soruşturma veya koğuşturma aşamalarında tanık olarak dinlenmiş bulunanların o davada hakimlik yapmalarının yargılama yöntemine kesin biçimde aykırılık oluşturduğu ve bu halin mutlak bozma nedeni olduğu vurgulanmıştır. İncelemeye konu olayda kararı veren hakimin taraflarca tanık olarak gösterildiği anlaşılmakla, mahkeme hakiminin aynı zamanda olayın tanığı olması sebebiyle hakimlik görevini yapamayacağı halde yargılamaya katılarak, hüküm kurulması suretiyle CMK'nın 22/1-h maddesine aykırı davranılması, bozma nedenidir (Y18CD-K.2017/345).
 
 **9) Aynı Mahkemede Görev Alma Yasağı:** 2802 Sayılı Hakimler ve Savcılar Kanununun 46/1 maddesine göre, eşler, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamazlar. Örneğin, bir kişi kardeşi veya kayınbiraderi ile aynı mahkemede hakim olarak görev yapamaz.
 
-İddianameyi düzenleyen C.Savcısı ile Asliye Ceza Mahkemesi'nde hüküm veren hakimin karı-koca oldukları, 2802 sayılı Hakimler ve Savcılar Kanunun hükmünde; karı-koca, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamayacaklarının öngörülmüş olması, 5271 sayılı CMK.nun 22. maddesinde de mani bir düzenleme getirilmiş bulunması karşısında, uyulması zorunlu bir usul kuralı olduğu gözetilip davadan çekilmesi gerekirken, yargılamaya devamla 1412 sayılı CMUK.nun 308/1. madde ve fıkrasına aykırı davranılması, bozma nedenidir (Y8CD-K.2013/26164).
-
+> İddianameyi düzenleyen C.Savcısı ile Asliye Ceza Mahkemesi'nde hüküm veren hakimin karı-koca oldukları, 2802 sayılı Hakimler ve Savcılar Kanunun hükmünde; karı-koca, ikinci derece dahil kan ve sıhri hısımlar bir mahkemenin aynı dairesinde görev yapamayacaklarının öngörülmüş olması, 5271 sayılı CMK.nun 22. maddesinde de mani bir düzenleme getirilmiş bulunması karşısında, uyulması zorunlu bir usul kuralı olduğu gözetilip davadan çekilmesi gerekirken, yargılamaya devamla 1412 sayılı CMUK.nun 308/1. madde ve fıkrasına aykırı davranılması, bozma nedenidir (Y8CD-K.2013/26164).
 
 ### 2.2. Hakimin Yargılamaya Katılamayacağı Haller (Görev Yasağı Halleri) (CMK m.23)
 
@@ -62380,20 +61875,17 @@ Madde gerekçesine göre; hakimin yargılamaya katılamaması demek, hâkimin ba
 
 **1) Alt Derecede Karar ve Hükme Katılan Hakim:** Daha önce alt derecede bir mahkemede aynı kişi ile ilgili bir karar veya hükme katılan hâkim, yüksek görevli mahkemece bu hükme ilişkin olarak verilecek karar veya hükme katılamaz. Hakimin sanığın suçluluğu hakkında bir kanat veya önyargı oluşturan tüm hüküm ve kararları, yüksek görevli mahkemede görev almasına engeldir. Bu nedenle görevsizlik kararında suç vasfını tartışarak delilleri değerlendiren hakimin suçluluk konusunda bir kanaat oluşturduğu kabul edilir ve alt derece mahkemelerinde görevsizlik kararı veren hakim, yüksek görevli mahkemede hükme katılamaz. Ancak, sanık hakkında tensip zaptı düzenleyerek bazı delillerin dosyaya getirtilmesini isteyen ve duruşma hazırlığı yapan hakim, sanığın suçluluğu hakkında bir kanaat oluşturmadığı için yüksek görevli mahkemede aynı davaya ilişkin hükmün incelemesine ve karar verilmesine katılabilir.
 
-5271 Sayılı CMK'nın 23/1 maddesindeki "Bir karar veya hükme katılan hakim, yüksek görevli mahkemece bu hükme dair olarak verilecek karar veya hükme katılamaz" şeklindeki düzenlemeye rağmen Adana 1. Ağır Ceza Mahkemesi'nin.....sayılı kararına iştirak etmiş olan mahkeme başkanı ..., anılan kararın temyizi üzerine yapılan temyiz incelemelerinde Yargıtay üyesi olarak müzakerelere katılıp oy kullandığı anlaşılmakla, itiraz yerinde görülerek aşağıdaki şekilde karar verilmiştir. İtirazın kabulüyle itiraza konu Dairemizin ....sayılı onama kararının kaldırılmasına, karar verilmiştir (Y9CD-K.2017/1062).
-
+> 5271 Sayılı CMK'nın 23/1 maddesindeki "Bir karar veya hükme katılan hakim, yüksek görevli mahkemece bu hükme dair olarak verilecek karar veya hükme katılamaz" şeklindeki düzenlemeye rağmen Adana 1. Ağır Ceza Mahkemesi'nin.....sayılı kararına iştirak etmiş olan mahkeme başkanı ..., anılan kararın temyizi üzerine yapılan temyiz incelemelerinde Yargıtay üyesi olarak müzakerelere katılıp oy kullandığı anlaşılmakla, itiraz yerinde görülerek aşağıdaki şekilde karar verilmiştir. İtirazın kabulüyle itiraza konu Dairemizin ....sayılı onama kararının kaldırılmasına, karar verilmiştir (Y9CD-K.2017/1062).
 
 **2) Aynı İşin Soruşturmasında Görev Almak:**  Aynı işte soruşturma evresinde görev yapmış bulunan hâkim, kovuşturma evresinde görev yapamaz.
 
 **3) Yargılamanın Yenilenmesi Halinde Asıl Karara Katılmış Olmak:** Yargılamanın yenilenmesi halinde, önceki yargılamada görev yapan hâkim, aynı işte görev alamaz.
 
-5271 Sayılı Ceza Muhakemesi Kanununun 23/3. maddesindeki "Yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz" şeklindeki düzenleme ile aynı Kanunun 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir." şeklindeki düzenlemeler karşısında, ilk kararı veren heyetin olayla ilgili kanaatinin oluştuğu, görüşünün ilk hükümle belirginleştiği, yeniden yargılama aşamasında ya da bu aşamaya götürecek talebin kabule değer olup olmadığına dair vereceği kararda önceki kanaat ve görüşünün etkisi altında kalabileceği, bu sebeple adil yargılama hakkının bir uzantısı olarak olaya tamamen yabancı, farklı bir heyetin yargılamanın yenilenmesi talebini incelemesi gerektiği, somut olayda ise ilk kararı veren heyette yer alan aynı hakimin yargılamanın yenilenmesi talebini değerlendiren heyete katıldığı cihetle, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir (Y1CD-K.2017/46).
-
+> 5271 Sayılı Ceza Muhakemesi Kanununun 23/3. maddesindeki "Yargılamanın yenilenmesi hâlinde önceki yargılamada görev yapan hâkim aynı işte görev alamaz" şeklindeki düzenleme ile aynı Kanunun 318/1. maddesindeki "Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, istemin kabule değer olup olmadığına karar verir." şeklindeki düzenlemeler karşısında, ilk kararı veren heyetin olayla ilgili kanaatinin oluştuğu, görüşünün ilk hükümle belirginleştiği, yeniden yargılama aşamasında ya da bu aşamaya götürecek talebin kabule değer olup olmadığına dair vereceği kararda önceki kanaat ve görüşünün etkisi altında kalabileceği, bu sebeple adil yargılama hakkının bir uzantısı olarak olaya tamamen yabancı, farklı bir heyetin yargılamanın yenilenmesi talebini incelemesi gerektiği, somut olayda ise ilk kararı veren heyette yer alan aynı hakimin yargılamanın yenilenmesi talebini değerlendiren heyete katıldığı cihetle, itirazın bu yönden kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir (Y1CD-K.2017/46).
 
 Yargılamanın yenilenmesi talebinin kabul edilip edilmeyeceğine ilişkin karar, asıl kararı veren mahkemece alınmalıdır. Fakat, yargılamanın yenilenip yenilenmeyeceğine ilişkin karar asliye ceza mahkemelerinde aynı mahkemeye başka bir hakim getirtilerek, ağır ceza mahkemelerinde ise, asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyet tarafından verilmelidir.
 
-Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında verildiği mahkumiyet kararı, Yargıtay 1. Ceza Dairesinin .....sayılı ilamıyla onanarak kesinleşmiştir. Sanıkların yargılamanın yenilenmesi talebinde bulunmaları üzerine ilk hükmü veren Uşak Ağır Ceza Mahkemesi heyeti talebi yerinde bulmayarak 15.03.2010 tarihinde bu talebi reddetmiş, vaki itiraz üzerine inceleme yapan Alaşehir Ağır Ceza Mahkemesi de ..... d.iş kararıyla itirazı yerinde görmeyerek reddetmiştir. 5271 sayılı CMK.nun 23/3 maddesi uyarınca "Yargılamanın yenilenmesi halinde önceki yargılamada görev yapan hakim aynı işte görev alamaz." Yargılamanın yenilenmesi isteminin kabule değer olup olmadığına ilişkin kararın aynı mahkemece, fakat asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyetçe verilmesi gerekir. Asıl kararı veren heyette başkan ve üye olarak görev yapan hakimlerin yargılamanın yenilenmesi isteminin reddine karar veren heyette de görev alması 23/3 maddesine aykırılık oluşturmaktadır.Bu nedenle yargılamanın yenilenmesi isteminin reddine dair kararın ortadan kaldırılmasına ve talebin kabulüne karar verilmesi yerine itirazın reddine karar verilmesinin usule aykırı olduğu saptanmıştır (Y1CD-K.2011/2610).
-
+> Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında verildiği mahkumiyet kararı, Yargıtay 1. Ceza Dairesinin .....sayılı ilamıyla onanarak kesinleşmiştir. Sanıkların yargılamanın yenilenmesi talebinde bulunmaları üzerine ilk hükmü veren Uşak Ağır Ceza Mahkemesi heyeti talebi yerinde bulmayarak 15.03.2010 tarihinde bu talebi reddetmiş, vaki itiraz üzerine inceleme yapan Alaşehir Ağır Ceza Mahkemesi de ..... d.iş kararıyla itirazı yerinde görmeyerek reddetmiştir. 5271 sayılı CMK.nun 23/3 maddesi uyarınca "Yargılamanın yenilenmesi halinde önceki yargılamada görev yapan hakim aynı işte görev alamaz." Yargılamanın yenilenmesi isteminin kabule değer olup olmadığına ilişkin kararın aynı mahkemece, fakat asıl kararı veren başkan ve üyeler dışındaki hakimlerden oluşturulan heyetçe verilmesi gerekir. Asıl kararı veren heyette başkan ve üye olarak görev yapan hakimlerin yargılamanın yenilenmesi isteminin reddine karar veren heyette de görev alması 23/3 maddesine aykırılık oluşturmaktadır.Bu nedenle yargılamanın yenilenmesi isteminin reddine dair kararın ortadan kaldırılmasına ve talebin kabulüne karar verilmesi yerine itirazın reddine karar verilmesinin usule aykırı olduğu saptanmıştır (Y1CD-K.2011/2610).
 
 ## Reddi Hakim Usulü ve Süresi
 
@@ -62403,8 +61895,7 @@ Uşak Ağır Ceza Mahkemesinin ......sayılı ilamıyla sanıklar hakkında veri
 
 **Hakimin Reddi Talebinde İzlenecek Usul:** Hâkimin reddi, mensup olduğu mahkemeye verilecek dilekçeyle veya bu hususta zabıt kâtibine bir tutanak düzenlenmesi için başvurulması suretiyle yapılır. Ret isteminde bulunan, öğrendiği ret sebeplerinin tümünü bir defada açıklamak ve süresi içinde olguları ile birlikte ortaya koymakla yükümlüdür. Reddi istenen hâkim, ret sebepleri hakkındaki görüşlerini yazılı olarak bildirir (CMK m.26). Reddi istenen hakimin red talebinin reddine ilişkin kararı da ret sebepleri hakkındaki yazılı görüşleri yerine geçer. Red talebini reddeden hakim görüşünü de açıklamış olur.
 
-Reddi istenen hakimlerin 07.12.2012 tarihli ret kararı CMK'nın 26/3. maddesi kapsamında reddi istenen hakimlerin ret sebepleri hakkındaki yazılı görüşleri niteliğinde kabul edilerek, sanık P. S. müdafilerinin hakimlerin tarafsızlıklarını yitirdikleri gerekçesiyle hakimin reddi taleplerine ilişkin olarak ileri sürdükleri nedenlerin tüm dosya kapsamına göre yerinde olmadığı ve hakimlerin aşağıda bozma nedeni olarak açıklanacak olan hukuki yanılgılarının tarafsızlığı şüpheye düşürecek bir sebep olarak kabul edilemeyecek olduğu anlaşıldığından İstanbul 13. Ağır Ceza Mahkemesinin ret isteminin kabul edilmemesine ilişkin kararına yönelik itirazın REDDİNE, karar verilmiştir (Y9CD-K.2014/6987)
-
+> Reddi istenen hakimlerin 07.12.2012 tarihli ret kararı CMK'nın 26/3. maddesi kapsamında reddi istenen hakimlerin ret sebepleri hakkındaki yazılı görüşleri niteliğinde kabul edilerek, sanık P. S. müdafilerinin hakimlerin tarafsızlıklarını yitirdikleri gerekçesiyle hakimin reddi taleplerine ilişkin olarak ileri sürdükleri nedenlerin tüm dosya kapsamına göre yerinde olmadığı ve hakimlerin aşağıda bozma nedeni olarak açıklanacak olan hukuki yanılgılarının tarafsızlığı şüpheye düşürecek bir sebep olarak kabul edilemeyecek olduğu anlaşıldığından İstanbul 13. Ağır Ceza Mahkemesinin ret isteminin kabul edilmemesine ilişkin kararına yönelik itirazın REDDİNE, karar verilmiştir (Y9CD-K.2014/6987)
 
 ### Hakimin Reddi İsteminin Geri Çevrilmesi (CMK 31)
 
@@ -62422,8 +61913,7 @@ Hakimin reddi talebinin kabulüne ilişkin kararlar kesindir, bu kararlara karş
 
 Reddi hakim talebinin kabul edilmemesine, yani reddi hakim talebinin geri çevrilmesine ilişkin kararlara karşı itiraz kanun yoluna gidilebilir. İtiraz üzerine verilen ret kararının hukuki olup olmadığı hükümle birlikte istinaf veya temyiz kanun yolunda incelenir.
 
-Hakimin çekinme talebi üzerine verilen karar niteliği gereği kesin olsa da, asıl hükümle birlikte temyiz incelemesine tabi tutulacak ve hukuka aykırı olması durumunda olağan kanun yoluyla düzeltilebilecektir (Y9CD-K.2014/158).
-
+> Hakimin çekinme talebi üzerine verilen karar niteliği gereği kesin olsa da, asıl hükümle birlikte temyiz incelemesine tabi tutulacak ve hukuka aykırı olması durumunda olağan kanun yoluyla düzeltilebilecektir (Y9CD-K.2014/158).
 
 ### Hâkimin Reddi İstemine Karar Verecek Mahkeme (Mercii) (CMK 27)
 
@@ -62444,8 +61934,7 @@ Ret isteminin kabulü halinde, davaya bakmakla bir başka hâkim veya mahkeme g�
 
 Reddi istenen hakim, ret hakkında bir karar verilinceye kadar yalnız gecikmesinde sakınca olan işlemleri yapar.
 
-Mahkemece, yargılamanın yenilenmesi talebinin kabule değer olduğuna karar verilmesinden sonra, hükümlünün cezaevinde bulunduğu tarihler araştırılmış, muhatap banka şubesine sunulan nüfus cüzdanının verildiği nüfus müdürlüğünden nüfus cüzdanı kayıp ve değiştirme belgesi getirtilmiş, ayrıca, 5271 sayılı CMK'nın 22. maddesi uyarınca davadan çekilen hakim tarafından, hükümlünün günsüz hazır bulundurulması üzerine imza ve yazı örnekleri alınmıştır. Davadan çekilen hakim tarafından yapılan bu işlemin, gecikmesinde sakınca bulunan durum nedeniyle yapılmış işlemlerden sayılması ve aynı zamanda bir savunma delili niteliğinde olması nedeniyle, aynı Kanun'un 30/3 ve 29/3. maddeleri uyarınca, tekrarlanması gerekmemektedir.(Y10CD-K.2007/14529)
-
+> Mahkemece, yargılamanın yenilenmesi talebinin kabule değer olduğuna karar verilmesinden sonra, hükümlünün cezaevinde bulunduğu tarihler araştırılmış, muhatap banka şubesine sunulan nüfus cüzdanının verildiği nüfus müdürlüğünden nüfus cüzdanı kayıp ve değiştirme belgesi getirtilmiş, ayrıca, 5271 sayılı CMK'nın 22. maddesi uyarınca davadan çekilen hakim tarafından, hükümlünün günsüz hazır bulundurulması üzerine imza ve yazı örnekleri alınmıştır. Davadan çekilen hakim tarafından yapılan bu işlemin, gecikmesinde sakınca bulunan durum nedeniyle yapılmış işlemlerden sayılması ve aynı zamanda bir savunma delili niteliğinde olması nedeniyle, aynı Kanun'un 30/3 ve 29/3. maddeleri uyarınca, tekrarlanması gerekmemektedir.(Y10CD-K.2007/14529)
 
 Ancak, hâkimin duruşma sırasında reddedilmesi hâlinde, bu konuda bir karar verilebilmesi için duruşmaya ara vermek gerekse bile ara vermeksizin devam olunur. Duruşma sırasında reddedilen hakim, gecikmesinde sakınca bulunsun veya bulunmasın duruşma boyunca her türlü usul işlemini yapabilir. Şu kadar ki, duruşmada delillerin tartışılması aşamasına geçilemez. Yani, CMK m.216 gereği tarafların esasa ilişkin iddia ve sözlerinin dinlenilmesine geçilemez. Örneğin, reddedilen hakim, savcılıktan esas hakkında mütalaa veya sanıktan esas hakkında savunma alamaz.
 
@@ -62461,8 +61950,7 @@ Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çeki
 
 Gecikmesinde sakınca bulunan hâllerde yapılan işler hakkında CMK m.29 hükmü uygulanır.
 
-CMK'nın 30. maddesinin 2. fıkrasında, "Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çekindiğinde, merci çekinmenin uygun olup olmadığına karar verir. Çekinmenin uygun bulunması halinde, davaya bakmakla bir başka hâkim veya mahkeme görevlendirilir." hükmü öngörülmüştür. Avrupa İnsan Hakları Sözleşmesinin 6. maddesine göre; " Herkes davasının, medeni hak ve yükümlülükleriyle ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamaların esası konusunda karar verecek olan, yasayla kurulmuş, bağımsız ve tarafsız bir mahkeme tarafından, kamuya açık olarak ve makul bir süre içinde görülmesini isteme hakkına sahiptir. Somut olayda, sanık Y. hakkında suç duyurusunda bulunulmasına dair kararda, adı geçenin "iddianamede anlatılan uyuşturucu ve uyarıcı madde ticareti yapma suçunu işlediğinin anlaşıldığı" belirtilmiştir. Bu kararda imzası bulunan başkan ve üyeler, sanık Y.'un suçlu olduğuna dair önceden görüş açıklamış olduklarından tarafsızlıkları konusunda şüphe oluşmuştur. Suç duyurusu kararında imzaları bulunan ve suç duyurusu üzerine açılan davaya bakan mahkemede görev yapmakta olan başkan ve üyenin, bu gerekçeyle davadan çekinmeleri yerindedir. Van 1. Ağır Ceza Mahkemesi'nce, CMK'nın 30. maddesinin 2. fıkrası uyarınca "çekinmelerin uygun olduğuna karar verilip, davaya bakacak başka hâkimlerin görevlendirilmesi" gerekirken, "çekinmelerin uygun olmadığına" karar verilmesi yasaya aykırıdır (Y10CD-K.2016/1163).
-
+> CMK'nın 30. maddesinin 2. fıkrasında, "Hâkim, tarafsızlığını şüpheye düşürecek sebepler ileri sürerek çekindiğinde, merci çekinmenin uygun olup olmadığına karar verir. Çekinmenin uygun bulunması halinde, davaya bakmakla bir başka hâkim veya mahkeme görevlendirilir." hükmü öngörülmüştür. Avrupa İnsan Hakları Sözleşmesinin 6. maddesine göre; " Herkes davasının, medeni hak ve yükümlülükleriyle ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamaların esası konusunda karar verecek olan, yasayla kurulmuş, bağımsız ve tarafsız bir mahkeme tarafından, kamuya açık olarak ve makul bir süre içinde görülmesini isteme hakkına sahiptir. Somut olayda, sanık Y. hakkında suç duyurusunda bulunulmasına dair kararda, adı geçenin "iddianamede anlatılan uyuşturucu ve uyarıcı madde ticareti yapma suçunu işlediğinin anlaşıldığı" belirtilmiştir. Bu kararda imzası bulunan başkan ve üyeler, sanık Y.'un suçlu olduğuna dair önceden görüş açıklamış olduklarından tarafsızlıkları konusunda şüphe oluşmuştur. Suç duyurusu kararında imzaları bulunan ve suç duyurusu üzerine açılan davaya bakan mahkemede görev yapmakta olan başkan ve üyenin, bu gerekçeyle davadan çekinmeleri yerindedir. Van 1. Ağır Ceza Mahkemesi'nce, CMK'nın 30. maddesinin 2. fıkrası uyarınca "çekinmelerin uygun olduğuna karar verilip, davaya bakacak başka hâkimlerin görevlendirilmesi" gerekirken, "çekinmelerin uygun olmadığına" karar verilmesi yasaya aykırıdır (Y10CD-K.2016/1163).
 
 ### Zabıt Kâtibinin Reddi veya Çekinmesi (CMK 32)
 
@@ -62472,8 +61960,7 @@ Zabıt kâtibinin reddi veya kendisinin reddini gerektiren sebepleri bildirerek 
 
 Aynı işte zabıt kâtibinin hâkim ile birlikte reddi istemi hakkında veya çekinmelerine karar verecek merci, hâkime göre belirlenir.
 
-Yargılama safhasında yapılan keşifte zabıt katibi olarak görev yapan kişinin, aynı zamanda olay yeri fotoğraflarını çekmesi için görevlendirilmesinin, hakimin davaya bakamayacağı hallerin düzenlendiği CMK'nın 22. maddesine aykırılık oluşturup oluşturmadığının belirlenmesine ilişkindir. 5271 sayılı CMK'nın 62 ve 73. maddeleri arasında ise, bilirkişi incelemesine ilişkin hükümlere yer verilmiştir. Bilirkişinin atanmasına ilişkin 63. maddede, "(1) Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir.", hükmü düzenlenmiş, 64. maddede bilirkişinin seçimi ve yemini, 66. maddede atama kararı ve incelemelerin yürütülmesi, 67. maddede bilirkişi raporu, 69 ve 70. maddelerde ise bilirkişinin çekinmesi ve reddi hükümleri açıklanmıştır. Bu hükümlere göre, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde yargılama safhasında hakim bilirkişi atayabilecek ve atanan bilirkişi il adlî yargı adalet komisyonları tarafından her yıl düzenlenen listede yer alıyorsa, komisyon huzurunda yemin ederek, listede yer almıyorsa, atayan merci huzurunda yemin ederek göreve başlayacaktır. Yemin tutanağı hâkim veya Cumhuriyet savcısı, zabıt kâtibi ve bilirkişi tarafından imzalanacaktır. İnceleme konusu somut olayda; kanun yararına bozma istemine konu edilen katip ...'ın duruşmalarda görev almadığı, yalnızca 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yaptığı ve keşif sırasında olay yerinin fotoğraflarının da hakimin talimatı üzerine kendisi tarafından çekilerek, bilahare dosyaya konulduğu görülmektedir. Dosyaya ibraz edilen fotoğrafların, sanık ...'un mağdur ...'un üzerine arabasını sürdüğü yola ilişkin fotoğraflar olduğu ve yargılama konusu suçların mahiyeti itibariyle, hükmü olumlu veya olumsuz anlamda doğrudan etkileyebilecek herhangi bir özelliklerinin bulunmadığı anlaşılmıştır. Kanun yararına bozma istemine konu edilen husus, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, aynı keşifte olay yerinin fotoğrafını çekmesi nedeniyle, CMK'nın hakimin davaya bakamayacağı hallere ilişkin (h) bendinin ihlal edildiği iddiasıdır. Öncelikle, 02.03.2015 tarihinde yapılan keşifte katip ...'ın CMK'nın 63, 64 ve 66. maddelerinde açıklandığı üzere, bilirkişi olarak ataması yapılmamış ve yemin verdirilmemiştir. İkinci olarak, delil toplama ve işleme tarzında icra edilmeyen, bilgi mahiyetindeki olay yeri fotoğraflarının çekilmesi, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren bir husus değildir. Diğer bir deyişle katip ...'ın hakimin talimatıyla olay yeri olan yola ait fotoğrafları çekerek dosyaya ibraz etmesi, klasik anlamda bir bilirkişilik faaliyeti olarak değerlendirilmemiştir. Kaldı ki, tarafların yargılama safhasında veya sonrasında, katip ...'ın düzenlediği keşif zaptına veya dosyaya ibraz edilen fotoğraflara herhangi bir itirazı da olmamıştır. Bu itibarla, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, CMK'nın 63, 64 ve 66. maddelerinde açıklandığı şekilde bilirkişi olarak atanmamış olması, yalnızca olay yerine ait fotoğrafları çekerek dosyaya ibraz etmesinin, klasik anlamda bir bilirkişilik faaliyeti olarak görülmemesi ve tarafların herhangi bir itiraz ileri sürmediği olay yerine ilişkin fotoğrafların, hükmü doğrudan etkileyen bir özelliğinin bulunmaması dikkate alınarak, kanun yararına bozma isteminin reddine karar verilmiştir (Y4CD-K.2016/3665)
-
+> Yargılama safhasında yapılan keşifte zabıt katibi olarak görev yapan kişinin, aynı zamanda olay yeri fotoğraflarını çekmesi için görevlendirilmesinin, hakimin davaya bakamayacağı hallerin düzenlendiği CMK'nın 22. maddesine aykırılık oluşturup oluşturmadığının belirlenmesine ilişkindir. 5271 sayılı CMK'nın 62 ve 73. maddeleri arasında ise, bilirkişi incelemesine ilişkin hükümlere yer verilmiştir. Bilirkişinin atanmasına ilişkin 63. maddede, "(1) Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir.", hükmü düzenlenmiş, 64. maddede bilirkişinin seçimi ve yemini, 66. maddede atama kararı ve incelemelerin yürütülmesi, 67. maddede bilirkişi raporu, 69 ve 70. maddelerde ise bilirkişinin çekinmesi ve reddi hükümleri açıklanmıştır. Bu hükümlere göre, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde yargılama safhasında hakim bilirkişi atayabilecek ve atanan bilirkişi il adlî yargı adalet komisyonları tarafından her yıl düzenlenen listede yer alıyorsa, komisyon huzurunda yemin ederek, listede yer almıyorsa, atayan merci huzurunda yemin ederek göreve başlayacaktır. Yemin tutanağı hâkim veya Cumhuriyet savcısı, zabıt kâtibi ve bilirkişi tarafından imzalanacaktır. İnceleme konusu somut olayda; kanun yararına bozma istemine konu edilen katip ...'ın duruşmalarda görev almadığı, yalnızca 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yaptığı ve keşif sırasında olay yerinin fotoğraflarının da hakimin talimatı üzerine kendisi tarafından çekilerek, bilahare dosyaya konulduğu görülmektedir. Dosyaya ibraz edilen fotoğrafların, sanık ...'un mağdur ...'un üzerine arabasını sürdüğü yola ilişkin fotoğraflar olduğu ve yargılama konusu suçların mahiyeti itibariyle, hükmü olumlu veya olumsuz anlamda doğrudan etkileyebilecek herhangi bir özelliklerinin bulunmadığı anlaşılmıştır. Kanun yararına bozma istemine konu edilen husus, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, aynı keşifte olay yerinin fotoğrafını çekmesi nedeniyle, CMK'nın hakimin davaya bakamayacağı hallere ilişkin (h) bendinin ihlal edildiği iddiasıdır. Öncelikle, 02.03.2015 tarihinde yapılan keşifte katip ...'ın CMK'nın 63, 64 ve 66. maddelerinde açıklandığı üzere, bilirkişi olarak ataması yapılmamış ve yemin verdirilmemiştir. İkinci olarak, delil toplama ve işleme tarzında icra edilmeyen, bilgi mahiyetindeki olay yeri fotoğraflarının çekilmesi, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren bir husus değildir. Diğer bir deyişle katip ...'ın hakimin talimatıyla olay yeri olan yola ait fotoğrafları çekerek dosyaya ibraz etmesi, klasik anlamda bir bilirkişilik faaliyeti olarak değerlendirilmemiştir. Kaldı ki, tarafların yargılama safhasında veya sonrasında, katip ...'ın düzenlediği keşif zaptına veya dosyaya ibraz edilen fotoğraflara herhangi bir itirazı da olmamıştır. Bu itibarla, 02.03.2015 tarihinde yapılan keşifte zabıt katibi olarak görev yapan ...'ın, CMK'nın 63, 64 ve 66. maddelerinde açıklandığı şekilde bilirkişi olarak atanmamış olması, yalnızca olay yerine ait fotoğrafları çekerek dosyaya ibraz etmesinin, klasik anlamda bir bilirkişilik faaliyeti olarak görülmemesi ve tarafların herhangi bir itiraz ileri sürmediği olay yerine ilişkin fotoğrafların, hükmü doğrudan etkileyen bir özelliğinin bulunmaması dikkate alınarak, kanun yararına bozma isteminin reddine karar verilmiştir (Y4CD-K.2016/3665)
 
 
 ## Hakimin Çekinmesi ve Reddi Hakim Sebepleri, Süresi ve Usulü Yargıtay Kararları
@@ -64526,8 +64013,7 @@ Kural olarak iletişimin denetlenmesi (iletişimin dinlenmesi, kayda alınması 
 
 Tanıklıktan çekinme hakkına sahip kişiler ile iletişimin kayda alınamaması kuralı ancak tanıklıktan çekinme hakkına sahip kişinin şüpheli veya sanık olmaması halinde mümkündür. Yargıtay'a göre şüpheli veya sanık konumunda olan kişi, tanıklıktan çekinme hakkına sahip kişi sıfatını kaybetmekte ve bu kişinin tanıklıktan çekinme hakkı olduğu akrabalarıyla yaptığı iletişim dinlenerek kayda alınabilmektedir.
 
-Şüpheli ya da sanıkların, birlikte suç işleme şüphesi olmayan tanıklıktan çekinebilecek kişilerle yaptıkları görüşmelerin kayda alınması neticesinde elde edilen delillerin hukuka uygun yöntemlerle elde edilen delil olmadığı konusunda bir tereddüt bulunmamaktadır. Bu konuda sorun, akrabalık ilişkilerinin sağladığı kolaylıktan yararlanarak şüpheli ya da sanıkların birlikte suç işleme şüphesi altında olan kişilerle yaptıkları iletişimin dinlenmesi ve kayda alınmasında doğmaktadır. Öğretide aksine görüşler bulunmakla birlikte, CMK'nun 135/3. maddesi hükmünün birlikte suç işleme şüphesi altında bulunan kişileri kapsamayacağı, tanıklıktan çekinme hakkına sahip olan kişinin suça katıldığı daha önceden başka delillerle belirlenmiş ise artık bu noktada CMK'nun 135/3. maddesi kapsamına giren bir dinleme ve kayıt yasağından söz edilemeyeceği, çünkü konuşması kayıt altına alınan kişinin, tanıklıktan çekinme hakkına sahip kişi sıfatını o kayıttan önce kaybettiği kabul edilmektedir. Nitekim Yargıtay Ceza Genel Kurulunun 19.02.2013 gün ve 137-58 sayılı kararında da aynı sonuca ulaşılmıştır (YCGK-Karar : 2014/302)
-
+> Şüpheli ya da sanıkların, birlikte suç işleme şüphesi olmayan tanıklıktan çekinebilecek kişilerle yaptıkları görüşmelerin kayda alınması neticesinde elde edilen delillerin hukuka uygun yöntemlerle elde edilen delil olmadığı konusunda bir tereddüt bulunmamaktadır. Bu konuda sorun, akrabalık ilişkilerinin sağladığı kolaylıktan yararlanarak şüpheli ya da sanıkların birlikte suç işleme şüphesi altında olan kişilerle yaptıkları iletişimin dinlenmesi ve kayda alınmasında doğmaktadır. Öğretide aksine görüşler bulunmakla birlikte, CMK'nun 135/3. maddesi hükmünün birlikte suç işleme şüphesi altında bulunan kişileri kapsamayacağı, tanıklıktan çekinme hakkına sahip olan kişinin suça katıldığı daha önceden başka delillerle belirlenmiş ise artık bu noktada CMK'nun 135/3. maddesi kapsamına giren bir dinleme ve kayıt yasağından söz edilemeyeceği, çünkü konuşması kayıt altına alınan kişinin, tanıklıktan çekinme hakkına sahip kişi sıfatını o kayıttan önce kaybettiği kabul edilmektedir. Nitekim Yargıtay Ceza Genel Kurulunun 19.02.2013 gün ve 137-58 sayılı kararında da aynı sonuca ulaşılmıştır (YCGK-Karar : 2014/302)
 
 ### Mağdur veya Müştekiye Ait İletişimin Tespiti Yöntemi
 
@@ -64994,8 +64480,7 @@ Sanığın aleyhine yapılacak itirazların Bölge Adliye Mahkemesi (İstinaf)  
 
 Kesinleşmiş Bölge Adliye Mahkemesi kararlarına karşı, *kararın düzeltilmesi* için itiraz başvurusunu düzenleyen 5271 sayılı Ceza Muhakemesi Kanunu (CMK) m.308/A şu şekildedir:
 
-(Değişik cümle: 28/3/2023-7445/22 md.) Bölge adliye mahkemesi ceza dairelerinin kesin nitelikteki kararlarına karşı bölge adliye mahkemesi Cumhuriyet başsavcılığı, re’sen veya istem üzerine, kararın kendisine verildiği tarihten itibaren otuz gün içinde kararı veren daireye itiraz edebilir. Sanığın lehine itirazda süre aranmaz. Sanık aleyhine itiraz edilebilmesi için kararı etkileyecek nitelikte esaslı bir hatanın bulunması zorunlu olup, bu itiraz sanık veya müdafiine daire tarafından tebliğ olunur. Tebligat, ilgililerin dava dosyasından belirlenen son adreslerine yapılmasıyla geçerli olur. İlgililer, tebliğden itibaren yedi gün içinde yazılı olarak cevap verebilir. Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı itirazı incelemek üzere ceza daireleri başkanlar kuruluna gönderir. Kurula gönderilen itiraz hakkında, kararına itiraz edilen dairenin başkanı veya görevlendireceği üye tarafından kurula sunulmak üzere bir rapor hazırlanır. Kurulun itirazın kabulüne ilişkin kararları, gereği için dairesine gönderilir. Kurulun verdiği kararlar kesindir. Dörtten fazla ceza dairesi olan bölge adliye mahkemelerinde Hâkimler ve Savcılar Kurulu tarafından daire başkanları arasından belirlenen ve dört üyeden oluşan başkanlar kurulu bu incelemeyi yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları, Hâkimler ve Savcılar Kurulu tarafından belirlenir.
-
+> (Değişik cümle: 28/3/2023-7445/22 md.) Bölge adliye mahkemesi ceza dairelerinin kesin nitelikteki kararlarına karşı bölge adliye mahkemesi Cumhuriyet başsavcılığı, re’sen veya istem üzerine, kararın kendisine verildiği tarihten itibaren otuz gün içinde kararı veren daireye itiraz edebilir. Sanığın lehine itirazda süre aranmaz. Sanık aleyhine itiraz edilebilmesi için kararı etkileyecek nitelikte esaslı bir hatanın bulunması zorunlu olup, bu itiraz sanık veya müdafiine daire tarafından tebliğ olunur. Tebligat, ilgililerin dava dosyasından belirlenen son adreslerine yapılmasıyla geçerli olur. İlgililer, tebliğden itibaren yedi gün içinde yazılı olarak cevap verebilir. Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı itirazı incelemek üzere ceza daireleri başkanlar kuruluna gönderir. Kurula gönderilen itiraz hakkında, kararına itiraz edilen dairenin başkanı veya görevlendireceği üye tarafından kurula sunulmak üzere bir rapor hazırlanır. Kurulun itirazın kabulüne ilişkin kararları, gereği için dairesine gönderilir. Kurulun verdiği kararlar kesindir. Dörtten fazla ceza dairesi olan bölge adliye mahkemelerinde Hâkimler ve Savcılar Kurulu tarafından daire başkanları arasından belirlenen ve dört üyeden oluşan başkanlar kurulu bu incelemeyi yapar. Başkanlar kurulunun bu maddeye ilişkin çalışma usul ve esasları, Hâkimler ve Savcılar Kurulu tarafından belirlenir.
 
 ## 2. Yargıtay Onama veya Bozma Kararına İtiraz
 
@@ -65073,14 +64558,13 @@ Ceza genel Kurulu kararlarına göre aşağıdaki hallerde Yargıtay Cumhuriyet 
 
 Yargıtay kararlarına karşı kararın düzeltilmesi için itiraz yasa yolunu düzenleyen 5271 sayılı Ceza Muhakemesi Kanunu (CMK) m.308 şu şekildedir:
 
-(1) (Değişik:16/7/2026-7589/17 md.) Yargıtay ceza dairelerinin yargı yeri belirlenmesi ve görevsizlik kararları hariç olmak üzere tüm kararlarına karşı Yargıtay Cumhuriyet Başsavcısı, re’sen veya istem üzerine, dosyanın kendisine teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz edebilir. Sanığın lehine itirazda süre aranmaz.
-
-(2) (Ek: 2/7/2012-6352/99 md.) İtiraz üzerine dosya, kararına itiraz edilen daireye gönderilir.
-
-(3) (Ek: 2/7/2012-6352/99 md.) Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir.
-
-(4) (Ek:16/7/2026-7589/17 md.) İstem, sanık veya sanık adına kanun yoluna başvurma hakkı olanlar ile katılan, katılma isteği karara bağlanmamış ya da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar tarafından yapılır.
-
+> (1) (Değişik:16/7/2026-7589/17 md.) Yargıtay ceza dairelerinin yargı yeri belirlenmesi ve görevsizlik kararları hariç olmak üzere tüm kararlarına karşı Yargıtay Cumhuriyet Başsavcısı, re’sen veya istem üzerine, dosyanın kendisine teslim edildiği tarihten itibaren üç ay içinde Ceza Genel Kuruluna itiraz edebilir. Sanığın lehine itirazda süre aranmaz.
+>
+> (2) (Ek: 2/7/2012-6352/99 md.) İtiraz üzerine dosya, kararına itiraz edilen daireye gönderilir.
+>
+> (3) (Ek: 2/7/2012-6352/99 md.) Daire, mümkün olan en kısa sürede itirazı inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir.
+>
+> (4) (Ek:16/7/2026-7589/17 md.) İstem, sanık veya sanık adına kanun yoluna başvurma hakkı olanlar ile katılan, katılma isteği karara bağlanmamış ya da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar tarafından yapılır.
 
 
 ## Yargıtay'ın Onama/Bozma Kararının İtirazen Düzeltilmesi Örnekleri
@@ -66184,15 +65668,14 @@ Sanığın, yurtdışına gönderilmek üzere suç konusu uyuşturucu maddeyi 11
 
 ## Konutu Terk Etmeme (Ev Hapsi) Tedbiri
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir (son güncelleme: 2024-08-06)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir (son güncelleme: 2026-11-02)*
 
 Konutu terk etmeme, diğer bir deyişle ev hapsi; tutuklama kararından sonra kişi özgürlüğüne getirilen en önemli sınırlamadır. Konutu terk etmeme tedbirine itiraz mümkündür.
 
 
 ## Konutu Terk Etmeme (Ev Hapsi) Tedbiri Nedir?
 
-**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan
-bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
+**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
 
 Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli veya sanığın konutunda denetim altında tutulmasıdır. Tedbirin bu amaca uygun bir şekilde konulması gerekir. Bu nedenle öncelikle şüpheli ve sanığın konutu belirlenmeli, konut belirlendikten sonra bir adli kontrol tedbiri olarak konutu terk etmeme (ev hapsi) tedbirine karar verilmelidir. Şüpheli veya sanığın konutu terk etmeme şeklindeki adli kontrol tedbirine uyup uymadığı Denetimli Serbestlik Müdürlüğü görevlileri tarafından şüpheli veya sanığa elektronik kelepçe takılarak denetlenir.
 
@@ -66200,32 +65683,31 @@ Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli
 
 Konutu terk etmeme (ev hapsi) tedbiri soruşturma aşamasında Cumhuriyet savcılığı tarafından kovuşturmaya yer olmadığına dair karar (KYOK) verilmesiyle, kovuşturma aşamasında mahkeme tarafından beraat kararı verilmesiyle kendiliğinden kalkar.
 
-## Mevzuatta Konutu Terk Etmeme (Ev Hapsi)
+## Ev Hapsinin Hukuki Dayanağı
 
 Konutu terk etmeme (ev hapsi), bir adli kontrol tedbiri olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesinin 3. fıkrasının J bendinde şu şekilde düzenlenmiştir:
 
-CMK m.109
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
-
-...
-
-**j) Konutunu terk etmemek.**
-
-k) Belirli bir yerleşim bölgesini terk etmemek.
-
-l) Belirlenen yer veya bölgelere gitmemek.
-
+> CMK m.109
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
+>
+> ...
+>
+> **j) Konutunu terk etmemek.**
+>
+> k) Belirli bir yerleşim bölgesini terk etmemek.
+>
+> l) Belirlenen yer veya bölgelere gitmemek.
 
 ## Konutunu Terk Etmeme (Ev Hapsi) Kararı Vermeye Yetkili ve Görevli Mahkeme
 
@@ -66255,7 +65737,7 @@ Konutunu terk etmeme (ev hapsi) kararı verebilmek için bir tutuklama nedeninin
 
 ## Hangi Suçlarda Konutunu Terk Etmeme (Ev Hapsi) Kararı Verilebilir?
 
-Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2).
+Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2). Kanunda ev hapsi karar verilebilmesi için ceza türü veya ceza alt/üst sınırı  bakımından getirilmiş bir kısıtlama yoktur.
 
 Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebilse de, en çok konutunu terk etmeme (ev hapsi) tedbirine karar verilen suçlar, tutuklamanın katalog suçları olan aşağıdaki suçlardır:
 
@@ -66283,9 +65765,9 @@ Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebi
 - 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanununun 33. maddesinde sayılan suçlar,
 - 3713 sayılı Terörle Mücadele Kanununun md. 7/3'te belirtilen suçlar.
 
-## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi En Fazla Ne Kadardır?
+## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi
 
-Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine göre aşağıdaki şekilde belirlenir:
+Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine tabi olarak aşağıdaki şekilde belirlenir:
 
 1. Ağır ceza mahkemesinin görevine girmeyen işlerde (örneğin, asliye ceza mahkemesinde yapılan yargılamalarda) konutunu terk etmeme (ev hapsi) tedbiri süresi en çok **iki yıldır.** Ancak bu süre, zorunlu hâllerde gerekçesi gösterilerek bir yıl daha uzatılabilir.
 2. Ağır ceza mahkemesinin görevine giren işlerde, adli kontrol süresi en çok **üç yıldır.** Bu süre, zorunlu hâllerde, gerekçesi gösterilerek uzatılabilir; uzatma süresi toplam üç yılı, Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar ile Terörle Mücadele Kanunu kapsamına giren suçlarda dört yılı geçemez. Bu maddede öngörülen adli kontrol süreleri, çocuklar bakımından yarı oranında uygulanır (CMK m.110/A)
@@ -66484,8 +65966,7 @@ Sulh ceza hakimliği önüne gelen itiraz hakkında dosyada mevcut bulunan evrak
 
 Sulh ceza hakimliği kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder; itiraz edeni giderlere mahkûm eder ve dosyayı Cumhuriyet savcısına gönderir. Cumhuriyet savcısı, sulh ceza hakimliğinin kararını kararı itiraz edene ve şüpheliye bildirir (CMK md.173/3).
 
-Kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen Sulh Ceza Hakimliği, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir (Y11CD-K.2024/938)
-
+> Kovuşturmaya yer olmadığına dair kararı itiraz üzerine inceleyen Sulh Ceza Hakimliği, kamu davası açılması için yeterli delil bulunmaması durumunda itirazın reddine, yeterli delil bulunması durumunda itirazın kabulüne veya eksik soruşturma nedeniyle soruşturmanın genişletilmesine karar verebilecektir (Y11CD-K.2024/938)
 
 Sulh ceza hâkimliği, itiraz edenin itiraz gerekçelerini veya soruşturma dosyasından anlaşılan nedenlerle itirazın haklı olduğu kanaatine varırsa, kovuşturmaya yer olmadığına dair kararı (takipsizlik kararını) kaldırır. Bu halde, Cumhuriyet savcısı iddianame düzenleyerek mahkemeye vermek zorundadır.
 
@@ -66497,8 +65978,7 @@ Kovuşturmaya yer olmadığına dair karar (KYOK), itiraz edilmezse kararın teb
 
 Kovuşturmaya yer olmadığına dair karar (takipsizlik kararı) usulüne uygun bir şekilde kaldırılmadıkça savcılık tarafından kendiliğinden kamu davası açılamaz.
 
-Kovuşturmaya yer olmadığına kararları kesin hüküm niteliğinde değillerdir. Kovuşturmama kararı sanık ve/veya sanıklar için bir baskı aracı da olamaz, o halde gelişi güzel bu karar kaldırılıp dava açılamaz. Ayrıca sanık ve/veya sanıkların, haklarında her aşamada suçları oluşturan hangi eylemlerden usulüne uygun bir yargılama yapıldığını bilme hakkına sahip olduğu da önemsenmelidir. CMK'nın 171. maddesinde Cumhuriyet Savcısının kamu davasını açıp açmayabileceği hususuna yer verilmiştir. Yani her durumda dava açma yetkisi Cumhuriyet Savcısında bulunmaktadır. CMK'nın 174. maddesine göre, “Soruşturma, kovuşturma ve hüküm, yalnız iddianamede beyan olunan suç ve zan altına alınan şahıslara yöneliktir. Hükmün konusu, duruşma sonucuna göre iddianamede gösterilen fiilden ibarettir. İddianamede anlatılan olay hükmün konusudur. Dava konusu yapılmayan bir eylem nedeniyle yargılama yapılması ve açılmayan davadan hüküm kurulması yasaya aykırıdır. Usulüne uygun olarak tanzim edilen iddianame ile açılan kamu davası, bir suç için yargılamanın başlayabilmesini sağlayan dava şartıdır. Somut olayda, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit eylemi nedeniyle verilen 08.02.2008 tarihli kovuşturmaya yer olmadığına dair kararın kesinleşip kesinleşmediği araştırılmadan ve kovuşturmaya yer olmadığına dair kararın CMK'nın 172/2-3, 173. maddeleri uyarınca ortadan kaldırılmadığı gözetilmeden, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit suçundan usulüne uygun olarak açılmış bir kamu davasının bulunmadığı düşünülmeden, yargılamaya devamla yazılı şekilde karar verilmesi hukuka aykırıdır (Y6CD-K.2016/5163).
-
+> Kovuşturmaya yer olmadığına kararları kesin hüküm niteliğinde değillerdir. Kovuşturmama kararı sanık ve/veya sanıklar için bir baskı aracı da olamaz, o halde gelişi güzel bu karar kaldırılıp dava açılamaz. Ayrıca sanık ve/veya sanıkların, haklarında her aşamada suçları oluşturan hangi eylemlerden usulüne uygun bir yargılama yapıldığını bilme hakkına sahip olduğu da önemsenmelidir. CMK'nın 171. maddesinde Cumhuriyet Savcısının kamu davasını açıp açmayabileceği hususuna yer verilmiştir. Yani her durumda dava açma yetkisi Cumhuriyet Savcısında bulunmaktadır. CMK'nın 174. maddesine göre, “Soruşturma, kovuşturma ve hüküm, yalnız iddianamede beyan olunan suç ve zan altına alınan şahıslara yöneliktir. Hükmün konusu, duruşma sonucuna göre iddianamede gösterilen fiilden ibarettir. İddianamede anlatılan olay hükmün konusudur. Dava konusu yapılmayan bir eylem nedeniyle yargılama yapılması ve açılmayan davadan hüküm kurulması yasaya aykırıdır. Usulüne uygun olarak tanzim edilen iddianame ile açılan kamu davası, bir suç için yargılamanın başlayabilmesini sağlayan dava şartıdır. Somut olayda, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit eylemi nedeniyle verilen 08.02.2008 tarihli kovuşturmaya yer olmadığına dair kararın kesinleşip kesinleşmediği araştırılmadan ve kovuşturmaya yer olmadığına dair kararın CMK'nın 172/2-3, 173. maddeleri uyarınca ortadan kaldırılmadığı gözetilmeden, sanık hakkında, katılana yönelik 28.12.2007 tarihli tehdit suçundan usulüne uygun olarak açılmış bir kamu davasının bulunmadığı düşünülmeden, yargılamaya devamla yazılı şekilde karar verilmesi hukuka aykırıdır (Y6CD-K.2016/5163).
 
 Kovuşturmaya yer olmadığına dair karar kesinleştikten sonra, yeniden soruşturma yapılarak kamu davası açabilmenin iki yolu vardır:
 
@@ -67228,10 +66708,10 @@ hukuka aykırıdır.<sup>7</sup>
 2. Taşdemir ve Özkepir A.g.e., s.794 ↩
 3. Yaşar, A.g.e.s. 992 atıf 341-e ↩
 4. Yaşar, A.g.e.s. 992 ↩
-  1. CD., 28.04.2008, 1414-6472
+   1. CD., 28.04.2008, 1414-6472
 
    ↩
-  1. CD., 3.7.1984, 6575-7140
+   1. CD., 3.7.1984, 6575-7140
 
    ↩
 7. 1.CD., 19.06.2007, 4615-4969 ↩
@@ -67303,6 +66783,11 @@ Madde 202 - (1) Sanık veya mağdur, meramını anlatabilecek ölçüde Türkçe
 
 ## Footnotes
 
+1. Av. Kadir Tunç, İstanbul Üniversitesi Hukuk Fakültesinden 2003 yılında mezun olmuştur. 2005 yılından beri İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. Öztürk ve Erdem, A.g.e., s. 288 ↩
+3. 6.CD., 1.5.1984, 1297-3568 ↩
+4. Yaşar, A.g.e.s. 1055 ↩
+
 
 ---
 
@@ -67339,73 +66824,51 @@ Sanık duruşmada hazır bulunması gereken kişilerden olup, bu durum yargılam
 
 5271 sayılı CMK’nın “Duruşmanın başlaması” başlıklı 191. maddesi uygulanma tarihi itibarıyla;
 
-“(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
+> “(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
 
+> (2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
 
-(2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
+> (3) Duruşmada, sırasıyla;
 
+> a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
 
-(3) Duruşmada, sırasıyla;
+> b) İddianame veya iddianame yerine geçen belge okunur,
 
+> c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
 
-a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
-
-
-b) İddianame veya iddianame yerine geçen belge okunur,
-
-
-c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
-
-
-d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
-
+> d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
 
 Aynı Kanunun “İfade ve sorgunun tarzı” başlıklı 147. maddesi ise;
 
-“(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
+> “(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
 
+> a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
 
-a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
+> b) Kendisine yüklenen suç anlatılır.
 
+> c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
 
-b) Kendisine yüklenen suç anlatılır.
+> d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
 
+> e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
 
-c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
+> f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
 
+> g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
 
-d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
+> h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
 
+> i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
 
-e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
+> 1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
 
+> 2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
 
-f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
+> 3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
 
+> 4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
 
-g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
-
-
-h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
-
-
-i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
-
-
-1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
-
-
-2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
-
-
-3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
-
-
-4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
-
-
-5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
-
+> 5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
 
 Görüldüğü gibi ifade ve sorgu şüpheli ve sanık bakımından bir yükümlülük olmakla beraber aynı zamanda bir haktır. 5271 sayılı CMK'nın 147 ve 191. maddelerinde belirtilen yasal hakları kendisine hatırlatılan ve “açıklamada bulunmama” hakkını kullandığına dair bir beyanda bulunmayan, savunma yapmak için süre isteyen sanığın dinlenmesinin zorunlu olduğu anlaşılmaktadır.(YCGK-K.2019/544).
 
@@ -68641,13 +68104,11 @@ Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğname, hükmü temyi
 
 Ek tebliğname, Yargıtay Cumhuriyet savcısının tebliğnamesinde yer alan eksikliklerin giderilmesi amacıyla düzenlenir. Yargıtay Cumhuriyet başsavcılığının taraflardan herhangi birinin temyiz istemi hakkında görüş bildirmemesi ek tebliğname düzenlenmesini gerektiren bir eksikliktir.
 
-Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
-
+> Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
 
 Temyiz edilen yerel mahkeme veya istinaf mahkemesi (bölge adliye mahkemesi) kararının mahiyeti ne olursa olsun, tarafların temyiz istemine ilişkin Yargıtay Cumhuriyet Başsavcılığı görüş belirtmelidir. Örneğin, beraat veya mahkumiyet kararı dışında bir karar olan ceza verilmesine yer olmadığına dair karar temyiz edildiğinde, savcılık temyiz talebine yönelik görüşünü belirtmemişse, ek tebliğname düzenlenmelidir.
 
-Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
-
+> Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
 
 
 ## Yargıtay Başsavcılığı Tebliğnamesi Yargıtay Kararları
@@ -68804,18 +68265,17 @@ Gizli soruşturmacı, faaliyetlerini izlemekle görevlendirildiği örgüte ili�
 
 Gizli soruşturmacı, ayrıca CMK m.140 gereği teknik araçlarla izleme kararı alınmadan, şüpheli veya sanığın ses ve görüntü kaydını alırsa alınan kayıtlar hukuka aykırı delil mahiyetinde olacaktır. Hukuka aykırı deliller hükme esas alınamaz (CMK m.217/2).
 
-Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
-
-1- Suç kanunda sayılan suçlardan olmalıdır,
-
-2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
-
-3- Başka yolla delil elde edilme imkânının bulunmaması,
-
-4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
-
-Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
-
+> Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
+>
+> 1- Suç kanunda sayılan suçlardan olmalıdır,
+>
+> 2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
+>
+> 3- Başka yolla delil elde edilme imkânının bulunmaması,
+>
+> 4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
+>
+> Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
 
 ### Teknik Araçlarla İzleme (Teknik Takip) Nasıl Yapılır?
 
@@ -68957,8 +68417,7 @@ Fiziki takip ise, Ceza Muhakemesi Kanunu'nda kendine özgü bir düzenleme bulun
 
 Fiziki takip uygulamada en çok uyuşturucu madde ticareti suçunun ortaya çıkarılması için kullanılmaktadır:
 
-18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
-
+> 18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
 
 Fiziki takip, kolluk (polis, jandarma) tarafından çoğu zaman savcıya dahi bilgi verilmeden yapılmaktadır. Suçüstü hallerinde işin aciliyeti nedeniyle ve PVSK'da yer alan yetkileri çerçevesinde kolluğun savcıya bilgi vermeden fiziki takip yapması mümkündür. Ancak işlenmiş bir suçun soruşturulmasına ilişkin delil toplama faaliyeti kapsamında kişinin fiziken takip edilebilmesi savcılığın bu yönde bir emir ve talimat vermesi gerekir. Soruşturmanın yetkili hukukçu kişisi olan Cumhuriyet savcısının emir ve talimatı alınmadan yapılan fiziki takip yoluyla elde edilen delil hukuka aykırı hale gelecektir.
 
@@ -68972,8 +68431,7 @@ Fizki takip faaliyeti kolluk tarafından mutlaka "fiziki takip tutanağı" başl
 
 Fiziki takip tutanağına itiraz edildiğinde, fiziki takibi yapan tutanak imzacısı kolluk görevlileri duruşmada tanık olarak dinlenmelidir:
 
-Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
-
+> Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
 
 ### Teknik Takip Tutanaklarının Delil Değeri
 
@@ -68981,8 +68439,7 @@ Teknik takip kararı, kolluk görevlileri tarafından belli usul kurallarına g�
 
 Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenilmeli, görüntü kayıtları izlenilmeli, teknik takip tutanakları duruşmada okunmalıdır. Teknik takip yapılarak elde edilen deliller duruşmada ortaya konularak tarafların tartışmasına ve itiraz etmesine imkan tanınmalıdır.
 
-...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
-
+> ...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
 
 ### Teknik Takip Kararına Dayanan Fiziki Takip Nedir?
 
@@ -68990,8 +68447,7 @@ Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenil
 
 Fiziki takibin dayandığı teknik takip kararının hukuka aykırı olması halinde, kolluk görevlileri tarafından tutulan fiziki takip tutanakları da hukuka aykırı hale gelir:
 
-...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
-
+> ...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
 
 ### Teknik Takip ve Fiziki Takip Süresi Ne Kadardır?
 
@@ -69242,34 +68698,25 @@ Tesadüfen elde edilen delil ne demek? Tesadüfen elde edilen deliller nelerdir?
 
 Tesadüfen elde edilen deliller, 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 138. maddesinde düzenlenmiştir:
 
-Tesadüfen elde edilen deliller
+> Tesadüfen elde edilen deliller
 
+> MADDE 138 - (1) Arama veya elkoyma koruma tedbirlerinin uygulanması sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
 
-MADDE 138 - (1) Arama veya elkoyma koruma tedbirlerinin uygulanması sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
-
-
-(2) Telekomünikasyon yoluyla yapılan iletişimin denetlenmesi sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ve ancak, 135 inci maddenin altıncı fıkrasında sayılan suçlardan birinin işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
-
+> (2) Telekomünikasyon yoluyla yapılan iletişimin denetlenmesi sırasında, yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ve ancak, 135 inci maddenin altıncı fıkrasında sayılan suçlardan birinin işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil muhafaza altına alınır ve durum Cumhuriyet Savcılığına derhâl bildirilir.
 
 Adli arama işlemi sırasında tesadüfen elde edilen deliller Adli ve Önleme Aramaları Yönetmeliği'nin 10. maddesinde düzenlenmiştir:
 
-Aramada emir ya da karar kapsamı dışında elde edilen bulgular ve ele geçirilen kişiler
+> Aramada emir ya da karar kapsamı dışında elde edilen bulgular ve ele geçirilen kişiler
 
+> Madde 10 - Usulüne uygun yapılan aramada;
 
-Madde 10 - Usulüne uygun yapılan aramada;
+> a) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmakla birlikte, karar veya yazılı emirde konu edilmeyen,
 
+> b) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil koruma altına alınır ve durum Cumhuriyet başsavcılığına derhâl bildirilerek el koyma işlemini gerçekleştirmek için Cumhuriyet savcısından yeni bir yazılı emir istenir. Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle kolluk görevlileri elkoyma işlemini gerçekleştirebilir.
 
-a) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmakla birlikte, karar veya yazılı emirde konu edilmeyen,
+> Hâkim kararı olmaksızın elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırksekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.
 
-
-b) Yapılmakta olan soruşturma veya kovuşturmayla ilgisi olmayan ancak, diğer bir suçun işlendiği şüphesini uyandırabilecek bir delil elde edilirse; bu delil koruma altına alınır ve durum Cumhuriyet başsavcılığına derhâl bildirilerek el koyma işlemini gerçekleştirmek için Cumhuriyet savcısından yeni bir yazılı emir istenir. Cumhuriyet savcısına ulaşılamadığı hâllerde ise kolluk âmirinin yazılı emriyle kolluk görevlileri elkoyma işlemini gerçekleştirebilir.
-
-
-Hâkim kararı olmaksızın elkoyma işlemi, yirmidört saat içinde görevli hâkimin onayına sunulur. Hâkim, kararını elkoymadan itibaren kırksekiz saat içinde açıklar; aksi hâlde elkoyma kendiliğinden kalkar.
-
-
-Bu tür aramada, aramanın amacı ve konusu dışında ele geçirilen ve haklarında tutuklama veya yakalama kararı bulunan kişiler, evrakıyla birlikte Cumhuriyet başsavcılığına sevk edilir.
-
+> Bu tür aramada, aramanın amacı ve konusu dışında ele geçirilen ve haklarında tutuklama veya yakalama kararı bulunan kişiler, evrakıyla birlikte Cumhuriyet başsavcılığına sevk edilir.
 
 ## Teasadüfi Deliller Hangi Koruma Tedbirleri Sırasında Elde Edilebilir?
 
@@ -69704,11 +69151,9 @@ Uygulamada, mahkemeler şüpheli veya sanığın gıyabında (yokluğunda) "tutu
 
 Tutuklamaya yönelik yakalama kararalarında itiraz kanun yolunun gösterilmemesi yanıltıcı/hukuka aykırı olmakla birlikte şüpheli veya sanığın bu hakkını kullanmasını engellemez.
 
-Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
+> Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
 
-
-Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
-
+> Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
 
 ### Tutuklama Kararı Verilemeyecek Haller Nelerdir?
 
@@ -70810,40 +70255,39 @@ Yurt dışına çıkış yasağı soruşturma aşamasında Cumhuriyet savcılı�
 
 Yurt dışına çıkış yasağı, bir adli kontrol tedbiri olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesinin 3. fıkrasının a bendinde şu şekilde düzenlenmiştir:
 
-CMK m.109
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-**a) Yurt dışına çıkamamak.**
-
-b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
-
-c) Hâkimin belirttiği merci veya kişilerin çağrılarına ve gerektiğinde meslekî uğraşlarına ilişkin veya eğitime devam konularındaki kontrol tedbirlerine uymak.
-
-d) Her türlü taşıtları veya bunlardan bazılarını kullanamamak ve gerektiğinde kaleme, makbuz karşılığında sürücü belgesini teslim etmek.
-
-e) Özellikle uyuşturucu, uyarıcı veya uçucu maddeler ile alkol bağımlılığından arınmak amacıyla, hastaneye yatmak dahil, tedavi veya muayene tedbirlerine tâbi olmak ve bunları kabul etmek.
-
-f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.
-
-g) Silâh bulunduramamak veya taşıyamamak, gerektiğinde sahip olunan silâhları makbuz karşılığında adlî emanete teslim etmek.
-
-h) Cumhuriyet savcısının istemi üzerine hâkim tarafından miktarı ve ödeme süresi belirlenecek parayı suç mağdurunun haklarını güvence altına almak üzere aynî veya kişisel güvenceye bağlamak.
-
-i) Aile yükümlülüklerini yerine getireceğine ve adlî kararlar gereğince ödemeye mahkûm edildiği nafakayı düzenli olarak ödeyeceğine dair güvence vermek.
-
-j) Konutunu terk etmemek.
-
-k) Belirli bir yerleşim bölgesini terk etmemek.
-
-l) Belirlenen yer veya bölgelere gitmemek.
-
+> CMK m.109
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> **a) Yurt dışına çıkamamak.**
+>
+> b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
+>
+> c) Hâkimin belirttiği merci veya kişilerin çağrılarına ve gerektiğinde meslekî uğraşlarına ilişkin veya eğitime devam konularındaki kontrol tedbirlerine uymak.
+>
+> d) Her türlü taşıtları veya bunlardan bazılarını kullanamamak ve gerektiğinde kaleme, makbuz karşılığında sürücü belgesini teslim etmek.
+>
+> e) Özellikle uyuşturucu, uyarıcı veya uçucu maddeler ile alkol bağımlılığından arınmak amacıyla, hastaneye yatmak dahil, tedavi veya muayene tedbirlerine tâbi olmak ve bunları kabul etmek.
+>
+> f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.
+>
+> g) Silâh bulunduramamak veya taşıyamamak, gerektiğinde sahip olunan silâhları makbuz karşılığında adlî emanete teslim etmek.
+>
+> h) Cumhuriyet savcısının istemi üzerine hâkim tarafından miktarı ve ödeme süresi belirlenecek parayı suç mağdurunun haklarını güvence altına almak üzere aynî veya kişisel güvenceye bağlamak.
+>
+> i) Aile yükümlülüklerini yerine getireceğine ve adlî kararlar gereğince ödemeye mahkûm edildiği nafakayı düzenli olarak ödeyeceğine dair güvence vermek.
+>
+> j) Konutunu terk etmemek.
+>
+> k) Belirli bir yerleşim bölgesini terk etmemek.
+>
+> l) Belirlenen yer veya bölgelere gitmemek.
 
 ## Yurt Dışına Çıkış Yasağı Kararı Vermeye Yetkili ve Görevli Mahkeme
 
@@ -72139,7 +71583,7 @@ CMK'nın 153. maddesinin 1. fıkrasında; müdafinin dosyayı inceleme yetkisi d
 
 ## Ceza Hukukunda Mahsup (TCK 63)
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/mahsup-nedir-baska-suctan-tutuklulugun-gozalti-suresi-ve-cezanin-mahsubu-sartlari (son güncelleme: 2026-02-26)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/mahsup-nedir-baska-suctan-tutuklulugun-gozalti-suresi-ve-cezanin-mahsubu-sartlari (son güncelleme: 2026-11-30)*
 
 Ceza hukukunda mahsup nedir? Başka suçtan tutukluluk, gözaltı, gözlem altına alma veya yabancı bir ülkede hükümlülükte geçirilen süreler nasıl mahsup edilir? TCK 63'e göre cezaevinde yatılan sürenin mahsubu için zamanaşımı süresi var mı? Mahsup kararını kim verir?
 
@@ -72148,8 +71592,7 @@ Ceza hukukunda mahsup nedir? Başka suçtan tutukluluk, gözaltı, gözlem altı
 
 **Ceza hukukunda mahsup**, hüküm kesinleşmeden önce kişi özgürlüğünün kısıtlanması sonucunu doğuran tüm haller nedeniyle geçirilen sürelerin mahkum olunan cezadan indirilmesini ifade etmektedir (TCK m.63). Örneğin, tutukluluk, gözaltı veya ceza ehliyetinin tespiti için hastaneden gözlem altında geçirilen tüm süreler hükmedilen cezadan mahsup edilebilir.
 
-**TCK 63** - Hüküm kesinleşmeden önce gerçekleşen ve şahsi hürriyeti sınırlama sonucunu doğuran bütün haller nedeniyle geçirilmiş süreler, hükmolunan hapis cezasından indirilir. Adlî para cezasına hükmedilmesi durumunda, bir gün beşyüz Türk Lirası sayılmak üzere, bu cezadan indirim yapılır.
-
+> **TCK 63** - Hüküm kesinleşmeden önce gerçekleşen ve şahsi hürriyeti sınırlama sonucunu doğuran bütün haller nedeniyle geçirilmiş süreler, hükmolunan hapis cezasından indirilir. Adlî para cezasına hükmedilmesi durumunda, bir gün beşyüz Türk Lirası sayılmak üzere, bu cezadan indirim yapılır.
 
 Mahsubun şartları varsa her türlü özgürlük kısıtlaması cezadan indirilir. Bir kimsenin kendi fiili ve kusuru nedeniyle hürriyeti kısıtlansa dahi mahsup hakkı vardır. Çünkü, 5237 sayılı TCK "mahsubun mecburiliği" sistemini kabul etmiştir. Örneğin, "A şahsını ben öldürdüm" diyerek kendisinin tutuklanmasına sebep olan kişinin daha sonra yalan söylediği anlaşılsa bile, kasten öldürme suçundan beraat, suç üstlenme suçu nedeniyle mahkumiyet kararı verildiğinde tutuklulukta geçirdiği sürelerin mahsup edilmesi hukuki zorunluluktur. Mahkeme hakiminin mahsup yapılıp yapılması konusunda takdir hakkı yoktur.
 
@@ -72168,6 +71611,8 @@ Ceza hukukunda mahsup sadece tutuklu kalınan suça ilişkin dosyadan mahkumiyet
 
 Örneğin, bir kimse 01.06.2017 tarihinde hırsızlık suçu nedeniyle 3 ay tutuklu kalmış ve 01.09.2017 tarihinde cezaevinden tahliye edilmiştir. Tahliye edilmesine rağmen hırsızlık suçu nedeniyle açılan ceza davasının yargılaması devam etmiştir. Yargılama devam ederken 01.04.2018 tarihinde bu kez yağma (gasp) suçu işlemiştir. Bu durumda, yağma suçu nedeniyle hükmedilen hapis cezası kesinleştiğinde ilk suç nedeniyle cezaevinde geçirilen 3 aylık süre yağma suçu nedeniyle hükmedilecek hapis cezasından mahsup edilebilir.
 
+> **Önemli Not:** Anayasa mahkemesi bir bireysel başvuruda mahsup sistemini tamamen değiştirebilecek bir hüküm kurmuştur. Anayasa Mahkemesi; mahsup yargılamanın yapıldığı dosyadaki mahkumiyetten değil de başka bir ceza davasının mahkumiyetine uygulanacaksa, o dosyadaki suçun,  tutuklu kalınan suçtan verilen hükmün kesinleşmesinden önce işlenmesi gerektiği şeklindeki şartın hukuka aykırı olduğunu ve kesinleşme tarihinden önce işlenip işlenmediğine bakılmaksızın mahsup talep edilebileceğine karar vermiştir (Anayasa Mahkemesi Genel Kurulu,  2/4/2026 tarihli ve 2022/101643 nolu bireysel başvuru kararı.)
+
 Başka suçtan dolayı kişi hürriyetinin kısıtlanması sonucunu doğuran tutukluluk, gözaltına alma veya gözlem altına alma şeklindeki tüm uygulamalar nedeniyle geçirilen sürelerin yukarıdaki koşulların oluşması halinde cezadan mahsup edilmesi gerekir.
 
 Mahsup koşulları yargısal kararlarda şu şekilde ifade edilmektedir:
@@ -72180,8 +71625,7 @@ Ceza hukukunda mahsup, hüküm tamamen infaz edilinceye kadar yapılabilir. Yani
 
 Aynı veya başka suçtan tutukluluk, gözaltı veya gözlem altında geçrilen süreler, yargılama neticesinde hükmedilen adli para cezasından da mahsup edilebilir. Mahsup hükümlerini düzenleyen TCK m.63'e göre, adli para cezasına hükmedilmesi durumunda, başka veya aynı suç nedeniyle tutuklulukta geçirilen bir gün 500 TL sayılmak üzere cezadan indirim yapılır. Örneğin, 3 gün gözaltında, 17 gün tutuklu kalan sanık yargılama neticesinde 10.000 TL adli para cezasına mahkum edildiğinde; mahsup uygulaması ile 20 gün x 500 TL= 10.000 TL (gözaltı/tutukluluk süresi toplamı x 1 gün karşılığı adli para cezası) adli para cezasını karşıladığından hükümlünün adli para cezası infaz edilmiş sayılır.
 
-Hükümlü İbrahim Y.'ın, gözetim altında ve tutuklulukta geçirdiği 24 günlü sürenin birgün karşılığı ... YTL. sayılmak suretiyle, tayin olunan ... YTL adli para cezasından mahsup edilmesine, yapılan mahsup işlemi sonucu itibariyle infazı gereken para cezası bulunmadığından, ... YTL adli para cezasına konu ilamın infaz edilmiş sayılmasına karar verilmiştir (Y2CD-K.2006/15939).
-
+> Hükümlü İbrahim Y.'ın, gözetim altında ve tutuklulukta geçirdiği 24 günlü sürenin birgün karşılığı ... YTL. sayılmak suretiyle, tayin olunan ... YTL adli para cezasından mahsup edilmesine, yapılan mahsup işlemi sonucu itibariyle infazı gereken para cezası bulunmadığından, ... YTL adli para cezasına konu ilamın infaz edilmiş sayılmasına karar verilmiştir (Y2CD-K.2006/15939).
 
 ### Yabancı Ülkede Tutukluluk, Hükümlülük ve Gözaltında Geçirlen Sürelerin Mahsubu
 
@@ -75141,10 +74585,9 @@ Av. Kasım Balcı - Av. Baran Doğan
 
 Anlaşmalı boşanma davası, 4721 sayılı Türk Medeni Kanunu'nun 166. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TMK m.166/3**
-
-"**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
-
+> **TMK m.166/3**
+>
+> "**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
 
 Çekişmeli boşanma davası ise, taraflar arasında boşanmada hangi tarafın kusurlu olduğu, maddi ve manevi tazminat, nafaka, velayet, ev eşyalarının paylaşımı vb. gibi konularda çekişmenin yaşandığı bir dava türüdür. Çekişmeli boşanma davası, genel veya özel boşanma sebepleri olmak üzere iki kategorik sebebe dayanılarak açılabilir.
 
@@ -75262,8 +74705,7 @@ Zorunlu olmamakla birlikte; eşler, anlaşmalı boşanma davasında mal rejimini
 
 Eşler, mal rejiminin tasfiyesine dair birbirlerinden herhangi bir talepte bulunmayacaksa, anlaşmalı boşanma protokolüne şu ibarelerin kısaca yazılması gerekmektedir:
 
-"*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
-
+> "*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
 
 Eşler, boşanma protokolü ile evlilik içinde edinilmiş malları diledikleri gibi aralarında paylaşma hakkına sahiptir. Örneğin, evlilik içerisinde edinilmiş 5 evi bulunan erkek eşe ait 3 evin kadın eşe bırakılması, 2 evin de erkek eşte kalması yönünde protokol yapılabilir.
 
@@ -75303,13 +74745,11 @@ Anlaşmalı olarak boşanmak isteyen eşlerin boşanmanın mali sonuçları ile 
 
 Hakim tarafların ve çocuğun menfaatini göz önünde tutarak anlaşmalı boşanma protokolünde gerekli gördüğü değişiklikleri tarafların onayını alarak yapabilir. Hakim, boşanma protokolünde değişiklik yapmak istiyorsa, taraflara değişiklik yapma önerisinde bulunmalıdır, taraflar öneriyi kabul ettiklerinde hakim anlaşmalı boşanma kararı vermelidir. Hakimin önerisi taraflarca kabul edilmediği takdirde davaya çekişmeli boşanma davası olarak devam edilmelidir:
 
-**Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
-
+> **Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
 
 Eşlerin hazırladığı anlaşmalı boşanma protokolünü mahkemeye sunmalarından sonra anlaşmanın özgür iradelerine dayandığını hakim huzurunda bizzat açıklamaları gereklidir. Hakim tarafları dinler ve boşanma protokolünün tarafların özgür iradelerine uygun olduğunu görürse, protokol içeriğine müdahale edilecek bir husus da yoksa, anlaşmalı boşanma kararı verir. Tarafların özgür iradelerine dayanmayan zor ve baskı kullanılarak hazırlanan protokoller hukuka aykırı olup hukuken hiçbir sonuç doğurmazlar:
 
-**Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
-
+> **Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
 
 Özetle, Yargıtaya uygulamasına göre, anlaşmalı boşanma protokolü çerçevesinde boşanmaya karar verilebilmesi için şu şartların gerçekleşmesi gerekir:
 
@@ -75342,8 +74782,7 @@ Tarafların müşterek çocuğu Alican'ın (TC Kimlik No:....) velayeti davacı 
 
 Müşterek çocuk velayet kendisine verilen davacı Ayşe Demir'le birlikte yaşayacaktır. Müşterek çocuk ile davalı baba arasında kişisel ilişki şu şekilde tesis edilecektir:
 
-*Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
-
+> *Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
 
 **5. Müşterek Çocuğun Giderleri**
 
@@ -76294,13 +75733,11 @@ Türk Medeni Kanunu m. 161-165 maddeleri arasında düzenlenen özel boşanma se
 
 Boşanma davası hem genel boşanma sebeplerine hem de özel bir boşanma sebebine dayalı olarak açılmışsa, mahkeme, genel ve özel sebepler hakkında ayrı ayrı karar vermelidir:
 
-Davacı-karşı davalı erkek karşı dava dilekçesinde "kadının zinası" ve "evlilik birliğinin temelinden sarsılması" sebeplerine dayalı olarak boşanma talebinde bulunmuştur. Bu durumda davacı-karşı davalı erkek boşanma sebebi olarak hem zina (m.161) hem de evlilik birliğinin temelinden sarsılmasını (m.166/1) göstermek suretiyle özel ve genel boşanma sebeplerine birlikte dayanmak suretiyle dava açmıştır. Mahkemece evlilik birliğinin temelinden sarsılması hukuki sebebine dayalı olarak boşanma kararı verilmiş, zina sebebiyle açılan boşanma davası yönünden olumlu ya da olumsuz bir karar verilmemiştir. Mahkeme, tarafların talep sonuçlarıyla bağlı olup; her bir talep hakkında ayrı ayrı verilen hükmü, kararın sonuç kısmında göstermesi gerekir (m.26). O halde davacı-karşı davalı erkeğin zina hukuki sebebine dayalı boşanma istemi hakkında olumlu ya da olumsuz bir hüküm kurulması gerekirken, bu husus üzerinde durulmadan karar verilmesi bozmayı gerektirmiştir (Y2HD-K.2017/8145).
-
+> Davacı-karşı davalı erkek karşı dava dilekçesinde "kadının zinası" ve "evlilik birliğinin temelinden sarsılması" sebeplerine dayalı olarak boşanma talebinde bulunmuştur. Bu durumda davacı-karşı davalı erkek boşanma sebebi olarak hem zina (m.161) hem de evlilik birliğinin temelinden sarsılmasını (m.166/1) göstermek suretiyle özel ve genel boşanma sebeplerine birlikte dayanmak suretiyle dava açmıştır. Mahkemece evlilik birliğinin temelinden sarsılması hukuki sebebine dayalı olarak boşanma kararı verilmiş, zina sebebiyle açılan boşanma davası yönünden olumlu ya da olumsuz bir karar verilmemiştir. Mahkeme, tarafların talep sonuçlarıyla bağlı olup; her bir talep hakkında ayrı ayrı verilen hükmü, kararın sonuç kısmında göstermesi gerekir (m.26). O halde davacı-karşı davalı erkeğin zina hukuki sebebine dayalı boşanma istemi hakkında olumlu ya da olumsuz bir hüküm kurulması gerekirken, bu husus üzerinde durulmadan karar verilmesi bozmayı gerektirmiştir (Y2HD-K.2017/8145).
 
 Ancak, özel bir boşanma sebebine (örneğin, zina sebebi) dayalı olarak açılan davada; mahkeme özel sebeble açılan davayı reddederek yargılamada ortaya çıkan genel boşanma nedenlerine dayanarak boşanma kararı veremez. Çünkü, genel boşanma sebeplerine dayalı bir boşanma davası açılmadan mahkeme kendiliğinden genel boşanam sebeplerini dikkate alarak boşanma kararı veremez. Ancak, özel sebebe dayalı boşanma davası ıslah yoluyla genel sebeplerle açılan boşanma davasına dönüştürülebilir:
 
-Davacı erkek tarafından açılan dava, Türk Medeni Kanununun 161. maddesinde düzenlenen zina hukuksal sebebine dayalıdır. Davacı erkeğin Türk Medeni Kanununun 166. maddesinde yer alan evlilik birliğinin temelinden sarsılması nedenine dayalı bir davası bulunmadığı gibi usulüne uygun olarak yapılmış bir ıslah da bulunmamaktadır. Münhasıran özel boşanma sebebine dayalı olarak açılan bir boşanma davasında genel boşanma sebebine (TMK m.166/1) dayalı olarak karar verilmesi mümkün değildir. Zira hakim tarafların talep sonuçlarıyla bağlıdır (HMK m.26/1). Ondan fazlasına veya başka bir şeye karar veremez. Gerçekleşen duruma göre, mahkemece delillerin zina hukuksal sebebine dayalı dava çerçevesinde değerlendirilerek gerçekleşecek sonucu uyarınca bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir (Y2HD-K.2018/6770).
-
+> Davacı erkek tarafından açılan dava, Türk Medeni Kanununun 161. maddesinde düzenlenen zina hukuksal sebebine dayalıdır. Davacı erkeğin Türk Medeni Kanununun 166. maddesinde yer alan evlilik birliğinin temelinden sarsılması nedenine dayalı bir davası bulunmadığı gibi usulüne uygun olarak yapılmış bir ıslah da bulunmamaktadır. Münhasıran özel boşanma sebebine dayalı olarak açılan bir boşanma davasında genel boşanma sebebine (TMK m.166/1) dayalı olarak karar verilmesi mümkün değildir. Zira hakim tarafların talep sonuçlarıyla bağlıdır (HMK m.26/1). Ondan fazlasına veya başka bir şeye karar veremez. Gerçekleşen duruma göre, mahkemece delillerin zina hukuksal sebebine dayalı dava çerçevesinde değerlendirilerek gerçekleşecek sonucu uyarınca bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir (Y2HD-K.2018/6770).
 
 Makalemizde, çekişmeli bir boşanma davasına esas teşkil eden  **1-Genel boşanma sebepleri** ile **2- Özel boşanma sebeplerini** sırasıyla ayrıntılı bir şekilde inceleyeceğiz.
 
@@ -76375,8 +75812,7 @@ e. Akıl Hastalığı sebebiyle boşanma davası (TMK m. 165).
 
 Zina (aldatma) nedeniyle çekişmeli boşanma davası, uygulamada özel boşanma nedenleri arasında en çok açılan dava türüdür. Zina; eşlerden birinin, karşı cinsten eşi dışında biri ile kurduğu cinsel ilişki anlamına gelmektedir. Zina, aile birliğinde eşlerin birbirlerine karşı sadakat yükümlülüklerinin açık bir ihlalidir. Zinanın kelime anlamında her ne kadar cinsel birleşmenin gerçekleşmesi sonucu çıksa bile, Yargıtay teşebbüs aşamasında kalan, zina yapıldığı intibaını uyandıran olayların bulunması durumunda da zina sebebine dayalı açılan boşanma davasının kabulü gerektiğini kabul etmektedir.
 
-"Davalı-karşı davacı (kadın)'ın ortak konuta erkek aldığı, bu şahsın banyoda yarı çıplak vaziyette gizlenmiş halde bulunduğu anlaşılmaktadır. Bu vakıa mahkemece de sabit kabul edilmiştir. Kadının, yalnızken bir başka erkeği ortak konuta alması ve bu şahsın yarı çıplak vaziyette gizlenirken yakalanması zinanın varlığına delalet eder. Bu bakımdan zina kanıtlanmıştır. Davacı-karşı davalı kocanın çekişmeli boşanma davasının zina sebebiyle kabulü gerekir." (Y2HD-K.2013/17864).
-
+> "Davalı-karşı davacı (kadın)'ın ortak konuta erkek aldığı, bu şahsın banyoda yarı çıplak vaziyette gizlenmiş halde bulunduğu anlaşılmaktadır. Bu vakıa mahkemece de sabit kabul edilmiştir. Kadının, yalnızken bir başka erkeği ortak konuta alması ve bu şahsın yarı çıplak vaziyette gizlenirken yakalanması zinanın varlığına delalet eder. Bu bakımdan zina kanıtlanmıştır. Davacı-karşı davalı kocanın çekişmeli boşanma davasının zina sebebiyle kabulü gerekir." (Y2HD-K.2013/17864).
 
 Eşlerden biri, hem zina sebebine hem de genel boşanma sebebine dayalı olarak çekişmeli boşanma davası açabilir. Bu şekilde iki nedene dayalı olarak açılan çekişmeli boşanma davasında, zina sebebi ile davanın süresinde açılmaması sebebi ile reddi halinde, zinanın ispatlanması durumunda hakim süre nedeniyle doğrudan zina sebebine dayanamasa bile genel boşanma (ortak hayatın temelinden sarsılması) sebebi ile boşanmaya karar verebilecektir.
 
@@ -76386,8 +75822,7 @@ Zina sebebi ile eşini affeden diğer eşin dava hakkı yoktur. Af, örtülü ya
 
 Eşlerden birinin zina gerçekleşmeden önce zinaya izin vermesi, af niteliğinde olmayıp ancak fiil gerçekleştikten sonra af mümkün olabilmektedir (doğmamış bir haktan feragat edilemez). Ancak, zinaya açıkça izin veren ya da zina esnasında sessiz kalarak örtülü olarak onay veren eşin genel boşanma sebeplerine dayanılarak açılacak boşanma davasında davaya itiraz etmesini, Yargıtay, hakkın kötüye kullanılması olarak kabul ederek boşanma kararı verilmesi gerektiğini belirtmiştir.
 
-“Davacının sadakat yükümlülüğüne (TMK.md.185/3) aykırı davrandığı, davalının (koca) da aile içinde gerçekleşen bu durumu öğrendiği halde, kayıtsız kaldığı anlaşılmaktadır. Bu halde taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan bırakmayacak nitelikte bir geçimsizlik mevcut ve sabittir. Gerçekleşen olaylara göre, davacı (kadın) daha fazla kusurlu ise de davalı (koca) da kusurlu olup, davalının davaya itirazı hakkın kötüye kullanılması niteliğinde olup, evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamış, Türk Medeni Kanununun 166/2. maddesi koşulları oluşmuştur. Öyleyse davacının boşanma davasının kabulü ile tarafların boşanmalarına (TMK.md.166/1-2) karar verilmesi gerekirken isteğin reddi doğru bulunmamıştır" (Y2HD-K.2010/20775).
-
+> “Davacının sadakat yükümlülüğüne (TMK.md.185/3) aykırı davrandığı, davalının (koca) da aile içinde gerçekleşen bu durumu öğrendiği halde, kayıtsız kaldığı anlaşılmaktadır. Bu halde taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan bırakmayacak nitelikte bir geçimsizlik mevcut ve sabittir. Gerçekleşen olaylara göre, davacı (kadın) daha fazla kusurlu ise de davalı (koca) da kusurlu olup, davalının davaya itirazı hakkın kötüye kullanılması niteliğinde olup, evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamış, Türk Medeni Kanununun 166/2. maddesi koşulları oluşmuştur. Öyleyse davacının boşanma davasının kabulü ile tarafların boşanmalarına (TMK.md.166/1-2) karar verilmesi gerekirken isteğin reddi doğru bulunmamıştır" (Y2HD-K.2010/20775).
 
 Zina sebebi ile açılan çekişmeli boşanma davalarında diğer eş zina yapan eşten tazminat hukukunun genel esaslarına göre manevi tazminat talep edebilir.
 
@@ -76419,8 +75854,7 @@ Davalının, on iki yaşında bir kız çocuğuna cinsel tacizde bulunduğu, su�
 
 **Haysiyetsiz Hayat Sürme**; basit bir ifade ile namus, şeref ve itibar değerlerine aykırı bir yaşam tarzı benimseme ve ona göre yaşamını idame ettirme olarak açıklanabilir. Bu yaşam tarzının süreklilik arz eden bir yaşam tarzı olması gerekir. Ayyaşlık, genelev işletmeciliği, jigololuk, kumarbazlık haysiyetsiz hayat sürme olgusuna örnek olarak verilebilir.
 
-Davacı kocanın boşanma davası münhasıran “haysiyetsiz hayat sürme” sebebine ( TMK md. 163 )dayanmaktadır. Haysiyetsiz hayatın varlığından söz edilebilmesi ve bu sebeple boşanma kararı verilebilmesi için, başkalarıyla ilişkinin bir yaşam tarzı olarak benimsenmiş ve bu şekilde yaşamanın devamlılık göstermesi gerekir. Davalı-davacı kadının bir başka erkekle cep telefonu ile konuştuğu ve mesajlaştığı toplanan delillerle ve dinlenen tanık beyanlarıyla anlaşılmaktadır. Gerçekleşen bu eylem koca bakımından, eşiyle birlikte yaşamayı çekilmez hale getirirse de haysiyetsiz yaşam olarak kabul edilemez. Öyleyse davanın reddi gerekirken, yetersiz gerekçe ile Türk Medeni Kanunu’nun 163. maddesindeki boşanma sebebi sabit kabul edilerek yazılı şekilde hüküm kurulması doğru bulunmamıştır (Y2.HD-K.2011/23825).
-
+> Davacı kocanın boşanma davası münhasıran “haysiyetsiz hayat sürme” sebebine ( TMK md. 163 )dayanmaktadır. Haysiyetsiz hayatın varlığından söz edilebilmesi ve bu sebeple boşanma kararı verilebilmesi için, başkalarıyla ilişkinin bir yaşam tarzı olarak benimsenmiş ve bu şekilde yaşamanın devamlılık göstermesi gerekir. Davalı-davacı kadının bir başka erkekle cep telefonu ile konuştuğu ve mesajlaştığı toplanan delillerle ve dinlenen tanık beyanlarıyla anlaşılmaktadır. Gerçekleşen bu eylem koca bakımından, eşiyle birlikte yaşamayı çekilmez hale getirirse de haysiyetsiz yaşam olarak kabul edilemez. Öyleyse davanın reddi gerekirken, yetersiz gerekçe ile Türk Medeni Kanunu’nun 163. maddesindeki boşanma sebebi sabit kabul edilerek yazılı şekilde hüküm kurulması doğru bulunmamıştır (Y2.HD-K.2011/23825).
 
 Küçük düşürücü suç işlenmesi veya haysiyetsiz hayat süreme hukuki sebeplerine dayalı boşanma davası her zaman açılabilir. Yukarıdaki boşanma sebeplerinin aksine eşlerden birisinin diğer eşi affetmiş olması, bu sebebe dayanarak boşanma davası açmasına engel teşkil etmez. Af olsa bile bu sebeple boşanma davası açılabilir.
 
@@ -76447,8 +75881,7 @@ Usulüne uygun bir ihtardan bahsedilebilmesi için Yargıtay bazı kriterler get
 
 Terk Sebebine dayalı olarak açılacak boşanma davasında usulüne uygun olarak bir ihtarname göndermek dava şartıdır. Bu sebeple usulüne uygun olarak ihtarname gönderilip gönderilmediğini, ihtarnamenin kanuni unsurları taşıyıp taşımadığını hakim re'sen dikkate alır.
 
-"...İhtar isteğinde bulunabilmenin koşulu; boşanma davası açmak için belirli sürenin (dördüncü ayının) bitmesi yani, eşin terk eyleminin üzerinden en az dört ay geçmiş olmasıdır. Bu halde mahkemece verilecek ihtar kararında; davet edilen evin açık -ayrıntılı- adresi gösterilmeli, davet eden eş evde bulunmayacaksa evin anahtarının bulunduğu yer belirtilmeli; davet edilenin yol gideri konutta ödemeli olarak gönderilmeli ve özellikle davete iki ay içinde uyulması gerektiği, aksi halde bunun doğuracağı sonuçların neler olduğu, açıklanmalıdır..." (YHGK-K.2013/67).
-
+> "...İhtar isteğinde bulunabilmenin koşulu; boşanma davası açmak için belirli sürenin (dördüncü ayının) bitmesi yani, eşin terk eyleminin üzerinden en az dört ay geçmiş olmasıdır. Bu halde mahkemece verilecek ihtar kararında; davet edilen evin açık -ayrıntılı- adresi gösterilmeli, davet eden eş evde bulunmayacaksa evin anahtarının bulunduğu yer belirtilmeli; davet edilenin yol gideri konutta ödemeli olarak gönderilmeli ve özellikle davete iki ay içinde uyulması gerektiği, aksi halde bunun doğuracağı sonuçların neler olduğu, açıklanmalıdır..." (YHGK-K.2013/67).
 
 İhtarname ile ortak konuta dönen eşin kusurlarını diğer eşin affettiği ya da en azından hoşgörü ile karşıladığı kabul edilir. Bu sebeple İhtarname gönderen eş, diğer eş ortak konuta döndükten sonra ihtarnamedeki sebeplere dayanarak boşanma davası açamaz.
 
@@ -76492,8 +75925,7 @@ Ev eşyalarının aynen iadesi mümkün değilse, örneğin davalı söz konusu 
 
 Ev eşyaları, kişisel eşyalar ve çeyiz eşyalarının iade edilmesi veya bedelinin ödenmesi talebi boşanmanın eki niteliğinde olmayan bağımsız talepler olduğundan, bu taleplerle ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı-karşı davalı kadın dava dilekçesi ile kişisel eşyaları ile çeyiz eşyalarının da iade edilmesi talebinde bulunmuştur. Bu talep boşanmanın fer'i (eki) niteliğinde olmayıp ayrı harca tabi bağımsız bir taleptir. Başvurma harcı dava dilekçesindeki bütün istekleri kapsar. Davacı-karşı davalı kadına bu talepleri de açıklattırılarak ve bu taleplerle ilgili nispi peşin harcın tamamlattırılması (Harçlar Kanunu m. 30 - 32) harç tamamlandığı takdirde gösterilen deliller değerlendirilip gerçekleşecek sonucu uyarınca karar verilmelidir.(Y2HD-K.2016/10808).
-
+> Davacı-karşı davalı kadın dava dilekçesi ile kişisel eşyaları ile çeyiz eşyalarının da iade edilmesi talebinde bulunmuştur. Bu talep boşanmanın fer'i (eki) niteliğinde olmayıp ayrı harca tabi bağımsız bir taleptir. Başvurma harcı dava dilekçesindeki bütün istekleri kapsar. Davacı-karşı davalı kadına bu talepleri de açıklattırılarak ve bu taleplerle ilgili nispi peşin harcın tamamlattırılması (Harçlar Kanunu m. 30 - 32) harç tamamlandığı takdirde gösterilen deliller değerlendirilip gerçekleşecek sonucu uyarınca karar verilmelidir.(Y2HD-K.2016/10808).
 
 Boşanma davası kesinleştikten sonra ev eşyası, çeyiz veya şahsi eşyanın iadesi talebini içeren davalar ile ilgili yargılama görevi de aile mahkemesi tarafından yerine getirilir.
 
@@ -76511,8 +75943,7 @@ Düğün takıları kişisel mal olarak kabul edildiği için boşanmada mal pay
 
 Düğün takılarının evlilik içinde ortak ihtiyaçlara veya düğün masraflarına harcanması, takılarla erkeğin borcunun ödenmesi vb. gibi nedenlerle elden çıkması halinde dahi kadının boşanma halinde düğün takılarını erkek eşten talep hakkı vardır. Kadın, özgür iradesiyle düğün takılarını “iade edilememek” şartıyla erkeğe vermişse, artık takıları geri isteyemez. Ancak erkek, takıların iade edilmemek üzere kadın tarafından kendisine verildiğini ispatlamak zorundadır.
 
-Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
-
+> Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
 
 Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şeklinde açılmasında yarar vardır. Yani, mümkünse ziynet eşyalarının aynen iadesi, mümkün olmaması halinde takıların bedelinin ödenmesine karar verilmesi talep edilmelidir. Örneğin, dava dilekçesinde şu şekilde talepte bulunulmalıdır:
 
@@ -76520,13 +75951,11 @@ Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şekli
 
 Düğün takılarının aynen iadesi veya iadesi mümkün değilse bedelinin ödenmesi talebi, boşanmanın eki niteliğinde olmayan bağımsız bir taleptir. Bu nedenle, boşanma davasında ziynet eşyaları talep edildiğinde, bu taleple ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
-
+> Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
 
 Özellikle belirtelim ki, boşanma davası dilekçesi ile talep edilmeyen ziynet eşyaları, ıslah dilekçesi verilmek suretiyle talep edilemez. Bu durumda, ıslah yerine ziynet eşyaları için ek dava açılarak açılan davanın boşanma davası ile birleştirilmesi istenmelidir.
 
-Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
-
+> Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
 
 ## Çekişmeli Boşanma Davasında Nafaka
 
@@ -76583,8 +76012,7 @@ Boşanma davasına bakmaya yetkili aile mahkemesi şu şekilde belirlenir:
 1. *Boşanma davası*, davacı veya davalı eşlerden birinin ikametgahı aile mahkemesinde açılabilir (Medeni Kanun m.168). Yerleşim yeri, kişinin yaşamını sürdürmek ve kalıcı bir şekilde oturmak üzere yerleştiği yerdir. Örneğin, eşiyle kavga eden kadının geçici olarak kaldığı bir yerdeki aile mahkemesinde dava açması halinde, boşanma davası hakkında yetkisizlik kararı verilmelidir.
 2. Boşanma davası açılmadan önce eşlerin son defa 6 aydan beri birlikte oturdukları yerin aile mahkemesi de yetkili mahkemedir (MK m.168). Örneğin, eşler en son 2016 yılında birlikte Bakırköy'de aynı evde 7 ay yaşamış ise, 2018 yılında açılan boşanma davası Bakırköy Aile Mahkemesi'nde de açılabilir.
 
-Boşanma veya ayrılık davaları, eşlerden birinin yerleşim yeri mahkemesinde açılabileceği gibi, davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesinde de açılabilir (T.M.K. madde 168). Bu yerlerden birini tercih davayı açana aittir. Davalı, süresinde yetki itirazında bulunmuş; Bor Mahkemesini yetkili göstermiştir. Davacı ise "davadan önce son defa altı aydan beri birlikte oturdukları yerin Şişli olduğunu, nitekim bu davaya mesnet yapılan reddedilen boşanma davasının da Şişli'de görüldüğünü, sözü edilen davadan sonra hiçbir zaman bir araya gelmediklerini" ileri sürerek yetki itirazına karşı çıkmıştır. Bu iddia ve savunma karşısında taraflar arasında yetkiye dair ön sorunda uyuşmazlık bulunmaktadır. Öyleyse, taraflardan ön soruna dair delilleri sorulup, göstermeleri halinde toplanması ve hasıl olacak sonucuna göre ön sorunun çözümü gerekirken, taraflara bu hususa dair delil bildirme hakkı tanınmadan, eksik incelemeyle hüküm kurulması doğru bulunmamıştır (Y2HD-K:2014/4023).
-
+> Boşanma veya ayrılık davaları, eşlerden birinin yerleşim yeri mahkemesinde açılabileceği gibi, davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesinde de açılabilir (T.M.K. madde 168). Bu yerlerden birini tercih davayı açana aittir. Davalı, süresinde yetki itirazında bulunmuş; Bor Mahkemesini yetkili göstermiştir. Davacı ise "davadan önce son defa altı aydan beri birlikte oturdukları yerin Şişli olduğunu, nitekim bu davaya mesnet yapılan reddedilen boşanma davasının da Şişli'de görüldüğünü, sözü edilen davadan sonra hiçbir zaman bir araya gelmediklerini" ileri sürerek yetki itirazına karşı çıkmıştır. Bu iddia ve savunma karşısında taraflar arasında yetkiye dair ön sorunda uyuşmazlık bulunmaktadır. Öyleyse, taraflardan ön soruna dair delilleri sorulup, göstermeleri halinde toplanması ve hasıl olacak sonucuna göre ön sorunun çözümü gerekirken, taraflara bu hususa dair delil bildirme hakkı tanınmadan, eksik incelemeyle hüküm kurulması doğru bulunmamıştır (Y2HD-K:2014/4023).
 
 
 ## Çekişmeli Boşanma Davası ve Sebepleri Yargıtay Kararları
@@ -76969,16 +76397,16 @@ Anlaşmalı veya çekişmeli boşanma davası sonucunda verilen boşanma kararı
 *Boşanmada mal paylaşımı*, tarafların evlilik birliği içinde edindiği malların paylaşıması esasına dayanır. Bu nedenle evlilikten önce elde edilen mallar hiçbir surette mal paylaşımına dahil edilemez. Evlilik birliği içinde edinilen malların paylaşımında kural, malların yarı yarıya paylaşımı ise de bu kuralın paylaşım oranını değiştiren bazı uygulama esasları vardır. Boşanma sırasında mallar paylaşılırken anahatlarıyla şöyle bir prosedür işlemeye başlar:
 
 1. Boşanmada mal paylaşımı yapılırken öncelikle her eş kendi kişisel mallarını geri alır, yani bu mallar paylaşıma dahil edilmez. Kişisel mal sayılan bu mallar şunlardır: 
-  - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
-  - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
-  - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
-  - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
+   - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
+   - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
+   - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
+   - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
 2. Her eş kendi kişisel mallarını aldıktan sonra evlilik içerisinde elde edilen “edinilmiş mallar” yarı yarıya paylaşılır. Evlilik içerisinde elde edilen “edinilmiş mallar” kanunda şu şekilde tarif edilmiştir: 
-  - Çalışmasının karşılığı olan edimler,
-  - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
-  - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
-  - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
-  - Edinilmiş malların yerine geçen değerler.
+   - Çalışmasının karşılığı olan edimler,
+   - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
+   - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
+   - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
+   - Edinilmiş malların yerine geçen değerler.
 3. Eşler, nelerin kişisel mal sayılacağını evlilik içerisinde sözleşme yaparak kararlaştırabilirler. Eşler, mal rejimi sözleşmesi yaparak bir eşin mesleğini icra ederken kazandığı malvarlığı değerlerini veya bir işletmenin faaliyetinden elde edilen malvarlığı değerleri “kişisel mal” sayılarak boşanma sırasında paylaşım dışında tutulabilir.
 4. Eşlerden biri herhangi bir malın kişisel mal olduğu iddiasında ise bu iddiasını ispat etmek mecburiyetindedir. Çünkü evlilik içerisinde elde edilen malların kural olarak kişisel mal değil, edinilmiş mal olduğu kabul edilir. Eşlerden biri evlilik içerisinde elde edilen malın kişisel mal olduğunu ispat edemezse, o mal edinilmiş mal olarak paylaşıma dahil edilir.
 5. Bazen kişisel mallar ile edinilmiş mallar arasında bir denkleştirme hesabı yapılması gerekebilir. Bir eşin kişisel mallara ilişkin borçları edinilmiş mallardan veya edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, tasfiye sırasında denkleştirme istenebilir (MK m.230). Örneğin, evlilikten önce ev alan bir eş, bu evin satış parası ve evlilik içinde kazandığı bir miktar parasını bir araya getirerek yeni bir ev satın alırsa; evlilikten önce satın alınan ev kişisel mal olarak kabul edildiğinden, somut olayda kişisel maldan edinilmiş mala bir geçiş olmuştur. Denkleştirme yapılarak bu geçişin hak kaybına yol açması engellenir.
@@ -77029,8 +76457,7 @@ Zina (aldatma) nedeniyle boşanma davası, özel bir boşanma sebebi olarak Mede
 
 Eşlerden birinin ölümü halinde, eşin ölüm tarihi edinilmiş mallara katılma rejiminin tasfiye tarihi olarak belirlenir. Sağ kalan eş, ölüm tarihine kadar evlilik içinde edinilen malların yarısı üzerinde katılma alacağı hakkına sahiptir. Sağ kalan eş, ölenin terekesinden hem mirasçı olması nedeniyle hem de edinilen mallara katılma rejimi nedeniyle alacaklı konumundadır. Ölen eşin terekesinden öncelikle sağ kalan eşin katılma alacağı hakkı ödenmeli, daha sonra sağ kalan eşin de dahil olduğu mirasçılar arasında miras paylaşılmalıdır.
 
-İddianın ileri sürülüş şekline göre dava, sağ eş tarafından, diğer mirasçılara karşı açılan artık değere katılma alacak isteğine ilişkindir. Mal rejiminin tasfiyesi sonucunda belirlenecek katılma alacağı terekeye ait borç olup, mirasçıların miras paylaşımından önce ödenmesi gerektiği kabul edilmektedir. Terekeye ait borç ödendikten sonra kalan miktar, mirasçılar arasında miras payları oranında paylaşılır. Tereke borçlarından bu sıfatını kaybetmemiş tüm mirasçılar, kişisel olarak ( 4721 s.lı 599/2 m ) ve müteselsilen ( 641 m ) sorumludurlar. Mirasçılık sıfatına sahip olduğundan ( 499 ) alacaklı ve borçlu sıfatı davacı sağ eş de birleşmiştir. Tüm bu açıklamalar nedeniyle, davacı mirasçı sağ eşin mal rejiminin tasfiyesi nedeniyle talep ettiği ve terekeye ait borç sayılan alacak miktarından, davanın mirasçılar arasında görülmesi nedeniyle, davacı da dahil bütün mirasçılar miras payları oranında sorumludurlar (Y8HD-K. 2017/11614)
-
+> İddianın ileri sürülüş şekline göre dava, sağ eş tarafından, diğer mirasçılara karşı açılan artık değere katılma alacak isteğine ilişkindir. Mal rejiminin tasfiyesi sonucunda belirlenecek katılma alacağı terekeye ait borç olup, mirasçıların miras paylaşımından önce ödenmesi gerektiği kabul edilmektedir. Terekeye ait borç ödendikten sonra kalan miktar, mirasçılar arasında miras payları oranında paylaşılır. Tereke borçlarından bu sıfatını kaybetmemiş tüm mirasçılar, kişisel olarak ( 4721 s.lı 599/2 m ) ve müteselsilen ( 641 m ) sorumludurlar. Mirasçılık sıfatına sahip olduğundan ( 499 ) alacaklı ve borçlu sıfatı davacı sağ eş de birleşmiştir. Tüm bu açıklamalar nedeniyle, davacı mirasçı sağ eşin mal rejiminin tasfiyesi nedeniyle talep ettiği ve terekeye ait borç sayılan alacak miktarından, davanın mirasçılar arasında görülmesi nedeniyle, davacı da dahil bütün mirasçılar miras payları oranında sorumludurlar (Y8HD-K. 2017/11614)
 
 ### Evlenmeden Önce Krediyle Alınan Mallar Nasıl Paylaşılır?
 
@@ -77054,8 +76481,7 @@ Hemen belirtelim ki, boşanmada mal paylaşımı davasında borçlu çıkan eşi
 
 Boşanma davası açıldıktan sonra mallar kendisine devredilen üçüncü kişi de belli koşullarda hukuki sorumluluk altına girer:
 
-Davalı eski eşin, diğer davalı H'ye edinilmiş mal niteliğinde olan aracı devretmesi, TMK m. 229/2 uyarınca artık değere katılma alacağı hesabında eklenecek değer niteliğindedir. Aynı maddenin son fıkrasında (TMK m. 229/2-son) ise; bu gibi kazandırma veya devirlere ilişkin uyuşmazlıklarda mahkeme kararının, davanın kendisine ihbar edilmiş olması koşuluyla, kazandırma veya devirden yararlanan üçüncü kişilere karşı da ileri sürülebileceği öngörülmüştür. Bu tasarruflardan kaynaklanan katılma alacağından öncelikle, davalı eski eş... sorumludur. Bu aşamada diğer davalı ile birlikte müteselsil sorumluluğu oluşmamıştır. Diğer yandan, bu gibi kazandırma veya devirden yararlanan üçüncü kişilere karşı dava açılabilmesinin koşulları da, TMK 241. maddesinde düzenlenmiştir. İşte, belirtilen bu ihbarın yapılmış olmasının yaratacağı hukuki sonuç; üçüncü kişi aleyhine sonradan aynı Kanun'un 241. maddesine dayanılarak alacak davası açıldığında, 229. maddedeki kazandırma veya devir koşullarının gerçekleşip gerçekleşmediğinin yeniden araştırma konusu yapılmamasıdır. Eşin talep hakkı, edinilmiş malın mülkiyetine yönelik bir ayni hak olmayıp, malın değeri üzerinden hesaplanan bir alacak hakkı niteliğinde olduğundan; karşılıksız kazandırma veya devrin yapıldığının tespit edilmesi halinde, işlemin (tasarrufun) iptaline karar verilemez ve eşle birlikte üçüncü kişi davalı olarak gösterilse bile, bu aşamada davacı lehine hüküm altına alınan katılma alacağından üçüncü kişi sorumlu tutulmaz. Üçüncü kişi hakkında eşle birlikte dava açılması halinde; kararda TMK. 229. maddesindeki amaç ve doğrultuda üçüncü kişi lehine kazandırma veya devir yapıldığının tespit edilmiş olması yeterlidir. İlk aşamada hüküm davalı eski eş yönünden karara bağlanacak ve davalı eski eş yanında davalı gösterilen üçüncü kişi yönünden bu dava aynı zamanda TMK.229/2-son maddesindeki ihbar işlevini de yerine getirmiş olacaktır. Bu sonuç, ancak hüküm altına alınan katılma alacağının tahsili aşamasında borçlu eşin malvarlığı ya da terekesinin borcu ödemeye yetmediğinin anlaşılması durumunda, sonradan üçüncü kişi aleyhine eksik kalan ve kazanılan miktarla sınırlı olarak alacak davası açılabileceği; bir başka anlatımla, borçlu eşin malvarlığı veya terekesi tasfiye borcunu ödemeye yetiyorsa, hiçbir zaman lehine kazandırma yapılan üçüncü kişi davacıya ödenecek katılma alacağından sorumlu tutulmayacağına ilişkin TMK. 241. maddesi hükmüyle de uyumlu olacaktır (Y8HD-K.2017/2301).
-
+> Davalı eski eşin, diğer davalı H'ye edinilmiş mal niteliğinde olan aracı devretmesi, TMK m. 229/2 uyarınca artık değere katılma alacağı hesabında eklenecek değer niteliğindedir. Aynı maddenin son fıkrasında (TMK m. 229/2-son) ise; bu gibi kazandırma veya devirlere ilişkin uyuşmazlıklarda mahkeme kararının, davanın kendisine ihbar edilmiş olması koşuluyla, kazandırma veya devirden yararlanan üçüncü kişilere karşı da ileri sürülebileceği öngörülmüştür. Bu tasarruflardan kaynaklanan katılma alacağından öncelikle, davalı eski eş... sorumludur. Bu aşamada diğer davalı ile birlikte müteselsil sorumluluğu oluşmamıştır. Diğer yandan, bu gibi kazandırma veya devirden yararlanan üçüncü kişilere karşı dava açılabilmesinin koşulları da, TMK 241. maddesinde düzenlenmiştir. İşte, belirtilen bu ihbarın yapılmış olmasının yaratacağı hukuki sonuç; üçüncü kişi aleyhine sonradan aynı Kanun'un 241. maddesine dayanılarak alacak davası açıldığında, 229. maddedeki kazandırma veya devir koşullarının gerçekleşip gerçekleşmediğinin yeniden araştırma konusu yapılmamasıdır. Eşin talep hakkı, edinilmiş malın mülkiyetine yönelik bir ayni hak olmayıp, malın değeri üzerinden hesaplanan bir alacak hakkı niteliğinde olduğundan; karşılıksız kazandırma veya devrin yapıldığının tespit edilmesi halinde, işlemin (tasarrufun) iptaline karar verilemez ve eşle birlikte üçüncü kişi davalı olarak gösterilse bile, bu aşamada davacı lehine hüküm altına alınan katılma alacağından üçüncü kişi sorumlu tutulmaz. Üçüncü kişi hakkında eşle birlikte dava açılması halinde; kararda TMK. 229. maddesindeki amaç ve doğrultuda üçüncü kişi lehine kazandırma veya devir yapıldığının tespit edilmiş olması yeterlidir. İlk aşamada hüküm davalı eski eş yönünden karara bağlanacak ve davalı eski eş yanında davalı gösterilen üçüncü kişi yönünden bu dava aynı zamanda TMK.229/2-son maddesindeki ihbar işlevini de yerine getirmiş olacaktır. Bu sonuç, ancak hüküm altına alınan katılma alacağının tahsili aşamasında borçlu eşin malvarlığı ya da terekesinin borcu ödemeye yetmediğinin anlaşılması durumunda, sonradan üçüncü kişi aleyhine eksik kalan ve kazanılan miktarla sınırlı olarak alacak davası açılabileceği; bir başka anlatımla, borçlu eşin malvarlığı veya terekesi tasfiye borcunu ödemeye yetiyorsa, hiçbir zaman lehine kazandırma yapılan üçüncü kişi davacıya ödenecek katılma alacağından sorumlu tutulmayacağına ilişkin TMK. 241. maddesi hükmüyle de uyumlu olacaktır (Y8HD-K.2017/2301).
 
 ### Mal Paylaşımı için Evlilikten Önce Sözleşme Yapmak Gerekir mi?
 
@@ -77067,8 +76493,7 @@ Ancak, eşler malların yarı yarıya paylaşımı dışında bir oran belirleme
 
 01.01.2002 tarihinden sonra edinilen şirket hisseleri, edinilmiş mallara katılma rejimi gereği mal paylaşımına dahil edilir. Şirket hisselerinin gerçek piyasa değeri belirlendikten sonra, belirlenen bu değer üzerinden diğer eşin katılma alacağı hesaplanır. Mal bölüşümü konusu yapılan şirket hissesinin, limited şirket, anonim şirket, komandit şirket vb. şirketlerden herhangi biri olmasının hiçbir önemi yoktur. 01.01.2002 tarihinden önce edinilen şirket hisseleri kişisel mal olarak kabul edildiğinden mal bölüşümüne dahil edilemez. Her halukarda şirket hisseleri nedeniyle 01.01.2002 tarihinden sonra elde edilen her türlü gelir veya kar üzerinde diğer eşin katılma alacağı mal bölüşümü yapılırken hesaba katılır. Örneğin, 1999 yılından anonim şirket hisseleri bulunan eşin, bu hisse nedeniyle 2002-2018 yılları arasında 100.000 TL kazanç elde ettiğini varsayalım. Şirket hisseleri, edinilmiş mallara katılma rejiminin geçerli olduğu 01.01.2002 tarihinden önce satın alındığından eşler arasında mal bölüşümüne dahil edilemezler. Ancak, şirket hisseleri nrdeniyle elde edilen gelirin yarısı, yani somut örneğimizde 50.000 TL'nin diğer eşin katılma alacağı olarak kendisine verilmesi gerekir.
 
-Eşler, 07.05.2000 tarihinde evlenmiş, 22.05.2009 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün, kesinleşmesiyle boşanmışlardır. Mal rejimi boşanma davasının açıldığı tarih itibarıyla sona ermiştir (TMK m. 225/son). Sözleşmeyle başka mal rejiminin seçildiği ileri sürülmediğinden evlilik tarihinden 4721 sayılı TM'nun yürürlüğe girdiği 01.01.2002 tarihine kadar mal ayrılığı (743 sayılı m. TKM 170), bu tarihten mal rejiminin sona erdiği tarihe kadar ise, edinilmiş mallara katılma rejimi geçerlidir (4722 sayılı yasanın m. 10, TMK m. 202). Tasfiyeye konu ... Limited Şirketi ise, eşler arasında mal ayrılığı rejiminin geçerli olduğu 08.06.1998 tarihinde kurulmuştur ve kişisel maldır. Mal rejiminin tasfiyesinde eşlerin bağlı bulunduğu rejime ilişkin hükümler uygulanır (TMK m. 179). Mal rejiminin başlangıcında eşlerden birine ait bulunan malvarlığı değerleri, o eşin kişisel malıdır (4721 s.lı TMK'nun m. 220/2) Aksi mal rejimi sözleşmesiyle kararlaştırılmamışsa kişisel malların gelirleri edinilmiş maldır (TMK’nun m. 219/4 ve 221/2). Mal rejiminin sona erdiği sırada mevcut edinilmiş mallar tasfiye edilir (4721 s.lı TMK’nun m. 235/1). Malvarlıkları, mal rejiminin sonra ermesi anındaki durumlarına (nitelik, seviye, aşama vs.) göre değerlendirilir (TMK’nun m. 228/1). Bu malların, kural olarak tasfiye anındaki (TMK’nun m. 227/1 ve 235/1), sürüm (rayiç) değerleri (TMK’nun m. 232, 239/1) hesaba katılır. Yargıtay uygulamalarına göre, tasfiye tarihi karar tarihidir. Mahkemece, tasfiye konusu malın karara en yakın tarihteki sürüm değeri belirlenmelidir. Kişisel mal niteliğindeki şirket üzerinde davacı eşin mal rejiminin tasfiyesi sonucu oluşacak alacak hakkı bulunmamaktadır. Ne var ki; aksi kararlaştırılmadığından şirket geliri edinilmiş mal olduğundan, mevcut ise tasfiye davasının konusu olabilir. Mahkemece yapılacak iş; öncelikle yukarıda açıklanan yasal düzenleme, ilke ve esaslar çerçevesinde, 4721 sayılı TMK’nun yürürlüğe girdiği 01.01.2002 tarihinden mal rejiminin sona erdiği 22.05.2009 tarihine kadar, dava konusu şirketin kar edip etmediğinin, kar etmişse davalı eşe şirket kar payı (temettü=kazanç) ödenip ödenmediğinin, ödenmişse mevcut olup olmadığının ya da her hangi bir yatırıma dönüştürülüp dönüştürülmediğinin, kar payı ödemesi yapılmamışsa karın şirkete yatırım olarak kullanılıp kullanılmadığının araştırılıp belirlenmesidir. Kar payı ödemesi yapılmış veya karın şirkete yatırım olarak kullanılması durumunda, bu miktarların mal rejiminin sona erdiği tarih itibarıyla ulaştığı reel değer belirlenerek mal rejiminin tasfiyesinde göz önünde bulundurulmalıdır (Y8HD-K.2016/13500)
-
+> Eşler, 07.05.2000 tarihinde evlenmiş, 22.05.2009 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün, kesinleşmesiyle boşanmışlardır. Mal rejimi boşanma davasının açıldığı tarih itibarıyla sona ermiştir (TMK m. 225/son). Sözleşmeyle başka mal rejiminin seçildiği ileri sürülmediğinden evlilik tarihinden 4721 sayılı TM'nun yürürlüğe girdiği 01.01.2002 tarihine kadar mal ayrılığı (743 sayılı m. TKM 170), bu tarihten mal rejiminin sona erdiği tarihe kadar ise, edinilmiş mallara katılma rejimi geçerlidir (4722 sayılı yasanın m. 10, TMK m. 202). Tasfiyeye konu ... Limited Şirketi ise, eşler arasında mal ayrılığı rejiminin geçerli olduğu 08.06.1998 tarihinde kurulmuştur ve kişisel maldır. Mal rejiminin tasfiyesinde eşlerin bağlı bulunduğu rejime ilişkin hükümler uygulanır (TMK m. 179). Mal rejiminin başlangıcında eşlerden birine ait bulunan malvarlığı değerleri, o eşin kişisel malıdır (4721 s.lı TMK'nun m. 220/2) Aksi mal rejimi sözleşmesiyle kararlaştırılmamışsa kişisel malların gelirleri edinilmiş maldır (TMK’nun m. 219/4 ve 221/2). Mal rejiminin sona erdiği sırada mevcut edinilmiş mallar tasfiye edilir (4721 s.lı TMK’nun m. 235/1). Malvarlıkları, mal rejiminin sonra ermesi anındaki durumlarına (nitelik, seviye, aşama vs.) göre değerlendirilir (TMK’nun m. 228/1). Bu malların, kural olarak tasfiye anındaki (TMK’nun m. 227/1 ve 235/1), sürüm (rayiç) değerleri (TMK’nun m. 232, 239/1) hesaba katılır. Yargıtay uygulamalarına göre, tasfiye tarihi karar tarihidir. Mahkemece, tasfiye konusu malın karara en yakın tarihteki sürüm değeri belirlenmelidir. Kişisel mal niteliğindeki şirket üzerinde davacı eşin mal rejiminin tasfiyesi sonucu oluşacak alacak hakkı bulunmamaktadır. Ne var ki; aksi kararlaştırılmadığından şirket geliri edinilmiş mal olduğundan, mevcut ise tasfiye davasının konusu olabilir. Mahkemece yapılacak iş; öncelikle yukarıda açıklanan yasal düzenleme, ilke ve esaslar çerçevesinde, 4721 sayılı TMK’nun yürürlüğe girdiği 01.01.2002 tarihinden mal rejiminin sona erdiği 22.05.2009 tarihine kadar, dava konusu şirketin kar edip etmediğinin, kar etmişse davalı eşe şirket kar payı (temettü=kazanç) ödenip ödenmediğinin, ödenmişse mevcut olup olmadığının ya da her hangi bir yatırıma dönüştürülüp dönüştürülmediğinin, kar payı ödemesi yapılmamışsa karın şirkete yatırım olarak kullanılıp kullanılmadığının araştırılıp belirlenmesidir. Kar payı ödemesi yapılmış veya karın şirkete yatırım olarak kullanılması durumunda, bu miktarların mal rejiminin sona erdiği tarih itibarıyla ulaştığı reel değer belirlenerek mal rejiminin tasfiyesinde göz önünde bulundurulmalıdır (Y8HD-K.2016/13500)
 
 ### Evlilik İçinde Alınan Malları Boşanmada Mal Paylaşımı Dışında Tutmak İçin Ne Yapılmalı?
 
@@ -77321,8 +76746,7 @@ Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şekli
 
 Düğün takılarının aynen iadesi veya iadesi mümkün değilse bedelinin ödenmesi talebi, boşanmanın eki niteliğinde olmayan bağımsız bir taleptir. Bu nedenle, boşanma davasında ziynet eşyaları talep edildiğinde, bu taleple ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
-
+> Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
 
 ### Düğün Takıları (Ziynet Eşyası) Boşanma Halinde Mal Paylaşımına Dahil Edilir mi?
 
@@ -77330,15 +76754,13 @@ Düğün takıları kişisel mal olarak kabul edildiği için boşanmada mal pay
 
 Düğün takılarının evlilik içinde ortak ihtiyaçlara veya düğün masraflarına harcanması, takılarla erkeğin borcunun ödenmesi vb. gibi nedenlerle elden çıkması halinde dahi kadının boşanma halinde düğün takılarını erkek eşten talep hakkı vardır. Kadın, özgür iradesiyle düğün takılarını “iade edilememek” şartıyla erkeğe vermişse, artık takıları geri isteyemez. Ancak erkek, takıların iade edilmemek üzere kadın tarafından kendisine verildiğini ispatlamak zorundadır.
 
-Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
-
+> Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
 
 ### Islah Yoluyla Ziynet Eşyaları Talep edilebilir mi?
 
 Boşanma davası dilekçesi ile talep edilmeyen ziynet eşyaları, ıslah dilekçesi verilmek suretiyle talep edilemez. Bu durumda, ıslah yerine ziynet eşyaları için ek dava açılarak açılan davanın boşanma davası ile birleştirilmesi istenmelidir.
 
-Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
-
+> Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
 
 ### Düğün Takıları (Ziynet Eşyaları) Dava Açma/Zamanaşımı Süresi Nedir?
 
@@ -77931,16 +77353,16 @@ Hemen belirtelim ki, yürürlükteki mal ayrılığı rejiminde "değer artış 
 Boşanmada mal paylaşımı, evlilik içerisinde edinilmiş olan malların paylaşılması esasına dayanır. Bu nedenle evlilikten önce elde edilen mallar hiçbir surette mal paylaşımına dahil edilemez. Evlilik içerisinde elde edilen malların paylaşımında kural, malların yarı yarıya paylaşımı ise de bu kuralın paylaşım oranını değiştiren bazı uygulama esasları vardır. Boşanma sırasında mallar paylaşılırken anahatlarıyla şöyle bir prosedür işlemeye başlar:
 
 1. Boşanmada mal paylaşımı yapılırken öncelikle her eş kendi kişisel mallarını geri alır, yani bu mallar paylaşıma dahil edilmez. Kişisel mal sayılan bu mallar şunlardır: 
-  - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
-  - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
-  - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
-  - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
+   - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
+   - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
+   - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
+   - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
 2. Her eş kendi kişisel mallarını aldıktan sonra evlilik içerisinde elde edilen “edinilmiş mallar” yarı yarıya paylaşılır. Evlilik içerisinde elde edilen “edinilmiş mallar” kanunda şu şekilde tarif edilmiştir: 
-  - Çalışmasının karşılığı olan edimler,
-  - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
-  - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
-  - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
-  - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
+   - Çalışmasının karşılığı olan edimler,
+   - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
+   - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
+   - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
+   - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
 3. Bir eşin kişisel mallarına ilişkin borçları evlilik içinde edinilmiş mallardan veya evlilik içinde edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, o eşin kişisel malı ile evlilik içinde edinilmiş malı arasında oluşan yarar veya zararı dengelemek için "denkleştirme" yapılmalıdır.
 4. Eşler, nelerin kişisel mal sayılacağını evlilik içerisinde sözleşme yaparak kararlaştırabilirler. Eşler, mal rejimi sözleşmesi yaparak bir eşin mesleğini icra ederken kazandığı malvarlığı değerlerini veya bir işletmeden faaliyetinden elde edilen malvarlığı değerleri “kişisel mal” sayılarak boşanma sırasında paylaşım dışında tutulabilir.
 5. Eşlerden biri herhangi bir malın kişisel mal olduğu iddiasında ise bu iddiasını ispat etmek mecburiyetindedir. Çünkü evlilik içerisinde elde edilen malların kural olarak kişisel mal değil, edinilmiş mal olduğu kabul edilir. Eşlerden biri evlilik içerisinde elde edilen malın kişisel mal olduğunu ispat edemezse, o mal edinilmiş mal olarak paylaşıma dahil edilir.
@@ -78905,8 +78327,7 @@ Kararda aksi belirtilmedikçe, velayetin kaldırılması mevcut ve doğacak büt
 
 Mahkeme, bir çocuk hile ilgili velayet hakkının kaldırılmasına karar verirken, velayetin kaldırılması gerekmeyen diğer çocuklar hakkında da velayetin kaldırılmasına yer olmadığına karar vermelidir, aksi takdirde diğer çocuklar açısından da velayet kaldırılmış olur:
 
-Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
-
+> Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
 
 ### Ana veya Babanın Yeniden Evlenmesi Halinde Velayetin Kaldırılması
 
@@ -79756,8 +79177,8 @@ Ancak, ilk iki şart gerçekleşmesine rağmen boşanma davasını açan davacı
 1. **Kusursuz eş**; diğer tarafın az da olsa kusurlu olduğunu ispatladığı takdirde, evlilik birliğinin temelinden sarsıldığı, yani şiddetli geçimsizlik olduğu kabul edilerek boşanma kararı verilir. Kusursuz eş hakkında açılan boşanma davası ise reddedilir.
 2. **Az kusurlu eş**; diğer tarafın daha fazla kusurlu olduğunu ispatlarsa şiddetli geçimsizlik nedeniyle boşanma kararı verilir.
 3. **Daha fazla kusurlu eş**; diğer eşin kendisinden az da olsa kusurlu olduğunu ispatlarsa ve diğer eş boşanmaya karşı çıkmazsa boşanma kararı verilir. Ancak, daha fazla kusurlu eşin açtığı boşanma davasının reddedilmesi, az kusurlu eş tarafından talep edildiğinde; yani az kusurlu eş boşanmak istemediğinde şu şartların da birarada gerçekleşmesi gerekir:
-  - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
-  - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
+   - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
+   - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
 4. **Eşit kusur** halinde tarafların boşanmasına karar verilir.
 5. **Tamamen kusurlu** eşin açtığı boşanma davası da reddedilir. Tamamen kusurlu eşin boşanma davasının reddedilmesinin nedeni, bir kimsenin kendi eylemine ve tamamen kendi kusuruna dayanarak bir hak elde etmesinin hukuka aykırı olmasıdır.
 
@@ -81178,38 +80599,37 @@ Mirastan yoksunluğun (mahrumiyetin) tespiti davası, mirasçılık belgesi iste
 
 **Mirastan yoksunluk (mahrumiyet)** sebepleri ve sonuçları, 4721 sayılı Türk Medeni Kanunu'un (TMK) 578. ve 579. maddelerinde şu şekilde düzenlenmiştir :
 
-**TMK m.578**
-
-**2. Mirastan yoksunluk**
-
-**a. Sebepleri**
-
-Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
-
-herhangi bir hak da edinemezler:
-
-1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
-
-2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
-
-yapamayacak duruma getirenler,
-
-3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
-
-aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
-
-4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
-
-tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
-
-Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
-
-**b. Altsoya etkisi**
-
-Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
-
-Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
-
+> **TMK m.578**
+>
+> **2. Mirastan yoksunluk**
+>
+> **a. Sebepleri**
+>
+> Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
+>
+> herhangi bir hak da edinemezler:
+>
+> 1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
+>
+> 2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
+>
+> yapamayacak duruma getirenler,
+>
+> 3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
+>
+> aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
+>
+> 4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
+>
+> tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
+>
+> Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
+>
+> **b. Altsoya etkisi**
+>
+> Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
+>
+> Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
 
 ## Mirastan Yoksunluğun Tespiti Davasında Görevli Mahkeme
 
@@ -81480,29 +80900,27 @@ Mirastan ıskat (mirasçılıktan çıkarma), murisin tek taraflı ölüme bağl
 
 **1. Cezai ıskat**, yani mirasçılıktan çıkarmanın cezai sebeplere dayandığı haller Türk Medeni Kanununun (TMK) 510. maddesinde şu şekilde düzenlenmiştir:
 
-TMK m.510
-
-B. Mirasçılıktan çıkarma
-
-I. Sebepleri
-
-Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
-
-1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
-
-2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
-
+> TMK m.510
+>
+> B. Mirasçılıktan çıkarma
+>
+> I. Sebepleri
+>
+> Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
+>
+> 1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
+>
+> 2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
 
 **2. Koruyucu ıskat**, mirasbırakanın hakkında borç ödemeden aciz belgesi bulunan alt soyun çocuklarını koruma amacıyla, alt soyun saklı payının yarısının mirasçının çocuklarına özgülenmesine yöneliktir. Mirasbırakanın altsoyu hakkında borç ödemeden aciz belgesi düzenlenmişse, belli koşullarla altsoy olan mirasçısını mirasçılıktan çıkarabilir. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma 4721 sayılı Türk Medeni Kanunu'nun (TMK) 513. maddesinde düzenlenmiştir:
 
-TMK m.513
-
-IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
-
-1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
-
-2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
-
+> TMK m.513
+>
+> IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+>
+> 1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
+>
+> 2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
 
 ## Mirasçılıktan Çıkarmanın Konusu Olan Saklı Paylar
 
@@ -85351,8 +84769,7 @@ Medeni Kanun’un aile konutu nedeniyle sağladığı korumadan eksiksiz yararla
 
 Tapu kütüğünde aile konutu şerhi konulmamış olması halinde; tapudaki devir işleminin tarafı olan iyiniyetli üçüncü kişinin hakkı korunur (MK md.1023). Yargısal kararlar, bu halde üçüncü iyiniyetli kişinin taşınmaz iktisabının korunacağı yönündedir (HGK - K. 2013/579; K. 2015/528 ). Üzerinde aile konutu şerhi olmayan taşınmaz devralan, aile konutu olduğunu bilmeyen ya da bilemeyecek durumda olan üçüncü kişinin tapuya güven ilkesinden yararlanması asıldır. Ancak, tapuda aile konut şerhi olmasa bile, bunu bilebilecek durumda olan veya bilen kişinin iyiniyetinin bulunduğunun kabul edilmesi mümkün değildir. Örneğin, bankalar kredi verirken yaptıkları araştırmalarda taşınmazın ne şekilde kullanıldığını raporlamak durumundadır. Taşınmazın mesken olarak kullanıldığı hallerde bankanın iyiniyet savunması dinlenmez. Diğer eşin açık rızası alınmadan ödenen kredi nedeniyle taşınmaza konulan ipotek kaldırılır.
 
-Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
-
+> Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
 
 
 ## Tapu İptal ve Tescil Davası Yargıtay Kararları
@@ -85932,7 +85349,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 ## Şufa (Önalım) Hakkı Davası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-11-06)*
 
 Şufa Hakkı (Önalım Hakkı) Nedir? Şufa Davası veya Önalım Davası, Şufa hakkını kullanma şartları ve Kullanma Süresi, Paydaşlar Arasında Şufa Hakkı, Noterle Bildirim Yükümlülüğü, Şufa Hakkı Bedelde Muvazaa İddiası Yargıtay Kararları
 
@@ -85941,7 +85358,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 **Şufa hakkı,** diğer bir deyişle önalım hakkı paylı mülkiyette herhangi bir paydaşın payını üçüncü kişilere satması halinde diğer paydaşlara söz konusu payı öncelikle satın alma hakkı veren bir haktır. Şufa hakkı, paylı mülkiyetin kurulmasıyla doğar ve herhangi bir payın üçüncü kişilere satışıyla kullanılabilir hale gelir.
 
-Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur.
+Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur. (**Önemli Not:** Taşınmazın rayiç bedeli üzerinde önalım hakkının kullanılabileceğine ilişkin MK m.734/2 hükmü Anayasa Mahkemesi'nin 2026/23 esas ve 2026/162 karar  sayılı kararıyla İPTAL edilmiştir. İptal kararı hükmün 06.11.2026 tarihinde resmi gazetede yayınlanmasından 9 ay sonra yürürlüğe girecektir.).
 
 Önalım hakkı kullanılınca paydaş payını yasal ön alım hakkını kullanan diğer paydaşa devretme yükümlülüğü altına girmektedir. Böylece önalım hakkı taşınmaz mülkiyetinin dolaylı sınırlama biçimlerinden birisidir. Bu hak kullanılmadığı sürece ortada bir kısıtlama olmayıp, önalım hakkının kullanılmasıyla birlikte ortaya çıkar. Yasal önalım hakkının kullanılması, ancak paydaş olmayan birisine yapılan satışta söz konusu olur. Önalım hakkı eskisi gibi irade bildirimi ile değil ancak alıcıya karşı dava açılarak kullanılabilir. Bu hakkın dava dışında kullanılması olanaklı değildir. Önalım davası yenilik doğuran bir dava, kararı da yenilik doğuran bir karardır (HGK-K.2021/646).
 
@@ -87204,8 +86621,7 @@ Genel olarak **tıbbi malpraktis**, diğer bir deyişle *doktorun tıbbi uygulam
 
 Tıbbi malpraktis (kötü hekim uygulaması) kavramı, Türk Tabipleri Birliği (TTB) Hekimlik Meslek Etiği Kuralları'nın 13. maddesinde genel olarak şu şekilde tanımlanmıştır:
 
-Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
-
+> Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
 
 ## Tıbbi Malpraktis (Doktor Hatası) Nedeniyle Tazminat Davası Şartları
 
@@ -88678,18 +88094,17 @@ HGK, 14.12.2011, E. 2011/ 14-707-K. 2011 / 769
 
 6098 sayılı Türk Borçlar Kanunu (TBK), "konut ve çatılı işyeri kiralarında sözleşmenin sona ermesi" başlığı altında 350. ve 351. maddelerinde konut ve işyeri ihtiyacı nedeniyle tahliye davası açılması şartlarını şu şekilde düzenlemiştir:
 
-**a. Gereksinim, yeniden inşa ve imar**
-
-**MADDE 350-** Kiraya veren, kira sözleşmesini;
-
-1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
-
-2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
-
-**b. Yeni malikin gereksinimi**
-
-**MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
-
+> **a. Gereksinim, yeniden inşa ve imar**
+>
+> **MADDE 350-** Kiraya veren, kira sözleşmesini;
+>
+> 1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
+>
+> 2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
+>
+> **b. Yeni malikin gereksinimi**
+>
+> **MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
 
 ## İşyeri İhtiyacı Nedeniyle Tahliye Davasında İhtiyacın İspatlanması
 
@@ -89202,8 +88617,7 @@ Kira sözleşmesinde, Kira bedeli aylık net bir rakamın ödenmesi şeklinde be
 
 Kira sözleşmelerinde, kira bedelinin belirlenmesi dışında kiracı aleyhine değişiklik yapılamaz. (BK 343) Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır. Sözleşmeye buna aykırı hüküm konulamaz. Taraflarca bu konuda bir anlaşma yapılmamışsa, kira bedeli, bir önceki kira yılının “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir. Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda, yeni kira yılında uygulanacak kira bedeli, hâkim tarafından “tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim” oranı, kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir (BK 344).
 
-Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
-
+> Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
 
 Döviz ile belirlenen kira bedelleri, 5 yıl geçmedikçe değişiklik yapılamaz. Beş yılın sonunda açılacak kira bedelinin tespiti davasında; hakim, döviz kurundaki -/+ hareketlenme, kiralananın durumu, emsal kira bedellerini gözönünde bulundurarak yeni kira bedelini belirleyecektir.
 
@@ -89225,33 +88639,25 @@ Kira bedelinin tespiti davası yenilenen kira sözleşmesinde yeni kira bedelini
 
 Mahkemece tespit edilen kira bedeli yeni kira sözleşmesinin başından itibaren uygulanır.
 
-01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
-
+> 01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
 
 ## Kira Sözleşmesinde Kiracı Aleyhine Düzenleme Yasağı (BK m.346)
 
 Kira Sözleşmesinde, kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilesi durumunda bu hüküm geçersizdir. Bu kanun maddesi lafzından da anlaşılacağı üzere emredici bir hükümdür. Kira sözleşmesi ticari bir işletme için yapılmadığı sürece, kira sözleşmesine konulan cezai şart, muacceliyet şartı ve yan giderler (aidat) dışında kiracıya ek mali yükümlülükler getiren hükümler geçersizdir.
 
-6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
+> 6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
 
+> TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
 
-TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
+> 5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
 
+> Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
 
-5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
+> 1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
 
+> 2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
 
-Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
-
-
-1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
-
-
-2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
-
-
-Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
-
+> Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
 
 ## Konut ve Çatılı İşyeri Kiralarında Kira Sözleşmesinin Sona Ermesi
 
@@ -89263,16 +88669,13 @@ Kanun Koyucu 6098 Sayılı Borçlar Kanunu ile kiraya verenin kira akdini sona e
 
 Belirli kira sözleşmesinin kiracı tarafından süresinden önce haklı sebep olmadan fesih edilmesi durumunda kiraya veren erken tahliyeden dolayı "kira kaybı alacağı" davası açabilir. Bu dava genel yetki kuralları gereğince davalının ikametgahı ya da taşınmazın bulunduğu yer sulh hukuk mahkemesinde açılır. Kiraya veren tarafından açılan bu kira kaybı alacağı davasında; uzman bilirkişiler tarafından kiralananın cinsi, özellikleri, o muhitte benzer nitelikteki taşınmaza duyulan ihtiyaç ile somut olaya özgü başlıca diğer özelliklere göre kira süresi belirlenir ve buna uygun olarak bir kira kaybı hesabı yapılır. Kiraya verenin de kiralananı yeniden kiraya verebilmek için kendinden beklenen özen ve çabayı göstermesi gerekir.
 
-Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
+> Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
 
-
-Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
-
+> Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
 
 Taraflar kira sözleşmesinde kiracıya, kira sözleşmesini önel vererek tek taraflı fesih etme hakkı tanımışlar ise, Yargıtay makul sürenin önel süresini geçemeyeceğini kabul etmektedir.
 
-Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
-
+> Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
 
 ### B-) Kira Sözleşmesinin Dava Yolu İle Sona Ermesi ( BK m.350 vd.)
 
@@ -90059,18 +89462,17 @@ Muvazaa, Türk Borçlar Kanununun 19. maddesinde düzenlenmiş olup bir sözleş
 
 **Genel muvazaa**, 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 19. maddesinde şu şekilde düzenlenmiştir:
 
-D. Sözleşmelerin yorumu, muvazaalı işlemler
-
-MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
-
-tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
-
-gerçek ve ortak iradeleri esas alınır.
-
-Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
-
-karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
-
+> D. Sözleşmelerin yorumu, muvazaalı işlemler
+>
+> MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
+>
+> tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
+>
+> gerçek ve ortak iradeleri esas alınır.
+>
+> Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
+>
+> karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
 
 (HGK-K.2012/618)
 
@@ -90634,6 +90036,40 @@ Bu durumda kredi sözleşmesinin imzalandığı sırada borçlunun fiil ehliyeti
 O halde Mahkemece; davanın 6098 sayılı Türk Borçlar Kanunu'nun 77-82 maddelerinde yer alan sebepsiz zenginleşme hükümleri esas alınmak suretiyle araştırma yapılarak oluşacak sonuca göre hüküm kurulması gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir (Yargıtay 3HD - E.2025/3339 - K.2025/4408).
 
 **İstanbul Av. Baran Doğan Hukuk Bürosu**
+
+
+---
+
+## Sözleşmenin Devri Nedir?
+
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir (son güncelleme: 2026-11-27)*
+
+Sözleşmenin devri, sözleşmeden kaynaklanan bütün hak ve borçları devralana geçiren, devreden, devralan ve sözleşmede kalanın taraf olduğu bir anlaşmadır.
+
+
+## Sözleşmenin Devri Nedir?
+
+(Y6HD-E:2026/1649, K: 2026/3263)
+
+818 sayılı Borçlar Kanunu'nda düzenlenmeyen sözleşmenin devri kurumuna yeni bir düzenleme olarak Türk Borçlar Kanununda (TBK) yer verilmiştir. Önceki Kanunda (BK) sözleşmenin devri düzenlenmemiş olsa da Türk öğreti ve uygulamasında, sözleşmenin devri açıkça kabul edilmiştir. Hattâ bazı kanunlarda, meselâ 2886 sayılı Devlet İhale Kanununun 66 ncı maddesi ile 4735 sayılı Kamu İhale Sözleşmeleri Kanununun 16 ncı maddesinde, sözleşmenin devri düzenlenmiştir.
+
+Sözleşmenin devri, sözleşmeyi devralan ile devreden ve sözleşmede kalan taraf arasında yapılan ve devredenin bu sözleşmeden doğan taraf olma sıfatı ile birlikte bütün hak ve borçlarını devralana geçiren bir anlaşmadır (TBK 205/1). Sözleşmeyi devralan ile devreden arasında yapılan ve sözleşmede kalan diğer tarafça önceden verilen izne dayanan veya sonradan onaylanan anlaşma da, sözleşmenin devri hükümlerine tabidir (TBK 205/2). Sözleşmenin devrinin geçerliliği, devredilen sözleşmenin şekline bağlıdır (TBK 205/3). Kanundan doğan halefiyet hâlleri ile diğer özel hükümler saklıdır (TBK 205/4).
+
+Sözleşmenin devrinde taraflardan biri aynı kalmakta, diğer taraf ise tümüyle sözleşmeden çıkmakta, sözleşmeden doğan hak ve borçlar da tümüyle devralana geçmekte, muaccel hale gelen ve ifa edilmemiş edimleri de kapsayan bütünsel bir değişim meydana gelmektedir. Bu değişim hem geçmişe hem de geleceğe etkili olan külli bir değişimdir. Diğer bir ifadeyle, sözleşmenin devri halinde devralan asıl sözleşmenin tarafı konumuna geçer ve sözleşmeden doğan hak ve yükümlülükler de devralana geçer.
+
+Bu düzenlemelerin sonucu olarak sözleşmeyi devralan davacı, sözleşmenin tarafı haline geldiği kadar, devraldığı sözleşme bakımından devredenin de halefi (ardılı) haline gelmektedir. Bu halefiyet sözleşmeden kaynaklanan bir halefiyettir.
+
+6101 sayılı Türk Borçlar Kanunu'nun (TBK) Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1 ila 6. maddelerinde Kanun'un kural olarak geriye yürümeyeceği belirtildikten sonra hangi hallerde TBK hükümlerinin uygulama alanı bulacağı 2 vd. maddelerinde açıklanmıştır. Kanunun geçmişe etkili olmama başlıklı 1. maddesi hükmüne göre; "Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanunu'nun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tabidir."
+
+Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; davalı-karşı davacı yüklenici H.T. ile dava dışı arsa sahibi T.Y. arasında 06.03.2002 tarihinde yapılmış olan kat karşılığı inşaat sözleşmesi, T.Y. ile davacı-karşı davalı Y.Y. arasında ise 22.01.2015 tarihli Temlik Sözleşmesi bulunmaktadır. Temlik Sözleşmesi 06.03.2002 tarihli sözleşmeyle ilgili olup bu sözleşmeye konu arsanın tapuda Y.Y'a satıldığı belirtildikten sonra 3. bendinde sözleşmeden doğan hak ve alacakların temlik edildiği, tüm hakları halef olarak müteahhitten isteyebileceği 4. Bendinde ise müteahhit tarafından bir hak ve alacak talep edildiğine temlik alanın yerine getireceği hükümlerine yer verilmiştir. 3. bentte hak ve alacakların temlikinden söz edilmiş iken 4. bentte borçlardan da temlik alanın sorumlu olacağı kararlaştırılmış olup hak ve borçları kapsar şekilde devir yapıldığından son sözleşmenin önceki sözleşmenin devri amacıyla yapıldığı açıkça anlaşılmaktadır.
+
+Devire konu sözleşme TBK'nın yürürlüğünden önce yapılmış olsa da sözleşmenin devri TBK döneminde yapıldığından geçerliliği ve sonuçları bakımından uyuşmazlığa TBK hükümleri uygulanmalıdır.
+
+Devir sözleşmesi asıl sözleşmenin şekline bağlı olarak noterde düzenleme şeklinde yapılması gerekirken adi yazılı yapılmış ise de sözleşmenin devri yanında tapu devri de yapıldığından şekil koşulu bakımından bir geçersizlikten söz edilemeyecektir
+
+Sözleşmenin devrinden söz edebilmek için devredilen sözleşmenin tarafları ile sözleşmeyi devralan tarafın katıldığı bir sözleşme olması gerekirken (TBK 205/1) yüklenici taraf olarak yer almadığından bu hükme göre sözleşmenin devrinin gerçekleştiğinden söz edilemez ise de sözleşmede kalan (yüklenici) tarafça, önceden verilen izne dayanan veya sonradan onaylanan anlaşmanın da sözleşmenin devri hükümlerine tabi olduğu (TBK 205/2) hükmüne göre bu sözleşmenin hüküm doğurması mümkün olabilecektir. Önceden verilen bir izin bulunduğu ileri sürülüp ispatlanmamış olsa da yüklenici devir sözleşmesine karşı çıkmadığı gibi hem 2002 tarihli hem de 2015 tarihli sözleşmeye dayanarak karşı dava açmak suretiyle tapu iptali talebinde bulunmuş olduğundan sözleşmenin devrine örtülü de olsa onay verdiğinin kabulü gerekir.
+
+Bu durumda geçerli bir sözleşmenin devri ilişkisi kurulduğu, devralan davacının asıl davayı açmakta aktif husumet ehliyeti bulunduğu kabul edilip işin esası incelenerek bir karar verilmesi gerekirken devir sözleşmesinin onaylandığı iddia ve ispat edilmediği için geçerli bir devir sözleşmesi bulunmadığı kabul edilmek suretiyle asıl davanın aktif husumet yokluğu nedeniyle reddine karar verilmiş olması doğru olmayıp bozmayı gerektirmiştir.
 
 
 ---
@@ -91617,8 +91053,7 @@ Taraflar arasında sözleşme ile başkaca kararlaştırılmamışsa saat ücret
 
 **1.** Fazla çalışma ücretinin hesaplanabilmesi için öncelikle işçinin 1 saatlik normal çalışma ücretinin bulunması gerekir. İşçinin 1 saatlik normal çalışma ücreti şu şekilde hesaplanır:
 
-1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
-
+> 1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
 
 **2.** İşçinin 1 saatlik normal çalışma ücreti bulunduktan sonra, 4857 sayılı İş Kanunu'nu md.41/2 uyarınca, normal çalışma süresi 45 saatin altında olan işyerlerinde normal çalışma ücretinin %25 fazlası; normal çalışma süresi 45 saat olan işyerlerinde normal çalışma ücretinin %50 fazlası, *fazla mesai ücreti* olarak belirlenir. Örneğin, 1 saatlik normal çalışma ücreti 8 TL olan ve normal çalışma süresi haftalık 45 saat çalışılan işyerlerinde 1 saatlik mesai ücreti 12 TL olacaktır.
 
@@ -92422,7 +91857,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temy
 
 ## Kıdem Tazminatı Almanın Şartları
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-11-23)*
 
 Kıdem Tazminatı, işçinin işyerinde çalıştığı süre boyunca kazandığı kıdemi karşılığında ödenen bir tazminat olup, işçinin son aldığı brüt ücret üzerinden hesaplanır. Fesih ve diğer haller dışında evlilik, askerlik ve emeklilik gibi haller de kıdem tazminatı alma hakkı doğurur.
 
@@ -92476,6 +91911,32 @@ Yukarıdaki örnekte kıdem tazminatına esas 26.005,5 TL'lik aylık brüt ücre
 ## İşçi Hangi Hallerde Kıdem Tazminatına Hak Kazanır?
 
 İşçi, iş sözleşmesini haklı nedenle feshetmişse her şekilde kıdem tazminatı almaya hak kazanacaktır. İşverenin iş sözleşmesini feshetmesi halinde, işçinin kıdem tazminatı alabilmesi için bu feshin haksız olması gerekir. İşveren haklı nedenlerle iş sözleşmesini feshetmişse veya işçinin yaptığı fesih haksız bir fesih ise işçi, kıdem tazminatına hak kazanamaz.
+
+Süresi belirli olsun veya olmasın işçi, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I. Sağlık sebepleri:**
+
+a) İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa.
+
+b) İşçinin sürekli olarak yakından ve doğrudan buluşup görüştüğü işveren yahut başka bir işçi bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa tutulursa.
+
+**II. Ahlak ve iyiniyet kurallarına uymayan haller ve benzerleri:**
+
+a) İşveren iş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri hakkında yanlış vasıflar veya şartlar göstermek yahut gerçeğe uygun olmayan bilgiler vermek veya sözler söylemek suretiyle işçiyi yanıltırsa.
+
+b) İşveren işçinin veya ailesi üyelerinden birinin şeref ve namusuna dokunacak şekilde sözler söyler, davranışlarda bulunursa veya işçiye cinsel tacizde bulunursa.
+
+c) İşveren işçiye veya ailesi üyelerinden birine karşı sataşmada bulunur veya gözdağı verirse, yahut işçiyi veya ailesi üyelerinden birini kanuna karşı davranışa özendirir, kışkırtır, sürükler, yahut işçiye ve ailesi üyelerinden birine karşı hapsi gerektiren bir suç işlerse yahut işçi hakkında şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa.
+
+d) İşçinin diğer bir işçi veya üçüncü kişiler tarafından işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa.
+
+e) İşveren tarafından işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse,
+
+f) Ücretin parça başına veya iş tutarı üzerinden ödenmesi kararlaştırılıp da işveren tarafından işçiye yapabileceği sayı ve tutardan az iş verildiği hallerde, aradaki ücret farkı zaman esasına göre ödenerek işçinin eksik aldığı ücret karşılanmazsa, yahut çalışma şartları uygulanmazsa.
+
+**III. Zorlayıcı sebepler:**
+
+İşçinin çalıştığı işyerinde bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler ortaya çıkarsa.
 
 ### 1. Sağlık Sebebiyle Fesih Halinde Kıdem Tazminatı Hakkı
 
@@ -92562,6 +92023,44 @@ Parça başı iş yapan işçiye daha az ücret ödeyerek işten ayrılmasını 
 Parça başı çalışılan işyerlerinde işveren, işçinin işi kendiliğinden bırakması için daha az iş veremez. İşçi, diğer işçilerden farklı muamele görüyorsa iş akdini feshederek kıdem tazminatına hak kazanır.
 
 ## İşçi Hangi Hallerde Kıdem Tazminatı Alamaz?
+
+Süresi belirli olsun veya olmasın işveren, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I- Sağlık sebepleri:**
+
+a) İşçinin kendi kastından veya derli toplu olmayan yaşayışından yahut içkiye düşkünlüğünden doğacak bir hastalığa yakalanması veya engelli hâle gelmesi durumunda, bu sebeple doğacak devamsızlığın ardı ardına üç iş günü veya bir ayda beş iş gününden fazla sürmesi.
+
+b) İşçinin tutulduğu hastalığın tedavi edilemeyecek nitelikte olduğu ve işyerinde çalışmasında sakınca bulunduğunun Sağlık Kurulunca saptanması durumunda.
+
+(a) alt bendinde sayılan sebepler dışında işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı; belirtilen hallerin işçinin işyerindeki çalışma süresine göre 17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar. Doğum ve gebelik hallerinde bu süre 74 üncü maddedeki sürenin bitiminde başlar. Ancak işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez.
+
+**II- Ahlak ve iyi niyet kurallarına uymayan haller ve benzerleri:**
+
+a) İş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri için gerekli vasıflar veya şartlar kendisinde bulunmadığı halde bunların kendisinde bulunduğunu ileri sürerek, yahut gerçeğe uygun olmayan bilgiler veya sözler söyleyerek işçinin işvereni yanıltması.
+
+b) İşçinin, işveren yahut bunların aile üyelerinden birinin şeref ve namusuna dokunacak sözler sarfetmesi veya davranışlarda bulunması, yahut işveren hakkında şeref ve haysiyet kırıcı asılsız ihbar ve isnadlarda bulunması.
+
+c) İşçinin işverenin başka bir işçisine cinsel tacizde bulunması.
+
+d) İşçinin işverene yahut onun ailesi üyelerinden birine yahut işverenin başka işçisine sataşması, işyerine sarhoş yahut uyuşturucu madde almış olarak gelmesi ya da işyerinde bu maddeleri kullanması.\[8\]
+
+e) İşçinin, işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak gibi doğruluk ve bağlılığa uymayan davranışlarda bulunması.
+
+f) İşçinin, işyerinde, yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemesi.
+
+g) İşçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç işgünü işine devam etmemesi.
+
+h) İşçinin yapmakla ödevli bulunduğu görevleri kendisine hatırlatıldığı halde yapmamakta ısrar etmesi.
+
+ı) İşçinin kendi isteği veya savsaması yüzünden işin güvenliğini tehlikeye düşürmesi, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin tutarıyla ödeyemeyecek derecede hasara ve kayba uğratması.
+
+**III- Zorlayıcı sebepler:**
+
+İşçiyi işyerinde bir haftadan fazla süre ile çalışmaktan alıkoyan zorlayıcı bir sebebin ortaya çıkması.
+
+**IV-** İşçinin gözaltına alınması veya tutuklanması halinde devamsızlığın 17 nci maddedeki bildirim süresini aşması.
+
+İşçi feshin yukarıdaki bentlerde öngörülen sebeplere uygun olmadığı iddiası ile 18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir.
 
 ### 1. İşçinin Sadakat Yükümlülüğü ve Rekabet Yasağı
 
@@ -92907,8 +92406,7 @@ Olayın meslek hastalığı olup olmadığı ve maluliyet oranına ilişkin SGK 
 
 SGK tarafından işçinin maruz kaldığı olay meslek hastalığı olarak kabul edilmediği takdirde, meslek hastalığının tespiti amacıyla dava açılabilir. Meslek hastalığının tespiti davasını yürütmeye iş mahkemesi görevlidir. Meslek hastalığının tespiti davasında hem işveren hem de SGK'ya birlikte dava açılmalıdır.
 
-506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
-
+> 506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
 
 ### Meslek Hastalığı Tazminat Davasında Zamanaşımı
 
@@ -94105,8 +93603,7 @@ Hemen belirtmek gerekir ki, istinaf ve temyiz olağan kanun yolları olduğundan
 
 İstinaf dilekçesinde hiçbir sebep gösterilmediği taktirde, istinaf mahkemesi sadece kamu düzenini ilgilendiren konularla sınırlı bir istinaf incelemesi yapacaktır (HMK m.355).
 
-HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
-
+> HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
 
 Kural olarak istinaf sebeplerinin istinaf dilekçesinde gösterilmesi gerekir. Ancak istinaf süresi içinde verilecek bir ek dilekçe ile istinaf dilekçesindeki sebeplere ek sebepler ilave edilebilir. İstinaf süresi içinde yapılan ek talepler istinaf incelemesine konu edilmek zorundadır (Y9HD-K.2022/5207)
 
@@ -94388,8 +93885,7 @@ Temyiz süresini kaçıran taraf, hükmü katılma yoluyla temyiz edebilir (HMK 
 
 asıl temyiz eden kişi  temyiz talebinden feragat eder veya talebi Yargıtay tarafından esasa girilmeden reddedilirse, katılma yolu ile başvuranın temyiz talebi de reddedilir (HMK m.348/2).
 
-Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
-
+> Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
 
 ### Temyiz Başvurusu Nasıl Yapılır?
 
@@ -94397,8 +93893,7 @@ Davasız yargılama olmaz ilkesi gereği, temyiz incelemesi yapılabilmesi için
 
 *Temyiz başvurusu*,  kararı veren İstinaf Mahkemesi'ne bir temyiz dilekçesi verilerek yapılır.
 
-25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
-
+> 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
 
 ### Temyiz Başvurusunda Gerekçe Gösterilmesi Gerekir mi?
 
@@ -94406,11 +93901,9 @@ Kural olarak temyiz dilekçesi temyiz nedenlerini ve gerekçesini içermelidir (
 
 Tarafların temyiz konusu etmediği konular kanunun açık hükmüne aykırı değilse, Yargıtay tarafından kendiliğinden inceleme konusu yapılamaz. Örneğin, maddi ve manevi tazminat davasında davalı aleyhine tazminat miktarı düşük belirlenmesine rağmen, davacı bu durumu temyiz konusu yapmadığı taktirde Yargıtay tazminat miktarını kendiliğinden bozma konusu yapamayacaktır.
 
-Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
+> Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
 
-
-Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
-
+> Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
 
 ### Temyiz Edilebilecek/Edilemeyecek Kararlar Nelerdir?
 
@@ -94424,14 +93917,12 @@ Yargıtay’a temyiz başvurusu koşulları şunlardır (HMK m.362):
 - İlk derece mahkemeleri arasındaki yetki, görev, merci tayinine dair istinaf mahkemesi tarafından verilen kararlar kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 - Çekişmesiz yargı işlerine dair verilen yerel mahkeme kararlarına dair istinaf mahkemesi kararları kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
-
+> Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
 
 - Soybağına ilişkin davalar hariç olmak üzere, nüfus kayıtlarının düzeltilmesine ilişkin davalara dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılmaz.
 - İhtiyati tedbir, ihtiyati haciz gibi geçici koruma kararlarına dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
-
+> 6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
 
 ### İstinaf Yoluna Başvurmayan Temyiz Yoluna Başvurabilir mi?
 
@@ -95262,13 +94753,11 @@ Tensip zaptı, açılan davanın mahiyeti, yargılama usulü ve mahkemece alına
 
 Tensip zaptıyla bazı işlemler için kesin süre verilmesi mümkün değildir. Örneğin, tarafların tanık listesini sunması için tensip zaptıyla kesin süre verilemez:
 
-Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
-
+> Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
 
 Dava şartlarındaki eksiklik gibi bazı hallerde ise mahkemenin tensip zaptıyla kesin süre vermesi zorunluluktur. Örneğin, dava harç ve giderlerinin yatırılmadığı hallerde mahkeme tensip zaptıyla davacıya kesin süre vermelidir:
 
-Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
-
+> Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
 
 ### Tensip Zaptında Bozma İbaresi Nedir?
 
@@ -97270,18 +96759,17 @@ Hükmolunan taşınırın değeri, borsa veya ticaret odalarından, olmıyan yer
 
 **İtirazın iptali davası**, İcra İflas Kanununun (İİK) 67. maddesinde şu şekilde düzenlenmiştir:
 
-**İcra İflas Kanunu m.67**
-
-Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
-
-Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
-
-İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
-
-Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
-
-Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
-
+> **İcra İflas Kanunu m.67**
+>
+> Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+>
+> Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
+>
+> İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
+>
+> Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
+>
+> Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
 
 (HGK-K.2022/694)
 
@@ -97514,16 +97002,15 @@ Borçlunun takibe yaptığı itirazına karşı alacaklı tarafından itirazın 
 
 İtirazın kesin kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68'de şu şekilde düzenlenmiştir:
 
-**İtirazın kesin kaldırılması İİK Madde 68**
-
-Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
-
-Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
-
-İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
-
-İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
-
+> **İtirazın kesin kaldırılması İİK Madde 68**
+>
+> Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
+>
+> Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
+>
+> İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
+>
+> İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
 
 (HGK-K.2022/420)
 
@@ -97537,14 +97024,13 @@ Takip konusu alacağın İİK’nın 68-68/a maddelerinde sayılan belgelerden b
 
 İtirazın geçici kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68/a'da şu şekilde düzenlenmiştir:
 
-**İtirazın geçici olarak kaldırılması İİK Madde 68/a**
-
-Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
-
-Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
-
-Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
-
+> **İtirazın geçici olarak kaldırılması İİK Madde 68/a**
+>
+> Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
+>
+> Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
+>
+> Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
 
 (Y12HD-K.2015/30388)
 
@@ -97877,20 +97363,17 @@ Tasarrufun iptali davası, İİK.’nın 277. ve devamı maddelerinde düzenlenm
 
 a) Tasarrufun iptali davası açılabilmesi için, öncelikle alacaklı ile borçlu arasında gerçek bir borç ilişkisi mevcut olmalıdır. Tasarrufun iptali davası, borçluya ve malı borçludan devralan üçüncü kişiye karşı açılacağından, bu şekilde üçüncü kişinin hukuki güvenliği korunmak istenmiştir. Davacı alacaklı ile davalı borçlu arasında doğan borç ilişkisi gerçek bir hukuki ilişkiye dayanmıyorsa buna bağlı tasarrufun iptali davası açılamaz.
 
-Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
-
+> Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
 
 b) Borçlu hakkında kati veya geçici aciz vesikasının olması gerekir; icra takibi konusu edilen alacağın borçlusu hakkında aciz vesikasının alınması gerekir. Ancak, davanın açılması aşamasında aciz vesikasına ihtiyaç yoktur. Aciz vesikası, sonradan ikame edilebilen dava şartlarındandır. Alacaklı, yani tasarrufun iptali davasında davacı kişi davanın her aşamasında, temyiz süreci de dahil olmak üzere, aciz vesikasını mahkemeye sunabilir. Davanın başında geçici aciz vesikasını sunan davacı, daha sonra kesin aciz vesikasını dosyaya ibraz etmek zorundadır. Borçlunun haczi kabil malı olmadığını gösteren haciz tutanağı da aciz vesikası yerine geçer.
 
-Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
-
+> Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
 
 c) Borçlu hakkında başlatılmış olan icra takibinin kesinleşmiş olması gerekir; hakkında icra takibi başlatılan kişi icra takibine itiraz ederse veya usulüne uygun kendisine tebligat yapılmamışsa icra takibinin kesinleşmesinden bahsedilemeyeceğinden söz konusu icra takibi üzerinden de borçlu hakkında tasarrufun iptali davası açılması mümkün değildir.
 
 d) İcra iflas Kanunu’nun 277. ve devamı maddelerine dayalı tasarrufun iptali davasının açılabilmesi için iptali talep edilen tasarrufun, icra takibi konusu edilen borcun doğum tarihinden sonra yapılması gerekir.
 
-Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
-
+> Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
 
 ## Tasarrufun İptali Davasında Hak Düşürücü Süre
 
@@ -97900,18 +97383,15 @@ Tasarrufun iptali davalarında *zamanaşımı süresi* değil, hak düşürücü
 
 İİK 280. maddesince, borçlu tarafından alacaklıya zarar verme kastıyla yapılan tasarruflara karşı dava açma hak düşürücü süresi; tasarruf işlemin alacaklı tarafından bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde bu tarihten itibaren beş yıl içinde borçlu aleyhine iptal davası açılabilir.
 
-İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
+> İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
 
-
-...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
-
+> ...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
 
 ## Tasarrufun İptali Davalarında Görevli Mahkeme
 
 Tasarrufun iptali davalarına İİK.’nın 281. Maddesince genel yetkili mahkeme olan Asliye Hukuk Mahkemeleri bakar. Çokça yanılgıya düşülen bir husus ise dava konusu olan tasarrufun ticari bir ilişkiye dayalı olması durumunda davanın Asliye Ticaret Mahkemesinde açılmasıdır. Ancak dava konusu tasarrufun hukuki mahiyetine bakılmaksızın görevli mahkeme Asliye Hukuk Mahkemesidir.
 
-Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
-
+> Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
 
 ## Tasarrufun İptali Davası Yargıtay Kararları
 
@@ -99830,8 +99310,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 ### Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi
 
@@ -99843,27 +99322,21 @@ Kural olarak, bir suçun karşılığı olan cezai yaptırım ile ilgili verilen
 
 Memuriyetten çıkarılma işleminin sebep unsuru sadece suç işlenmiş olması gösterilmiş ve suçun karşılığı olan ceza hakkında hükmün açıklanmasının geri bırakılması kararı verilmişse, işlem hukuka aykırı hale gelir. Memurun bağlı olduğu idarenin suç teşkil eden eylemi disiplin hukuku açısından yeniden değerlendirerek memuriyetten çıkarma kararı vermesi ile doğrudan ceza mahkemesi kararına dayanarak memuriyetten çıkarma kararı vermesi birbirinden farklı hukuki sebeplere dayalı işlemlerdir.
 
-Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
+> Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
 
-
-657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
-
+> 657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
 
 657 Sayılı Devlet Memurları Kanunu'nun 125. maddesinin E fıkrasının (g) bendinde; "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak" fiili, disiplin hukuku açısından devlet memurluğundan çıkarma cezasını gerektirmektedir. Özellikle vurgulayalım ki, memuriyetten çıkarılma işleminin sebep unsuru, 657 sayılı Kanunun 125/E-g maddesi olarak gösterilmişse, hükmün açıklanmasının geri bırakılması memuriyet görevine son verilmesine engel değildir. Bu maddeye dayanarak yapılan memuriyetten çıkarma işlemlerine karşı, memurun yargılandığı fiilin "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareket" olmadığı yönünde işlem aleyhine iptal davası açılmalıdır.
 
-Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
-
+> Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ### Memnu Hakların İadesi Kararının Devlet Memurluğuna Etkisi
 
@@ -99871,18 +99344,15 @@ Kural olarak, suç işlenmesine bağlı hak yoksunlukları 5237 sayılı TCK m.5
 
 657 sayılı Kanun'nun 48/A-5 maddesi gereği memuriyetten çıkarılanlar, memnu hakların iadesi kararı alsalar bile memuriyete geri dönmeleri mümkün değildir:
 
-Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
+> Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
 
-
-Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
-
+> Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
 
 ### Adli Sicil (Sabıka) Kaydının Silinmesinin Memuriyete Etkisi
 
 5237 sayılı TCK karşısında özel bir kanun olan 657 sayılı Kanunun 48/A-5 maddesi ile belli suçlar açısından, bu suçlar affa uğramış olsalar bile, süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, bu maddedeki hak yoksunlukları adli sicil kaydının silinmesi yoluyla ortadan kaldırılamaz. Yani, adli sicil kaydının silinmesi, devlet memurluğundan ihraç edilen (çıkarılan) kişinin yeniden memuriyete alınmasını sağlamaz.
 
-Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
-
+> Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
 
 
 ## Memurluktan Çıkarılma (Atılma) Danıştay Kararları
@@ -101645,29 +101115,21 @@ AİHM’in verdiği ihlal kararlarının yerel mahkemelerce kabul edilmemesinin 
 
 Yargılamanın Yenilenmesi konusu 5271 sayılı Ceza Muhakemeleri kanunun 311. Maddesinde düzenlenmiştir.
 
-“Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
+> “Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
 
+> a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
 
-a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
+> b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
 
+> c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
 
-b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
+> d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
 
+> e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
 
-c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
+> **f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
 
-
-d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
-
-
-e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
-
-
-**f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
-
-
-(2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
-
+> (2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
 
 Bu makalede, CMK 311. Maddesinde sayılan Yargılamanın Yenilenmesini gerektiren diğer nedenler üzerinde durulmayıp, sadece 311/f fıkrasında belirtilen, Avrupa İnsan Hakları Sözleşmesinin veya eki protokollerin ihlali suretiyle verildiği tespit edilen kararlar ile dostane çözüm veya tek taraflı deklarasyon sonucunda verilen düşme kararları sonrasında yapılacak yeniden yargılama ve AYM kararları sonrasında yapılacak yeniden yargılama konusu incelenecektir.
 
@@ -101697,8 +101159,7 @@ Bilindiği üzere 12 Eylül 2012 tarihinden sonra verilen ya da kesinleşen kara
 
 6126 Sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Kanunun 50. Maddesini 2. Fıkrası şöyledir:
 
-“Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
-
+> “Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
 
 Yasanın düzenlemesinde görüleceği üzere, Anayasa Mahkemesi bireysel başvuru sonucunda yaptığı yargılama sonucunda üç şekilde karar verebilir;
 
@@ -101775,6 +101236,9 @@ Ek 16 Numaralı Protokol’e göre, taraf devletlerin yüksek mahkemeleri, önle
 Türkiye, 16 Numaralı Ek Protokolü 20 Aralık 2013 tarihinde imzalamıştı ancak henüz onaylamadı. Bu nedenle Türkiye’deki yüksek mahkemeler için henüz böyle bir imkan bulunmuyor. Ancak, protokol Türkiye açısından da uygulanmaya başlandığında Yargıtay, Danıştay, Anayasa Mahkemesi gibi yüksek mahkemeler AİHM'den danışma görüşü isteyebilecektir.
 
 ## Footnotes
+
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
 
 
 ---
@@ -102307,15 +101771,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Düşünce ve ifade özgürlüğü**, TC Anayasasının 26/1  ve Avrupa İnsan Hakları Sözleşmesinin 10. maddesinde düzenlenmiştir. *Düşünce ve ifade özgürlüğü hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-Düşünceyi açıklama ve yayma hürriyeti
+> Düşünceyi açıklama ve yayma hürriyeti
+>
+> ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
 
-ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
-
-
-AİHS m.10 İfade Özgürlüğü
-
-Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
-
+> AİHS m.10 İfade Özgürlüğü
+>
+> Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
 
 ## DÜŞÜNCE VE İFADE ÖZGÜRLÜĞÜ HAKKININ İHLALİ İLE İLGİLİ ANAYASA MAHKEMESİ KARARLARI
 
@@ -102971,6 +102433,9 @@ Mahkeme’nin değerlendirmesine göre, TCK’nin 314. maddesinden (örgüt üye
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -102987,15 +102452,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Özel hayata ve aile hayatına saygı hakkı**, TC Anayasası m.20  ve Avrupa İnsan Hakları Sözleşmesinin 8. maddesinde düzenlenmiştir. *Özel hayata ve aile hayatına saygı hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-ANAYASA MADDE 20 - Özel hayatın gizliliği
+> ANAYASA MADDE 20 - Özel hayatın gizliliği
+>
+> Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
 
-Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
-
-
-AİHS m.8 - Özel ve aile hayatına saygı hakkı
-
-Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
-
+> AİHS m.8 - Özel ve aile hayatına saygı hakkı
+>
+> Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
 
 Özel hayata ve aile hayatına saygı hakkının ihlal edilmesi halinde, kimi zaman özel hayatın gizliliğini ihlal suçu da vücut bulabilir.
 
@@ -103165,13 +102628,12 @@ Adli sicil kaydınızı iki şekilde sildirebilirsiniz:
 1. Adli sicil kaydınızı sildirmek için online olarak E-devlet üzerinden Adli Sicil Silme ve Düzeltme Talebi sekmesinden silme talebinde bulunabilirsiniz.
 2. Adli sicil kaydınızı sildirmek için dilekçeyle Adli Sicil ve İstatistik Genel Müdürlüğü'ne başvurabilirsiniz. *Adli Sicil Kaydının Silinmesi Dilekçe Örneği aşağıdadır. Dilekçe PTT vasıtasıyla iadeli taahhütlü bir şekilde "Adli Sicil ve İstatistik Genel Müdürlüğü -Adres: Devlet Mahallesi, Vekaletler Caddesi, 06420 Çankaya/Ankara" adresine gönderilmelidir.*
 
-**T.C.
-ADALET BAKANLIĞI**
-
-**ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
-
-**ANKARA**
-
+> **T.C.
+> ADALET BAKANLIĞI**
+>
+> **ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
+>
+> **ANKARA**
 
 **İSTEMDE
 BULUNAN         	:** ( İsim-soyad-kısa kimlik-adres bilgileri )
@@ -103194,9 +102656,9 @@ Yukarıda açıkladığım üzere Adil Sicil Kaydımda yer alan tüm kayıtları
 
 EK : 1- Cumhuriyet Başsavcılığı Sabıka kaydı,
 
-```
-                                                                              İSTEMDE BULUNAN
-```
+> ```
+>                                                                               İSTEMDE BULUNAN
+> ```
 
 ```
                                                                                (İsim ve İmza)
@@ -103581,8 +103043,7 @@ AÇIKLAMALAR :
 
 Mahkumiyet kararının gerekçesi, arama işlemi nitecesinde elde edildiği iddia edilen maddi bulgulara dayanmaktadır. 19.10.2014 tarihli Arama Tutanağı incelendiğinde görüleceği üzere, arama işlemine Cumhuriyet Savcısının “sözlü talimatı” ile başlanmıştır. Tutanağın 2. sayfasında açıkça görüleceği üzere arama işlemi devam ederken Büyükçekmece ... Sulh Ceza Hakimliği'nin ...değişik iş sayılı kararı arama mahaline sonradan ulaştırılmıştır. Somut olayda arama işlemine başlanırken kolluğun elinde Cumhuriyet savcısının yazılı emri dahi yoktur. Cumhuriyet savcısının sözlü talimatı ile kapalı mekan niteliğindeki işyerinde arama yapılması hukuka aykırıdır.
 
-CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
-
+> CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
 
 Tanık olarak mahkeme huzurunda dinlenen tüm kolluk görevlileri içeri girdikten hemen sonra maddi birtakım delillere ulaştıklarını beyan etmişlerdir. Yani, kolluk arama işlemine başlayıp elde edildiği varsayılan delillerle temas ettikten sonra Büyükçekmece .. Sulh Ceza Hakimliği'nin .....değişik iş sayılı arama kararı arama mahaline ulaşmıştır.
 
@@ -103594,8 +103055,7 @@ Arama tutanağı incelendiğinde Nevzat Ergenç isimli şahsın “binayı tesli
 
 Hazurun olarak arama tutanağını imzalayan şahıs olan komşu işyeri sahibi İsmail Başaran, 5 Nolu Celsede yeminli tanık beyanıyla; arama mahaline girmediğini, polisin arama yapmadan önce ve sonra kendisiyle konuştuğunu söyleyerek şu şekilde beyanda bulunmuştur: “…….bir kez çağırırlar tutanağı imzalar mısın diye sordu, ben bir olay görmedim dedim, memur sadece gördüğünü söyleyeceksin dedi, hangi saatte geldiğimizi, hangi saatte ne gördüğünü söyleyeceksin,…. Benim bulunduğum yerde operasyon görünmüyordu, ancak operasyon olduğu belliydi...”
 
-CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
-
+> CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
 
 Polis, kanunen arama mahalinde hazır bulundurulması gereken iki kişiyi hazır bulundurmadan arama işlemini yapmıştır. Kolluk, arama mahaline girer girmez müvekkillerin başına çuval geçirerek yere yatırmış, daha sonra birtakım deliller elde ettiğini iddia etmiştir. Arama mahalinde kural olarak cumhuriyet savcısının hazır bulunmasının nedeni, cumhuriyet savcısının soruşturma işlemlerini yaparken tarafsız işlem yapacağının kabul edilmesidir. Cumhuriyet savcısı hazır olamadığında ise CMK 119/4 gereği tarafsız iki gözlemcinin bu fonksiyonu yerine getirmesi sağlanmak istenmiştir.
 
@@ -104131,16 +103591,13 @@ AÇIKLAMALAR :
 2. Müvekkil sanık, "ekşisözlük" isimli sitede "Eşcinsel Hastasıyla Dalga Geçen Doktor" başlığı altında açılan konuyla ilgili "a dan z ye çivisi çıkmış bir toplumda şaşılmaması gereken terbiyesiz ve ahlaksız bir doktor. Toplumun hamuru bu ne yapacaksın" şeklinde bir yorum yazmıştır. Müvekkilin yazdığı yorum en fazla ağır eleştiri olarak nitelenebilir. Müvekkilin hakaret kastı yoktur.
 3. Yargıtay'ın yerleşik içtihatları bir fiilin hakaret teşkil etmesi için davranışın muhatabını küçük düşürmeye yönelik olmasını şart koşmaktadır. Müvekkilin amacı hiç tanımadığı bir kimseyi küçük düşürmek değil, hastasının cinsel yönelimi ile alay eden bir doktoru eleştirmektir. Müvekkilin yaptığı yorum Yargıtay tarafından "ağır eleştiri" olarak nitelendirilmektedir. Nitekim, Yargıtay tüm hakaret suçları açısından uygulanmak üzere genel kriterler belirlemiştir:
 
-"...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
-
+> "...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
 
 Yargıtay uygulamasına göre, "terbiyesiz", "ahlaksız" şeklindeki eleştiri amaçlı sözler hakaret suçu teşkil etmemektedir:
 
-Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
+> Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
 
-
-Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
-
+> Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
 
 SONUÇ ve İSTEM : Yukarida arz ve izah ettiğimiz üzere, hukuka açıkça aykırı olan İstanbul 23. Asliye Ceza Mahkemesi'nin ......... esas, ............karar sayılı kesinleşmiş mahkumiyet hükmünün bozulması amacıyla kanun yararına bozma istemiyle Yargıtay Cumhuriyet Başsavcılığı'na başvurulmasını talep ediyoruz.26.03.2018
 
@@ -104398,10 +103855,9 @@ Ceza Temyiz Başvurusu, ancak bir temyiz dilekçesi ile talepte bulunulması hal
 
 **Temyiz dilekçesi,** bizzat yargılanan sanık, sanığın eşi, yasal temsilcisi veya avukat aracılığıyla kararı veren mahkemeye verilebilir. Temyiz dilekçesini alan yerel mahkeme, temyiz dilekçesiyle birlikte dava dosyasını  karar vermek üzere Yargıtay'a  gönderir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
-
-BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
+>
+> BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
 
 DOSYA NO :.....................
 
@@ -104471,8 +103927,7 @@ Temyiz dilekçesi, kararı veren mahkemeye verilerek başvuru yapılabilir. Kara
 
 Aşağıda yer alan temyiz dilekçesi mağdurların sanık aleyhine yaptıkları bir temyiz başvurusuna ilişkindir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
 
 **DOSYA NO		:**
 
@@ -104545,11 +104000,9 @@ Uygulamada, iddianamede yer verilmeyen yeni delillerin duruşma evresinde araşt
 
 Uygulamada Yargıtay tarafında tevsii tahkikat/soruşturmanın genişletilmesi kavramı da kullanılmakta ise de; yerel mahkemedeki yargılama faaliyetinin soruşturma ve kovuşturma şeklinde ikiye ayrılması nedeniyle "*kovuşturmanın genişletilmesi*" kavramının kullanılması daha doğrudur. Zira, soruşturmanın genişletilmesi kavramı 5271 sayılı CMK m.173/3'te soruşturma işlemlerinin eksik yapılması halinde de kullanılan bir kavramdır:
 
-Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
+> Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
 
-
-5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
-
+> 5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
 
 Özetle, soruşturma aşaması için soruşturmanın genişletilmesi, kovuşturma aşaması için tevsii tahkikat veya kovuşturmanın genişletilmesi kavramlarının kullanılması uygulamanın kanuna uygun şekillenmesini ve kavram kargaşasının ortadan kalkmasını sağlayacaktır.
 
@@ -104559,8 +104012,7 @@ Sanık veya müdafiinin tevsii tahkikat talepleri mahkeme tarafından değerlend
 
 Sanık veya avukatının tevsii tahkikat talepleri ileri sürmesi ve mahkemenin tevsii tahkikat taleplerini reddetmesi halinde, dosya karar aşamasında ise esas hakkında savunmalarını hazırlamaları için kendilerine ayrıca uygun bir süre verilmelidir. Aksi takdirde, yani tevsii tahkikat talepleri reddedilen sanık veya avukatına süre verilmeden karar verilmesi halinde savunma hakkı kısıtlandığından yerel mahkeme kararı istinaf veya Yargıtay incelemesi neticesinde bozulacaktır.
 
-Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
-
+> Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
 
 Uygulamada genellikle, savcılık makamının esas hakkındaki mütalaasına karşı sanık avukatları tevsii tahkikat talebinde bulunmaktadır. İşte bu tevsii tahkikat talepleri mahkeme tarafından reddedildiği takdirde, istemleri halinde avukatlara esas hakkında savunma hazırlayabilmeleri için makul bir süre verilmesi savunma hakkından kaynaklanan hukuki bir zorunluluktur.
 
@@ -104572,18 +104024,15 @@ Eksik araştırma ve soruşturmaya dayalı mahkûmiyet kararı verilmesi kadar b
 
 ## Tevsii Tahkikat (Kovuşturmanın Genişletilmesi) Dilekçesi Örneği
 
-İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
+> İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
 
+> DOSYA NO    	 :
+>
+> SANIK	  	 :
+>
+> Vekaletnameli Müdafi:
 
-DOSYA NO    	 :
-
-SANIK	  	 :
-
-Vekaletnameli Müdafi:
-
-
-D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
-
+> D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
 
 AÇIKLAMALAR :
 
@@ -104591,13 +104040,11 @@ AÇIKLAMALAR :
 
 Müvekkil aleyhine beyanda bulunan "Gizli Tanık" isimli gizli tanığın beyanlarını içeren tutanaklar dosyada olmadığından duruşmada okunamamıştır.
 
-".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
-
+> ".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
 
 Gizli tanığın beyanları duruşmada hakim huzurunda tartışılmadığı halde mütalaada suçlamanın önemli bir dayanağı olarak kabul edilmiştir.
 
-Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
-
+> Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
 
 Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı döneminde alınmış ve hakkında takipsizlik kararı verilmiştir. Bu nedenle aşağıdaki hususların kovuşturulmasını talep ediyoruz:
 
@@ -104608,8 +104055,7 @@ Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı
 
 Yargıtay uygulamasına göre tutanaklar ile sanığın beyanı arasında en ufak bir çelişki olduğunda tutanak imzacıları dinlenmelidir.
 
-“….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
-
+> “….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
 
 Arama tutanaklarında hazirunlara ilişkin oldukça ciddi çelişkiler mevcuttur:
 

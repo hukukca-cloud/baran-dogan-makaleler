@@ -32,16 +32,15 @@ Sigorta dolandırıcılığı suçunun cezası, **4 yıldan 10 yıla kadar** hap
 
 *Sigorta dolandırıcılığı suçu*, TCK 158/1-k ve TCK 158/1-L bentlerinde nitelikli dolandırıcılık suçu olarak şu şekilde düzenlenmiştir:
 
-**TCK m.158/1**
-
-(1) Dolandırıcılık suçunun;
-
-k) Sigorta bedelini almak maksadıyla
-
-L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
+> **TCK m.158/1**
+>
+> (1) Dolandırıcılık suçunun;
+>
+> k) Sigorta bedelini almak maksadıyla
+>
+> L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
 
 ## Sigorta Dolandırıcılığı Suçunun Unsurları
 

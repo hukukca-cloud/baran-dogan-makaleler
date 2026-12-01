@@ -6,7 +6,7 @@ ust_grup: "Ceza ve Ceza Muhakemesi Hukuku"
 site_kategorisi: ceza-hukuku
 kaynak_url: https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri
 yayim_tarihi: 2020-03-13
-son_guncelleme: 2026-09-04
+son_guncelleme: 2026-11-24
 anilan_maddeler: ["TCK 102", "TCK 103", "TCK 105", "TCK 104"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
@@ -167,6 +167,16 @@ Katılanın ilk beyanında sadece oral ve vajinal ilişki tarif edip daha sonrak
 ### Kovuşturma Aşamasında Mğadurenin Çelişkili Beyanları
 
 Mağdurenin kovuşturma aşamasında cinsel birlikteliğin rızası ile olduğuna ve sonrasında sanık ile aralarında tartışma çıktığına dair beyanı, sanığın cinsel ilişkinin rıza ile olduğuna dair savunması ve tüm dosya kapsamı nazara alındığında; sanığın eylemini zor kullanmak suretiyle gerçekleştirdiğine dair mağdurenin aşamalarda çelişen soyut beyanları dışında cezalandırılmasına yeter, her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı gözetilerek sanığın müsnet suçtan beraati yerine, mahkûmiyetine karar verilmesinin dosya kapsamıyla çeliştiği anlaşılmakla sanık hakkında kurulan hükme yönelik istinaf başvurusunun kabulü yerine esastan reddedilmesi hukuka aykırı bulunmuştur (Yargıtay 9. Ceza Dairesi 2024/6902 E. , 2024/9386 K.).
+
+### Mağdurun Beyanını (İfadesini) Geri Alması
+
+Sanık ile mağdur arasında cinsel ilişki gerçekleştiğinin sabit olduğu olayda uyuşmazlık, söz konusu ilişkinin mağdurun rızasına dayalı olarak gerçekleşip gerçekleşmediğine yöneliktir. Sanık, aşamalardaki savunmalarında yaklaşık üç yıldır duygusal ilişki yaşadığı mağdurla olay günü de rızaya dayalı olarak cinsel ilişkiye girdiklerini savunmuştur. Mağdurun olayın hemen ardından başvurduğu hastanede yapılan muayenesi üzerine düzenlenen adli raporun "olayın öyküsü" bölümünde darbedildiğine ilişkin anlatımına yer verildiği hâlde, aynı başvuru sırasında cinsel ilişkinin rızası dışında gerçekleştirildiğine, cinsel saldırıya maruz kaldığına yönelik herhangi bir beyanının rapora yansımadığı görülmüştür. Mağdurun bu başvuru üzerine hakkında darp raporu düzenlenmesine karşın olaydan bir gün sonra sanıktan şikâyetçi olduğu; sanığın, mağdurun kendisini evlenmeye ikna edebileceği düşüncesiyle hemen şikâyetçi olmayıp evlenmeyi kabul etmesini beklediğini savunduğu, mağdurun ise şikâyetteki gecikmenin nedenine ilişkin herhangi bir açıklamada bulunmadığı anlaşılmaktadır.
+
+Mağdurun şikâyetçi olduğu gün alınan iç beden muayene raporunda cinsel saldırı bulgusuna rastlanmamıştır.
+
+Öte yandan mağdur, istinaf aşamasında şikâyetinden vazgeçmiş, sunduğu dilekçede önceki suçlayıcı beyanından dönerek olay günü sanıkla yaşadığı cinsel ilişkinin zorla gerçekleşmediğini bildirmiş, sanığın olay günü kendisini darp etmesi ve canını yakması nedeniyle ona kızdığını, yaşadığı kırgınlığı sanığa da yaşatmak amacıyla amacıyla onu itham eder şekilde beyanda bulunduğunu ifade etmiştir. Bu suretle mağdur yalnızca şikâyetinden vazgeçmekle yetinmemiş, cinsel ilişkinin rızası dışında gerçekleştiğine ilişkin önceki suçlayıcı anlatımından da dönerek bu anlatımının nedenine ilişkin açıklamalarda bulunmuş, bu hâliyle sanığın eyleminin rızası dışında gerçekleşip gerçekleşmediğine ilişkin mağdurun anlatımında esaslı bir farklılık ortaya çıkmıştır.
+
+Sanığın aşamalardaki istikrarlı savunmaları, mağdurun olayın hemen ardından sağlık kuruluşuna başvurarak aynı olaya ilişkin darp iddiasını bildirmesine rağmen cinsel ilişkinin rızası dışında gerçekleştirildiğine dair bir anlatımının rapora yansımaması, şikâyetin ortaya çıkış biçimi, muayene bulguları ve özellikle mağdurun istinaf aşamasında önceki suçlayıcı beyanından dönerek cinsel ilişkinin zorla gerçekleşmediğini açıkça belirtmesi, hususları bir bütün olarak değerlendirildiğinde; mahallinde ikame olunan ve tartışılan delillerin, gerekçeli/muhtemel şüphenin tamamen ortadan kaldırılması ve cinsel ilişkinin mağdurun rızası hilafına gerçekleştirildiği yönünde vicdani kanaat oluşması için yeterli olmadığı anlaşılmakla in dubio reo/şüpheden sanık yararlanır ilkesi gereğince nitelikli cinsel saldırı suçundan beraat kararı verilmesi gerektiği kabul edilmelidir (Yargıtay Ceza Genel Kurulu, 2026/224 Esas, 2026/487 Karar, 16/09/2026 tarihli karar).
 
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/cinsel-suclarda-magdur-sikayetci-beyaninin-delil-degeri*

@@ -26,12 +26,11 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 Özel hayatın gizliğini ihlal suçu, 5237 sayılı TCK'nın 134. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.134**
-
-1\) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-2\) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> 1\) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> 2\) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 TCK md.134'te düzenlenen özel hayatın gizliliğini ihlal suçu; hayatın özel alanına ilişkin değerleri koruyan genel norm niteliğinde bir suç olup özel norm niteliğindeki aşağıdaki benzer suçlarla karıştırılmamalıdır:
 
@@ -70,13 +69,11 @@ Bir kimsenin açık alandaki alelade resimlerinin sık sık çekilmesi halinde �
 
 **Özel hayatın gizliliğini ihlal suçu,** insanların birbirinin gizli yaşam alanlarına girerek başkalarının görmesi mümkün olmayan bir özel yaşam olayını saptaması, kaydetmesi veya ifşa etmesi fiillerini cezalandırmaktadır. Örneğin, internet üzerinden görüntülü görüştüğü bir kimsenin çıplak görüntüsünü rızası dışında kaydetmek özel hayatın gizliliğini ihlal suçu oluşturur.
 
-Sanığın internet ortamında görüştüğü mağdurenin görüntülerini cep telefonuna kaydettiğini ikrar etmesi karşısında; eylemin TCK'nın 134. maddesinde düzenlenen özel hayatın gizliliğini ihlal suçunu oluşturup oluşturmadığı tartışılmadan yetersiz gerekçe ile hüküm kurulması, bozma nedenidir (Y4CD-K.2019/15132).
-
+> Sanığın internet ortamında görüştüğü mağdurenin görüntülerini cep telefonuna kaydettiğini ikrar etmesi karşısında; eylemin TCK'nın 134. maddesinde düzenlenen özel hayatın gizliliğini ihlal suçunu oluşturup oluşturmadığı tartışılmadan yetersiz gerekçe ile hüküm kurulması, bozma nedenidir (Y4CD-K.2019/15132).
 
 İnternet veya sosyal medya araçları (youtube, instagram, twitter, facebook, whatsapp vb.) üzerinden görüşenlerden bir tarafın rızaya dayalı olarak cinsel içerikli sohbet, fotoğraf veya video paylaşması, diğer tarafın ise bu içerikleri kaydetmesi halinde özel hayatın gizliliğini ihlal suçu oluşmaz. Ancak, kaydedilen ses, fotoğraf veya videonun üçünçü kişilerle paylaşılması özel hayatının gizliliğini ifşa suçu (TCK m.134/2) olarak kabul edilmektedir.
 
-Şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesine gelince; sanığın internet üzerinden tanışıp arkadaş olduğu mağdur ile baş başa yaptıkları cinsel içerikli sohbetleri, onun bilgisi ve rızası dahilinde kaydettikten sonra, mağdura, 2.000,00 - 2.500,00 TL parayı vermemesi halinde, bu kayıtları, yakınlarına gönderip, internette yayımlayacağı tehdidiyle şantajda bulunduğu ve istediği paranın kendisine verilmemesinin ardından mağdurun özel yaşam alanına ilişkin konuşmalarını internet ortamında başkalarına ifşa ettiği iddialarına konu olayda; sanığın kısmi ikrarı, kovuşturma evresinde düzenlenen 30.04.2015 tarihli bilirkişi raporu, mağdurun aşamalarda özde değişmeyen ve tanık anlatımlarıyla doğrulanan beyanları ile dosya kapsamına göre; sanığa yüklenen şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarının sübut bulduğuna dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.(Y12CD-2019/9756 K.).
-
+> Şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesine gelince; sanığın internet üzerinden tanışıp arkadaş olduğu mağdur ile baş başa yaptıkları cinsel içerikli sohbetleri, onun bilgisi ve rızası dahilinde kaydettikten sonra, mağdura, 2.000,00 - 2.500,00 TL parayı vermemesi halinde, bu kayıtları, yakınlarına gönderip, internette yayımlayacağı tehdidiyle şantajda bulunduğu ve istediği paranın kendisine verilmemesinin ardından mağdurun özel yaşam alanına ilişkin konuşmalarını internet ortamında başkalarına ifşa ettiği iddialarına konu olayda; sanığın kısmi ikrarı, kovuşturma evresinde düzenlenen 30.04.2015 tarihli bilirkişi raporu, mağdurun aşamalarda özde değişmeyen ve tanık anlatımlarıyla doğrulanan beyanları ile dosya kapsamına göre; sanığa yüklenen şantaj ve görüntü veya seslerin ifşa edilmesi suretiyle özel hayatın gizliliğini ihlal suçlarının sübut bulduğuna dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiştir.(Y12CD-2019/9756 K.).
 
 Özel hayatın gizliliğini ihlal suçu, genel kastla işlenen bir suçtur. Özel hayatın gizliliğini ihlal suçunu işleyen kişinin başkasının özel hayatına müdahale ettiğini bilmesi ve istemesi suçun oluşumu için yeterlidir.
 

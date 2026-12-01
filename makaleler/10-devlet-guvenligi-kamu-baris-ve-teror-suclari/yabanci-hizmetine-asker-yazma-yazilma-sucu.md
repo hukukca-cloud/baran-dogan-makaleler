@@ -24,17 +24,13 @@ Yabancı hizmetine asker yazma, yazılma suçunun cezası nedir? TCK 320. madde 
 
 **Yabancı hizmetine asker yazma, yazılma suçu**, 5237 sayılı TCK'nın 320. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı hizmetine asker yazma, yazılma
+> Yabancı hizmetine asker yazma, yazılma
 
+> Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
 
-Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
+> (2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
 
-
-(2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
-
-
-(3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
+> (3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Yabancı Hizmetine Asker Yazma, Yazılma Suçunun Unsurları
 

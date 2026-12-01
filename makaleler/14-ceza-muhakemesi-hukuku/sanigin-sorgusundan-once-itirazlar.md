@@ -75,5 +75,10 @@ Madde 202 - (1) Sanık veya mağdur, meramını anlatabilecek ölçüde Türkçe
 
 ## Footnotes
 
+1. Av. Kadir Tunç, İstanbul Üniversitesi Hukuk Fakültesinden 2003 yılında mezun olmuştur. 2005 yılından beri İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. Öztürk ve Erdem, A.g.e., s. 288 ↩
+3. 6.CD., 1.5.1984, 1297-3568 ↩
+4. Yaşar, A.g.e.s. 1055 ↩
+
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/sanigin-sorgusundan-once-itirazlar*

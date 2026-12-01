@@ -24,11 +24,9 @@ Adil yargılamayı etkilemeye teşebbüs suçunun cezası nedir? Bir davada veya
 
 **Adil yargılamayı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 288. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Adil yargılamayı etkilemeye teşebbüs suçu
+> Adil yargılamayı etkilemeye teşebbüs suçu
 
-
-Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
-
+> Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
 
 ## Adil Yargılamayı Etkilemeye Teşebbüs Suçunun Unsurları
 

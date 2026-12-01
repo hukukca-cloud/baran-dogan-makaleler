@@ -35,29 +35,27 @@ Mirastan ıskat (mirasçılıktan çıkarma), murisin tek taraflı ölüme bağl
 
 **1. Cezai ıskat**, yani mirasçılıktan çıkarmanın cezai sebeplere dayandığı haller Türk Medeni Kanununun (TMK) 510. maddesinde şu şekilde düzenlenmiştir:
 
-TMK m.510
-
-B. Mirasçılıktan çıkarma
-
-I. Sebepleri
-
-Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
-
-1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
-
-2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
-
+> TMK m.510
+>
+> B. Mirasçılıktan çıkarma
+>
+> I. Sebepleri
+>
+> Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
+>
+> 1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
+>
+> 2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
 
 **2. Koruyucu ıskat**, mirasbırakanın hakkında borç ödemeden aciz belgesi bulunan alt soyun çocuklarını koruma amacıyla, alt soyun saklı payının yarısının mirasçının çocuklarına özgülenmesine yöneliktir. Mirasbırakanın altsoyu hakkında borç ödemeden aciz belgesi düzenlenmişse, belli koşullarla altsoy olan mirasçısını mirasçılıktan çıkarabilir. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma 4721 sayılı Türk Medeni Kanunu'nun (TMK) 513. maddesinde düzenlenmiştir:
 
-TMK m.513
-
-IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
-
-1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
-
-2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
-
+> TMK m.513
+>
+> IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+>
+> 1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
+>
+> 2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
 
 ## Mirasçılıktan Çıkarmanın Konusu Olan Saklı Paylar
 

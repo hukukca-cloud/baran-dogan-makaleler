@@ -26,16 +26,15 @@ Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandır�
 
 Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-d bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 

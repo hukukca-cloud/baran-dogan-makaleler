@@ -24,20 +24,15 @@ Birden çok evlilik, hileli evlenme, dinsel tören suçunun cezası nedir? TCK 2
 
 **Birden çok evlilik ve hileli evlenme suçu**, 5237 sayılı TCK'nın 230. maddesinde "Aile Düzenine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Birden çok evlilik, hileli evlenme, dinsel tören suçu
+> Birden çok evlilik, hileli evlenme, dinsel tören suçu
 
+> Madde 230- (1) Evli olmasına rağmen, başkasıyla evlenme işlemi yaptıran kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 230- (1) Evli olmasına rağmen, başkasıyla evlenme işlemi yaptıran kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+> (2) Kendisi evli olmamakla birlikte, evli olduğunu bildiği bir kimse ile evlilik işlemi yaptıran kişi de yukarıdaki fıkra hükmüne göre cezalandırılır.
 
+> (3) Gerçek kimliğini saklamak suretiyle bir başkasıyla evlenme işlemi yaptıran kişi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-(2) Kendisi evli olmamakla birlikte, evli olduğunu bildiği bir kimse ile evlilik işlemi yaptıran kişi de yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-
-(3) Gerçek kimliğini saklamak suretiyle bir başkasıyla evlenme işlemi yaptıran kişi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(4) Yukarıdaki fıkralarda tanımlanan suçlardan dolayı zamanaşımı, evlenmenin iptali kararının kesinleştiği tarihten itibaren işlemeye başlar.
-
+> (4) Yukarıdaki fıkralarda tanımlanan suçlardan dolayı zamanaşımı, evlenmenin iptali kararının kesinleştiği tarihten itibaren işlemeye başlar.
 
 ## Birden Çok Evlilik ve Hileli Evlenme Suçunun Unsurları
 

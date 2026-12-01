@@ -24,14 +24,11 @@ Yabancı Devlet Temsilcilerine Karşı Suçun cezası nedir? Yabancı devlet gö
 
 **Yabancı Devlet Temsilcilerine Karşı Suç**, 5237 sayılı TCK'nın 342. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Temsilcilerine Karşı Suç
+> Yabancı Devlet Temsilcilerine Karşı Suç
 
+> Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
 
-Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
-
-
-(2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
-
+> (2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır. (TCK m.443).
 

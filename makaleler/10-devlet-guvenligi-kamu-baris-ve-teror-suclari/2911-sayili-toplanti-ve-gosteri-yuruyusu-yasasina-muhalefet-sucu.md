@@ -310,5 +310,8 @@ Yukarıda alıntıladığımız ve burada yer veremediğimiz pek çok AİHM, Ana
 
 ## Footnotes
 
+1. **Avukat Yıldız İmrek**, İstanbul Üniversitesi Hukuk Fakültesinden mezun olmuştur. İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Murat Arksak**, İstanbul Üniversitesi Hukuk Fakültesinde hukuk eğitimi almıştır. İstanbul Barosu'na kayıtlı olarak serbest avukatlık yapmaktadır. ↩
+
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/2911-sayili-toplanti-ve-gosteri-yuruyusu-yasasina-muhalefet-sucu*

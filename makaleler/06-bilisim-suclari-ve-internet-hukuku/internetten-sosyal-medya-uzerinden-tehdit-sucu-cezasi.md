@@ -26,24 +26,23 @@ Sosyal medya veya internet üzerinden işlenen tehdit suçunun temel şekli; fai
 
 Tehdit suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü tehdit suçu TCK m.106 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.106**
-
-1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## İnternet Üzerinden Tehdit Suçunun Unsurları
 

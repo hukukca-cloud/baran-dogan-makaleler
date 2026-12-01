@@ -24,11 +24,9 @@ Seferberlikle ilgili görevin ihmali suçunun cezası nedir? TCK 324. madde metn
 
 **Seferberlikle ilgili görevin ihmali suçu**, 5237 sayılı TCK'nın 324. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Seferberlikle İlgili Görevin İhmali
+> Seferberlikle İlgili Görevin İhmali
 
-
-Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
 
 ## Seferberlikle İlgili Görevin İhmali Suçunun Unsurları
 

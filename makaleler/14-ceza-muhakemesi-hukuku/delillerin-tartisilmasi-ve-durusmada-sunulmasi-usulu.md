@@ -129,7 +129,7 @@ CYUY’un 251. maddesindeki sıralama gözetilmek suretiyle taraflara görüşle
 9. CGK., 24.11.1984, 2/292-376 ↩
 10. CGK., 27.11.1972, 67-384 ↩
 11. Parlar ve Hatipoğlu, A.g.e, s. 1108 ↩
-  1. CD., 09.04.2008, 1578-5819
+    1. CD., 09.04.2008, 1578-5819
 
     ↩
 13. Yaşar, A.g.e.s 1112 ↩

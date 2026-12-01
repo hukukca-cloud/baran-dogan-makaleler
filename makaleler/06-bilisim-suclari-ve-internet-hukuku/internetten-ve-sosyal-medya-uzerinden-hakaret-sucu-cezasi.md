@@ -29,24 +29,23 @@ Sosyal medya veya internet üzerinden işlenen hakaret suçu iki farklı eylem b
 
 Hakaret suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka yöntemlerle de internet üzerinden işlenebilmektedir. İnternet üzerinden hakaret suçu işleyen kişi TCK m.125 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.125**
-
-(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
-
-(2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
-
-(3) Hakaret suçunun;
-
-a) Kamu görevlisine karşı görevinden dolayı,
-
-b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
-
-c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
-
-(4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
-
-(5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
-
+> **TCK m.125**
+>
+> (1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
+>
+> (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
+>
+> (3) Hakaret suçunun;
+>
+> a) Kamu görevlisine karşı görevinden dolayı,
+>
+> b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
+>
+> c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
+>
+> (4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
+>
+> (5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
 
 ## Hangi Sözlerle İnternetten Hakaret Suçu İşlenebilir?
 
@@ -135,8 +134,7 @@ Genel bir ceza hukuku kurumu olan haksız tahrik, hakaret suçunda özel bir şe
 
 Sosyal medya veya internet üzerinden hakaret suçunun kasten yaralama, tehdit, şantaj vb. **haksız bir fiile tepki olarak işlenmesi halinde** faile ceza verilmeyebilir:
 
-Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
-
+> Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
 
 ### İnternet Yoluyla Hakaret Suçunda Mağdurun Belirlenmesi (TCK m.126)
 

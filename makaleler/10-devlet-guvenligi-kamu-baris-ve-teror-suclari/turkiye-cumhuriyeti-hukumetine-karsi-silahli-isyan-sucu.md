@@ -24,20 +24,15 @@ Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan suçunun cezası nedi
 
 **Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan Suçu**, 5237 sayılı TCK'nın 313. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
+> Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
 
+> (1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
 
-(1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
+> (2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
 
+> (3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-(2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
-
-
-(3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
-
+> (4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
 
 ## Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan Suçunun Unsurları
 

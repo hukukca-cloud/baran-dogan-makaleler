@@ -24,11 +24,9 @@ Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu
 
 **Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu**, 5237 sayılı TCK'nın 175. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
+> Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
 
-
-Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Akıl Hastası Üzerindeki Bakım ve Gözetim Yükümlülüğünün İhlali Suçunun Unsurları
 

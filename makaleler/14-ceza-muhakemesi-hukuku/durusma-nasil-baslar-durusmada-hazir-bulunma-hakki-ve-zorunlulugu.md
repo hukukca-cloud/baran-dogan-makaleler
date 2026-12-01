@@ -76,7 +76,7 @@ C. savcısının suçtan zarar gören sıfatı ile duruşmada bulunmasına yasal
 2. Parlar ve Hatipoğlu, A.g.e.s. 984 ↩
 3. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 4. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩

@@ -72,8 +72,7 @@ Olayın meslek hastalığı olup olmadığı ve maluliyet oranına ilişkin SGK 
 
 SGK tarafından işçinin maruz kaldığı olay meslek hastalığı olarak kabul edilmediği takdirde, meslek hastalığının tespiti amacıyla dava açılabilir. Meslek hastalığının tespiti davasını yürütmeye iş mahkemesi görevlidir. Meslek hastalığının tespiti davasında hem işveren hem de SGK'ya birlikte dava açılmalıdır.
 
-506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
-
+> 506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
 
 ### Meslek Hastalığı Tazminat Davasında Zamanaşımı
 

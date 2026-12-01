@@ -26,18 +26,17 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 7258 sayılı kanunun 5. maddesi, yurtiçinde ve yurtdışında yasadışı bahis veya şans oyunu oynatılmasını, oynanmasına yer ve imkan sağlanmasını cezalandırmaktadır.
 
-**7258 sayılı Kanun m.5**
-
-a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
-
-b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
-
-c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
-
-ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
-
-d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
-
+> **7258 sayılı Kanun m.5**
+>
+> a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
+>
+> c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
 
 7258 sayılı kanunun 5. maddesine göre *yasadışı bahis suçu* ve kabahati teşkil eden fiiller şunlardır:
 
@@ -64,8 +63,7 @@ Türkiye'de spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis ve
 
 Yasadışı bahis oynatma suçlarına ilişkin soruşturmalarda şüphelilerin zilyetliğindeki yerlerde arama işlemi yapılmakta, arama neticesinde suçta kullanıldığı şüphesiyle elde edilen materyallere el konulmaktadır. Şüpheli veya sanığa ait bilgisayar, cep telefonu, tablet vb. araçlara el konulduğunda mutlaka uzman bir bilirkişi marifetiyle incelenmek suretiyle rapor hazırlanmalıdır:
 
-Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
-
+> Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
 
 **Yasadışı bahis oynatma suçunun cezası**,  üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıdır (7258 sayılı kanun m.5/1-a).
 

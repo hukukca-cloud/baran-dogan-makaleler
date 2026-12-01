@@ -32,11 +32,9 @@ Uygulamada, iddianamede yer verilmeyen yeni delillerin duruşma evresinde araşt
 
 Uygulamada Yargıtay tarafında tevsii tahkikat/soruşturmanın genişletilmesi kavramı da kullanılmakta ise de; yerel mahkemedeki yargılama faaliyetinin soruşturma ve kovuşturma şeklinde ikiye ayrılması nedeniyle "*kovuşturmanın genişletilmesi*" kavramının kullanılması daha doğrudur. Zira, soruşturmanın genişletilmesi kavramı 5271 sayılı CMK m.173/3'te soruşturma işlemlerinin eksik yapılması halinde de kullanılan bir kavramdır:
 
-Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
+> Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
 
-
-5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
-
+> 5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
 
 Özetle, soruşturma aşaması için soruşturmanın genişletilmesi, kovuşturma aşaması için tevsii tahkikat veya kovuşturmanın genişletilmesi kavramlarının kullanılması uygulamanın kanuna uygun şekillenmesini ve kavram kargaşasının ortadan kalkmasını sağlayacaktır.
 
@@ -46,8 +44,7 @@ Sanık veya müdafiinin tevsii tahkikat talepleri mahkeme tarafından değerlend
 
 Sanık veya avukatının tevsii tahkikat talepleri ileri sürmesi ve mahkemenin tevsii tahkikat taleplerini reddetmesi halinde, dosya karar aşamasında ise esas hakkında savunmalarını hazırlamaları için kendilerine ayrıca uygun bir süre verilmelidir. Aksi takdirde, yani tevsii tahkikat talepleri reddedilen sanık veya avukatına süre verilmeden karar verilmesi halinde savunma hakkı kısıtlandığından yerel mahkeme kararı istinaf veya Yargıtay incelemesi neticesinde bozulacaktır.
 
-Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
-
+> Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
 
 Uygulamada genellikle, savcılık makamının esas hakkındaki mütalaasına karşı sanık avukatları tevsii tahkikat talebinde bulunmaktadır. İşte bu tevsii tahkikat talepleri mahkeme tarafından reddedildiği takdirde, istemleri halinde avukatlara esas hakkında savunma hazırlayabilmeleri için makul bir süre verilmesi savunma hakkından kaynaklanan hukuki bir zorunluluktur.
 
@@ -59,18 +56,15 @@ Eksik araştırma ve soruşturmaya dayalı mahkûmiyet kararı verilmesi kadar b
 
 ## Tevsii Tahkikat (Kovuşturmanın Genişletilmesi) Dilekçesi Örneği
 
-İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
+> İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
 
+> DOSYA NO    	 :
+>
+> SANIK	  	 :
+>
+> Vekaletnameli Müdafi:
 
-DOSYA NO    	 :
-
-SANIK	  	 :
-
-Vekaletnameli Müdafi:
-
-
-D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
-
+> D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
 
 AÇIKLAMALAR :
 
@@ -78,13 +72,11 @@ AÇIKLAMALAR :
 
 Müvekkil aleyhine beyanda bulunan "Gizli Tanık" isimli gizli tanığın beyanlarını içeren tutanaklar dosyada olmadığından duruşmada okunamamıştır.
 
-".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
-
+> ".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
 
 Gizli tanığın beyanları duruşmada hakim huzurunda tartışılmadığı halde mütalaada suçlamanın önemli bir dayanağı olarak kabul edilmiştir.
 
-Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
-
+> Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
 
 Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı döneminde alınmış ve hakkında takipsizlik kararı verilmiştir. Bu nedenle aşağıdaki hususların kovuşturulmasını talep ediyoruz:
 
@@ -95,8 +87,7 @@ Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı
 
 Yargıtay uygulamasına göre tutanaklar ile sanığın beyanı arasında en ufak bir çelişki olduğunda tutanak imzacıları dinlenmelidir.
 
-“….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
-
+> “….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
 
 Arama tutanaklarında hazirunlara ilişkin oldukça ciddi çelişkiler mevcuttur:
 

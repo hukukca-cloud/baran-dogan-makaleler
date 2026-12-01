@@ -26,15 +26,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Düşünce ve ifade özgürlüğü**, TC Anayasasının 26/1  ve Avrupa İnsan Hakları Sözleşmesinin 10. maddesinde düzenlenmiştir. *Düşünce ve ifade özgürlüğü hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-Düşünceyi açıklama ve yayma hürriyeti
+> Düşünceyi açıklama ve yayma hürriyeti
+>
+> ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
 
-ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
-
-
-AİHS m.10 İfade Özgürlüğü
-
-Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
-
+> AİHS m.10 İfade Özgürlüğü
+>
+> Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
 
 ## DÜŞÜNCE VE İFADE ÖZGÜRLÜĞÜ HAKKININ İHLALİ İLE İLGİLİ ANAYASA MAHKEMESİ KARARLARI
 

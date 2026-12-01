@@ -24,38 +24,37 @@ Mirastan yoksunluğun (mahrumiyetin) tespiti davası, mirasçılık belgesi iste
 
 **Mirastan yoksunluk (mahrumiyet)** sebepleri ve sonuçları, 4721 sayılı Türk Medeni Kanunu'un (TMK) 578. ve 579. maddelerinde şu şekilde düzenlenmiştir :
 
-**TMK m.578**
-
-**2. Mirastan yoksunluk**
-
-**a. Sebepleri**
-
-Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
-
-herhangi bir hak da edinemezler:
-
-1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
-
-2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
-
-yapamayacak duruma getirenler,
-
-3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
-
-aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
-
-4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
-
-tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
-
-Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
-
-**b. Altsoya etkisi**
-
-Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
-
-Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
-
+> **TMK m.578**
+>
+> **2. Mirastan yoksunluk**
+>
+> **a. Sebepleri**
+>
+> Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
+>
+> herhangi bir hak da edinemezler:
+>
+> 1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
+>
+> 2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
+>
+> yapamayacak duruma getirenler,
+>
+> 3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
+>
+> aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
+>
+> 4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
+>
+> tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
+>
+> Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
+>
+> **b. Altsoya etkisi**
+>
+> Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
+>
+> Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
 
 ## Mirastan Yoksunluğun Tespiti Davasında Görevli Mahkeme
 

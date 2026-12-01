@@ -26,12 +26,11 @@ Sosyal medya veya internet üzerinden işlenen şantaj suçu, facebook üzerinde
 
 Şantaj suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen şantaj suçu TCK m.107 hükümleri gereği cezalandırılmaktadır:
 
-**TCK m.107**
-
-(1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
-
-(2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
-
+> **TCK m.107**
+>
+> (1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
+>
+> (2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
 
 ## İnternet Üzerinden Şantaj Suçunun Unsurları
 

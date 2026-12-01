@@ -26,20 +26,19 @@ Adli kontrol tedbiri olarak imza yükümlülüğü, suç şüphesi altındaki ki
 
 Adli kontrol tedbiri olarak imza yükümlülüğü, CMK m.109/3-b'de "*Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak*" şeklinde bir yükümlülük olarak düzenlenmiştir.
 
-CMK m.109/3-b İmza Yükümlülüğü
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
-
+> CMK m.109/3-b İmza Yükümlülüğü
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) **Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.**
 
 İmza yükümlülüğü, şüpheli veya sanığın belli aralıklarla ikametgahının yakınında bulunan polis merkezine (karakol) giderek imza atması ve karakolda hazır bulunmasıdır. Mahkeme adli kontrol kararında karakola imza atma saatlerini ve günlerini açıkça belirtmelidir. Örneğin, mahkeme tarafından tahliye kararı verilen sanığın haftada iki gün, Pazartesi ve Perşembe günleri, saat 08.00-22.00 arası polis karakoluna giderek imza atması şeklinde adli kontrol yükümlülüğüne tabi tutulmasına karar verilebilir. İmza yükümlülüğünün yerine getirilebilmesi için imza atılacak saatler oldukça geniş tutulmalıdır. Ayrıca imza yükümlüsü imza atmak dışında herhangi başka bir işlem yapılmadan karakoldan (polis merkezi, jandarma komutanlığı karakolu) ayrılabilmelidir. Hükümlü, imza atma yükümlülüğünü **ikametgahına en yakın** polis merkezi/karakolu veya jandarma karakoluna giderek yerine getirir.
 

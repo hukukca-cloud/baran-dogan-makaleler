@@ -6,7 +6,7 @@ ust_grup: "Ceza ve Ceza Muhakemesi Hukuku"
 site_kategorisi: ceza-hukuku
 kaynak_url: https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi
 yayim_tarihi: 2021-08-20
-son_guncelleme: 2026-09-04
+son_guncelleme: 2026-11-23
 anilan_maddeler: ["TCK 82", "TCK 81", "TCK 35"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
@@ -332,6 +332,10 @@ Suçta kullanılan aletin elverişliliği, darbe sayısı, hedef alınan vücut 
 Sanık hakkında katılanlar ve müştekilere yönelik kişiyi yerine getirdiği kamu görevi nedeniyle tasarlayarak kasten öldürmeye teşebbüse yardım etme suçundan kurulan mahkumiyet hükümlerine ilişkin temyiz taleplerine yönelik;
 
 Sanığın 22.06.2016 tarihli olay tarihinden önce örgüt mensuplarına saldırı eylemini gerçekleştirmeleri için araç temin ettiği, saldırı yapılacak olan yere ilişkin görüntüler ile birlikte aracı ... Kod adlı örgüt mensubuna teslim ettiği, dört terör örgütü mensubu tarafından Tatvan Van Karayolu üzerinde bulunan polis noktasına saldırı yapıldığı, yaşanan çatışmada üç örgüt mensubunun ölü olarak ele geçirildiği, üç sivil vatandaşın hayatını kaybettiği, bir sivil vatandaşın yaralandığı olayda eylemin gerçekleştiriliş biçimi itibariyle kaç kişiye karşı gerçekleştirileceğinin kesin olarak tespit edilememesi ve olayda yaralanan ya da şehit olan güvenlik görevlisi olmaması, hedef olarak seçilen mağdur sayısının sanık tarafından bilindiğine/bilinebilir olduğuna dair delil bulunmaması gözetilmek suretiyle, ölüm veya yaralanmaların da vuku bulmadığı olayda yalnızca bir kez öldürmeye teşebbüs niteliğinde olduğu kabul edilerek "en az bir kişiyi nitelikli öldürmeye teşebbüse yardım" suçundan cezalandırılması gerekirken, yazılı şekilde 9 kez nitelikli kasten öldürmeye teşebbüse yardım etme suçundan cezalandırılması, bozma nedenidir (Yargıtay 3. Ceza Dairesi 2023/22549 E. , 2025/14660 K.).
+
+**Kasten Öldürmeye Teşebbüste Cezanın Belirlenmesi**
+
+Sanığın suça konu eyleminden dolayı teşebbüs nedeniyle takdir edilecek cezanın belirlenmesinde gözetilmesi gereken kriterler dikkate alındığında ise; katılanın batın içi kanama, mide ve bağırsak hasarına yol açacak şekilde kesici delici aletle hayati tehlike geçirecek nitelikte yaralanması sonucu acil ameliyata ve yoğun bakıma alındıktan sonra toplamda bir haftayı hastanede geçirerek taburcu edilmesi nedeniyle cezasında teşdit yapılması gerektiği izahtan varestedir. Ancak katılanın yaralanmasının; TCK'nın 87/1. maddesinde yer alan duyu veya organlarından birinin sürekli olarak zayıflamasına, konuşmasında sürekli zayıflığa veya yüzünde sabit ize ve TCK'nın 87/2. maddesinde yer alan vücudunda iyileşmesi olanağı bulunmayan bir hastalık veya bitkisel hayata girmesine, duyu veya organlarından birinin sürekli işlevini yitirmesine veya yüzünün sürekli değişmesine neden olmaması, TCK'nın 87/3. maddesinde yer alan yaşam fonksiyonlarını etkileyecek düzeyde bir kemik kırık veya çıkığına sebebiyet verecek durumda da olmayıp şifa ile taburcu edilmesi karşısında; sanık hakkında hükmedilecek ceza miktarının, teşebbüs nedeniyle daha vahim olaylarda uygulama imkânı doğabilecek en üst hadden veya üst sınıra yakın şekilde belirlenmesini gerektiren daha ağır bir neticenin oluştuğuna ilişkin başkaca delil veya tespit bulunmadığı da göz önüne alınarak TCK'nın 35/2. maddesi uyarınca müebbet hapis cezası yerine 9 ila 15 yıl arasında makul düzeyde belirlenmesi gerekirken, Bölge Adliye Mahkemesince üst hadde yakın şekilde 13 yıl ... ay hapis cezası olarak belirlenmesinde isabet bulunmadığı ve Özel Dairenin bozma gerekçesinin yerinde olduğu kabul edilmelidir (Ceza Genel Kurulu 2024/503 E. , 2026/451 K.).
 
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi*

@@ -26,47 +26,45 @@ Telefonla dolandırıcılık suçu, diğer bir deyişle **telefon dolandırıcı
 
 **1. Telefonla Basit Dolandırıcılık Suçu:** Telefon dolandırıcılığı suçunda sergilenen hareketlerin basit dolandırıcılık kapsamında kalması halinde fail TCK m.157 gereği basit dolandırıcılık suçu nedeniyle cezalandırılacaktır. Telefonla basit dolandırıcılık suçunun cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.157**
-
-1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
+> **TCK m.157**
+>
+> 1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
 
 **2. Telefonla Nitelikli Dolandırıcılık Suçu:** Telefonla dolandırıcılık suçunun aşağıdaki nitelikli dolandırıcılık fiilleri kapsamında kalması halinde fail  TCK m.158 gereği nitelikli dolandırıcılık suçunun cezasıyla cezalandırılacaktır. Telefonla nitelikli dolandırıcılık suçunun unsurları ve cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
-
-b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
-
-c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
-
-d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
-
-g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
-
-j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
-
-k) Sigorta bedelini almak maksadıyla,
-
-l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
+>
+> b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
+>
+> c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
+>
+> d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
+>
+> g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
+>
+> j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
+>
+> k) Sigorta bedelini almak maksadıyla,
+>
+> l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Telefonla Dolandırıcılık Suçunun Unsurları ve Örnekler
 

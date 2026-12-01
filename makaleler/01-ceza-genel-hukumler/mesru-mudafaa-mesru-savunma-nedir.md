@@ -97,10 +97,9 @@ Madde gerekçesine göre; TCK m.25/2'de kusurluluğu ortadan kaldıran bir neden
 
 5237 sayılı TCK'nın 25/2. maddesinde zorunluluk hali şu şekilde düzenlenmiştir:
 
-**TCK m.25/2**
-
-Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> **TCK m.25/2**
+>
+> Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 Yerleşik Yargıtay kararlarında zorunluluk halinin varlığının kabul edilebilmesi için "tehlikeye ve korunmaya ilişkin" şu şartların birlikte gerçekleşmesi aranmaktadır:
 

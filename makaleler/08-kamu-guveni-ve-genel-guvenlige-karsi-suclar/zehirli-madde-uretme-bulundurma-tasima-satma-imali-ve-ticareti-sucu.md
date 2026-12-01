@@ -24,11 +24,9 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **Zehirli madde imal ve ticareti suçu**, 5237 sayılı TCK'nın 193. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde imal ve ticareti suçu
+> Zehirli madde imal ve ticareti suçu
 
-
-Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Zehirli Madde İmal ve Ticareti Suçunun Unsurları
 

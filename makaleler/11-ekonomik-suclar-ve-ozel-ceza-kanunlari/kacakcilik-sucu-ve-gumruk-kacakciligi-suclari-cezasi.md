@@ -57,8 +57,7 @@ Kaçakçılık suçu teşkil eden fiiller derli toplu bir şekilde 5607 sayılı
 
 Buna göre, ithalat kaçakçılığı şeklindeki gümrük kaçakçılığı suçunun temel cezası şu şekildedir:
 
-Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
-
+> Eşyayı, gümrük işlemlerine tabi tutmaksızın ülkeye sokan kişi, bir yıldan beş yıla kadar hapis ve on bin güne kadar adlî para cezası ile cezalandırılır. Eşyanın, gümrük kapıları dışından ülkeye sokulması halinde, verilecek ceza üçte birinden yarısına kadar artırılır (5607 sayılı K. md.3/1).
 
 Failin ithalat kaçakçılığı suçu nedeniyle md.3/1 gereği cezalandırılabilmesi için, ithal edilen eşyanın “ithali yasak olmayan eşyalardan” olması gerekir. Fail, ithali serbest olan ancak gümrük işlemlerine tabi tutulmayan eşyayı ülkeye sokmaya çalışmaktadır. Örneğin, cep telefonlarının Türkiye’ye ithal edilmesi serbesttir. Ancak, gümrük işlemlerini tabi tutulmadan ülkeye cep telefonu sokmak ithalat kaçakçılığı suçunu meydana getirir.
 

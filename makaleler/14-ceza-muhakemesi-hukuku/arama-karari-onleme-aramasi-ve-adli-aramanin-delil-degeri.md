@@ -108,14 +108,11 @@ Durdurma süresi, durdurma sebebine esas teşkil eden işlemin gerçekleştirilm
 
 Adli ve Önleme Aramaları Yönetmeliği'nin suç tarihinde yürürlükte bulunan "Durdurma ve kontrol işlemleri" başlıklı 27. maddesi ise;
 
-“Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
+> “Bir kişiyi geçici olarak durdurmak, yakalama sayılmaz; yakalama sayılması için kişinin fiilen denetim altına alınması gerekir. Denetim için araçların durdurulması da mümkündür. Durdurma yetkisinin kullanılabilmesi için, "umma" derecesinde makul şüphe bulunmalıdır. Kolluk görevlisi, tecrübesine dayanarak, izlediği davranışlarından, o kişinin bir suç işleyeceği veya işlediği hususunda kanaat elde eder veya kişinin silahlı olduğu ve halen tehlike yarattığı kanaatine varırsa kişi durdurulabilir.
 
+> Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
 
-Somut emarelerle desteklenen şüphe bulunmadan, süreklilik arzedecek, fiili durum ve keyfilik oluşturacak şekilde durdurma ve kontrol işlemi yapılamaz.
-
-
-Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
-
+> Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durdurulan kişiye sorular yöneltilebilir. Kişi bu sorulara cevap vermekle yükümlü değildir. Durdurma yetkisinin kullanılmasına neden olan şüphe, yapılan açıklama ile ortadan kalkarsa, kişinin gitmesine engel olunmaz.
 
 *Durdurma* üzerine aşağıdaki işlemler yapılır:
 
@@ -127,8 +124,7 @@ Sebebin oluşmasına veya şüpheye yol açan davranışları hakkında, durduru
 - Yapılan kontrolün neticesinde suça ilişkin iz, eser, emare ve delil elde edilirse, kişi yakalanır.
 - Uyuşturucu gibi belirli bir şeyin, kişinin herhangi bir yerinde gizlendiği düşünülüyorsa, daha geniş çaplı kontrol yapılabilir.
 
-Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
-
+> Yoklama suretiyle kontrol, kişinin veya aracın ilk durdurulduğu yerde veya o yerin yakınında, mümkün olduğu kadar başkalarının göremeyeceği tarzda yapılır. Başka yere götürülerek kontrol yapılamaz.Makul sebebi oluştuğu takdirde, daha geniş kapsamlı kontrol yapılması için, kolluk aracından veya yakındaki kapalı bir yerden yararlanılabilir.Kontrolden sonra talep üzerine olay yerinde derhal bir tutanak düzenlenir. Bu maddede yazılı işlemler gece de yapılabilir.”
 
 şeklindedir.
 
@@ -142,8 +138,7 @@ Yönetmeliğin 27. maddesinin (g) ve (i) fıkraları gereğince kollukça durdur
 
 Yönetmeliğin 5. maddesinde;
 
-"bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
-
+> "bir suç işlemek veya buna iştirak veyahut yataklık etmek makul şüphesi altında bulunan kimsenin, saklananın, şüphelinin, sanığın veya hükümlünün yakalanması ve suçun iz, eser, emare veya delillerinin elde edilmesi için bir kimsenin özel hayatının ve aile hayatının gizliliğinin sınırlandırılarak konutunda, işyerinde, kendisine ait diğer yerlerde, üzerinde, özel kağıtlarında, eşyasında, aracında 5271 sayılı Ceza Muhakemesi Kanunu ile diğer kanunlara göre yapılan araştırma işlemidir"
 
 şeklinde tanımlanmıştır.
 
@@ -169,8 +164,7 @@ CMK'nın 116. maddesinin suç tarihinde yürürlükte bulunan haline göre şüp
 
 Makul şüphe Yönetmeliğin 6. maddesinde şöyle tanımlanmıştır;
 
-"Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
-
+> "Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir. Makul şüphe, aramanın yapılacağı zaman, yer ve ilgili kişinin veya onunla birlikte olanların davranış, tutum ve biçimleri, kolluk memurunun taşındığından şüphe ettiği eşyanın niteliği gibi sebepler gözönünde tutularak belirlenir.Makul şüphede, ihbar veya şikayeti destekleyen emarelerin var olması gerekir. Belirtilen konularda şüphenin somut olgulara dayanması şarttır. Arama sonucunda belirli bir şeyin bulunacağını veya belirli bir kişinin yakalanacağını öngörmeyi gerektiren somut olgular mevcut bulunmalıdır."
 
 Bu düzenlemenin getirdiği en büyük yenilik, makul şüphe sebeplerinin somut olgulara dayanması gerektiğinin açıkça belirtilmesi ve arama sonucunda belirli bir şeyin bulunacağının veya belirli bir kişinin yakalanacağının öngörülmesi gerektiğidir.
 
@@ -217,38 +211,31 @@ Bu aşamada soruşturma işlemleri ve hukuka aykırı aramaya ilişkin düzenlem
 
 5271 sayılı CMK'nın 2. maddesinin (e) bendinde soruşturma;
 
-"Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
-
+> "Kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi,...ifade eder."
 
 şeklinde tanımlanmış,
 
 “İhbar ve şikayet” başlığını taşıyan 158. maddesi;
 
-"(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
+> "(1) Suça ilişkin ihbar veya şikayet, Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir. Valilik veya kaymakamlığa ya da mahkemeye yapılan ihbar veya şikayet, ilgili Cumhuriyet Başsavcılığına gönderilir. Yurt dışında işlenip ülkede takibi gereken suçlar hakkında Türkiye'nin elçilik ve konsolosluklarına da ihbar veya şikayette bulunulabilir.
 
-
-Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
-
+> Bir kamu görevinin yürütülmesiyle bağlantılı olarak işlendiği iddia edilen bir suç nedeniyle, ilgili kurum ve kuruluş idaresine yapılan ihbar veya şikayet, gecikmeksizin ilgili Cumhuriyet Başsavcılığına gönderilir. İhbar veya şikayet yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir. Yürütülen soruşturma sonucunda kovuşturma evresine geçildikten sonra suçun şikayete bağlı olduğunun anlaşılması halinde; mağdur açıkça şikayetten vazgeçmediği takdirde, yargılamaya devam olunur." ,
 
 “Bir suçun işlendiğini öğrenen Cumhuriyet savcısının görevi” başlığını taşıyan 160. maddesi;
 
-"(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
+> "(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hali öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.
 
-
-(2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
-
+> (2) Cumhuriyet savcısı, maddi gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adli kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür" ,
 
 "Cumhuriyet savcısının görev ve yetkileri" başlığını taşıyan 161. maddesi;
 
-"(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
-
+> "(1) Cumhuriyet savcısı, doğrudan doğruya veya emrindeki adli kolluk görevlileri aracılığı ile her türlü araştırmayı yapabilir; yukarıdaki maddede yazılı sonuçlara varmak için bütün kamu görevlilerinden her türlü bilgiyi isteyebilir. Cumhuriyet savcısı, adli görevi gereğince nezdinde görev yaptığı mahkemenin yargı çevresi dışında bir işlem yapmak ihtiyacı ortaya çıkınca, bu hususta o yer Cumhuriyet savcısından söz konusu işlemi yapmasını ister. Adli kolluk görevlileri, elkoydukları olayları, yakalanan kişiler ile uygulanan tedbirleri emrinde çalıştıkları Cumhuriyet savcısına derhal bildirmek ve bu Cumhuriyet savcısının adliyeye ilişkin bütün emirlerini gecikmeksizin yerine getirmekle yükümlüdür. Cumhuriyet savcısı, adli kolluk görevlilerine emirleri yazılı; acele hallerde, sözlü olarak verir. (Ek cümle: 25/5/2005 - 5353/24 md.) Sözlü emir, en kısa sürede yazılı olarak da bildirilir. Diğer kamu görevlileri de, yürütülmekte olan soruşturma kapsamında ihtiyaç duyulan bilgi ve belgeleri, talep eden Cumhuriyet savcısına vakit geçirmeksizin temin etmekle yükümlüdür."
 
 "Adli kolluk ve görevi" başlığını taşıyan 164. maddesi;
 
-"...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
-
-şeklinde düzenlenmiştir.
-
+> "...(2) Soruşturma işlemleri, Cumhuriyet savcısının emir ve talimatları doğrultusunda öncelikle adli kolluğa yaptırılır. Adli kolluk görevlileri, Cumhuriyet savcısının adli görevlere ilişkin emirlerini yerine getirir."
+>
+> şeklinde düzenlenmiştir.
 
 Ceza muhakemesinin kurallarının uygulanmaya başlaması "başlangıç şüphesi" ile olmaktadır. Başlangıç şüphesinin, dayandığı deliller basit, diğer aşamalarda elde edilebilecek delillere göre yetersiz ve/veya sayıca az olmakla birlikte en azından belirti düzeyinde delillere dayanıyor olması ve bir suçun işlendiği yolunda akla ve mantığa uygun bir şüphe ortaya koyması gerekmektedir.
 
@@ -260,8 +247,7 @@ Ortada bu nitelikte bir şüphe yokken ceza muhakemesi soruşturmasının başla
 
 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 4. maddesinin 3 ve 4. fıkralarında;
 
-"Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
-
+> "Bu Kanuna göre memurlar ve diğer kamu görevlileri hakkında yapılacak ihbar ve şikayetlerin soyut ve genel nitelikte olmaması, ihbar veya şikayetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması, ihbar veya şikayet dilekçesinde dilekçe sahibinin doğru ad, soyad ve imzası ile iş veya ikametgah adresinin bulunması zorunludur. Bu şartları (üçüncü fıkradaki) taşımayan ihbar ve şikayetler Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikayette bulunana bildirilir. Ancak iddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması halinde ad, soyad ve imza ile iş veya ikametgah adresinin doğruluğu şartı aranmaz."
 
 şeklinde ayrıntılı düzenlemeye yer verilmiştir.
 
@@ -285,11 +271,9 @@ Aramanın hukuka aykırı olmasının ceza muhakemesi açısından sonucu arama 
 
 5271 sayılı CMK'nın 217. maddesinde;
 
-"1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
+> "1) Hakim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hakimin vicdani kanaatiyle serbestçe takdir edilir.
 
-
-(2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
-
+> (2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir.”
 
 şeklindeki düzenlemeyle, hakimin ancak hukukun izin verdiği yöntemlerle elde edilen delilleri dikkate alabileceği hüküm altına alınmıştır.
 

@@ -24,11 +24,9 @@ Kişilerin malları üzerinde usulsüz tasarruf suçunun cezası nedir? Kamulaş
 
 **Kişilerin malları üzerinde usulsüz tasarruf suçu**, 5237 sayılı TCK'nın 261. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kişilerin malları üzerinde usulsüz tasarruf
+> Kişilerin malları üzerinde usulsüz tasarruf
 
-
-Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
 ## Kişilerin Malları Üzerinde Usulsüz Tasarruf Suçunun Unsurları
 

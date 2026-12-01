@@ -36,20 +36,17 @@ Tasarrufun iptali davası, İİK.’nın 277. ve devamı maddelerinde düzenlenm
 
 a) Tasarrufun iptali davası açılabilmesi için, öncelikle alacaklı ile borçlu arasında gerçek bir borç ilişkisi mevcut olmalıdır. Tasarrufun iptali davası, borçluya ve malı borçludan devralan üçüncü kişiye karşı açılacağından, bu şekilde üçüncü kişinin hukuki güvenliği korunmak istenmiştir. Davacı alacaklı ile davalı borçlu arasında doğan borç ilişkisi gerçek bir hukuki ilişkiye dayanmıyorsa buna bağlı tasarrufun iptali davası açılamaz.
 
-Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
-
+> Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
 
 b) Borçlu hakkında kati veya geçici aciz vesikasının olması gerekir; icra takibi konusu edilen alacağın borçlusu hakkında aciz vesikasının alınması gerekir. Ancak, davanın açılması aşamasında aciz vesikasına ihtiyaç yoktur. Aciz vesikası, sonradan ikame edilebilen dava şartlarındandır. Alacaklı, yani tasarrufun iptali davasında davacı kişi davanın her aşamasında, temyiz süreci de dahil olmak üzere, aciz vesikasını mahkemeye sunabilir. Davanın başında geçici aciz vesikasını sunan davacı, daha sonra kesin aciz vesikasını dosyaya ibraz etmek zorundadır. Borçlunun haczi kabil malı olmadığını gösteren haciz tutanağı da aciz vesikası yerine geçer.
 
-Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
-
+> Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
 
 c) Borçlu hakkında başlatılmış olan icra takibinin kesinleşmiş olması gerekir; hakkında icra takibi başlatılan kişi icra takibine itiraz ederse veya usulüne uygun kendisine tebligat yapılmamışsa icra takibinin kesinleşmesinden bahsedilemeyeceğinden söz konusu icra takibi üzerinden de borçlu hakkında tasarrufun iptali davası açılması mümkün değildir.
 
 d) İcra iflas Kanunu’nun 277. ve devamı maddelerine dayalı tasarrufun iptali davasının açılabilmesi için iptali talep edilen tasarrufun, icra takibi konusu edilen borcun doğum tarihinden sonra yapılması gerekir.
 
-Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
-
+> Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
 
 ## Tasarrufun İptali Davasında Hak Düşürücü Süre
 
@@ -59,18 +56,15 @@ Tasarrufun iptali davalarında *zamanaşımı süresi* değil, hak düşürücü
 
 İİK 280. maddesince, borçlu tarafından alacaklıya zarar verme kastıyla yapılan tasarruflara karşı dava açma hak düşürücü süresi; tasarruf işlemin alacaklı tarafından bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde bu tarihten itibaren beş yıl içinde borçlu aleyhine iptal davası açılabilir.
 
-İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
+> İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
 
-
-...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
-
+> ...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
 
 ## Tasarrufun İptali Davalarında Görevli Mahkeme
 
 Tasarrufun iptali davalarına İİK.’nın 281. Maddesince genel yetkili mahkeme olan Asliye Hukuk Mahkemeleri bakar. Çokça yanılgıya düşülen bir husus ise dava konusu olan tasarrufun ticari bir ilişkiye dayalı olması durumunda davanın Asliye Ticaret Mahkemesinde açılmasıdır. Ancak dava konusu tasarrufun hukuki mahiyetine bakılmaksızın görevli mahkeme Asliye Hukuk Mahkemesidir.
 
-Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
-
+> Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
 
 ## Tasarrufun İptali Davası Yargıtay Kararları
 

@@ -24,14 +24,11 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **Çocuğun soybağını değiştirme suçu**, 5237 sayılı TCK'nın 231. maddesinde "Aile Düzenine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Çocuğun soybağını değiştirme suçu
+> Çocuğun soybağını değiştirme suçu
 
+> Madde 231- (1) Bir çocuğun soybağını değiştiren veya gizleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 231- (1) Bir çocuğun soybağını değiştiren veya gizleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) Özen yükümlülüğüne aykırı davranarak, sağlık kurumundaki bir çocuğun başka bir çocukla karışmasına neden olan kişi, bir yıla kadar hapis cezası ile cezalandırılır.
-
+> (2) Özen yükümlülüğüne aykırı davranarak, sağlık kurumundaki bir çocuğun başka bir çocukla karışmasına neden olan kişi, bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Çocuğun Soybağını Değiştirme Suçunun Unsurları
 

@@ -35,8 +35,7 @@ Fiziki takip ise, Ceza Muhakemesi Kanunu'nda kendine özgü bir düzenleme bulun
 
 Fiziki takip uygulamada en çok uyuşturucu madde ticareti suçunun ortaya çıkarılması için kullanılmaktadır:
 
-18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
-
+> 18/03/2013 tarihinde uyuşturucu madde almasından sonra bu kez sanığın yakalanması amacıyla, kolluk görevlilerinin fiziki takibi altında sanıktan 19/03/2013 tarihinde uyuşturucu madde aldığı somut olayda ikinci kez uyuşturucu madde satın alınmasının, gerçek anlamda bir "alım -satım" söz konusu olmaması nedeniyle ayrıca suç oluşturmayacağı, sanık hakkında TCK. 43. maddesinde düzenlenen zincirleme suç hükümlerinin uygulanma olanağının bulunmaması karşısında; sanık tarafından atılı suçun zincirleme olarak işlendiği kabul edilerek sanığın cezesının TCK. 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi, hukuka aykırıdır (Yargıtay 20CD-K.2019/4140).
 
 Fiziki takip, kolluk (polis, jandarma) tarafından çoğu zaman savcıya dahi bilgi verilmeden yapılmaktadır. Suçüstü hallerinde işin aciliyeti nedeniyle ve PVSK'da yer alan yetkileri çerçevesinde kolluğun savcıya bilgi vermeden fiziki takip yapması mümkündür. Ancak işlenmiş bir suçun soruşturulmasına ilişkin delil toplama faaliyeti kapsamında kişinin fiziken takip edilebilmesi savcılığın bu yönde bir emir ve talimat vermesi gerekir. Soruşturmanın yetkili hukukçu kişisi olan Cumhuriyet savcısının emir ve talimatı alınmadan yapılan fiziki takip yoluyla elde edilen delil hukuka aykırı hale gelecektir.
 
@@ -50,8 +49,7 @@ Fizki takip faaliyeti kolluk tarafından mutlaka "fiziki takip tutanağı" başl
 
 Fiziki takip tutanağına itiraz edildiğinde, fiziki takibi yapan tutanak imzacısı kolluk görevlileri duruşmada tanık olarak dinlenmelidir:
 
-Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
-
+> Sanık ...’ın 30.10.2012 tarihinde sanık ...’ye uyuşturucu madde sattığı iddiası ile ilgili olarak, sanıkların **fiziki takip** ve yakalama tutanağı içeriğini kabul etmedikleri, sanık ...’in ele geçen uyuşturucu maddelerin güvenlik güçlerince yerde bulunduğunu,bu maddelerin kendisine ait olmadığını beyan ettiği anlaşıldığından **fiziki takip** ve yakalama tutanaklarını düzenleyen tutanak tanıklarının usulüne uygun şekilde çağrılarak beyanlarının alınması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumlarının belirlenmesi gerektiğinin gözetilmemesi, bozma nedenidir (Yargıtay 20CD-K.2018/1047).
 
 ### Teknik Takip Tutanaklarının Delil Değeri
 
@@ -59,8 +57,7 @@ Teknik takip kararı, kolluk görevlileri tarafından belli usul kurallarına g�
 
 Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenilmeli, görüntü kayıtları izlenilmeli, teknik takip tutanakları duruşmada okunmalıdır. Teknik takip yapılarak elde edilen deliller duruşmada ortaya konularak tarafların tartışmasına ve itiraz etmesine imkan tanınmalıdır.
 
-...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
-
+> ...Cumhuriyet Başsavcılığı'nın adli emanetinde....sayı ile kayıtlı bulunan ses ve görüntü kayıtlarına ilişkin 22 adet CD ile Ağır Ceza Mahkemesi'nin ...karar sayılı dosyasında bulunan teknik takip fotoğrafları, ses ve görüntü kayıtlarına dayanılarak düzenlenen "teknik takip" tutanakları, eşzamanlı operasyon sonrası düzenlenen "olay, arama ve yakalama" konulu tutanaklar, 08/11/2008 tarihinde sanık ...'in yakalandığı "......" ikamette yapılan aramada ele geçtiği belirtilen uyuşturucu maddeye ilişkin ekspertiz raporu, anılan mahkemeden temin edilmesinden sonra duruşmada ses ve görüntü kayıtlarının izlenip, kolluk tarafından düzenlenen tutanakların okunması, sanıklardan diyeceklerinin sorulması, ses ve görüntü kayıtlarının içeriğine göre sanıkların eylemlerinin somut olarak tespit edilmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması, bozma nedenidir. (Yargıtay 20CD-K.2016/2090).
 
 ### Teknik Takip Kararına Dayanan Fiziki Takip Nedir?
 
@@ -68,8 +65,7 @@ Teknik takip kararı uygulanarak elde edilen ses kayıtları duruşmada dinlenil
 
 Fiziki takibin dayandığı teknik takip kararının hukuka aykırı olması halinde, kolluk görevlileri tarafından tutulan fiziki takip tutanakları da hukuka aykırı hale gelir:
 
-...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
-
+> ...Hakkında başka delil bulunmayan sanık hakkında, TCK'nun 140. maddesi uyarınca verilmiş ve daha sonra süresi uzatılmış olan “Teknik Araçlarla İzleme” kararının icrası kapsamında düzenlenmiş bulunan “Fiziki Takip Tutanağı”na istinaden mahkumiyet kararı verildiği görülmektedir. Sanık hakkında verilmiş bulunan “teknik izleme kararı” ile buna bağlı “uzatma kararı” hukuka aykırı olduğundan, hukuka aykırı olan kararın icrası kapsamında elde edilmiş bulunan “Fiziki Takip Tutanağı” da hukuka aykırı olarak elde edilmiş bir delil olması itibarıyla CMK'nun 217. maddesi bağlamında hükme esas alınamaz (Yargıtay 21CD-K.2015/4063).
 
 ### Teknik Takip ve Fiziki Takip Süresi Ne Kadardır?
 

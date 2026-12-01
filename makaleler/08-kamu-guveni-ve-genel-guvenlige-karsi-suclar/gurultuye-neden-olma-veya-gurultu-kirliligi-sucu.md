@@ -24,11 +24,9 @@ Gürültüye neden olma suçunun cezası nedir? Gürültü kirliliği veya gür�
 
 **Gürültüye neden olma suçu**, 5237 sayılı TCK'nın 183. maddesinde "Çevreye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gürültüye Neden Olma Suçu
+> Gürültüye Neden Olma Suçu
 
-
-Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Gürültüye Neden Olma Suçunun Unsurları
 

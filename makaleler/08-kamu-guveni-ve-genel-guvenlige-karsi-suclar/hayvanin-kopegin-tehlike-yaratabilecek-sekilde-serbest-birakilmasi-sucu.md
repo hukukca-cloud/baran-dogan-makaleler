@@ -24,11 +24,9 @@ Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçunun cezası
 
 **Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçu**, 5237 sayılı TCK'nın 177. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+> Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
 
-
-Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Hayvanın Tehlike Yaratabilecek Şekilde Serbest Bırakılması Suçunun Unsurları
 

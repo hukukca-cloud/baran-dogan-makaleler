@@ -24,27 +24,21 @@ Ses veya görüntülerin kayda alınması suçunun cezası nedir? Soruşturma ve
 
 **Ses veya görüntülerin kayda alınması suçu**, 5237 sayılı TCK'nın 286. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Ses veya görüntülerin kayda alınması suçu
+> Ses veya görüntülerin kayda alınması suçu
 
-
-Madde 286 - (1) Soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri yetkisiz olarak kayda alan veya nakleden kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 286 - (1) Soruşturma ve kovuşturma işlemleri sırasındaki ses veya görüntüleri yetkisiz olarak kayda alan veya nakleden kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 Sadece ceza soruşturmaları ve kovuşturmaları açısından değil, 6100 sayılı HMK kapsamında gerçekleştirilen duruşmaların ses veya görüntü kaydına alınması açısından da TCK m.286'daki ses veya görüntülerin kayda alınması suçu hükümleri uygulanır:
 
-6100 sayılı HMK
+> 6100 sayılı HMK
 
+> Kayıt ve Yayın Yasağı
+>
+> Madde 153 (1) Duruşma sırasında fotoğraf çekilemez ve hiçbir şekilde ses ve görüntü kaydı yapılamaz. Ancak, dava dosyasında saklı kalmak kaydıyla, yargılamanın zorunlu kıldığı hâllerde, mahkemece çekim yapılabilir ve kayıt alınabilir. Bu şekilde yapılan çekim ve kayıtlar ile kişilik haklarını ilgilendiren konuları içeren dava dosyası içindeki her türlü belge ve tutanak, mahkemenin ve ilgili kişilerin açık izni olmadıkça hiçbir yerde yayımlanamaz.
 
-Kayıt ve Yayın Yasağı
+> ........
 
-Madde 153 (1) Duruşma sırasında fotoğraf çekilemez ve hiçbir şekilde ses ve görüntü kaydı yapılamaz. Ancak, dava dosyasında saklı kalmak kaydıyla, yargılamanın zorunlu kıldığı hâllerde, mahkemece çekim yapılabilir ve kayıt alınabilir. Bu şekilde yapılan çekim ve kayıtlar ile kişilik haklarını ilgilendiren konuları içeren dava dosyası içindeki her türlü belge ve tutanak, mahkemenin ve ilgili kişilerin açık izni olmadıkça hiçbir yerde yayımlanamaz.
-
-
-........
-
-
-(3) Kayıt ve yayın yasağına aykırı davranan kişi hakkında, ayrıca Türk Ceza Kanununun 286 ncı maddesi hükümleri uygulanır.
-
+> (3) Kayıt ve yayın yasağına aykırı davranan kişi hakkında, ayrıca Türk Ceza Kanununun 286 ncı maddesi hükümleri uygulanır.
 
 ## Ses veya Görüntülerin Kayda Alınması Suçunun Unsurları
 

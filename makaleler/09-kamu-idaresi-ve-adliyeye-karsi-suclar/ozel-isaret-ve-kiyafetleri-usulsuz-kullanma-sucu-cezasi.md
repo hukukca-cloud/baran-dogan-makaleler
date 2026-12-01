@@ -24,14 +24,11 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **Özel işaret ve kıyafetleri usulsüz kullanma suçu**, 5237 sayılı TCK'nın 264. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Özel işaret ve kıyafetleri usulsüz kullanma
+> Özel işaret ve kıyafetleri usulsüz kullanma
 
+> Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
-
+> (2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
 
 ## Özel İşaret ve Kıyafetleri Usulsüz Kullanma Suçunun Unsurları
 
@@ -63,8 +60,7 @@ Uzlaşma, suç isnadı altındaki şahıs ile suçun mağduru olan şahsın bir 
 
 Özel işaret ve kıyafetleri usulsüz kullanma suçu, önödeme kapsamında olan suçlardandır.
 
-Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
-
+> Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
 
 ### Görevli Mahkeme
 

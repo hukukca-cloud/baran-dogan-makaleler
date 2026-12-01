@@ -96,7 +96,7 @@ Açık yapılan duruşmalar için de, yayım yasağı konulabilir. Mahkemenin du
 2. Yaşar, A.g.e.s 995 (1.CD., 2.6.1997, 1874-2013) ↩
 3. Yaşar, A.g.e, s.984 (Düşünce Ceza İş.8.1.1973-1108. Malatya C.savcılığınca gönderilen yazı). ↩
 4. Parlar ve Hatipoğlu, A.g.e. s.978 (1 CD., 01.05.2008, 8064-3070 ) ↩
-  1. CD., 08.11.2006, 2602-4788
+   1. CD., 08.11.2006, 2602-4788
 
    ↩
 6. CİGM., 18.4.1979-20816 Yaşar, A.g.e.s.984 ↩

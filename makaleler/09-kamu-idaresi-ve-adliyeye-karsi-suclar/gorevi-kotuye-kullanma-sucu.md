@@ -24,12 +24,11 @@ Görevi Kötüye Kullanma Nedir? Görevi Kötüye Kullanma Suçunun Şartları, 
 
 **Görevi kötüye kullanma suçu,** kamu görevlisinin görevi kapsamındaki bir işi yapmaması, ihmal etmesi veya geciktirmesi suretiyle  görevinin gereklerine aykırı hareket etmesidir. Görevi kötüye kullanma suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.257**
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> **TCK m.257**
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 Kanun maddesindeki düzenlemeye göre *görevi kötüye kullanma suçu* iki farklı şekilde meydana gelebilir:
 

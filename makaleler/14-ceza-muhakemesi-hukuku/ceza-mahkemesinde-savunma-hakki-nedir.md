@@ -46,73 +46,51 @@ Sanık duruşmada hazır bulunması gereken kişilerden olup, bu durum yargılam
 
 5271 sayılı CMK’nın “Duruşmanın başlaması” başlıklı 191. maddesi uygulanma tarihi itibarıyla;
 
-“(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
+> “(1) Sanığın ve müdafiinin hazır bulunup bulunmadığı, çağrılmış tanık ve bilirkişilerin gelip gelmedikleri saptanarak duruşmaya başlanır. Sanık, duruşmaya bağsız olarak alınır. Mahkeme başkanı veya hâkim, duruşmanın başladığını, iddianamenin kabulü kararını okuyarak açıklar.
 
+> (2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
 
-(2) Tanıklar duruşma salonundan dışarı çıkarılırlar.
+> (3) Duruşmada, sırasıyla;
 
+> a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
 
-(3) Duruşmada, sırasıyla;
+> b) İddianame veya iddianame yerine geçen belge okunur,
 
+> c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
 
-a) Sanığın açık kimliği saptanır, kişisel ve ekonomik durumu hakkında kendisinden bilgi alınır,
-
-
-b) İddianame veya iddianame yerine geçen belge okunur,
-
-
-c) Sanığa, yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu ve 147. maddede belirtilen diğer hakları bildirilir,
-
-
-d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
-
+> d) Sanık açıklamada bulunmaya hazır olduğunu bildirdiğinde, usulüne göre sorgusu yapılır.”
 
 Aynı Kanunun “İfade ve sorgunun tarzı” başlıklı 147. maddesi ise;
 
-“(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
+> “(1) Şüphelinin veya sanığın ifadesinin alınmasında veya sorguya çekilmesinde aşağıdaki hususlara uyulur:
 
+> a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
 
-a) Şüpheli veya sanığın kimliği saptanır. Şüpheli veya sanık, kimliğine ilişkin soruları doğru olarak cevaplandırmakla yükümlüdür.
+> b) Kendisine yüklenen suç anlatılır.
 
+> c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
 
-b) Kendisine yüklenen suç anlatılır.
+> d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
 
+> e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
 
-c) Müdafi seçme hakkının bulunduğu ve onun hukukî yardımından yararlanabileceği, müdafiin ifade veya sorgusunda hazır bulunabileceği, kendisine bildirilir. Müdafi seçecek durumda olmadığı ve bir müdafi yardımından faydalanmak istediği takdirde, kendisine baro tarafından bir müdafi görevlendirilir.
+> f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
 
+> g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
 
-d) 95 inci madde hükmü saklı kalmak üzere, yakalanan kişinin yakınlarından istediğine yakalandığı derhâl bildirilir.
+> h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
 
+> i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
 
-e) Yüklenen suç hakkında açıklamada bulunmamasının kanunî hakkı olduğu söylenir.
+> 1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
 
+> 2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
 
-f) Şüpheden kurtulması için somut delillerin toplanmasını isteyebileceği hatırlatılır ve kendisi aleyhine var olan şüphe nedenlerini ortadan kaldırmak ve lehine olan hususları ileri sürmek olanağı tanınır.
+> 3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
 
+> 4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
 
-g) İfade verenin veya sorguya çekilenin kişisel ve ekonomik durumu hakkında bilgi alınır.
-
-
-h) İfade ve sorgu işlemlerinin kaydında, teknik imkânlardan yararlanılır.
-
-
-i) İfade veya sorgu bir tutanağa bağlanır. Bu tutanakta aşağıda belirtilen hususlar yer alır:
-
-
-1\. İfade alma veya sorguya çekme işleminin yapıldığı yer ve tarih.
-
-
-2\. İfade alma veya sorguya çekme sırasında hazır bulunan kişilerin isim ve sıfatları ile ifade veren veya sorguya çekilen kişinin açık kimliği.
-
-
-3\. İfade almanın veya sorgunun yapılmasında yukarıdaki işlemlerin yerine getirilip getirilmediği, bu işlemler yerine getirilmemiş ise nedenleri.
-
-
-4\. Tutanak içeriğinin ifade veren veya sorguya çekilen ile hazır olan müdafi tarafından okunduğu ve imzalarının alındığı.
-
-
-5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
-
+> 5\. İmzadan çekinme hâlinde bunun nedenleri.” şeklinde düzenlenmiştir.
 
 Görüldüğü gibi ifade ve sorgu şüpheli ve sanık bakımından bir yükümlülük olmakla beraber aynı zamanda bir haktır. 5271 sayılı CMK'nın 147 ve 191. maddelerinde belirtilen yasal hakları kendisine hatırlatılan ve “açıklamada bulunmama” hakkını kullandığına dair bir beyanda bulunmayan, savunma yapmak için süre isteyen sanığın dinlenmesinin zorunlu olduğu anlaşılmaktadır.(YCGK-K.2019/544).
 

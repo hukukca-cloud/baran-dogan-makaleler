@@ -24,20 +24,15 @@ Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu cezası nedir? Tutuk
 
 **Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu**, 5237 sayılı TCK'nın 284. maddesinde şu şekilde düzenlenmiştir:
 
-Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
+> Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
 
+> Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
+> (2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
 
+> (3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
-(2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-
-(3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-
-(4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
-
+> (4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
 
 ## Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme Suçunun Unsurları
 

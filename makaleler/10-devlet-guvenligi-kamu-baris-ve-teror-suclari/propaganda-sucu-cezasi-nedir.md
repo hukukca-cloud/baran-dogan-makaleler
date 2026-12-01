@@ -52,23 +52,19 @@ Propaganda yapma suçunun unsurları, siyasal iktidarların suç politikalarına
 
 3713 sayılı Terörle Mücadele Kanunu'nun 7/2 maddesinin son haliyle Yargıtay uygulamasına göre yasadışı örgüt propagandası suçunun unsurları şu şekilde ifade edilmiştir:
 
-3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
+> 3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
 
+> Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
 
-Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
+> 1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
+>
+> 2- Slogan atılması,
+>
+> 3- Ses cihazları ile yayın yapılması,
+>
+> 4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
 
-
-1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
-
-2- Slogan atılması,
-
-3- Ses cihazları ile yayın yapılması,
-
-4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
-
-
-şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
-
+> şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
 
 ## Örgüt Propagandası Suçu Teşkil Etmeyen Fiiller Nelerdir?
 
@@ -138,8 +134,7 @@ Dava zamanaşımı, suçun işlendiği tarihten itibaren belli bir süre geçti�
 - **Denetimli Serbestlik Uygulaması:** Propaganda suçunun infazı sırasında koşullu salıverilmeye bir yıl kala hükümlünün denetimli serbestlik  uygulamasından yararlanması mümkündür. Ancak,  Yargıtay kararlarının aksine uygulamada hükümlülerin açık cezaevine geçişleri idare ve gözlem kurulu kararıyla zorlaştırılmakta, böylece hükümlünün denetimli serbestlikten yararlanma imkanını ortadan kaldırılmaktadır.
 - **Mükerrirlere Özgü İnfaz Rejimi:** Örgüt propagandası suçu nedeniyle mükerrirlere özgü infaz rejimi ve cezanın tamamen infazından sonra bu rejim nedeniyle uygulanması gereken denetimli serbestlik tedbiri uygulanamaz.
 
-Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
-
+> Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
 
 
 ## Terörle Mücadele Kanunu (TMK 7) Silahlı Örgüt Propagandası Suçu Yargıtay Kararları

@@ -26,11 +26,9 @@ Kamu görevinin usulsüz olarak üstlenilmesi suçunun cezası nedir? Kendini po
 
 Kamu görevinin usulsüz olarak üstlenilmesi suçu 5237 sayılı TCK'nın 262. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevinin usulsüz olarak üstlenilmesi
+> Kamu görevinin usulsüz olarak üstlenilmesi
 
-
-Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
 
 ## Kamu Görevinin Usulsüz Olarak Üstlenilmesi Suçunun Unsurları
 

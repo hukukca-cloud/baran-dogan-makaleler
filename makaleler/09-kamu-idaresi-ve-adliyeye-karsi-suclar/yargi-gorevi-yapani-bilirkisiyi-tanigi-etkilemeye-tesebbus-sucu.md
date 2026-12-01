@@ -24,14 +24,11 @@ Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçun
 
 **Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 277. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
+> Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
 
+> Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
 
-Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
-
-
-(2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
-
+> (2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
 
 ## Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs Suçunun Unsurları
 

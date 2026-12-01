@@ -890,18 +890,17 @@ Hükmolunan taşınırın değeri, borsa veya ticaret odalarından, olmıyan yer
 
 **İtirazın iptali davası**, İcra İflas Kanununun (İİK) 67. maddesinde şu şekilde düzenlenmiştir:
 
-**İcra İflas Kanunu m.67**
-
-Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
-
-Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
-
-İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
-
-Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
-
-Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
-
+> **İcra İflas Kanunu m.67**
+>
+> Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+>
+> Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
+>
+> İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
+>
+> Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
+>
+> Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
 
 (HGK-K.2022/694)
 
@@ -1134,16 +1133,15 @@ Borçlunun takibe yaptığı itirazına karşı alacaklı tarafından itirazın 
 
 İtirazın kesin kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68'de şu şekilde düzenlenmiştir:
 
-**İtirazın kesin kaldırılması İİK Madde 68**
-
-Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
-
-Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
-
-İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
-
-İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
-
+> **İtirazın kesin kaldırılması İİK Madde 68**
+>
+> Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
+>
+> Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
+>
+> İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
+>
+> İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
 
 (HGK-K.2022/420)
 
@@ -1157,14 +1155,13 @@ Takip konusu alacağın İİK’nın 68-68/a maddelerinde sayılan belgelerden b
 
 İtirazın geçici kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68/a'da şu şekilde düzenlenmiştir:
 
-**İtirazın geçici olarak kaldırılması İİK Madde 68/a**
-
-Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
-
-Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
-
-Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
-
+> **İtirazın geçici olarak kaldırılması İİK Madde 68/a**
+>
+> Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
+>
+> Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
+>
+> Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
 
 (Y12HD-K.2015/30388)
 
@@ -1497,20 +1494,17 @@ Tasarrufun iptali davası, İİK.’nın 277. ve devamı maddelerinde düzenlenm
 
 a) Tasarrufun iptali davası açılabilmesi için, öncelikle alacaklı ile borçlu arasında gerçek bir borç ilişkisi mevcut olmalıdır. Tasarrufun iptali davası, borçluya ve malı borçludan devralan üçüncü kişiye karşı açılacağından, bu şekilde üçüncü kişinin hukuki güvenliği korunmak istenmiştir. Davacı alacaklı ile davalı borçlu arasında doğan borç ilişkisi gerçek bir hukuki ilişkiye dayanmıyorsa buna bağlı tasarrufun iptali davası açılamaz.
 
-Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
-
+> Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
 
 b) Borçlu hakkında kati veya geçici aciz vesikasının olması gerekir; icra takibi konusu edilen alacağın borçlusu hakkında aciz vesikasının alınması gerekir. Ancak, davanın açılması aşamasında aciz vesikasına ihtiyaç yoktur. Aciz vesikası, sonradan ikame edilebilen dava şartlarındandır. Alacaklı, yani tasarrufun iptali davasında davacı kişi davanın her aşamasında, temyiz süreci de dahil olmak üzere, aciz vesikasını mahkemeye sunabilir. Davanın başında geçici aciz vesikasını sunan davacı, daha sonra kesin aciz vesikasını dosyaya ibraz etmek zorundadır. Borçlunun haczi kabil malı olmadığını gösteren haciz tutanağı da aciz vesikası yerine geçer.
 
-Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
-
+> Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
 
 c) Borçlu hakkında başlatılmış olan icra takibinin kesinleşmiş olması gerekir; hakkında icra takibi başlatılan kişi icra takibine itiraz ederse veya usulüne uygun kendisine tebligat yapılmamışsa icra takibinin kesinleşmesinden bahsedilemeyeceğinden söz konusu icra takibi üzerinden de borçlu hakkında tasarrufun iptali davası açılması mümkün değildir.
 
 d) İcra iflas Kanunu’nun 277. ve devamı maddelerine dayalı tasarrufun iptali davasının açılabilmesi için iptali talep edilen tasarrufun, icra takibi konusu edilen borcun doğum tarihinden sonra yapılması gerekir.
 
-Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
-
+> Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
 
 ## Tasarrufun İptali Davasında Hak Düşürücü Süre
 
@@ -1520,18 +1514,15 @@ Tasarrufun iptali davalarında *zamanaşımı süresi* değil, hak düşürücü
 
 İİK 280. maddesince, borçlu tarafından alacaklıya zarar verme kastıyla yapılan tasarruflara karşı dava açma hak düşürücü süresi; tasarruf işlemin alacaklı tarafından bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde bu tarihten itibaren beş yıl içinde borçlu aleyhine iptal davası açılabilir.
 
-İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
+> İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
 
-
-...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
-
+> ...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
 
 ## Tasarrufun İptali Davalarında Görevli Mahkeme
 
 Tasarrufun iptali davalarına İİK.’nın 281. Maddesince genel yetkili mahkeme olan Asliye Hukuk Mahkemeleri bakar. Çokça yanılgıya düşülen bir husus ise dava konusu olan tasarrufun ticari bir ilişkiye dayalı olması durumunda davanın Asliye Ticaret Mahkemesinde açılmasıdır. Ancak dava konusu tasarrufun hukuki mahiyetine bakılmaksızın görevli mahkeme Asliye Hukuk Mahkemesidir.
 
-Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
-
+> Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
 
 ## Tasarrufun İptali Davası Yargıtay Kararları
 

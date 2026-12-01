@@ -30,14 +30,13 @@ Sanığın eylemini internet ilanı vererek gerçekleştirmesi karşısında, ey
 
 İnternet ve sosyal medya üzerinden işlenen her türlü dolandırıcılık suçu, TCK m.158/1-f maddesine göre bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu hükümleri gereği cezalandırılacaktır:
 
-**TCK m.158/1-f**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
-
+> **TCK m.158/1-f**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
 
 ## Bilişim Yoluyla İnternet Üzerinden Nitelikli Dolandırıcılık Suçunun Unsurları
 

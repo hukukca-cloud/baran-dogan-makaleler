@@ -24,17 +24,13 @@ Yalan yere yemin suçu suçunun cezası nedir? Hukuk davalarında yalan yere yem
 
 **Yalan yere yemin suçu**, 5237 sayılı TCK'nın 275. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yalan yere yemin
+> Yalan yere yemin
 
+> Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
+> (2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
 
-
-(2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
-
-
-(3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
-
+> (3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
 
 ## Yalan Yere Yemin Suçunun Unsurları
 

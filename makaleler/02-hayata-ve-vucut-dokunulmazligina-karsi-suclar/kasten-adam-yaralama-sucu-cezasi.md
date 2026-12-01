@@ -45,24 +45,21 @@ Kasten yaralama suçu, serbest hareketli bir suç tipidir. Mağdura acı veren, 
 
 Mağdur ile fiziksel temasa girmeksizin icra edilen bazı eylemler kasten yaralama suçuna teşebbüs olarak nitelenir:
 
-Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
+> Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
 
 Bir kimseye tokat atmak **kasten yaralama suçu** oluşturur:
 
-Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
+> Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
 
 Tırnak ile mağdurun vücudunu çizmek kasten yaralama suçu teşkil eder:
 
-Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
-
+> Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
 
 Mağdurun iteklenerek vücut dokunulmazlığının ihlali kasten yaralama suçu olarak kabul edilir:
 
-Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
+> Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
 
-
-Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
-
+> Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
 
 ## Kasten Yaralama Suçu Şikayet, Zamanaşımı ve Uzlaştırma
 
@@ -82,23 +79,17 @@ Basit kasten yaralama suçu (TCK md.86/1-2) ve kasten yaralamanın ihmali davran
 
 (3) Kasten yaralama suçunun;
 
-a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
+> a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
 
+> b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
 
-b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+> c) Kişinin yerine getirdiği kamu görevi nedeniyle,
 
+> d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
 
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
+> e) Silahla,
 
-
-d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
-
-
-e) Silahla,
-
-
-f) "Canavarca hisle"
-
+> f) "Canavarca hisle"
 
 İşlenmesi halinde, şikâyet aranmaksızın, verilecek ceza yarı oranında, (f) bendi bakımından ise bir kat artırılır.
 
@@ -106,39 +97,29 @@ f) "Canavarca hisle"
 
 (1) Kasten yaralama fiili, mağdurun;
 
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
 
+> b) Konuşmasında sürekli zorluğa,
 
-b) Konuşmasında sürekli zorluğa,
+> c) Yüzünde sabit ize,
 
+> d) Yaşamını tehlikeye sokan bir duruma,
 
-c) Yüzünde sabit ize,
-
-
-d) Yaşamını tehlikeye sokan bir duruma,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde dört yıldan, üçüncü fıkraya giren hallerde altı yıldan az olamaz.
 
 (2) Kasten yaralama fiili, mağdurun;
 
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
 
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
 
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
 
+> d) Yüzünün sürekli değişikliğine,
 
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-
-d) Yüzünün sürekli değişikliğine,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, iki kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde altı yıldan, üçüncü fıkraya giren hallerde dokuz yıldan az olamaz.
 
@@ -215,7 +196,7 @@ Kasten yaralama suçunda kemik kırığı veya çıkığı meydana gelmişse 1. 
 
 Diş, bilimsel açıdan kemik olmadığından kemik kırıklarına ilişkin nitelikli hal uygulanmaz. Diş kırıkları, kasten yaralama suçunun basit tıbbi müdahale ile giderilmeyecek basit hali ile (TCK m.86/1) cezalandırılır.
 
-Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
+> Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
 
 ### Kasten Yaralama Suçu Neticesinde Ölüm Meydana Gelmesi (TCK 87/4)
 

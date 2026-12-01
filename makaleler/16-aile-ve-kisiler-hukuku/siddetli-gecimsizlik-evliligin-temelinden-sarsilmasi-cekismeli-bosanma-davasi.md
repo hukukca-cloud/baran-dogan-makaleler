@@ -93,8 +93,8 @@ Ancak, ilk iki şart gerçekleşmesine rağmen boşanma davasını açan davacı
 1. **Kusursuz eş**; diğer tarafın az da olsa kusurlu olduğunu ispatladığı takdirde, evlilik birliğinin temelinden sarsıldığı, yani şiddetli geçimsizlik olduğu kabul edilerek boşanma kararı verilir. Kusursuz eş hakkında açılan boşanma davası ise reddedilir.
 2. **Az kusurlu eş**; diğer tarafın daha fazla kusurlu olduğunu ispatlarsa şiddetli geçimsizlik nedeniyle boşanma kararı verilir.
 3. **Daha fazla kusurlu eş**; diğer eşin kendisinden az da olsa kusurlu olduğunu ispatlarsa ve diğer eş boşanmaya karşı çıkmazsa boşanma kararı verilir. Ancak, daha fazla kusurlu eşin açtığı boşanma davasının reddedilmesi, az kusurlu eş tarafından talep edildiğinde; yani az kusurlu eş boşanmak istemediğinde şu şartların da birarada gerçekleşmesi gerekir:
-  - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
-  - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
+   - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
+   - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
 4. **Eşit kusur** halinde tarafların boşanmasına karar verilir.
 5. **Tamamen kusurlu** eşin açtığı boşanma davası da reddedilir. Tamamen kusurlu eşin boşanma davasının reddedilmesinin nedeni, bir kimsenin kendi eylemine ve tamamen kendi kusuruna dayanarak bir hak elde etmesinin hukuka aykırı olmasıdır.
 

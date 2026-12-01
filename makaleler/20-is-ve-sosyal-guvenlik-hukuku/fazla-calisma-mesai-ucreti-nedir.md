@@ -58,8 +58,7 @@ Taraflar arasında sözleşme ile başkaca kararlaştırılmamışsa saat ücret
 
 **1.** Fazla çalışma ücretinin hesaplanabilmesi için öncelikle işçinin 1 saatlik normal çalışma ücretinin bulunması gerekir. İşçinin 1 saatlik normal çalışma ücreti şu şekilde hesaplanır:
 
-1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
-
+> 1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
 
 **2.** İşçinin 1 saatlik normal çalışma ücreti bulunduktan sonra, 4857 sayılı İş Kanunu'nu md.41/2 uyarınca, normal çalışma süresi 45 saatin altında olan işyerlerinde normal çalışma ücretinin %25 fazlası; normal çalışma süresi 45 saat olan işyerlerinde normal çalışma ücretinin %50 fazlası, *fazla mesai ücreti* olarak belirlenir. Örneğin, 1 saatlik normal çalışma ücreti 8 TL olan ve normal çalışma süresi haftalık 45 saat çalışılan işyerlerinde 1 saatlik mesai ücreti 12 TL olacaktır.
 

@@ -814,8 +814,7 @@ Hemen belirtmek gerekir ki, istinaf ve temyiz olağan kanun yolları olduğundan
 
 İstinaf dilekçesinde hiçbir sebep gösterilmediği taktirde, istinaf mahkemesi sadece kamu düzenini ilgilendiren konularla sınırlı bir istinaf incelemesi yapacaktır (HMK m.355).
 
-HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
-
+> HMK 342/2. maddesi istinaf dilekçesinde bulunması gereken hususları düzenlemektedir. Anılan maddenin e fıkrasına göre, istinaf yoluna başvuran taraf istinaf dilekçesinde, başvuru sebeplerini ve gerekçesini göstermek zorundadır. İstinaf yoluna başvuran vekili, istinaf dilekçesinde başvuru sebeplerini ve gerekçesini göstermemiştir. HMK 342/3. maddesi uyarınca, istinaf sebebi içermeyen dilekçeler, HMK 355. maddesine göre değerlendirilir. HMK 355. maddesi uyarınca istinaf incelemesi, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılır. Ancak, kamu düzenine aykırılık varsa, resen dikkate alınır. HMK nun 352/1 maddesi ise, "Bölge Adliye Mahkemesi Hukuk Dairesince .... başvuru sebeplerinin veya gerekçesinin hiç gösterilmediği tespit edilen dosyalar hakkında öncelikle gerekli karar verilir" hükmünü düzenlemiştir. Bu kapsamda, ilk derece mahkemesince verilen kararda kamu düzenine aykırılık bulunmadığı, istinaf dilekçesinde istinaf sebeplerinin de bulunmadığı anlaşıldığından, HMK 352. maddesi gereğince istinaf başvurusunun usulden reddine karar verilmiştir (İstanbul BAM 13 HD-Karar:2018/738).
 
 Kural olarak istinaf sebeplerinin istinaf dilekçesinde gösterilmesi gerekir. Ancak istinaf süresi içinde verilecek bir ek dilekçe ile istinaf dilekçesindeki sebeplere ek sebepler ilave edilebilir. İstinaf süresi içinde yapılan ek talepler istinaf incelemesine konu edilmek zorundadır (Y9HD-K.2022/5207)
 
@@ -1097,8 +1096,7 @@ Temyiz süresini kaçıran taraf, hükmü katılma yoluyla temyiz edebilir (HMK 
 
 asıl temyiz eden kişi  temyiz talebinden feragat eder veya talebi Yargıtay tarafından esasa girilmeden reddedilirse, katılma yolu ile başvuranın temyiz talebi de reddedilir (HMK m.348/2).
 
-Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
-
+> Temyize cevap dilekçesi ile (katılma yoluyla) temyiz usulü 1086 Sayılı HUMK. nun 433 ve 6100 Sayılı HMK. nun 348. Maddelerinde düzenlenen temyiz süresini kaçıran tarafa sınırlı olarak kararı temyiz etme imkanı sağlayan bir müessese olup, bu usule göre katılma yoluyla temyiz hakkının kullanılabilmesi için kararı temyiz eden tarafın temyizinin usulüne uygun olması gerekir. Başka bir deyişle kararın temyiz edilebilir olması ve temyizin süresinde yapılması şarttır. Yargıtay’ ın tüm Dairelerinin uygulaması bu yoldadır. Somut olayda; davacı vekili kararı normal temyiz süresi geçtikten sonra davalı vekilinin temyiz dilekçesinin tebliği üzerine katılma yoluyla temyiz etmiştir. Katılma yolu ile temyiz imkanını doğuran davalı vekilinin asıl kararı temyiz talebi Mahkemece süresinde temyiz dilekçesi verilmediğinden reddedilmiş, bu ret kararı davalı vekili tarafından temyiz edilmediğinden reddedilmiştir. Katılma yolu ile temyize dayanak olan davalının temyiz talebi süresinde yapılmadığından davacı vekilinin bu talebe dayalı katılma yolu ile temyiz talebinin değerlendirilme imkanı kalmamış, davacı vekilinin dayanağı kalmayan katılma yolu ile temyiz talebinin reddine karar vermek gerekmiştir (Y9HD-K.2015/19138).
 
 ### Temyiz Başvurusu Nasıl Yapılır?
 
@@ -1106,8 +1104,7 @@ Davasız yargılama olmaz ilkesi gereği, temyiz incelemesi yapılabilmesi için
 
 *Temyiz başvurusu*,  kararı veren İstinaf Mahkemesi'ne bir temyiz dilekçesi verilerek yapılır.
 
-25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
-
+> 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir (Y10HD-K.2017/4053).
 
 ### Temyiz Başvurusunda Gerekçe Gösterilmesi Gerekir mi?
 
@@ -1115,11 +1112,9 @@ Kural olarak temyiz dilekçesi temyiz nedenlerini ve gerekçesini içermelidir (
 
 Tarafların temyiz konusu etmediği konular kanunun açık hükmüne aykırı değilse, Yargıtay tarafından kendiliğinden inceleme konusu yapılamaz. Örneğin, maddi ve manevi tazminat davasında davalı aleyhine tazminat miktarı düşük belirlenmesine rağmen, davacı bu durumu temyiz konusu yapmadığı taktirde Yargıtay tazminat miktarını kendiliğinden bozma konusu yapamayacaktır.
 
-Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
+> Davalı-davacı kadın tarafından açılmış bir boşanma davası mevcut değildir.Bu durum karşısında kadının karşı davasında boşanma talebi olmadığı halde karşı dava yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m. 435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir (Y2HD-K.2017/15148).
 
-
-Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
-
+> Davacı erkek Türk Medeni Kanununun 166/1 maddesi uyarınca evlilik birliğinin sarsılması hukuki sebebine dayanarak boşanma isteminde bulunmuş, davalı kadın cevap dilekçesi ile erkeğin davasının reddini istemiş ve maddi ve manevi tazminat talebinde bulunmuştur. Mahkemece yapılan yargılama sonucunda kadının da boşanma davası varmış gibi tarafların boşanma davalarının kabulüne karar verilmiştir. Davalı kadın tarafından açılmış usulüne uygun bir boşanma davası mevcut değildir. Bu durum karşısında kadının davası yönünden boşanmaya karar verilmesi kanunun ağır ihlali niteliğinde olup, taraflarca temyiz edilmemiş olsa bile hükmün bozulması imkan dahilinde olduğundan (HMK m. 369/1, HUMK m.435/1), mahkemece verilen hükmün açıklanan sebeple bozulmasına karar vermek gerekmiştir. (Y2HD-K.2018/3240).
 
 ### Temyiz Edilebilecek/Edilemeyecek Kararlar Nelerdir?
 
@@ -1133,14 +1128,12 @@ Yargıtay’a temyiz başvurusu koşulları şunlardır (HMK m.362):
 - İlk derece mahkemeleri arasındaki yetki, görev, merci tayinine dair istinaf mahkemesi tarafından verilen kararlar kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 - Çekişmesiz yargı işlerine dair verilen yerel mahkeme kararlarına dair istinaf mahkemesi kararları kesin olup aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
-
+> Tevdi mahallinin belirlenmesi, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 382. maddesinin ikinci fıkrasının (d) bendinin (3.) alt bendinde sayılan hallerden olup; bu kararlara karşı 387.madde uyarınca ilgililerin istinaf kanun yoluna başvurabilmeleri öngörülmektedir. Ayrıca, HMK'nun 361. maddesinde temyiz edilebilen kararlar, 362. madedesinde ise temyiz edilemeyen kararlar duraksamaya yer bırakmayacak şekilde tek tek sayılmıştır. HMK 361. maddede, çekişmesiz yargıya ilişkin verilen kararların temyize konu edileceğine dair bir düzenlemeye yer verilmezken 362. maddenin birinci fıkrasının (ç) bendinde çekişmesiz yargı işleri hakkında verilen kararların açıkça temyiz edilemeyeceği hüküm altına alınmıştır. 6100 sayılı Yasa'ya göre de, çekişmesiz yargı işlerinden olan "tevdi mahalli belirlenmesi kararlan" hakkında bölge adliye mahkemeleri için öngörülen Kanun yolunun, yasal bir dayanak olmadan temyiz yolu şeklinde yorumlanması yasanın amacına ve müessesenin getiriliş gerekçelerine uygun bir sonuç olmayacaktır. Tevdi mahalli tayini kararına itiraz üzerine verilen ek kararın temyizi kabil olmadığından karşı taraf vekilinin temyiz dilekçesinin REDDİNE karar verilmiştir (Y8HD-Karar : 2015/12231)
 
 - Soybağına ilişkin davalar hariç olmak üzere, nüfus kayıtlarının düzeltilmesine ilişkin davalara dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılmaz.
 - İhtiyati tedbir, ihtiyati haciz gibi geçici koruma kararlarına dair istinaf mahkemesi kararları aleyhine Yargıtay’a temyiz başvurusu yapılamaz.
 
-6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
-
+> 6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir. Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE karar verilmiştir (Y10HD-K.2018/6871).
 
 ### İstinaf Yoluna Başvurmayan Temyiz Yoluna Başvurabilir mi?
 
@@ -1971,13 +1964,11 @@ Tensip zaptı, açılan davanın mahiyeti, yargılama usulü ve mahkemece alına
 
 Tensip zaptıyla bazı işlemler için kesin süre verilmesi mümkün değildir. Örneğin, tarafların tanık listesini sunması için tensip zaptıyla kesin süre verilemez:
 
-Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
-
+> Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
 
 Dava şartlarındaki eksiklik gibi bazı hallerde ise mahkemenin tensip zaptıyla kesin süre vermesi zorunluluktur. Örneğin, dava harç ve giderlerinin yatırılmadığı hallerde mahkeme tensip zaptıyla davacıya kesin süre vermelidir:
 
-Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
-
+> Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
 
 ### Tensip Zaptında Bozma İbaresi Nedir?
 
@@ -3979,18 +3970,17 @@ Hükmolunan taşınırın değeri, borsa veya ticaret odalarından, olmıyan yer
 
 **İtirazın iptali davası**, İcra İflas Kanununun (İİK) 67. maddesinde şu şekilde düzenlenmiştir:
 
-**İcra İflas Kanunu m.67**
-
-Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
-
-Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
-
-İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
-
-Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
-
-Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
-
+> **İcra İflas Kanunu m.67**
+>
+> Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.
+>
+> Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir.
+>
+> İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır.
+>
+> Birinci fıkrada yazılı itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır.
+>
+> Bu Kanunda öngörülen icra inkar tazminatı, kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır
 
 (HGK-K.2022/694)
 
@@ -4223,16 +4213,15 @@ Borçlunun takibe yaptığı itirazına karşı alacaklı tarafından itirazın 
 
 İtirazın kesin kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68'de şu şekilde düzenlenmiştir:
 
-**İtirazın kesin kaldırılması İİK Madde 68**
-
-Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
-
-Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
-
-İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
-
-İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
-
+> **İtirazın kesin kaldırılması İİK Madde 68**
+>
+> Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz.
+>
+> Borçlu itirazını varit gösterecek hiçbir belge ibraz edemezse icra mahkemesi itirazın kaldırılmasına karar verir.
+>
+> İtiraz birinci fıkrada gösterilen senet veya makbuz yahut belgeye müstenit ise itirazın kaldırılması talebi reddolunur.
+>
+> İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü hâlinde borçlu, talebin aynı nedenlerle reddi hâlinde ise alacaklı, diğer tarafın talebi üzerine **yüzde yirmiden  aşağı olmamak üzere** tazminata mahkûm edilir.   Borçlu, menfi tespit ve istirdat davası açarsa, yahut alacaklı genel mahkemede dava açarsa, hükmolunan tazminatın tahsili dava sonuna kadar tehir olunur ve dava lehine sonuçlanan taraf için, daha önce hükmedilmiş olan tazminat kalkar.
 
 (HGK-K.2022/420)
 
@@ -4246,14 +4235,13 @@ Takip konusu alacağın İİK’nın 68-68/a maddelerinde sayılan belgelerden b
 
 İtirazın geçici kaldırılması davası ve usulü, İcra İflas Kanunu (İİK) m. 68/a'da şu şekilde düzenlenmiştir:
 
-**İtirazın geçici olarak kaldırılması İİK Madde 68/a**
-
-Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
-
-Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
-
-Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
-
+> **İtirazın geçici olarak kaldırılması İİK Madde 68/a**
+>
+> Takibin dayandığı senet <u>hususi</u> olup, imza itiraz sırasında **borçlu tarafından reddedilmişse**, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir. Bu hâlde icra hâkimi iki taraftan izahat alır.
+>
+> Senet altındaki imzayı reddeden borçlu takibi yapan icra dairesinin yetki çevresi içinde ise, itirazın kaldırılması için icra mahkemesi önünde yapılacak duruşmada, mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur. İcra dairesinin yetki çevresi dışında ödeme emri tebliğ edilen borçlu, istinabe yolu ile isticvabına karar verilmesi halinde, aynı mecburiyete tabidir.
+>
+> Tatbika medar imza mevcutsa bununla, yoksa borçluya yazdıracağı yazı ve attıracağı imza ile yapılacak mükayese ve incelemelerden veya diğer delil ve karinelerden icra mahkemesi, reddedilen imzanın borçluya aidiyetine kanaat getirirse itirazın muvakkaten kaldırılmasına karar verir. Hakim lüzum görürse, oturumun bir defadan fazla talikine meydan vermiyecek surette, bilirkişi incelemesi de yaptırabilir.
 
 (Y12HD-K.2015/30388)
 
@@ -4586,20 +4574,17 @@ Tasarrufun iptali davası, İİK.’nın 277. ve devamı maddelerinde düzenlenm
 
 a) Tasarrufun iptali davası açılabilmesi için, öncelikle alacaklı ile borçlu arasında gerçek bir borç ilişkisi mevcut olmalıdır. Tasarrufun iptali davası, borçluya ve malı borçludan devralan üçüncü kişiye karşı açılacağından, bu şekilde üçüncü kişinin hukuki güvenliği korunmak istenmiştir. Davacı alacaklı ile davalı borçlu arasında doğan borç ilişkisi gerçek bir hukuki ilişkiye dayanmıyorsa buna bağlı tasarrufun iptali davası açılamaz.
 
-Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
-
+> Dava konusu temlik tasarrufunun gerçek bir borç ödemesine ilişkin olup olmadığının tespiti bakımından davalı borçlu ile dava dışı ... Yetiştirme Yurdu arasındaki yapılan 16.2.2009 tarihli ihale evraklarının tümü (sözleşme, hak ediş raporları, ödeme belgeleri, söz konusu ihale işinin alt taşeron tarafından yapılıp yapılamayacağı gibi hususlar) ilgili idareden istenerek, davalı borçlu O. davalı S. ve davalı S.’nin müdürlüğünü yaptığını belirttiği dava dışı şirketin (Ticari sicil kayıtları istenerek davalı S.’nin adı geçen şirketle bağı belirlendikten sonra) ticari defterleri üzerinde mali müşavir veya hesap uzmanı bilirkişiye inceleme yaptırılıp rapor alınması gerekir…’’ (17. HD. 11.03.2013 T. 14091/3212).
 
 b) Borçlu hakkında kati veya geçici aciz vesikasının olması gerekir; icra takibi konusu edilen alacağın borçlusu hakkında aciz vesikasının alınması gerekir. Ancak, davanın açılması aşamasında aciz vesikasına ihtiyaç yoktur. Aciz vesikası, sonradan ikame edilebilen dava şartlarındandır. Alacaklı, yani tasarrufun iptali davasında davacı kişi davanın her aşamasında, temyiz süreci de dahil olmak üzere, aciz vesikasını mahkemeye sunabilir. Davanın başında geçici aciz vesikasını sunan davacı, daha sonra kesin aciz vesikasını dosyaya ibraz etmek zorundadır. Borçlunun haczi kabil malı olmadığını gösteren haciz tutanağı da aciz vesikası yerine geçer.
 
-Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
-
+> Dosyaya kesin veya geçici aciz belgesi sunulmamıştır. Bu durumda mahkemece dava şartı olan kesin veya geçici aciz belgesi sunulmaması nedeniyle davanın reddine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu davanın kabulüne karar verilmesi doğru bulunmamıştır (Y17. H.D. Esas No:2012/2516 Karar No:2013/224 K.).
 
 c) Borçlu hakkında başlatılmış olan icra takibinin kesinleşmiş olması gerekir; hakkında icra takibi başlatılan kişi icra takibine itiraz ederse veya usulüne uygun kendisine tebligat yapılmamışsa icra takibinin kesinleşmesinden bahsedilemeyeceğinden söz konusu icra takibi üzerinden de borçlu hakkında tasarrufun iptali davası açılması mümkün değildir.
 
 d) İcra iflas Kanunu’nun 277. ve devamı maddelerine dayalı tasarrufun iptali davasının açılabilmesi için iptali talep edilen tasarrufun, icra takibi konusu edilen borcun doğum tarihinden sonra yapılması gerekir.
 
-Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
-
+> Tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davalı borçlu Rüstem için davaya konu borç, Yargıtay Hukuk Genel Kurulunun 13/10/2010 tarihli ve 2010/17-398 Esas ve 2010/497 Karar numaralı ilamında da benzer şekilde kabul edildiği üzere dava dışı banka ile imzalanan kredi sözleşmesi ile doğmuş olup bu tarihten sonraki borçlu tasarrufları için iptal davası açılması mümkündür. (HGK -K.2015/1759)
 
 ## Tasarrufun İptali Davasında Hak Düşürücü Süre
 
@@ -4609,18 +4594,15 @@ Tasarrufun iptali davalarında *zamanaşımı süresi* değil, hak düşürücü
 
 İİK 280. maddesince, borçlu tarafından alacaklıya zarar verme kastıyla yapılan tasarruflara karşı dava açma hak düşürücü süresi; tasarruf işlemin alacaklı tarafından bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hâllerde bu tarihten itibaren beş yıl içinde borçlu aleyhine iptal davası açılabilir.
 
-İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
+> İptali istenen tasarruf tarihinden itibaren beş yıllık hak düşürücü süre geçirildikten sonra İİK. mad. 277 vd. uyarınca açılan tasarrufun iptali davasının reddi gerektiği...(17. HD. 11.04.2017. T. 11746/3952)
 
-
-...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
-
+> ...TBK. mad. 19 uyarınca muvazaalı işlemin iptaline ilişkin açılan davalarda, davacının icra takip yapmasının aranmadığı ve beş yıllık hak düşürücü sürenin geçmiş olması sebebiyle İİK. mad. 284 uyarınca bu davanın reddine karar verilemeyeceği- Davacının iddiasını kanıtlaması halinde, iddianın taşınmazın aynına ilişkin olmadığı, alacağın tahsiline yönelik bulunduğu da gözetilerek, İİK. mad. 283/1, 2 kıyasen uygulanarak "iptal ve tescile gerek olmaksızın" davacının taşınmazların haciz ve satışını isteyebilmesi yönünden hüküm kurulması gerektiği...(17. HD. 11.09.2018. T. 2876/7629)
 
 ## Tasarrufun İptali Davalarında Görevli Mahkeme
 
 Tasarrufun iptali davalarına İİK.’nın 281. Maddesince genel yetkili mahkeme olan Asliye Hukuk Mahkemeleri bakar. Çokça yanılgıya düşülen bir husus ise dava konusu olan tasarrufun ticari bir ilişkiye dayalı olması durumunda davanın Asliye Ticaret Mahkemesinde açılmasıdır. Ancak dava konusu tasarrufun hukuki mahiyetine bakılmaksızın görevli mahkeme Asliye Hukuk Mahkemesidir.
 
-Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
-
+> Özellikle vurgulandığı gibi tasarrufun iptali davasında ya da somut olayda olduğu gibi TBK’nın 19. maddesi gereğince ve İİK’nın kıyasen uygulanması istemli olarak açılan davalarda alacaklı ile borçlu taraflar arasındaki ticari nitelikteki alım satım ya da banka alacağını oluşturan ticari ya da genel kredi sözleşmeleri görevin belirlenmesinde dikkate alınamayacaktır. Ne tasarrufun iptali davası, ne de TBK m. 19 gereğince İİK’nin 283. Maddesinin kıyasen uygulanması istemli muvazaa davası TTK’nın 4. maddesinde belirtilen mutlak ya da nispi ticari dava niteliğine haiz olduğundan 6100 sayılı HMK’nin 2. maddesi gereğince genel görevli Asliye Hukuk Mahkemesi’nin görev alanında kalmaktadır (YHGK-K.2016/129).
 
 ## Tasarrufun İptali Davası Yargıtay Kararları
 

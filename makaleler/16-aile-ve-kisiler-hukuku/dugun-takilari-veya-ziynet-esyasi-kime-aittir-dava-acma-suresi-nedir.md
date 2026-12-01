@@ -40,8 +40,7 @@ Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şekli
 
 Düğün takılarının aynen iadesi veya iadesi mümkün değilse bedelinin ödenmesi talebi, boşanmanın eki niteliğinde olmayan bağımsız bir taleptir. Bu nedenle, boşanma davasında ziynet eşyaları talep edildiğinde, bu taleple ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
-
+> Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
 
 ### Düğün Takıları (Ziynet Eşyası) Boşanma Halinde Mal Paylaşımına Dahil Edilir mi?
 
@@ -49,15 +48,13 @@ Düğün takıları kişisel mal olarak kabul edildiği için boşanmada mal pay
 
 Düğün takılarının evlilik içinde ortak ihtiyaçlara veya düğün masraflarına harcanması, takılarla erkeğin borcunun ödenmesi vb. gibi nedenlerle elden çıkması halinde dahi kadının boşanma halinde düğün takılarını erkek eşten talep hakkı vardır. Kadın, özgür iradesiyle düğün takılarını “iade edilememek” şartıyla erkeğe vermişse, artık takıları geri isteyemez. Ancak erkek, takıların iade edilmemek üzere kadın tarafından kendisine verildiğini ispatlamak zorundadır.
 
-Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
-
+> Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
 
 ### Islah Yoluyla Ziynet Eşyaları Talep edilebilir mi?
 
 Boşanma davası dilekçesi ile talep edilmeyen ziynet eşyaları, ıslah dilekçesi verilmek suretiyle talep edilemez. Bu durumda, ıslah yerine ziynet eşyaları için ek dava açılarak açılan davanın boşanma davası ile birleştirilmesi istenmelidir.
 
-Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
-
+> Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
 
 ### Düğün Takıları (Ziynet Eşyaları) Dava Açma/Zamanaşımı Süresi Nedir?
 

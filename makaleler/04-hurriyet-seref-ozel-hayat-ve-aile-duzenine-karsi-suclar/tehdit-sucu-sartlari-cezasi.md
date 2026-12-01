@@ -30,24 +30,23 @@ Tehdit suçunda korunan hukuki değer, kişilerin iç barışı, karar verme ve 
 
 Tehdit suçu, 5237 sayılı TCK'nın 106. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.106**
-
-1\) Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Bu suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı dokuz aydan az olamaz. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, iki aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında **iki yıldan yedi yıla kadar hapis cezasına** hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1\) Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Bu suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı dokuz aydan az olamaz. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, iki aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında **iki yıldan yedi yıla kadar hapis cezasına** hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## Tehdit Suçu Kimler Aleyhine İşlenebilir?
 
@@ -166,8 +165,7 @@ TCK'nın 106. maddesinin 2. fıkrasının (b) bendinde düzenlenen “Kişinin k
 
 Suçun birden fazla kişi tarafından birlikte işlenmesi halinde mağdur üzerinde korkuyu arttıran bir faktördür. Bu nedenle kanun, birden fazla kişiyle birlikte işlenen tehdit suçuna daha ağır ceza verilmesine gerek görmüştür. Tehdit fiilini işleyen kişi sayısının en az 2 veya daha fazla kişi olması gerekir.
 
-Maddede geçen birden fazla kişi teriminden anlaşılması gereken iki ve daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icra hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde birlikte gerçekleştirmiş olması gerekir. Birlikte ifadesiyle her ikisinin de bu olaya asli fail olarak katılması ve birlikteliğin korkutucu gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin de bizzat olay yerinde olması gerekir. (YCGK-K.2017/35).
-
+> Maddede geçen birden fazla kişi teriminden anlaşılması gereken iki ve daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icra hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde birlikte gerçekleştirmiş olması gerekir. Birlikte ifadesiyle her ikisinin de bu olaya asli fail olarak katılması ve birlikteliğin korkutucu gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin de bizzat olay yerinde olması gerekir. (YCGK-K.2017/35).
 
 TCK 106/2-c maddesinde yazılı suçun **birden fazla kişiyle** işlenmesi halinde, sanıkların daha önceden fikir ve irade birliği içinde ve birlikte tehdit kastıyla hareket etmeleri gerekmektedir. Bu durumda bir yandan mağdura yönelik tehditin yoğunluğu artarken diğer yandan mağdurun kendini savunma olanağının ortadan kalkması nedeniyle kanun koyucu tarafından nitelikli hal olarak kabul edilmiştir. Madde de geçen birden fazla kişi teriminden anlaşılması gereken iki veya daha fazla kişidir. Bu nitelikli halin uygulanması için birden fazla kişinin suçun icrai hareketlerini müşterek fail olarak sorumluluğu gerektirecek şekilde işlemiş olması
 gerekmektedir. Suçu birlikte işleme ifadesi her iki failin suça asli olarak katılmasını birlikte olmanın yarattığı korkutuculuk gücünü mağdura yansıtmış olmaları gerekir. Yüze karşı tehditte birlikteliğin gerçekleşmesi için her iki failin bizzat suç yerinde olması ve birlikte hareket etmeleri gerekmektedir (Y4CD-K.2017/990).

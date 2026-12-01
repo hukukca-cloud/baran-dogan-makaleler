@@ -24,14 +24,11 @@ Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçunu
 
 **Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçu**, 5237 sayılı TCK'nın 337. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
+> Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
 
+> Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama Suçunun Unsurları
 

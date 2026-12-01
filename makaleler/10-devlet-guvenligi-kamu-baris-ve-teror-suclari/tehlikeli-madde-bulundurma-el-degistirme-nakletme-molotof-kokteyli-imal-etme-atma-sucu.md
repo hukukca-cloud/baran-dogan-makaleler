@@ -40,8 +40,7 @@ TCK m.174'de yer alan seçimlik hareketlerden bazıları özellik arz etmektedir
 
 **Tehlikeli Madde İmal Etme:** Tehlikeli madde imal etme fiili, tehlikeli maddenin elle veya makine kullanılarak üretilmesidir. Bu bağlamda el ile molotof kokteyli hazırlamak veya bazı kimyasalları karıştırarak patlayıcı madde üretmek de "tehlikeli madde imal etme" fiili olarak kabul edilir. Fail, bir kereye mahsus olarak ürettiği patlayıcı madde nedeniyle imal etme fiilinden sorunlu tutulamaz. Fail bu fiil  yerine patlayıcı madde bulundurma veya şartları varsa patlayıcı nakletme suçu nedeniyle cezalandırlabilir.  Failin "imal etme" fiili nedeniyle cezalandırılabilmesi için imalata yönelik bir alt yapı ve sistem kurduğu ispatlanmalıdır.
 
-Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
-
+> Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
 
 **Tehlikeli Madde Nakletme:** Nakletme fiili, tehlikeli maddenin bir yerden başka bir yere taşınmasıdır. Tehlikeli maddenin taşınacağı mesafenin uzunluğunun hiçbi önemi yoktur. Örneğin, bir yerde imal edilen molotof kokteyllerinin 100 metre ilerideki bir binaya çuval içerisinde taşınması sırasında yakalanan fail, tehlikeli madde nakletme seçimlik hareketi nedeniyle cezalandırılır.
 
@@ -57,8 +56,7 @@ Tehlikeli maddeleri izinsiz olarak bulundurma, el değiştirme veya nakletme su�
 
 Tehlikeli maddeleri izinsiz bulundurma veya el değiştirme suçu, 3713 sayılı Terörle Mücadele Kanunu'nun ihlali yoluyla işlendiği takdirde infaz oranı 2/3 ve denetimli serbestlik süresi 1 yıl olarak uygulanmalıdır:
 
-Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
-
+> Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
 
 ### Suçun Şikayet Süresi ve Zamanaşımı
 

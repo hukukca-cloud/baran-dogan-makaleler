@@ -44,21 +44,17 @@ Usulüne uygun bir şekilde hakim veya mahkemece verilmiş bir tutuklama kararı
 
 Şüpheli veya sanık hakkında yakalama kararı olsa bile, bu yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespit edilmesi gerekir. Yakalama kararı, tutukluluk veya hükümlülükten kaynaklanmıyorsa, kaçan kişi hakkında hükümlü veya tutuklunun kaçması suçu nedeniyle soruşturma ve kovuşturma yapılmaz.
 
-Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
-
+> Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
 
 Ancak, Yargıtay sanığın savunmasının alınmasına yönelik mahkeme tarafından verilmiş yakalama kararına dayanılarak yakalanan kişinin gözaltındayken kaçmasını tutuklu veya hükümlünün kaçması suçu olarak değerlendirmektedir:
 
-Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
-
+> Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
 
 Gözaltına alma, daha çok soruşturma aşamasında başvurulan bir koruma tedbiridir. Gözaltına alınan kişinin kaçması halinde tutuklu veya hükümlünün kaçması suçu hükümleri uygulanamaz. Çünkü, tutuklanma ihtimali yüksek olsa bile gözaltındaki kişi hakkında henüz bir tutuklama kararı mevcut değildir.
 
-Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
+> Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
 
-
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
 
 Adli kontrol veya hastanede gözlem altında bulunan kişilerin yükümlülükleri yerine getirmemesi veya ilgili kurumdan kaçması *firar suçu* olarak nitelendirilemez.
 

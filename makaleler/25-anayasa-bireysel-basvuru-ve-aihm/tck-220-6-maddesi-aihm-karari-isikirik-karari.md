@@ -50,5 +50,8 @@ Mahkeme’nin değerlendirmesine göre, TCK’nin 314. maddesinden (örgüt üye
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/bireysel-basvuru/tck-220-6-maddesi-aihm-karari-isikirik-karari*

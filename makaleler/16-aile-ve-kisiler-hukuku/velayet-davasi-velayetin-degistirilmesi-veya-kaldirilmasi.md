@@ -141,8 +141,7 @@ Kararda aksi belirtilmedikçe, velayetin kaldırılması mevcut ve doğacak büt
 
 Mahkeme, bir çocuk hile ilgili velayet hakkının kaldırılmasına karar verirken, velayetin kaldırılması gerekmeyen diğer çocuklar hakkında da velayetin kaldırılmasına yer olmadığına karar vermelidir, aksi takdirde diğer çocuklar açısından da velayet kaldırılmış olur:
 
-Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
-
+> Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
 
 ### Ana veya Babanın Yeniden Evlenmesi Halinde Velayetin Kaldırılması
 

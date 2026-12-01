@@ -24,11 +24,9 @@ Kamuya gerekli şeylerin yokluğuna neden olma suçu cezası nedir? Kamu kurum v
 
 **Kamuya gerekli şeylerin yokluğuna neden olma suçu**, 5237 sayılı TCK'nın 238. maddesinde "Ekonomi, Sanayi ve Ticarete İlişkin Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamuya gerekli şeylerin yokluğuna neden olma suçu
+> Kamuya gerekli şeylerin yokluğuna neden olma suçu
 
-
-Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
-
+> Madde 238 - (1) Taahhüt ettiği işi yerine getirmeyerek, kamu kurum ve kuruluşları veya kamu hizmeti veya genel bir felaketin önlenmesi için zorunlu eşya veya besinlerin ortadan kalkmasına veya önemli ölçüde azalmasına neden olan kimseye bir yıldan üç yıla kadar hapis ve bin güne kadar adlî para cezası verilir.
 
 ## Kamuya Gerekli Şeylerin Yokluğuna Neden Olma Suçunun Unsurları
 

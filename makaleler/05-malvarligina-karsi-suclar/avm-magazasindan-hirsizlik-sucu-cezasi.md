@@ -28,12 +28,11 @@ Mağaza içerisinde mağazada bulunan kişilerin kişisel eşyalarının (çanta
 
 Mağazalardan hırsızlık suçunun cezası TCK 142/2-h maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.142/2-h**
-
-(2) Suçun;
-
-h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
-
+> **TCK m.142/2-h**
+>
+> (2) Suçun;
+>
+> h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
 
 Özellikle belirtelim ki, AVM ve cadde mağazalarının eklentisi mahiyetindeki depo, otopark vb. yerlerde hırsızlık suçunun işlenmesi halinde de 5237 sayılı TCK'nın 142/2-h maddesi hükümleri uygulanacaktır.
 

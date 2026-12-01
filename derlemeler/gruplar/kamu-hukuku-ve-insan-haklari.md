@@ -1766,8 +1766,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 ### Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi
 
@@ -1779,27 +1778,21 @@ Kural olarak, bir suçun karşılığı olan cezai yaptırım ile ilgili verilen
 
 Memuriyetten çıkarılma işleminin sebep unsuru sadece suç işlenmiş olması gösterilmiş ve suçun karşılığı olan ceza hakkında hükmün açıklanmasının geri bırakılması kararı verilmişse, işlem hukuka aykırı hale gelir. Memurun bağlı olduğu idarenin suç teşkil eden eylemi disiplin hukuku açısından yeniden değerlendirerek memuriyetten çıkarma kararı vermesi ile doğrudan ceza mahkemesi kararına dayanarak memuriyetten çıkarma kararı vermesi birbirinden farklı hukuki sebeplere dayalı işlemlerdir.
 
-Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
+> Davacı polis memuru iken, dolandırıcılık suçundan kesinleşmiş mahkumiyeti nedeniyle görevine son verilmiştir. Davacının uyarlama talebiyle yaptığı başvuru üzerine hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Devlet memurlarının 657 sayılı Yasanın 98/b maddesi uyarınca görevlerine son verilmesi işleminin sebep unsurunu 48. maddede sayılan ve memuriyete engel kabul edilen bir suçtan mahkumiyet ve bu mahkumiyete ilişkin kesinleşmiş bir mahkeme kararı oluşturmaktadır. Bu durumda davacının memuriyetine engel olacak nitelikte bir suçtan mahkum olduğundan söz edilemeyeceğinden, polis memuru davacı hakkındaki göreve son verme işleminin iptali istemiyle açılan davanın reddine karar verilmesi hukuka aykırıdır (D12-K.2008/4502).
 
-
-657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
-
+> 657 sayılı Yasa'nın 48/A-5, 98/b maddeleri uyarınca tesis edilecek işlemlerin tamamen ceza yargılamasının sonucuna bağlı olması ve işlem tarihinde davacı hakkında kesinleşmiş bir mahkûmiyet kararı bulunması nedeniyle dava konusu hukuka uygun olarak tesis edilmiş ise de; mahkumiyet hükmü davacının başvurusu üzerine uyarlanmış ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca davacı hakkında hükmün açıklanmasının geri bırakılması kararı verilmiştir. Hagb kararı verilmesi nedeniyle davacının memuriyet görevine son verilmesi hukuka aykırıdır (Danıştay 12. Daire - Karar: 2013/439).
 
 657 Sayılı Devlet Memurları Kanunu'nun 125. maddesinin E fıkrasının (g) bendinde; "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak" fiili, disiplin hukuku açısından devlet memurluğundan çıkarma cezasını gerektirmektedir. Özellikle vurgulayalım ki, memuriyetten çıkarılma işleminin sebep unsuru, 657 sayılı Kanunun 125/E-g maddesi olarak gösterilmişse, hükmün açıklanmasının geri bırakılması memuriyet görevine son verilmesine engel değildir. Bu maddeye dayanarak yapılan memuriyetten çıkarma işlemlerine karşı, memurun yargılandığı fiilin "memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareket" olmadığı yönünde işlem aleyhine iptal davası açılmalıdır.
 
-Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
-
+> Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetindi serbestlik süresine tabi tutulmasına; ayrı ayrı iki kez işlediği eylemlerden dolayı "nitelikli dolandırıcılık" suçundan, 1 yıl 3 ay hapis ve 700 TL adli para cezası ile 11 ay 3 gün hapis ve 160 TL adli para cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetimli serbestlik süresine tabi tutulmasına karar verilmiş ve bu karara yapılan itirazın reddi ile karar kesinleşmiştir. Bu durumda, yukarıda yer verilen Ceza Mahkemesi kararı ile davacı hakkında mahkumiyete hükmedilip hükmün açıklanmasının geri bırakılmasına karar verilmesi karşısında; İdare Mahkemesi tarafından, Türk Ceza Kanunu kapsamında suç teşkil ettiği gerekçedeki anlatımla kabul edilen eylemin sübuta erdiği şeklinde ifade kullanılmasında, masumiyet karinesi uyarınca hukuki isabet görülmemiş ise de; davacının zabıt katibi olarak görev yaptığı sırada, memurluk sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunması sebebiyle 657 sayılı Devlet Memurları Kanunu'nun 125/E-g maddesi uyarınca memurluktan çıkarma cezası ile cezalandırılmasına ve bu karar uyarınca memurlukla ilişiğinin kesilmesine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı sonucuna varıldığından, bu husus, anılan kararın bozulmasını gerektirecek nitelikte görülmemiştir (D16-K.2016/1858).
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ### Memnu Hakların İadesi Kararının Devlet Memurluğuna Etkisi
 
@@ -1807,18 +1800,15 @@ Kural olarak, suç işlenmesine bağlı hak yoksunlukları 5237 sayılı TCK m.5
 
 657 sayılı Kanun'nun 48/A-5 maddesi gereği memuriyetten çıkarılanlar, memnu hakların iadesi kararı alsalar bile memuriyete geri dönmeleri mümkün değildir:
 
-Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
+> Memnu hakların iadesi kararı, 657 sayılı Kanunun anılan 48/A-5. maddesinde sayılan yüz kızartıcı suçlar dışında kalan suçlar bakımından ve Devlet memuru olabilme koşulları yönünden ehliyetsizliği geleceğe dönük olarak ortadan kaldırmakta, ancak anılan Yasa maddesinde Devlet memuru olabilmek için yüz kızartıcı suçlardan mahkum olmamak koşulu arandığından, memnu hakların iadesi kararı, yüz kızartıcı bir suçtan dolayı mahkumiyet kararı almış kişiler yönünden Devlet memuru olabilme koşullarını sağlama bakımından bir hak doğurmamaktadır (İDDK-K.2011/1214).
 
-
-Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
-
+> Memnu hakların iadesi kararı dahi bulunsa, 5237 Sayılı Kanun'un 53/2. ve 657 Sayılı Kanun'un 48/A-5 maddelerinde yer alan hukuki düzenlemeler birlikte değerlendirildiğinde, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına alan ya da affa uğramış olsa bile bu maddede sayılan suçlardan mahkum olanların artık hiçbir şekilde memuriyete atanması mümkün değildir (D12- K.2015/3529).
 
 ### Adli Sicil (Sabıka) Kaydının Silinmesinin Memuriyete Etkisi
 
 5237 sayılı TCK karşısında özel bir kanun olan 657 sayılı Kanunun 48/A-5 maddesi ile belli suçlar açısından, bu suçlar affa uğramış olsalar bile, süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, bu maddedeki hak yoksunlukları adli sicil kaydının silinmesi yoluyla ortadan kaldırılamaz. Yani, adli sicil kaydının silinmesi, devlet memurluğundan ihraç edilen (çıkarılan) kişinin yeniden memuriyete alınmasını sağlamaz.
 
-Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
-
+> Özel bir Kanun olan 657 sayılı Kanunun 48/A-5. maddesi ile Türk Ceza Kanunu'nun aksine belli suçlar açısından bu suçlar affa uğramış olsalar bile süresiz hak yoksunluğu getirecek bir düzenleme yapıldığından, adli sicil kaydının silinmesi, yüz kızartıcı suçtan dolayı ortaya çıkan hak yoksunluğunu ortadan kaldıracak nitelikte bulunmamaktadır (İDDK-K.2011/1214)
 
 
 ## Memurluktan Çıkarılma (Atılma) Danıştay Kararları
@@ -3581,29 +3571,21 @@ AİHM’in verdiği ihlal kararlarının yerel mahkemelerce kabul edilmemesinin 
 
 Yargılamanın Yenilenmesi konusu 5271 sayılı Ceza Muhakemeleri kanunun 311. Maddesinde düzenlenmiştir.
 
-“Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
+> “Madde 311 – (1) Kesinleşen bir hükümle sonuçlanmış bir dava, aşağıda yazılı hâllerde hükümlü lehine olarak yargılamanın yenilenmesi yoluyla tekrar görülür:
 
+> a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
 
-a) Duruşmada kullanılan ve hükmü etkileyen bir belgenin sahteliği anlaşılırsa.
+> b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
 
+> c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
 
-b) Yemin verilerek dinlenmiş olan bir tanık veya bilirkişinin hükmü etkileyecek biçimde hükümlü aleyhine kasıt veya ihmal ile gerçek dışı tanıklıkta bulunduğu veya oy verdiği anlaşılırsa.
+> d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
 
+> e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
 
-c) Hükme katılmış olan hâkimlerden biri, hükümlünün neden olduğu kusur dışında, aleyhine ceza kovuşturmasını veya bir ceza ile mahkûmiyetini gerektirecek biçimde görevlerini yapmada kusur etmiş ise.
+> **f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
 
-
-d) Ceza hükmü hukuk mahkemesinin bir hükmüne dayandırılmış olup da bu hüküm kesinleşmiş diğer bir hüküm ile ortadan kaldırılmış ise.
-
-
-e) Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa.
-
-
-**f) Ceza hükmünün, İnsan Haklarını ve Ana Hürriyetleri Korumaya Dair Sözleşmenin veya eki protokollerin ihlâli suretiyle verildiğinin ve hükmün bu aykırılığa dayandığının, Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararıyla tespit edilmiş olması veya ceza hükmü aleyhine Avrupa İnsan Hakları Mahkemesine yapılan başvuru hakkında dostane çözüm ya da tek taraflı deklarasyon sonucunda düşme kararı verilmesi. Bu hâlde yargılamanın yenilenmesi, Avrupa İnsan Hakları Mahkemesi kararının kesinleştiği tarihten itibaren bir yıl içinde istenebilir.**
-
-
-(2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
-
+> (2) Birinci fıkranın (f) bendi hükümleri, 4.2.2003 tarihinde Avrupa İnsan Hakları Mahkemesinin kesinleşmiş kararları ile, 4.2.2003 tarihinden sonra Avrupa İnsan Hakları Mahkemesine yapılan başvurular üzerine verilecek kararlar hakkında uygulanır.”
 
 Bu makalede, CMK 311. Maddesinde sayılan Yargılamanın Yenilenmesini gerektiren diğer nedenler üzerinde durulmayıp, sadece 311/f fıkrasında belirtilen, Avrupa İnsan Hakları Sözleşmesinin veya eki protokollerin ihlali suretiyle verildiği tespit edilen kararlar ile dostane çözüm veya tek taraflı deklarasyon sonucunda verilen düşme kararları sonrasında yapılacak yeniden yargılama ve AYM kararları sonrasında yapılacak yeniden yargılama konusu incelenecektir.
 
@@ -3633,8 +3615,7 @@ Bilindiği üzere 12 Eylül 2012 tarihinden sonra verilen ya da kesinleşen kara
 
 6126 Sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Kanunun 50. Maddesini 2. Fıkrası şöyledir:
 
-“Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
-
+> “Tespit edilen ihlal bir mahkeme kararından kaynaklanmışsa, ihlali ve sonuçlarını ortadan kaldırmak için yeniden yargılama yapmak üzere dosya ilgili mahkemeye gönderilir. Yeniden yargılama yapılmasında hukuki yarar bulunmayan hâllerde başvurucu lehine tazminata hükmedilebilir veya genel mahkemelerde dava açılması yolu gösterilebilir. Yeniden yargılama yapmakla yükümlü mahkeme, Anayasa Mahkemesinin ihlal kararında açıkladığı ihlali ve sonuçlarını ortadan kaldıracak şekilde mümkünse dosya üzerinden karar verir.”
 
 Yasanın düzenlemesinde görüleceği üzere, Anayasa Mahkemesi bireysel başvuru sonucunda yaptığı yargılama sonucunda üç şekilde karar verebilir;
 
@@ -3711,6 +3692,9 @@ Ek 16 Numaralı Protokol’e göre, taraf devletlerin yüksek mahkemeleri, önle
 Türkiye, 16 Numaralı Ek Protokolü 20 Aralık 2013 tarihinde imzalamıştı ancak henüz onaylamadı. Bu nedenle Türkiye’deki yüksek mahkemeler için henüz böyle bir imkan bulunmuyor. Ancak, protokol Türkiye açısından da uygulanmaya başlandığında Yargıtay, Danıştay, Anayasa Mahkemesi gibi yüksek mahkemeler AİHM'den danışma görüşü isteyebilecektir.
 
 ## Footnotes
+
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
 
 
 ---
@@ -4243,15 +4227,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Düşünce ve ifade özgürlüğü**, TC Anayasasının 26/1  ve Avrupa İnsan Hakları Sözleşmesinin 10. maddesinde düzenlenmiştir. *Düşünce ve ifade özgürlüğü hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-Düşünceyi açıklama ve yayma hürriyeti
+> Düşünceyi açıklama ve yayma hürriyeti
+>
+> ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
 
-ANAYASA MADDE 26. – Herkes, düşünce ve kanaatlerini söz, yazı, resim veya başka yollarla tek başına veya toplu olarak açıklama ve yayma hakkına sahiptir. Bu hürriyet resmî makamların müdahalesi olmaksızın haber veya fikir almak ya da vermek serbestliğini de kapsar.
-
-
-AİHS m.10 İfade Özgürlüğü
-
-Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
-
+> AİHS m.10 İfade Özgürlüğü
+>
+> Herkes görüşlerini açıklama ve ifade özgürlüğüne sahiptir. Bu hak, kanaat özgürlüğü ile kamu otoritelerinin müdahalesi ve ülke sınırları söz konusu olmaksızın haber veya fikir alma ve verme özgürlüğünü de içerir.
 
 ## DÜŞÜNCE VE İFADE ÖZGÜRLÜĞÜ HAKKININ İHLALİ İLE İLGİLİ ANAYASA MAHKEMESİ KARARLARI
 
@@ -4907,6 +4889,9 @@ Mahkeme’nin değerlendirmesine göre, TCK’nin 314. maddesinden (örgüt üye
 
 ## Footnotes
 
+1. **Avukat Ramazan Demir**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Benan Molu**, İstanbul'da serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -4923,15 +4908,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Özel hayata ve aile hayatına saygı hakkı**, TC Anayasası m.20  ve Avrupa İnsan Hakları Sözleşmesinin 8. maddesinde düzenlenmiştir. *Özel hayata ve aile hayatına saygı hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-ANAYASA MADDE 20 - Özel hayatın gizliliği
+> ANAYASA MADDE 20 - Özel hayatın gizliliği
+>
+> Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
 
-Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
-
-
-AİHS m.8 - Özel ve aile hayatına saygı hakkı
-
-Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
-
+> AİHS m.8 - Özel ve aile hayatına saygı hakkı
+>
+> Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
 
 Özel hayata ve aile hayatına saygı hakkının ihlal edilmesi halinde, kimi zaman özel hayatın gizliliğini ihlal suçu da vücut bulabilir.
 

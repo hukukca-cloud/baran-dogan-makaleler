@@ -108,8 +108,7 @@ Hapis cezasının ertelenmesi, 5237 sayılı TCK'ya göre cezanın bir infaz bi�
 - Ertelenen hapis cezası, 1 yılın altında ve memuriyete engel suçlardan kaynaklanmıyorsa, devlet memurluğu statüsüne son verilemez, ancak hükmün infaz süresi boyunca, yani ertelemede kararlaştırılan denetim süresi boyunca kişi geçici olarak devlet memurluğu görevinden uzaklaştırılır.
 - Ertelenen hapis cezası, yukarıda açıkladığımız memuriyete engel suçlarlardan kaynaklanmakta ise ceza mikatarına bağlı olmaksızın memmuriyet statüsüne engel teşkil eder.
 
-657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
-
+> 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci alt bendinde geçen "Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile" ifadesi; bu alt bentde süre (bir yıl veya daha fazla süreli) yönünden belirlenen hapis cezasına veya tür (casusluk, zimmet, hırsızlık gibi) itibariyle sayılan suçlardan dolayı mahkumiyet halinde, cezanın infaz süresi veya ek süre tamamlanarak hak ve yetki yoksunluğu kalksa bile, mahkumiyet kararı kalkmadığı için Devlet memurluğuna atama hakkını kazandırmamakta, nitelik kaybı nedeniyle memuriyete son verilmesini gerektirmektedir. Mahkumiyetin ertelenmiş olması da bu durumu değiştirmemektedir. Sonuç olarak, 657 sayılı Kanunun 48 inci maddesinin A bendinin 5 inci altbendi hükmü, bu hükümde belirlenen süreli hapis cezası veya nevi sayılan suçlardan mahkumiyet halinde, Devlet memurluğuna atanma ve memuriyeti sürdürme hak ve yetkisini süresiz olarak ortadan kaldırmaktadır (Danıştay 1. Daire -K.2009/535).
 
 **b-  Hükmün Açıklanmasının Geri Bırakılması (HAGB) Memurluğa Etkisi**
 
@@ -131,14 +130,11 @@ Davacının "resmi belgede sahtecilik" suçundan üç kez 1 yıl 8 ay hapis ceza
 
 Bazı memuriyetler açısından hükmün açıklanmasının geri bırakılması kararının memuriyete etkisi ile ilgili özel düzenlemeler mevcuttur. Örneğin, Polis Meslek Yüksekokulları Giriş Yönetmeliği'nin 8. maddesinin (h) bendinde polis memurluğuna kabul için şu özel hüküm mevcuttur:
 
-5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
+> 5237 sayılı Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile, adayın kendisinin ve evli ise eşinin;
 
+> 1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
 
-1\) Kasten işlenen bir suçtan dolayı hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa dahi bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak,
-
-
-2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
-
+> 2\) Affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlardan dolayı mahkûm olmamak veya bu suçlardan dolayı devam etmekte olan bir soruşturma veya kovuşturma bulunmamak veya kovuşturması uzlaşma ile neticelenmemiş olmak.
 
 ## Hükmün Açıklanmasının Geri Bırakılması ve Cezanın Ertelenmesinin Ortak Yönleri
 

@@ -24,11 +24,9 @@ TCK 195'te yer alan bulaşıcı hastalıklara ilişkin tedbirlere aykırı davra
 
 **Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma suçu**, 5237 sayılı TCK'nın 195. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
+> Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
 
-
-Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Bulaşıcı Hastalıklara İlişkin Tedbirlere Aykırı Davranma Suçunun Unsurları
 

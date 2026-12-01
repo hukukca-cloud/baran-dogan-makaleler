@@ -6,8 +6,8 @@ ust_grup: "Ceza ve Ceza Muhakemesi Hukuku"
 site_kategorisi: ceza-hukuku
 kaynak_url: https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir
 yayim_tarihi: 2016-12-13
-son_guncelleme: 2024-01-10
-anilan_maddeler: ["TCK 54", "CMK 256", "TCK 55", "TCK 54/3", "TCK 54/2", "TCK 60/2", "TCK 54/1", "CMK 259", "TCK 70", "TCK 54/4"]
+son_guncelleme: 2026-11-30
+anilan_maddeler: ["TCK 54", "CMK 256", "TCK 55", "TCK 54/1", "TCK 54/3", "TCK 54/2", "TCK 54/4", "TCK 60/2", "CMK 259", "TCK 70"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
 
@@ -120,6 +120,10 @@ Suç konusu olmayan eşyanın müsaderesi: Suç konusu olmayıp sadece müsadere
 Müsadere yargılaması dava zamanaşımı itibariyle genel hükümlere tabidir. Ancak, müsadere kararı verildikten sonra bu kararın uygulanabilmesi için TCK’da ayrı bir müsadere kararının infazına dair bir zamanaşımı süresi söz konusudur. Mahkeme tarafından müsadere kararı alındıktan sonra, bu kararın kesinleşmesinden itibaren 20 yıl içinde infaz edilmesi gerekir. Aksi takdirde kararın infaz kabiliyeti kalmaz.
 
 İster eşya müsaderesi olsun ister kazanç müsaderesi olsun müsadere hukuki niteliği itibariyle bir güvenlik tedbiri türüdür. Bu nedenle müsadere hükümleri uygulamasında kazanılmış hak kuralları uygulanmaz.
+
+### Sanığın Ölümü Halinde Müsadere
+
+Sanığın ölümü, niteliği itibarıyla müsadereye tabi olan, yani üretilmesi, bulundurulması, kullanılması, taşınması ve ticareti suç teşkil eden eşya (TCK madde 54/4) ve maddi menfaatler hakkında davaya devam olunarak müsadere kararı verilmesine engel olmaz. Fakat sanığın ölümünden sonra suç ile ilgili eşyanın (TCK madde 54/1-2) müsaderesine karar verilemez (Ceza Genel Kurulu 2024/505 E. , 2026/469 K.).
 
 
 ## Müsadere Yargıtay Kararları
@@ -241,6 +245,12 @@ Suçun işlenmesinde kullanılan nakil aracının haricen sanığa ait olduğu a
 Yerel Mahkemece bozma ilamına uyulduktan sonra sanığın sabit bulunan eyleminden ilk hükümdeki gibi mahkûmiyetine, suçta kullanılan nakil aracının ise iadesine karar verildiği, anılan hükmün de sanık ve katılan ... İdaresi tarafından temyiz edilmesi üzerine Özel Dairece sanığın temyizine yönelik yapılan inceleme ile hükmün sonradan yürürlüğe giren lehe yasal düzenlemeler nedeniyle sair yönleri incelenmeksizin bozulmasına; katılan ... İdaresi adına Hazine vekilinin temyizine yönelik nakil aracının iadesi kararıyla sınırlı olarak yapılan incelemede ise hükmün onanmasına karar verildiği anlaşılan olayda;
 
 5237 sayılı TCK'da yaptırımların "ceza" ve "güvenlik tedbirleri" adı altında ayrı ayrı düzenlenmesi, TCK'nın 54. maddesinde hüküm altına alınan eşya müsaderesinin bir güvenlik tedbiri olarak öngörülmesi, 5271 sayılı CMK'nın 223. maddesinin 1. fıkrasında güvenlik tedbirine ilişkin kararların hüküm olduğunun belirtilmesi, 1412 sayılı CMUK\`nın 5320 sayılı Kanun'un 8. maddesi gereğince karar tarihi itibarıyla uygulanması gereken 305. maddesinin 1. fıkrası uyarınca ceza mahkemelerinden verilen ve hüküm niteliğinde olan güvenlik tedbirleri hakkında temyiz kanun yolunun açık olması karşısında, iyi niyetli üçüncü kişi konumundaki araç malikine ait olup bir suçun işlenmesinde kullanılan aracın, suçun işlenmesine tahsis edilen ya da suçtan meydana gelen bir eşya olmadığı gibi üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan bir eşya olmaması ve aracın iadesine ilişkin hükmün katılan vekili tarafından ayrıca temyize konu edilmesi hususları birlikte değerlendirildiğinde, ... plaka sayılı aracın iadesine ilişkin hükmün, mahkûmiyet hükmünden bağımsız bir hüküm olduğunun, temyize konu edilmesi nedeniyle de mahkûmiyet hükmünden ayrı olarak incelenebileceğinin, aksi düşüncenin **mahkûmiyet ve müsaderenin bağımsız birer hüküm** oldukları kuralına aykırılık teşkil edeceğinin kabulünde zorunluluk bulunmaktadır (Yargıtay Ceza Genel Kurulu - Esas : 2021/79, Karar : 2021/397)
+
+### Paranın Ticari Kaynağının Belirlenememiş Olması Tek Başına Müsadere İçin Yeterli Değildir
+
+Sanığın şirketlerinin ve kişisel mal varlığının örgüt faaliyetlerine özgülenmiş olup olmadığı yönünde net bir sonuca ulaşılamamakla birlikte yasal ekonomik faaliyetler sonucunda elde edildiğine ilişkin tespit bulunmayan kaynağı belirsiz nakit varlıklar olarak belirlenen, raporun yazım tarihi itibarıyla nemalandırılmış toplam 2.683.699,35 TL, 192.720,01 Amerikan Doları ve 296.444,50 Euro'nun 31.12.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte TCK'nın 55/2. maddesi uyarınca müsaderesine karar verildiği anlaşılan dosyada;
+
+Suçla ya da örgütle irtibatı somut delillerle kanıtlanmadıkça bir mal varlığının ticari kaynağının belirlenememiş olmasının tek başına müsaderesi için yeterli olmayacağı gözetilmek suretiyle, ikame değer müsaderesine konu paranın, suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddi menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan ekonomik kazanç kapsamında olup olmadığına ilişkin maddi gerçeğin kuşkuya yer bırakmayacak şekilde ortaya konmasını teminen; etkin pişmanlık beyanlarının bu bağlamda da değerlendirilmesi, kovuşturma aşamasında gelen 11.01.2019 tarih ve 2019-ASİR/VM-B-239/2 sayılı rapor ve ekleri ile varsa eksik belgeler de temin edildikten, gerekirse vergi incelemesi de yaptırıldıktan sonra konunun uzmanlarından oluşturulacak bilirkişi heyetinden yeniden ayrıntılı, gerekçeli ve denetime elverişli bir heyet raporu hazırlattırılarak hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yerinde olmayan gerekçeyle yazılı şekilde hüküm kurulması hukuka aykırıdır. Bu itibarla Yargıtay Cumhuriyet Başsavcılığı itirazının her iki sebepten dolayı kabulüne karar verilmelidir (Ceza Genel Kurulu 2022/617 E. , 2026/524 K.).
 
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir*

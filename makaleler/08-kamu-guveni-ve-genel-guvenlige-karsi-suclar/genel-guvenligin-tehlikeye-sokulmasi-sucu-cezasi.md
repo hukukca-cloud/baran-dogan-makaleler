@@ -45,8 +45,7 @@ Maddede somut tehlike objektif cezalandırma şartı olarak kabul edilmiştir. Y
 
 Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halinde genel güvenliği kasten tehlikeye sokma suçu oluşmaz:
 
-5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
-
+> 5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
 
 **Soyut tehlike suçu niteliğinde genel güvenliği kasten tehlikeye düşürme (TCK m.170/2):** Soyut tehlike suçları, fiiilin cezalandırılabilmesi için somut bir tehlikenin varlığının aranmadığı, kanundaki hareketin yapılmasının yeterli görüldüğü suçlardır. Bu fıkradaki suçun cezalandırılabilmesi için, kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlike yaratması şart değildir. TCK m.170/2'ye göre soyut tehlike yaratarak genel güvenliği kasten tehlikeye düşürme suçu şu şekilde oluşur:
 
@@ -60,10 +59,9 @@ Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halin
 
 **Molotof Kokteyli Atma (Patlayıcı Madde Kullanma):** Molotof kokteyli, benzin, fitil ve şişe kullanılarak herkes tarafından yapılabilecek patlayıcı bir maddedir. Herhangi bir yere molotof kokteyli atılması halinde, yangın meydana geldği takdirde, fail TCK m.170/1-c maddesi, yangın meydana gelmediği takdirde TCK m.170/2 gereği tehlike hali nedeniyle cezalandırılmalıdır.
 
-...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
-
-26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
-
+> ...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
+>
+> 26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
 
 ### Genel Güvenliği Tehlikeye Sokma ile Diğer Suçlar Arasında İçtima
 
@@ -73,8 +71,7 @@ Genel güvenliği tehlikeye düşürme suçu ile başka suçlar arasındaki bağ
 
 - Maçtan çıktıktan sonra silahla havaya ateş etme halinde genel güvenliği kasten tehlikeye sokma suçu (TCK m.170/1); "çık ulan öldüreceğim seni" diyerek bir kimsenin evinin önünde havaya ateş etme halinde ise, genel güvenliği kasten tehlikeye sokma suçuyla birlikte aynı zamanda silahla tehdit suçu oluşur. Tek fiil ile birden fazla suç meydana geldiğinden ve silahla tehdit suçunun cezası daha ağır olduğu için, fail, sadece silahla tehdit suçu nedeniyle cezalandırılır.
 
-Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
-
+> Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
 
 - Bir kimseyi silahla yaralamak istemesine rağmen, yaralama fiili teşebbüs aşamasında kalsa bile fail, kasten yaralamaya teşebbüs suçu nedeniyle cezalandırılır. Çünkü, genel güvenliği kasten tehlikeye düşürme tehlike suçunun cezası, kasten yaralamaya teşebbüs suçundan daha azdır.
 - Eşine kızıp evi yakan kişi, TCK m.170/1'deki genel güvenliği kasten tehlikeye sokma suçu nedeniyle değil, daha fazla cezayı gerektirem kasten mala zarar verme suçu nedeniyle (TCK m.152/2-a) cezalandırılmalıdır.

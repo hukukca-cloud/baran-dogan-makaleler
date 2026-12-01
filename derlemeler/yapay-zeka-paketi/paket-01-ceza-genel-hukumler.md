@@ -99,16 +99,15 @@ Hükmedilecek adli para cezasının miktarı işlenen suçun kanunda belirlenen 
 
 Bir suçun karşılığı olarak ne kadar adli para cezasına hükmedileceği her suça ilişkin kanun maddesinde ayrı ayrı düzenlenmiştir. Ancak adli para cezasına ilişkin genel hükümler 5237 sayılı TCK'nın 52. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.52**
-
-(1) Adli para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.
-
-(2) En az yüz ve en fazla beşyüz Türk Lirası olan bir gün karşılığı adli para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir.
-
-(3) Kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir.
-
-(4) Hakim, ekonomik ve şahsi hallerini göz önünde bulundurarak, kişiye adlî para cezasını ödemesi için hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verebilir. Taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz. Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceği belirtilir.
-
+> **TCK m.52**
+>
+> (1) Adli para cezası, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yediyüzotuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan meblağın hükümlü tarafından Devlet Hazinesine ödenmesinden ibarettir.
+>
+> (2) En az yüz ve en fazla beşyüz Türk Lirası olan bir gün karşılığı adli para cezasının miktarı, kişinin ekonomik ve diğer şahsi halleri göz önünde bulundurularak takdir edilir.
+>
+> (3) Kararda, adli para cezasının belirlenmesinde esas alınan tam gün sayısı ile bir gün karşılığı olarak takdir edilen miktar ayrı ayrı gösterilir.
+>
+> (4) Hakim, ekonomik ve şahsi hallerini göz önünde bulundurarak, kişiye adlî para cezasını ödemesi için hükmün kesinleşme tarihinden itibaren bir yıldan fazla olmamak üzere mehil verebileceği gibi, bu cezanın belirli taksitler halinde ödenmesine de karar verebilir. Taksit süresi iki yılı geçemez ve taksit miktarı dörtten az olamaz. Kararda, taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceği belirtilir.
 
 ## Kaç Çeşit Adli Para Cezası Vardır?
 
@@ -1183,22 +1182,21 @@ Belli hakları kullanmaktan yoksun bırakılma tedbirine üç farklı şekilde h
 
 Mahkumiyetin kanuni/zorunlu sonucu olan belli hakları kullanmaktan yoksun bırakılma tedbiri TCK'nın 53. maddesinin 1. fıkrasında düzenlenmiştir:
 
-**TCK m.53/1**
-
-TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
-
-a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
-
-b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
-
-c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
-
-d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
-
-e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
-
-Yoksun bırakılır.
-
+> **TCK m.53/1**
+>
+> TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
+>
+> a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
+>
+> b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
+>
+> c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
+>
+> d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
+>
+> e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
+>
+> Yoksun bırakılır.
 
 Kasten işlenen suçlarda hapis cezası mahkumiyetinin kanuni sonucu olarak bazı hakların kullanılması kendiliğinden yasaklanmış olur. Mahkemenin bir takdir hakkı yoktur, tedbir ceza mahkumiyetinin zorunlu bir sonucu olarak ortaya çıkmaktadır. 5237 sayılı TCK'da güvenlik tedbiri olarak mahkumiyetin doğal sonucu olarak düzenlenen belli hakları kullanmaktan yoksun bırakılma tedbirleri, kararda gösterilmemiş olsa bile hükümlü açısından kazanılmış hakka konu olamazlar, başka bir anlatımla aleyhe bozma yasağı kapsamında değerlendirilemezler (YCGK-K.2016/24). TCK m.51/1'deki güvenlik tedbirlerine mahkemece hükmedilmemiş olsa bile, kararın infazı aşamasında bu tedbirlere hükmedilmiş gibi infaz uygulaması yapılarak sanık hakkında bu tedbirler uygulanır.
 
@@ -1220,10 +1218,9 @@ Hükümlünün koşullu salıverilmesi, hapis cezasının ertelenmesi veya denet
 
 Cezasını cezaevinin dışında infaz eden hükümlünün, TCK 53/1-e maddesi gereği bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etme yasağının uygulanmamasına karar verilebilir.
 
-**TCK m.53/3**
-
-TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
-
+> **TCK m.53/3**
+>
+> TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
 
 Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhalefet edilmek sureti ile, 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılmasının uygulanamayacağı göz ardı edilerek koşullu tahliye tarihine kadar 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılması, bozma nedenidir (Y15CD-K.2020/3945).
 
@@ -1231,30 +1228,25 @@ Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhale
 
 Kanunun kendisine tanıdığı bazı hak ve yetkileri kötüye kullanarak suç işleyen kişi, bu hak veya yetkileri kullanmaktan yasaklanmasına karar verilir. TCK m.53/5'te yer alan düzenleme şu şekildedir:
 
-**TCK m.53/5**
-
-TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
-
+> **TCK m.53/5**
+>
+> TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
 
 Bu fıkranın uygulanabilmesi için TCK m.53/1'de yer alan hak veya yetkilerden birinin kötüye kullanılması suretiyle suçun işlenmesi gerekir. Örneğin, bir avukatın avukatlık yetkisini kötüye kullanması, muhasebecilik, mali müşavirlik, noterlik, mimarlık, mühendislik vb. mesleklerinin veya velayet, vesayet, kayyımlık gibi yetkilerin kötüye kullanılması suretiyle suç işlenmesi halinde, suç işleyen kişinin belli bir süreyle bu meslek veya statülere dair hak veya yetkileri kullanması yasaklanır.
 
-TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
-
+> TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
 
 Bazı hak ve yetkilerin kötüye kullanılması nedeniyle belli hakları kullanmaktan yasaklılık, cezanın infazından sonra, yani bihakkın tahliye tarihinden sonra başlar. Örneğin, mühendislik yetkisini kötüye kullanmak suretiyle resmi evrakta sahtecilik veya özel evrakta sahtecilik suçu nedeniyle hakkında 2 yıl hapis cezası ve TCK m.53/5 gereği 1 yıl mühendislik yapma hakkı yasaklanan kişinin cezasının infazına 01.01.2018 tarihinden başlandığında bihakkın tahliye tarihi 01.01.2020 yılı olacaktır. Bu kişinin mühendislik yetkisini kullanma hakkına getirilen kısıtlama da 01.01.2020 tarihinden itibaren başlayacaktır. Hapis cezasının ertelenmesi halinde, mahkemenin hükmettiği denetim süresi bittikten sonra, belli hakları kullanmaktan yoksun bırakma tedbirinin uygulanması söz konusu olacaktır.
 
 TCK m.53/5 fıkrasındaki yasaklılık halleri hem hapis cezası hem de adli para cezasına hükmedilmesi halinde uygulanır. Ancak, ister hapis cezası isterse adli para cezasına hükmedilsin, suçun kasten işlenen suçlardan olması şarttır.
 
-Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
-
+> Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
 
 Kısa veya uzun süreli hapis cezası ertelense dahi, TCK m.53/1'deki hak ve yetkiler kötüye kullanılmak suretiyle işlenen suçlar nedeniyle TCK m.53/5 gereği yasaklılık kararı verilmelidir.
 
-Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
+> Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
 
-
-Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
-
+> Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
 
 Hakim, hükmettiği hapis veya adli para cezasının yarısından bir katına kadar hak ve yetkinin kullanılmasının yasaklanması konusunda takdir hakkına sahiptir. Yani, hakimin takdir hakkı sadece kanunda belirlenen aralıklarda süreyi belirleme konusundadır.
 
@@ -1264,8 +1256,7 @@ Adli para cezasına hükmedildiğinde yasaklılık süresi, hükümde gösterile
 
 Bazı şartların gerçekleşmesi halinde mahkemenin **takdir hakkını** kullanarak sanık hakkında belli hakları kullanmaktan yoksun bırakma kararı vermesi mümkündür (TCK m.53/6).
 
-TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
-
+> TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
 
 Mahkeme takdir hakkını kullanarak iki şekilde belli hakları kullanmaktan yasaklama kararı verebilir:
 
@@ -1276,8 +1267,7 @@ Her iki yasaklama da ancak taksir veya bilinçli taksirle işlenen suçlar açı
 
 Taksirle veya bilinçli taksirle işlenen suç neticesinde adli para cezası veya hapis cezası verilmesi veya hapis cezasının ertelenmesinin bir önemi yoktur. Tüm bu hallerde, mahkeme, takdir hakkını kullanarak sanığı belli hakları kullanmaktan yasaklayabilir:
 
-Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
-
+> Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
 
 TCK m.53/6'da kastedilen meslek veya sanat, bir kamu kurumunun veya kamu kurumu mahiyetindeki meslek kuruluşunun iznine tabi bir meslek veya sanat olması olabileceği gibi serbest piyasa içinde icra edilen herhangi bir meslek veya sanat da olabilir. Ancak, bir meslek veya sanatın icrasının yasaklanabilmesi için, o meslek veya sanatın bir izne veya ruhsata tabi olarak icra edilmesi şarttır. Örneğin, bir doktorun ameliyat sırasında yaptığı yanlış uygulama yüzünden bir kişi vefat ederse, taksirle öldürme suçu işlenmiş olur. Taksirle ölüme neden olma suçu ile doktorluk mesleğinin ifası arasında illiyet bağı olduğundan, mahkeme, takdir hakkını kullanarak suçu işleyen kişiyi 3 aydan 3 yıla kadar bu mesleği yapmaktan yasaklayabilir.
 
@@ -1440,14 +1430,13 @@ Sadece orman suçları için genel ve özel af çıkarılamaz. Ormanları yakmak
 
 Genel af ve özel af, 5237 sayılı Türk Ceza Kanununun (TCK) 65. maddesinde şu şekilde düzenlenmiştir :
 
-**TCK m.65**
-
-(1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
-
-(2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
-
-(3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
-
+> **TCK m.65**
+>
+> (1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
+>
+> (2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
+>
+> (3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
 
 ## Genel Af ile Özel Af Arasındaki Fark Nedir?
 
@@ -1870,7 +1859,7 @@ Bir karar veya hükme ilişkin kanun yolunun belirlenmesi sırasında öncelikle
 
 ## Ceza Hukukunda Müsadere
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir (son güncelleme: 2024-01-10)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/musadere-nedir (son güncelleme: 2026-11-30)*
 
 Müsadere Nedir? Eşya Müsaderesi Şartları, Kazanç Müsaderesi Şartları, Para Müsaderesi, Mal Müsaderesi, Orman Kanunu Müsadere Koşulları, Kaçakçılıkla Mücadele Kanunu Müsadere Kararı, Müsadere Zamanaşımı
 
@@ -1975,6 +1964,10 @@ Suç konusu olmayan eşyanın müsaderesi: Suç konusu olmayıp sadece müsadere
 Müsadere yargılaması dava zamanaşımı itibariyle genel hükümlere tabidir. Ancak, müsadere kararı verildikten sonra bu kararın uygulanabilmesi için TCK’da ayrı bir müsadere kararının infazına dair bir zamanaşımı süresi söz konusudur. Mahkeme tarafından müsadere kararı alındıktan sonra, bu kararın kesinleşmesinden itibaren 20 yıl içinde infaz edilmesi gerekir. Aksi takdirde kararın infaz kabiliyeti kalmaz.
 
 İster eşya müsaderesi olsun ister kazanç müsaderesi olsun müsadere hukuki niteliği itibariyle bir güvenlik tedbiri türüdür. Bu nedenle müsadere hükümleri uygulamasında kazanılmış hak kuralları uygulanmaz.
+
+### Sanığın Ölümü Halinde Müsadere
+
+Sanığın ölümü, niteliği itibarıyla müsadereye tabi olan, yani üretilmesi, bulundurulması, kullanılması, taşınması ve ticareti suç teşkil eden eşya (TCK madde 54/4) ve maddi menfaatler hakkında davaya devam olunarak müsadere kararı verilmesine engel olmaz. Fakat sanığın ölümünden sonra suç ile ilgili eşyanın (TCK madde 54/1-2) müsaderesine karar verilemez (Ceza Genel Kurulu 2024/505 E. , 2026/469 K.).
 
 
 ## Müsadere Yargıtay Kararları
@@ -2096,6 +2089,12 @@ Suçun işlenmesinde kullanılan nakil aracının haricen sanığa ait olduğu a
 Yerel Mahkemece bozma ilamına uyulduktan sonra sanığın sabit bulunan eyleminden ilk hükümdeki gibi mahkûmiyetine, suçta kullanılan nakil aracının ise iadesine karar verildiği, anılan hükmün de sanık ve katılan ... İdaresi tarafından temyiz edilmesi üzerine Özel Dairece sanığın temyizine yönelik yapılan inceleme ile hükmün sonradan yürürlüğe giren lehe yasal düzenlemeler nedeniyle sair yönleri incelenmeksizin bozulmasına; katılan ... İdaresi adına Hazine vekilinin temyizine yönelik nakil aracının iadesi kararıyla sınırlı olarak yapılan incelemede ise hükmün onanmasına karar verildiği anlaşılan olayda;
 
 5237 sayılı TCK'da yaptırımların "ceza" ve "güvenlik tedbirleri" adı altında ayrı ayrı düzenlenmesi, TCK'nın 54. maddesinde hüküm altına alınan eşya müsaderesinin bir güvenlik tedbiri olarak öngörülmesi, 5271 sayılı CMK'nın 223. maddesinin 1. fıkrasında güvenlik tedbirine ilişkin kararların hüküm olduğunun belirtilmesi, 1412 sayılı CMUK\`nın 5320 sayılı Kanun'un 8. maddesi gereğince karar tarihi itibarıyla uygulanması gereken 305. maddesinin 1. fıkrası uyarınca ceza mahkemelerinden verilen ve hüküm niteliğinde olan güvenlik tedbirleri hakkında temyiz kanun yolunun açık olması karşısında, iyi niyetli üçüncü kişi konumundaki araç malikine ait olup bir suçun işlenmesinde kullanılan aracın, suçun işlenmesine tahsis edilen ya da suçtan meydana gelen bir eşya olmadığı gibi üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan bir eşya olmaması ve aracın iadesine ilişkin hükmün katılan vekili tarafından ayrıca temyize konu edilmesi hususları birlikte değerlendirildiğinde, ... plaka sayılı aracın iadesine ilişkin hükmün, mahkûmiyet hükmünden bağımsız bir hüküm olduğunun, temyize konu edilmesi nedeniyle de mahkûmiyet hükmünden ayrı olarak incelenebileceğinin, aksi düşüncenin **mahkûmiyet ve müsaderenin bağımsız birer hüküm** oldukları kuralına aykırılık teşkil edeceğinin kabulünde zorunluluk bulunmaktadır (Yargıtay Ceza Genel Kurulu - Esas : 2021/79, Karar : 2021/397)
+
+### Paranın Ticari Kaynağının Belirlenememiş Olması Tek Başına Müsadere İçin Yeterli Değildir
+
+Sanığın şirketlerinin ve kişisel mal varlığının örgüt faaliyetlerine özgülenmiş olup olmadığı yönünde net bir sonuca ulaşılamamakla birlikte yasal ekonomik faaliyetler sonucunda elde edildiğine ilişkin tespit bulunmayan kaynağı belirsiz nakit varlıklar olarak belirlenen, raporun yazım tarihi itibarıyla nemalandırılmış toplam 2.683.699,35 TL, 192.720,01 Amerikan Doları ve 296.444,50 Euro'nun 31.12.2018 tarihinden itibaren işleyecek yasal faiziyle birlikte TCK'nın 55/2. maddesi uyarınca müsaderesine karar verildiği anlaşılan dosyada;
+
+Suçla ya da örgütle irtibatı somut delillerle kanıtlanmadıkça bir mal varlığının ticari kaynağının belirlenememiş olmasının tek başına müsaderesi için yeterli olmayacağı gözetilmek suretiyle, ikame değer müsaderesine konu paranın, suçun işlenmesi ile elde edilen veya suçun konusunu oluşturan ya da suçun işlenmesi için sağlanan maddi menfaatler ile bunların değerlendirilmesi veya dönüştürülmesi sonucu ortaya çıkan ekonomik kazanç kapsamında olup olmadığına ilişkin maddi gerçeğin kuşkuya yer bırakmayacak şekilde ortaya konmasını teminen; etkin pişmanlık beyanlarının bu bağlamda da değerlendirilmesi, kovuşturma aşamasında gelen 11.01.2019 tarih ve 2019-ASİR/VM-B-239/2 sayılı rapor ve ekleri ile varsa eksik belgeler de temin edildikten, gerekirse vergi incelemesi de yaptırıldıktan sonra konunun uzmanlarından oluşturulacak bilirkişi heyetinden yeniden ayrıntılı, gerekçeli ve denetime elverişli bir heyet raporu hazırlattırılarak hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ve yerinde olmayan gerekçeyle yazılı şekilde hüküm kurulması hukuka aykırıdır. Bu itibarla Yargıtay Cumhuriyet Başsavcılığı itirazının her iki sebepten dolayı kabulüne karar verilmelidir (Ceza Genel Kurulu 2022/617 E. , 2026/524 K.).
 
 
 ---
@@ -2308,10 +2307,9 @@ Meşru savunma ceza sorumluluğunu ortadan kaldıran bir nedendir. Hukuka uygunl
 
 Meşru savunma (meşru müdafaa), 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.25/1 - Meşru Savunma
-
-(1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.25/1 - Meşru Savunma
+>
+> (1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **2- Hukuka Uygunluk Nedeni Olarak Kanunun Hükmünü Yerine Getirme**
 
@@ -2319,10 +2317,9 @@ Kanun hükmünü yerine getirme, diğer bir deyişle görevi yerine getirme, cez
 
 Kanun hükmünü yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.24/1 - Kanun Hükmünü Yerine Getirme
-
-(1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
-
+> TCK m.24/1 - Kanun Hükmünü Yerine Getirme
+>
+> (1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
 
 **3- Hukuka Uygunluk Nedeni Olarak Hakkın Kullanılması**
 
@@ -2330,10 +2327,9 @@ Hakkın kullanılması, ceza sorumluluğunu ortadan kaldıran bir hukuka uygunlu
 
 Hakkın kullanılması, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/1 - Hakkın Kullanılması
-
-(1) Hakkını kullanan kimseye ceza verilmez.
-
+> TCK m.26/1 - Hakkın Kullanılması
+>
+> (1) Hakkını kullanan kimseye ceza verilmez.
 
 **4- Hukuka Uygunluk Nedeni Olarak İlgilinin Rızası**
 
@@ -2341,10 +2337,9 @@ TCK m.26/1 - Hakkın Kullanılması
 
 İlgilinin rızası, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/2 - İlgilinin Rızası
-
-(2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
-
+> TCK m.26/2 - İlgilinin Rızası
+>
+> (2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
 
 **5- Kusurluluğu Azaltan Bir Neden Olarak Haksız Tahrik**
 
@@ -2352,10 +2347,9 @@ Haksız tahrik, ceza sorumluluğunu azaltan bir nedendir. Haksız tahrik, failin
 
 Haksız tahrik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.29 - Haksız Tahrik
-
-Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
-
+> TCK m.29 - Haksız Tahrik
+>
+> Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
 
 Haksız tahrikin ceza sorumluluğunu azaltan bir neden olarak unsurları Yargıtay uygulamasında şu şekildedir (CGK-K.2023/109):
 
@@ -2385,14 +2379,13 @@ Hukuka aykırı ancak bağlayıcı olan amirin emrini ifa etmek kusurluluğu ort
 
 Amirin emrini yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
-
-(2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
-
-(3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
-
-(4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
-
+> TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
+>
+> (2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
+>
+> (3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
+>
+> (4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
 
 **7- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Zorunluluk Hali**
 
@@ -2400,10 +2393,9 @@ Zorunluluk hali, kusurluluğu ortadan kaldırdığından ceza sorumluluğunu da 
 
 Zorunluluk hali, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.25/2 - Zorunluluk Hali
-
-(2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.TCK m.25/2 - Zorunluluk Hali
+>
+> (2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **8- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Cebir ve Şiddet, Korkutma ve Tehdit**
 
@@ -2411,10 +2403,9 @@ Cebir ve şiddet, korkutma ve tehdit, kusurluluğu ortadan kaldırdığından fa
 
 Cebir ve şiddet, korkutma ve tehdit, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
-
-Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
-
+> TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
+>
+> Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
 
 **9- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Kusurluluğu Etkileyen Sebeplerde Hata**
 
@@ -2422,10 +2413,9 @@ Kusurluluğu etkileyen sebeplerde hata, bazı hallerde kusurluluğu azaltarak ce
 
 Kusurluluğu etkileyen sebeplerde hata, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **10- Ceza Sorumluluğunu Azaltan veya Ortadan Kaldıran Nedenlerde Hata**
 
@@ -2433,10 +2423,9 @@ Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, bazı ha
 
 Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **11- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -2444,10 +2433,9 @@ TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **12- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -2455,10 +2443,9 @@ TCK m.30/4 - Kaçınılmaz Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **13- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Yaş Küçüklüğü**
 
@@ -2466,14 +2453,13 @@ Yaş küçüklüğü, failin içinde bulunduğu yaş grubuna göre kusurluluğu 
 
 Yaş küçüklüğü, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.31- Yaş Küçüklüğü
-
-(1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
-
-(2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
-
-(3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
-
+> TCK m.31- Yaş Küçüklüğü
+>
+> (1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
+>
+> (2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
+>
+> (3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
 
 **14- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Akıl Hastalığı**
 
@@ -2481,10 +2467,9 @@ Akıl hastalığı, türüne ve derecesine göre kusurluluğu azalttığı halle
 
 Akıl hastalığı, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.32 - Akıl Hastalığı
-
-(1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
-
+> TCK m.32 - Akıl Hastalığı
+>
+> (1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
 
 **15- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Sağır ve Dilsizlik**
 
@@ -2492,10 +2477,9 @@ Sağır ve dilsizlik, kusurluluğu azalttığı hallerde ceza indirimi, kusurlul
 
 Sağır ve dilsizlik konusundaki ceza sorumluluğunu azaltan veya ortadan kaldıran düzenleme, yukarıda açıkladığımız çocuklara ilişkin yaş küçüklüğü nedeniyle belirlenen sorumluluk esas alınarak yapılmıştır. Sağır ve dilsizlik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.33 - Sağır ve Dilsizlik
-
-Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
-
+> TCK m.33 - Sağır ve Dilsizlik
+>
+> Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
 
 **16- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Geçici Nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma**
 
@@ -2503,11 +2487,11 @@ Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, kusurluluğu orta
 
 Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
-
-(1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
-
-(2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
+> TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
+>
+> (1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
+>
+> (2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
 
 
 ---
@@ -2529,55 +2513,39 @@ Cezanın belirlenmesi işlemi, 5237 sayılı TCK m.61/1'de yer alan ölçütler 
 
 1\) Hakim, somut olayda;
 
-a) Suçun işleniş biçimini,
+> a) Suçun işleniş biçimini,
 
+> b) Suçun işlenmesinde kullanılan araçları,
 
-b) Suçun işlenmesinde kullanılan araçları,
+> c) Suçun işlendiği zaman ve yeri,
 
+> d) Suçun konusunun önem ve değerini,
 
-c) Suçun işlendiği zaman ve yeri,
+> e) Meydana gelen zarar veya tehlikenin ağırlığını,
 
+> f) Failin kast veya taksire dayalı kusurunun ağırlığını,
 
-d) Suçun konusunun önem ve değerini,
-
-
-e) Meydana gelen zarar veya tehlikenin ağırlığını,
-
-
-f) Failin kast veya taksire dayalı kusurunun ağırlığını,
-
-
-g) Failin güttüğü amaç ve saiki,
-
+> g) Failin güttüğü amaç ve saiki,
 
 Göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler.
 
-(2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
+> (2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
 
+> (3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
 
-(3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
+> (4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
 
+> (5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
 
-(4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
+> (6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
 
+> (7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
 
-(5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
+> (8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
 
+> (9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
 
-(6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
-
-
-(7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
-
-
-(8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
-
-
-(9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
-
-
-(10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
-
+> (10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
 
 ## Temel Cezanın Belirlenmesi Usulü
 
@@ -2589,8 +2557,7 @@ Hakim, cezayı bireyselleştirerek somut hale getirmelidir. Cezanın bireyselle�
 
 **3-) Temel Cezanın Belirlenmesi:** Temel ceza, suçun kanunda belirlenen cezasının alt ve üst sınırları arasında belirlenen cezadır. Örneğin, TCK m.157'ye göre dolandırıcılık suçunun cezası 1 yıl ile 5 yıl arasındadır. Hakim, fiilin ve failin özelliklerine göre, 1 yıl ile 5 yıl arasında bir ceza miktarı belirledikten sonra arttırım ve indirimleri belirlenen bu temel ceza üzerinden yapacaktır.
 
-Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
-
+> Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
 
 Hakim, temel cezayı bazı kriterlere göre belirler. Örneğin, TCK m.157'de düzenlenen basit dolandırıcılık suçunda hapis cezası yaptırımının 1 yıl ile 5 yıl arasında kaç yıl olarak belirleneceğine hakim bazı kriterleri dikkate alarak karar verir. **Alt sınırdan uzaklaşma**, temel cezanın belirlendiği bu aşamada tartışılacaktır. Hakimin temel cezayı belirlerken göz önünde bulunduracağı bu kriterler şunlardır (TCK m.61/1):
 
@@ -4006,7 +3973,7 @@ Yargıtay Ceza Genel Kurulu, T. 19.11.1990, E. 1990/1-254, K. 1990/277 Aktaran �
 
 ## Hapis Cezası Nedir? | Müebbet ve Ağırlaştırılmış Müebbet Hapis Cezası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir (son güncelleme: 2024-01-23)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/hapis-cezasi-ve-agirlastirilmis-muebbet-hapis-cezasi-nedir (son güncelleme: 2026-11-20)*
 
 Hapis cezası, kanunda süreli hapis cezası, müebbet hapis cezası ve ağırlaştırılmış müebbet hapis cezası şeklinde hürriyeti kısıtlayıcı bir ceza olarak düzenlenmiştir.
 
@@ -4145,6 +4112,8 @@ Süreli hapis cezasının alt ve üst sınırı kanunda her suç için ayrı ayr
 Suçun hapis cezasının alt sınırının belirlenmediği hallere TCK m.196 metni örnek gösterilebilir: "*Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.*" Madde metninden de anlaşılacağı üzere, suçun cezasının üst sınırı 6 ay olarak belirlenmesine rağmen alt sınırının cezası belirlenmemiştir. Alt sınırı bu şekilde kanunda açıkça belirlenmemiş olan tüm suçların hapis cezasının alt sınırı TCK m.49 gereği **bir ay** olarak kabul edilir.
 
 Suçun hapis cezasının üst sınırının belirlenmediği hallere TCK m.188'de düzenlenen uyuşturucu ticareti suçu örnek verilebilir. Madde metninde uyuşturucu ticareti suçunun cezası "...**on yıldan az olmamak** üzere hapis ve bin günden yirmibin güne kadar adlî para cezası" olarak belirlenmiştir. Görüldüğü üzere bu kez alt sınırı 10 yıl olarak belirlenmesine rağmen suçun hapis cezasının üst sınırı belirlenmemiştir. Üst sınırın kanunda açıkça belirtilmediği hallerde suçun hapis cezasının üst sınırı TCK m.49 gereği **20 yıl** olarak kabul edilecektir.
+
+Kural olarak süreli hapis cezalarına mahkûm edilmiş olanlar cezalarının yarısını infaz kurumunda çektikleri takdirde koşullu salıverilmeden yararlanabilirler (5275 sayılı CGTİHK m.107/2). Birden fazla süreli hapis cezasına mahkûmiyet hâlinde cezaevinde geçirilecek süre en fazla yirmisekiz (28) yıldır (5275 sayılı CGTİHK m.107/3-e). Örneğin, farklı suçlardan toplam 90 yıl hapis cezasına mahkum edilen kişi cezaevinde 28 yıl kaldıktan sonra hakkında koşullu salıverme kararı verilir.
 
 Süreli hapis cezası ikiye ayrılır:
 
@@ -4347,34 +4316,33 @@ Hapis cezasının ertelenmesi, 2 yıl veya daha az hapis cezaları için geçerl
 
 Hapis cezasının ertelenmesi 5237 sayılı TCK'nın 51. maddesinde şu şekilde düzenlenmiştir:
 
-**Hapis Cezasının Ertelenmesi**
-
-**TCK 51** - (1) İşlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş olan kişiler bakımından üç yıldır. Ancak, erteleme kararının verilebilmesi için kişinin;
-
-a) Daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması,
-
-b) Suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması, gerekir.
-
-(2) Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir.
-
-(3) Cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz.
-
-(4) Denetim süresi içinde;
-
-a) Bir meslek veya sanat sahibi olmayan hükümlünün, bu amaçla bir eğitim programına devam etmesine,
-
-b) Bir meslek veya sanat sahibi hükümlünün, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
-
-c) Onsekiz yaşından küçük olan hükümlülerin, bir meslek veya sanat edinmelerini sağlamak amacıyla, gerektiğinde barınma imkanı da bulunan bir eğitim kurumuna devam etmesine, mahkemece karar verilebilir.
-
-(5) Mahkeme, denetim süresi içinde hükümlüye rehberlik edecek bir uzman kişiyi görevlendirebilir. Bu kişi, kötü alışkanlıklardan kurtulmasını ve sorumluluk bilinciyle iyi bir hayat sürmesini temin hususunda hükümlüye öğütte bulunur; eğitim gördüğü kurum yetkilileri veya nezdinde çalıştığı kişilerle görüşerek, istişarelerde bulunur; hükümlünün davranışları, sosyal uyumu ve sorumluluk bilincindeki gelişme hakkında üçer aylık sürelerle rapor düzenleyerek hakime verir.
-
-(6) Mahkeme, hükümlünün kişiliğini ve sosyal durumunu göz önünde bulundurarak, denetim süresinin herhangi bir yükümlülük belirlemeden veya uzman kişi görevlendirmeden geçirilmesine de karar verebilir.
-
-(7) Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen, uymamakta ısrar etmesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir.
-
-(8) Denetim süresi yükümlülüklere uygun veya iyi halli olarak geçirildiği takdirde, ceza infaz edilmiş sayılır.
-
+> **Hapis Cezasının Ertelenmesi**
+>
+> **TCK 51** - (1) İşlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş olan kişiler bakımından üç yıldır. Ancak, erteleme kararının verilebilmesi için kişinin;
+>
+> a) Daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması,
+>
+> b) Suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması, gerekir.
+>
+> (2) Cezanın ertelenmesi, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi koşuluna bağlı tutulabilir. Bu durumda, koşul gerçekleşinceye kadar cezanın infaz kurumunda çektirilmesine devam edilir. Koşulun yerine getirilmesi halinde, hakim kararıyla hükümlü infaz kurumundan derhal salıverilir.
+>
+> (3) Cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz.
+>
+> (4) Denetim süresi içinde;
+>
+> a) Bir meslek veya sanat sahibi olmayan hükümlünün, bu amaçla bir eğitim programına devam etmesine,
+>
+> b) Bir meslek veya sanat sahibi hükümlünün, bir kamu kurumunda veya özel olarak aynı meslek veya sanatı icra eden bir başkasının gözetimi altında ücret karşılığında çalıştırılmasına,
+>
+> c) Onsekiz yaşından küçük olan hükümlülerin, bir meslek veya sanat edinmelerini sağlamak amacıyla, gerektiğinde barınma imkanı da bulunan bir eğitim kurumuna devam etmesine, mahkemece karar verilebilir.
+>
+> (5) Mahkeme, denetim süresi içinde hükümlüye rehberlik edecek bir uzman kişiyi görevlendirebilir. Bu kişi, kötü alışkanlıklardan kurtulmasını ve sorumluluk bilinciyle iyi bir hayat sürmesini temin hususunda hükümlüye öğütte bulunur; eğitim gördüğü kurum yetkilileri veya nezdinde çalıştığı kişilerle görüşerek, istişarelerde bulunur; hükümlünün davranışları, sosyal uyumu ve sorumluluk bilincindeki gelişme hakkında üçer aylık sürelerle rapor düzenleyerek hakime verir.
+>
+> (6) Mahkeme, hükümlünün kişiliğini ve sosyal durumunu göz önünde bulundurarak, denetim süresinin herhangi bir yükümlülük belirlemeden veya uzman kişi görevlendirmeden geçirilmesine de karar verebilir.
+>
+> (7) Hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen, uymamakta ısrar etmesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilir.
+>
+> (8) Denetim süresi yükümlülüklere uygun veya iyi halli olarak geçirildiği takdirde, ceza infaz edilmiş sayılır.
 
 Hapis cezasının ertelenmesi, suç işlediği tespit edilen fakat bir daha suç işlemeyeceğine kanaat getirilen şahsın kişiliği dikkate alınarak cezanın belirlenen bir deneme süresi için cezaevinde infaz edilmemesi, deneme süresi “iyi halli” geçtikten sonra cezanın infaz edilmiş sayılmasına yol açan bir ceza hukuku kurumudur.
 
@@ -5550,10 +5518,9 @@ Madde gerekçesine göre; TCK m.25/2'de kusurluluğu ortadan kaldıran bir neden
 
 5237 sayılı TCK'nın 25/2. maddesinde zorunluluk hali şu şekilde düzenlenmiştir:
 
-**TCK m.25/2**
-
-Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> **TCK m.25/2**
+>
+> Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 Yerleşik Yargıtay kararlarında zorunluluk halinin varlığının kabul edilebilmesi için "tehlikeye ve korunmaya ilişkin" şu şartların birlikte gerçekleşmesi aranmaktadır:
 
@@ -6536,8 +6503,7 @@ Dolaylı fail, suçun işlenmesinde kusur yeteneği olmayan kişileri kullandı�
 
 Azmettiren, sadece azmettirdiği fiil nedeniyle sorumlu tutulur:
 
-Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
-
+> Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
 
 Öğretideki görüşler ve Yargıtay'ın yerleşik uygulamalarına göre; kural olarak **azmettiren ancak azmettirdiği fiilden sorumludur. Üzerinde anlaşılan fiile bağlı olmayan neticelerin azmettirene yüklenmesi mümkün değildir.** Fail iştirak iradesine dahil olan suçtan başka bir suç işlerse, işlenen suçun niteliği ile iştirak iradesine konu suçun niteliğine bakmak gerekir. İştirak iradesi dışında kararlaştırılan suçla bağlantılı olan suçtan daha hafifini işlerse (öldürme yerine yaralama gibi) gerçekleşen neticeden sorumlu tutulacaktır. Ancak iştirak iradesi kasten yaralama iken, azmettirilen adam öldürme suçunu işlerse, yani nicelik yönünden sınır aşılmışsa azmettiren, azmettirilenin işlediği kasten öldürme suçundan sorumlu tutulamaz ise de, yaralama sonucu ölümün de meydana gelebileceğini öngörme yükümlülüğü altında bulunduğundan, neticesi sebebiyle ağırlaşmış yaralama suçu (md.87/4) kapsamında sorumlu olacaktır. Zira yaralama suçuna azmettiren kişi, yaralamanın en ağır şekli olan yaralama sonucu ölüme sebebiyet vermek neticesinin meydana gelebileceğini öngörebilecektir. Fail iştirak iradesine dahil olan bu suçun niteliğinden tamamen farklı bir suç işlerse yani iştirak iradesi öldürme iken, fail hırsızlık, yağma, cinsel saldırı gibi suçlar işlerse bu suçlardan azmettiren sorumlu tutulamayacaktır.
 Suçun işlenmesinde kullanılan araçlar kastın belirlenmesinde nazara alınmalıdır. Bomba atma, yangın çıkarma, otomatik silahla tarama, çok sayıda ateş etme, biyolojik ve nükleer silah kullanma yöntemleri ile başka kişilerin de zarar görmeleri mutlak ve muhakkak olduğu eylemlerin olası kast ile işlendiği söylenemez. Eylem neticesinde başkalarının zarar göreceği objektif olarak mutlak ve muhakkak ise, tüm neticelerden doğrudan kast ile sorumlu olunacaktır. Bunun yanında azmettiren azmettirme eylemi sırasında hedef alınan kişi yanında başkalarının da ölebileceğini, zarar göreceğini biliyor, bu neticeyi kabulleniyor ya da başkalarının zarar görmesinde sakınca görmediğini ifade ediyorsa, fail tüm neticelerden olası kast kapsamında sorumlu olacaktır. Mağdurun kimliğinde yanılmış olmak kanuni tanıma uygun haksızlığın gerçekleşmesi bakımından ilke olarak önemsizdir. Sapmanın önemsiz olması durumunda fail tarafından işlenen fiil, arka plandaki kişiye yüklenebilecektir. Zira suçun konusunda yanılma düşünülen ve gerçekte tecavüze uğrayan konunun farklı olmasını ifade etmektedir. Eğer her iki konu aynı değerde ise failin suçun konusu hakkındaki yanılgısı önemsizdir. Buna göre, azmettirmede fail istenilen kişiyi değil de yanılma sonucu farklı bir kişiyi öldürmüş ise bu yanılgı gerek fail gerekse azmettiren bakımından önemsizdir. Şahısta hata halinde ise hata hükümlerinin uygulanması söz konusu olacaktır (CGK-K.2022/211).
@@ -6795,14 +6761,11 @@ Suçun icrasına iştirak etmekle birlikte, işlenişine bulunduğu katkının n
 1. Suçun işlenmesine yardım eden kişiye, işlenen suçun ağırlaştırılmış müebbet hapis cezasını gerektirmesi hâlinde, onbeş yıldan yirmi yıla; müebbet hapis cezasını gerektirmesi hâlinde, on yıldan onbeş yıla kadar hapis cezası verilir. Diğer hâllerde cezanın yarısı indirilir. Ancak, bu durumda verilecek ceza sekiz yılı geçemez.
 2. Aşağıdaki hâllerde kişi işlenen suçtan dolayı yardım eden sıfatıyla sorumlu olur:
 
-a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
+> a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
 
+> b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
 
-b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
-
-
-c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
-
+> c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
 
 **TCK 40. maddesinde ise bağlılık kuralı**;
 
@@ -6815,25 +6778,19 @@ c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak i
 
 1- Bir suçun işlenmesine maddi yardımda bulunma çok çeşitli şekillerde ortaya çıkmakla birlikte anılan maddede maddi yardım;
 
-a) Suçun işlenmesinde kullanılan araçları temin etmek,
+> a) Suçun işlenmesinde kullanılan araçları temin etmek,
 
-
-b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
-
+> b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
 
 2- Manevi yardım ise;
 
-a) Suç işlemeye teşvik,
+> a) Suç işlemeye teşvik,
 
+> b) Suç işleme kararını kuvvetlendirmek,
 
-b) Suç işleme kararını kuvvetlendirmek,
+> c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
 
-
-c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
-
-
-d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
-
+> d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
 
 Görüldüğü üzere, TCK'nın 37 ve 39. maddelerindeki açık düzenlemeler uyarınca suçun kanunî tanımında yer alan fiili gerçekleştirenler "fail" olarak kabul edilirken, suçun kanunî tanımında yer alan fiili gerçekleştirmeyen, ancak suç işlemeye teşvik eden veya suç işleme kararını kuvvetlendiren veya fiilin işlenmesinden sonra yardımda bulunacağını vaat eden, suçun nasıl işleneceği hususunda yol gösteren veya fiilin işlenmesinde kullanılan araçları sağlayan, suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştıran kimseler ise "suça yardım eden" olarak sorumlu tutulmaktadır
 
@@ -7240,8 +7197,7 @@ Suçta tekerrür hükümleri, birinci suç nedeniyle verilen ceza kesinleştikte
 
 Tekerrür uygulanan sonuç cezanın hapis cezası olması gerekir. Adli para cezası hakkında tekerrür hükümleri uygulanamaz.
 
-*Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
-
+> *Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
 
 ### 01.06.2005 Tarihinden Önce ve Sonra İşlenen Suçlarda Tekerrür
 
@@ -7575,43 +7531,35 @@ Takdiri indirim uygulanması halinde failin cezasında hangi oranda ne kadar cez
 
 **Not: 12.05.2022 tarih ve 7406 sayılı kanunla takdiri indirim nedenleri yukarıda belirttiğimiz dört indirim nedeniyle sınırlandırılmıştır.**
 
-TCK'nın 62. maddesinde takdiri indirim nedenleri, "Takdiri indirim nedeni olarak, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulabilir. Takdiri indirim nedenleri kararda gösterilir” şeklinde düzenlenmiştir. 5237 sayılı TCK’nun 62. maddesinin ikinci fıkrasında takdiri indirim nedenleri sayıldıktan sonra “gibi” denilmek suretiyle takdiri indirim nedenlerinin kanunda sayılanlarla sınırlı olmadığı, aksine bunların örnek olarak belirtildiği açıkça vurgulanmıştır. Burada sayılan “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri” gibi nedenler, uygulamada hâkimi sınırlayıcı değil yol gösterici nitelikteki gerekçelerdir. Bunun sonucu olarak da 5237 sayılı TCK’nun, takdiri indirim nedenleri yönünden sınırlayıcı sistemi değil, serbest değerlendirme sistemini benimsediği kabul edilmektedir.
-
-Serbest takdir sisteminin bir gereği olarak da olayda sanık yararına takdiri indirimin uygulanmasını gerektiren nedenlerin varlığını veya yokluğunu belirleme yetkisi yargılamayı yapan hâkime ait olacaktır. Zira yargılama süreci boyunca maddi gerçeğe ulaşma ve adaleti sağlama yolunda çaba harcayan hâkim, sanığı birebir gözlemleyen ve bu bağlamda takdiri indirim nedenlerinin varlığı ya da yokluğunu en iyi tespit edebilecek konumdaki kişidir. Hâkim; “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri”nin yanında, her somut olaya göre değişebilecek ve önceden öngörülemeyecek nedenleri de birlikte değerlendirerek bu hususta hak, adalet ve nasafet kurallarına uygun biçimde uygulama yapacaktır. Ancak hâkimin bu konudaki takdir yetkisi sınırsız değildir. Bütün kararlarda olduğu gibi takdiri indirimin uygulanmasına veya uygulanmamasına ilişkin kararlar da gerekçeli olmalıdır. Bununla birlikte gösterilen gerekçelerin hak, adalet ve nasafet kuralları ile dosya içeriğine uygunluğunun Yargıtay denetimine tâbi olacağında da şüphe bulunmamaktadır. Anayasamızın 141 ve 5271 sayılı CMK'nun 34. maddeleri uyarınca bütün mahkeme kararlarının gerekçeli yazılması zorunludur. Gerekçe, verilen hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun olarak izah edilmesidir. Yasal ve yeterli olmayan, dosya içeriğine uymayan bir gerekçeyle karar verilmesi hem kanun koyucunun amacına uygun düşmeyecek, hem de tarafları tatmin etmeyerek keyfiliğe yol açacaktır. Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde; yerel mahkemece TCK’nun 62. maddesinin uygulanıp uygulanmayacağına ilişkin olarak, sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ve cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar değerlendirilmeden, sadece hüküm fıkrasında yer verilen “başkaca artırıma ve indirime kanunen ve takdiren yer olmadığına” şeklindeki bir açıklamanın, kanun koyucunun aradığı anlamda yasal ve yeterli bir gerekçe niteliğinde olmadığı kabul edilmelidir (CGK-K.2017/22).
-
+> TCK'nın 62. maddesinde takdiri indirim nedenleri, "Takdiri indirim nedeni olarak, failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulabilir. Takdiri indirim nedenleri kararda gösterilir” şeklinde düzenlenmiştir. 5237 sayılı TCK’nun 62. maddesinin ikinci fıkrasında takdiri indirim nedenleri sayıldıktan sonra “gibi” denilmek suretiyle takdiri indirim nedenlerinin kanunda sayılanlarla sınırlı olmadığı, aksine bunların örnek olarak belirtildiği açıkça vurgulanmıştır. Burada sayılan “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri” gibi nedenler, uygulamada hâkimi sınırlayıcı değil yol gösterici nitelikteki gerekçelerdir. Bunun sonucu olarak da 5237 sayılı TCK’nun, takdiri indirim nedenleri yönünden sınırlayıcı sistemi değil, serbest değerlendirme sistemini benimsediği kabul edilmektedir.
+>
+> Serbest takdir sisteminin bir gereği olarak da olayda sanık yararına takdiri indirimin uygulanmasını gerektiren nedenlerin varlığını veya yokluğunu belirleme yetkisi yargılamayı yapan hâkime ait olacaktır. Zira yargılama süreci boyunca maddi gerçeğe ulaşma ve adaleti sağlama yolunda çaba harcayan hâkim, sanığı birebir gözlemleyen ve bu bağlamda takdiri indirim nedenlerinin varlığı ya da yokluğunu en iyi tespit edebilecek konumdaki kişidir. Hâkim; “failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri”nin yanında, her somut olaya göre değişebilecek ve önceden öngörülemeyecek nedenleri de birlikte değerlendirerek bu hususta hak, adalet ve nasafet kurallarına uygun biçimde uygulama yapacaktır. Ancak hâkimin bu konudaki takdir yetkisi sınırsız değildir. Bütün kararlarda olduğu gibi takdiri indirimin uygulanmasına veya uygulanmamasına ilişkin kararlar da gerekçeli olmalıdır. Bununla birlikte gösterilen gerekçelerin hak, adalet ve nasafet kuralları ile dosya içeriğine uygunluğunun Yargıtay denetimine tâbi olacağında da şüphe bulunmamaktadır. Anayasamızın 141 ve 5271 sayılı CMK'nun 34. maddeleri uyarınca bütün mahkeme kararlarının gerekçeli yazılması zorunludur. Gerekçe, verilen hükmün dayanaklarının akla, hukuka ve dosya içeriğine uygun olarak izah edilmesidir. Yasal ve yeterli olmayan, dosya içeriğine uymayan bir gerekçeyle karar verilmesi hem kanun koyucunun amacına uygun düşmeyecek, hem de tarafları tatmin etmeyerek keyfiliğe yol açacaktır. Bu açıklamalar ışığında uyuşmazlık konusu değerlendirildiğinde; yerel mahkemece TCK’nun 62. maddesinin uygulanıp uygulanmayacağına ilişkin olarak, sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları ve cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar değerlendirilmeden, sadece hüküm fıkrasında yer verilen “başkaca artırıma ve indirime kanunen ve takdiren yer olmadığına” şeklindeki bir açıklamanın, kanun koyucunun aradığı anlamda yasal ve yeterli bir gerekçe niteliğinde olmadığı kabul edilmelidir (CGK-K.2017/22).
 
 **II**- Takdiri indirime ilişkin kanuni nedenler değerlendirilmeden takdiri indirimin (iyi hal indirimi) uygulanmamasına karar verilemez.
 
-TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “lehlerine takdiri indirim nedeni görülmediğinden” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir(Y18CD-K.2020/662).
-
+> TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “lehlerine takdiri indirim nedeni görülmediğinden” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir(Y18CD-K.2020/662).
 
 **III**- Sanığın suçu inkar etmesi, takdiri indirim nedenlerinin (iyi hal indiriminin) uygulanmaması gerekçesi olarak kabul edilemez.
 
-TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “sanığın inkarı nedeniyle” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir (Y18CD-K.2020/2152).
-
+> TCK'nın 62. maddesinde öngörülen "failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri" gibi hususlar değerlendirilmeden “sanığın inkarı nedeniyle” biçimindeki kanuni olmayan ve yetersiz gerekçe ile takdiri indirimin uygulanmaması, bozma nedenidir (Y18CD-K.2020/2152).
 
 **IV**- Sanığın lehe hükümlerin uygulanması talebi takdiri indirimi de kapsar.
 
-Sanığın 25/03/2010 tarihli duruşmadaki lehe hükümlerin uygulanması talebinin, TCK'nın 62. maddesindeki takdiri indirim uygulanmasını da kapsadığı gözetilerek, CMK’nın 230/1-d maddesi uyarınca, bu hususta kanuni dayanakları da gösterilerek olumlu veya olumsuz bir karar verilmemesi, bozma nedenidir (Y18CD-K.2020/1997).
-
+> Sanığın 25/03/2010 tarihli duruşmadaki lehe hükümlerin uygulanması talebinin, TCK'nın 62. maddesindeki takdiri indirim uygulanmasını da kapsadığı gözetilerek, CMK’nın 230/1-d maddesi uyarınca, bu hususta kanuni dayanakları da gösterilerek olumlu veya olumsuz bir karar verilmemesi, bozma nedenidir (Y18CD-K.2020/1997).
 
 **V**- Geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında takdiri indirim (iyi hal indirimi) uygulanmalıdır.
 
-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi (Y16CD -K.2019/4776)
+> Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan ve dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen sanık hakkında yazılı şekilde yeterli olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi (Y16CD -K.2019/4776)
 
-
-Takdiri indirim nedeni olarak sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar karar yerinde tartışılıp değerlendirilmeden, soruşturma ve sorgu aşamasındaki verdiği ifadeler ile de mahkemeye yardımcı olduğu anlaşılan, olumsuz kişiliğine yahut davranışına dair dosyaya yansıyan bir tespit bulunmayan, geçmişte de sabıkası olmayan sanık hakkında yerinde olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi, bozma nedenidir (Y16CD-K.2019/4897).
-
+> Takdiri indirim nedeni olarak sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın sanığın geleceği üzerindeki olası etkileri gibi hususlar karar yerinde tartışılıp değerlendirilmeden, soruşturma ve sorgu aşamasındaki verdiği ifadeler ile de mahkemeye yardımcı olduğu anlaşılan, olumsuz kişiliğine yahut davranışına dair dosyaya yansıyan bir tespit bulunmayan, geçmişte de sabıkası olmayan sanık hakkında yerinde olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi, bozma nedenidir (Y16CD-K.2019/4897).
 
 **VI**- Takdiri indirim (iyi hal indirimi) uygulanan sanığa diğer kişiselleştirme kurumları da uygulanmalıdır. Aksi takdirde, kişiselleştirme kurumlarının neden uygulanmadığının gerekçeli bir şekilde izah edilmesi gerekir.
 
-Sanığın fiilden sonraki ve yargılama sürecindeki davranışları olumlu değerlendirilerek hakkında takdiri indirim uygulanmasına karşın, suç tarihinde adli sicil kaydı bulunmayan sanık hakkında yasal koşullar yeterince irdelenmeden, sanığın duruşmadaki hangi tutum ve davranışının ve hangi kişilik özelliklerinin yeniden suç işlemeyeceği kanaatine dayanak olarak görüldüğü, denetime olanak sağlayacak biçimde somut olarak açıklanıp gösterilmeden, sanık hakkında hükmün açıklanmasının geri bırakılmasına, ertelemeye ve seçenek tedbirlere çevrilmesine yer olmadığına karar verilmesi, bozma nedenidir (Y18CD-K.2020/564)
-
+> Sanığın fiilden sonraki ve yargılama sürecindeki davranışları olumlu değerlendirilerek hakkında takdiri indirim uygulanmasına karşın, suç tarihinde adli sicil kaydı bulunmayan sanık hakkında yasal koşullar yeterince irdelenmeden, sanığın duruşmadaki hangi tutum ve davranışının ve hangi kişilik özelliklerinin yeniden suç işlemeyeceği kanaatine dayanak olarak görüldüğü, denetime olanak sağlayacak biçimde somut olarak açıklanıp gösterilmeden, sanık hakkında hükmün açıklanmasının geri bırakılmasına, ertelemeye ve seçenek tedbirlere çevrilmesine yer olmadığına karar verilmesi, bozma nedenidir (Y18CD-K.2020/564)
 
 **VII**- Suç teşkil eden olaydan sonra olumlu davranışlar sergileyen, mahkemeye saygılı bir tutum takınan ve pişmanlığını dile getiren sanığa iyi hal indirimi uygulanmalıdır.
 
-Suç tarihi itibarıyla sabıkası olmayan, olaydan sonra köy muhtarını arayarak olay yerine cankurtaran çağırılmasını isteyen ve suçta kullandığı av tüfeğini yanına alarak aynı gün kolluk kuvvetlerine teslim olan, yargılama aşamasında maktullerin yakınlarından özür dileğini belirterek pişmanlığını dile getiren, 5 celse süren yargılama boyunca Mahkemeye saygılı bir tutum sergileyen ve herhangi olumsuz bir davranışı da dosyaya yansımayan sanık hakkında, cezanın bireyselleştirilmesi kapsamında TCK’nın 62. maddesinde düzenlenen takdiri indirim hükmünün uygulanmasında bir isabetsizlik bulunmadığı kabul edilmelidir (CGK-K.2020/531).
-
+> Suç tarihi itibarıyla sabıkası olmayan, olaydan sonra köy muhtarını arayarak olay yerine cankurtaran çağırılmasını isteyen ve suçta kullandığı av tüfeğini yanına alarak aynı gün kolluk kuvvetlerine teslim olan, yargılama aşamasında maktullerin yakınlarından özür dileğini belirterek pişmanlığını dile getiren, 5 celse süren yargılama boyunca Mahkemeye saygılı bir tutum sergileyen ve herhangi olumsuz bir davranışı da dosyaya yansımayan sanık hakkında, cezanın bireyselleştirilmesi kapsamında TCK’nın 62. maddesinde düzenlenen takdiri indirim hükmünün uygulanmasında bir isabetsizlik bulunmadığı kabul edilmelidir (CGK-K.2020/531).
 
 ## İyi Hal Ceza İndirimi (Takdiri İndirim) Nasıl Hesaplanır?
 
@@ -8625,11 +8573,9 @@ Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu
 
 **Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu**, 5237 sayılı TCK'nın 175. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
+> Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
 
-
-Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Akıl Hastası Üzerindeki Bakım ve Gözetim Yükümlülüğünün İhlali Suçunun Unsurları
 
@@ -8711,62 +8657,59 @@ Yargıtay kararlarına göre, sanık hekim tarafından meslekî özen yükümlü
 
 **1- Doktorun taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.89 Taksirle Yaralama Suçu
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> TCK m.89 Taksirle Yaralama Suçu
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **2- Doktorun taksirle öldürme suçu ve cezası, 5237 sayılı TCK'nın 85. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.85 Taksirle Öldürme Suçu
-
-(1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.85 Taksirle Öldürme Suçu
+>
+> (1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **3- Doktorun görevi kötüye kullanma veya görevi ihmal suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Doktor Hakkında Soruşturma İzni Alınması Zorunluluğu
 
@@ -8776,8 +8719,7 @@ Kamu veya özel hastaneler ile diğer tüm sağlık kurumlarında çalışan hek
 
 3359 sayılı SAĞLIK HİZMETLERİ TEMEL KANUNU aşağıdaki ek 18. maddesi metni aşağıdaki gibidir
 
-"EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
-
+> "EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
 
 Kamu veya özel sağlık kuruluşunda görev yapan sanık hakkında Mesleki Sorumluluk Kurulundan, soruşturma izni istenmesi ve hukuki durumunun buna göre değerlendirilmesi gerekir. Soruşturma izni istenmeden yargılamaya devam edilmesi sanık hakkında yazılı şekilde hüküm kurulması hukuka aykırı olup kararın bozulması nedenidir.
 
@@ -9584,24 +9526,21 @@ Kasten yaralama suçu, serbest hareketli bir suç tipidir. Mağdura acı veren, 
 
 Mağdur ile fiziksel temasa girmeksizin icra edilen bazı eylemler kasten yaralama suçuna teşebbüs olarak nitelenir:
 
-Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
+> Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
 
 Bir kimseye tokat atmak **kasten yaralama suçu** oluşturur:
 
-Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
+> Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
 
 Tırnak ile mağdurun vücudunu çizmek kasten yaralama suçu teşkil eder:
 
-Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
-
+> Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
 
 Mağdurun iteklenerek vücut dokunulmazlığının ihlali kasten yaralama suçu olarak kabul edilir:
 
-Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
+> Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
 
-
-Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
-
+> Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
 
 ## Kasten Yaralama Suçu Şikayet, Zamanaşımı ve Uzlaştırma
 
@@ -9621,23 +9560,17 @@ Basit kasten yaralama suçu (TCK md.86/1-2) ve kasten yaralamanın ihmali davran
 
 (3) Kasten yaralama suçunun;
 
-a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
+> a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
 
+> b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
 
-b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+> c) Kişinin yerine getirdiği kamu görevi nedeniyle,
 
+> d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
 
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
+> e) Silahla,
 
-
-d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
-
-
-e) Silahla,
-
-
-f) "Canavarca hisle"
-
+> f) "Canavarca hisle"
 
 İşlenmesi halinde, şikâyet aranmaksızın, verilecek ceza yarı oranında, (f) bendi bakımından ise bir kat artırılır.
 
@@ -9645,39 +9578,29 @@ f) "Canavarca hisle"
 
 (1) Kasten yaralama fiili, mağdurun;
 
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
 
+> b) Konuşmasında sürekli zorluğa,
 
-b) Konuşmasında sürekli zorluğa,
+> c) Yüzünde sabit ize,
 
+> d) Yaşamını tehlikeye sokan bir duruma,
 
-c) Yüzünde sabit ize,
-
-
-d) Yaşamını tehlikeye sokan bir duruma,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde dört yıldan, üçüncü fıkraya giren hallerde altı yıldan az olamaz.
 
 (2) Kasten yaralama fiili, mağdurun;
 
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
 
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
 
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
 
+> d) Yüzünün sürekli değişikliğine,
 
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-
-d) Yüzünün sürekli değişikliğine,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, iki kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde altı yıldan, üçüncü fıkraya giren hallerde dokuz yıldan az olamaz.
 
@@ -9754,7 +9677,7 @@ Kasten yaralama suçunda kemik kırığı veya çıkığı meydana gelmişse 1. 
 
 Diş, bilimsel açıdan kemik olmadığından kemik kırıklarına ilişkin nitelikli hal uygulanmaz. Diş kırıkları, kasten yaralama suçunun basit tıbbi müdahale ile giderilmeyecek basit hali ile (TCK m.86/1) cezalandırılır.
 
-Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
+> Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
 
 ### Kasten Yaralama Suçu Neticesinde Ölüm Meydana Gelmesi (TCK 87/4)
 
@@ -10226,8 +10149,7 @@ Hemen belirtmek gerekir ki herhangi bir insan da olayın özelliklerine göre be
 
 Bazı durumlarda, mağdurun beden ve ruh bakımından kendisini savunamayacak durumda olup olmadığı Adli Tıp Kurumu'nun raporuyla tespit edilmelidir:
 
-Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
-
+> Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
 
 ### Kasten Adam Öldürme Suçunun Üstsoy veya Altsoydan Birine veya Eş, Boşandığı Eşe veya Kardeşe Karşı İşlenmesi ve Cezası
 
@@ -10397,7 +10319,7 @@ Kasten adam öldürme suçu, ister bıçakla veya herhangi bir silahla isterse s
 
 ## Kasten Öldürmeye Teşebbüs ve Cezası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-11-23)*
 
 Kasten öldürme suçuna teşebbüsün unsurları Yargıtay tarafından belirlenmiş olup; taraflar arasında husumet olup olmadığı, olayda kullanılan aletin elverişli olup olmadığı, darbelerin sayısı ve şiddeti, hayati bölgeye isabet edip etmedikleri, hedef gözetilip gözetilmediği vb. hususlar kriter olarak kabul edilmiştir.
 
@@ -10715,6 +10637,10 @@ Sanık hakkında katılanlar ve müştekilere yönelik kişiyi yerine getirdiği
 
 Sanığın 22.06.2016 tarihli olay tarihinden önce örgüt mensuplarına saldırı eylemini gerçekleştirmeleri için araç temin ettiği, saldırı yapılacak olan yere ilişkin görüntüler ile birlikte aracı ... Kod adlı örgüt mensubuna teslim ettiği, dört terör örgütü mensubu tarafından Tatvan Van Karayolu üzerinde bulunan polis noktasına saldırı yapıldığı, yaşanan çatışmada üç örgüt mensubunun ölü olarak ele geçirildiği, üç sivil vatandaşın hayatını kaybettiği, bir sivil vatandaşın yaralandığı olayda eylemin gerçekleştiriliş biçimi itibariyle kaç kişiye karşı gerçekleştirileceğinin kesin olarak tespit edilememesi ve olayda yaralanan ya da şehit olan güvenlik görevlisi olmaması, hedef olarak seçilen mağdur sayısının sanık tarafından bilindiğine/bilinebilir olduğuna dair delil bulunmaması gözetilmek suretiyle, ölüm veya yaralanmaların da vuku bulmadığı olayda yalnızca bir kez öldürmeye teşebbüs niteliğinde olduğu kabul edilerek "en az bir kişiyi nitelikli öldürmeye teşebbüse yardım" suçundan cezalandırılması gerekirken, yazılı şekilde 9 kez nitelikli kasten öldürmeye teşebbüse yardım etme suçundan cezalandırılması, bozma nedenidir (Yargıtay 3. Ceza Dairesi 2023/22549 E. , 2025/14660 K.).
 
+**Kasten Öldürmeye Teşebbüste Cezanın Belirlenmesi**
+
+Sanığın suça konu eyleminden dolayı teşebbüs nedeniyle takdir edilecek cezanın belirlenmesinde gözetilmesi gereken kriterler dikkate alındığında ise; katılanın batın içi kanama, mide ve bağırsak hasarına yol açacak şekilde kesici delici aletle hayati tehlike geçirecek nitelikte yaralanması sonucu acil ameliyata ve yoğun bakıma alındıktan sonra toplamda bir haftayı hastanede geçirerek taburcu edilmesi nedeniyle cezasında teşdit yapılması gerektiği izahtan varestedir. Ancak katılanın yaralanmasının; TCK'nın 87/1. maddesinde yer alan duyu veya organlarından birinin sürekli olarak zayıflamasına, konuşmasında sürekli zayıflığa veya yüzünde sabit ize ve TCK'nın 87/2. maddesinde yer alan vücudunda iyileşmesi olanağı bulunmayan bir hastalık veya bitkisel hayata girmesine, duyu veya organlarından birinin sürekli işlevini yitirmesine veya yüzünün sürekli değişmesine neden olmaması, TCK'nın 87/3. maddesinde yer alan yaşam fonksiyonlarını etkileyecek düzeyde bir kemik kırık veya çıkığına sebebiyet verecek durumda da olmayıp şifa ile taburcu edilmesi karşısında; sanık hakkında hükmedilecek ceza miktarının, teşebbüs nedeniyle daha vahim olaylarda uygulama imkânı doğabilecek en üst hadden veya üst sınıra yakın şekilde belirlenmesini gerektiren daha ağır bir neticenin oluştuğuna ilişkin başkaca delil veya tespit bulunmadığı da göz önüne alınarak TCK'nın 35/2. maddesi uyarınca müebbet hapis cezası yerine 9 ila 15 yıl arasında makul düzeyde belirlenmesi gerekirken, Bölge Adliye Mahkemesince üst hadde yakın şekilde 13 yıl ... ay hapis cezası olarak belirlenmesinde isabet bulunmadığı ve Özel Dairenin bozma gerekçesinin yerinde olduğu kabul edilmelidir (Ceza Genel Kurulu 2024/503 E. , 2026/451 K.).
+
 
 ---
 
@@ -10731,14 +10657,11 @@ Kötü Muamele Suçu Nedir? Kötü Muamele Suçu Cezası, Şartları ve Unsurlar
 
 *Kötü muamele suçu*, TCK m. 232’de “Aile Düzenine Karşı Suçlar” bölümünde düzenlenmiştir. Bu nedenle, TCK m.232’de düzenlenen kötü muamele suçu ile Avrupa İnsan Hakları Sözleşmesi’nin 3. maddesinde yer alan kötü muamele kavramlarının kısmi bir benzerliği vardır. AİHS m.3’te yer alan kötü muamele kavramı, kamu görevlisi tarafından görevinden dolayı işlenen fiilleri tarif etmek üzere kullanılmaktadır.
 
-Kötü muamele
+> Kötü muamele
 
+> Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
-
+> (2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
 
 ## Kötü Muamele Suçunun Unsurları ve Şartları
 
@@ -11352,40 +11275,39 @@ Ceza Genel Kurulunun birçok kararında vurgulandığı ve öğretide de benimse
 
 Taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.89 Taksirle Yaralama Suçu**
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> **TCK m.89 Taksirle Yaralama Suçu**
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 ### Yaralama Suçunda Basit Taksir ve Bilinçli Taksir Ayrımı
 

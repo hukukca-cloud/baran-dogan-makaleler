@@ -24,14 +24,11 @@ Yasaklanan bilgileri temin suçunun cezası nedir? TCK 334. madde metni, dava za
 
 **Yasaklanan bilgileri temin etme suçu**, 5237 sayılı TCK'nın 334. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan bilgileri temin suçu
+> Yasaklanan bilgileri temin suçu
 
+> Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
-Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
-
+> (2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Temin Suçunun Unsurları
 

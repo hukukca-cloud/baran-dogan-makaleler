@@ -24,14 +24,11 @@ Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik 
 
 **Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik yapma suçu**, 5237 sayılı TCK'nın 326. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin güvenliğine ilişkin belgeler
+> Devletin güvenliğine ilişkin belgeler
 
+> Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
-
+> (2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Belgeleri Yok Etme, Tahrip Etme veya Sahtecilik Suçunun Unsurları
 

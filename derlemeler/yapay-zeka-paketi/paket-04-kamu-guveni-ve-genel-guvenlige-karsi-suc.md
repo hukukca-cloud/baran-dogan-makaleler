@@ -21,14 +21,11 @@ Atom enerjisi ile patlamaya sebebiyet verme suçunun cezası nedir? Atom enerjis
 
 **Atom enerjisi ile patlamaya sebebiyet verme suçu**, 5237 sayılı TCK'nın 173. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
+> Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
 
+> Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
 
-Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
-
-
-(2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
 
 ## Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçunun Unsurları
 
@@ -170,11 +167,9 @@ TCK 195'te yer alan bulaşıcı hastalıklara ilişkin tedbirlere aykırı davra
 
 **Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma suçu**, 5237 sayılı TCK'nın 195. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
+> Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
 
-
-Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Bulaşıcı Hastalıklara İlişkin Tedbirlere Aykırı Davranma Suçunun Unsurları
 
@@ -397,8 +392,7 @@ Maddede somut tehlike objektif cezalandırma şartı olarak kabul edilmiştir. Y
 
 Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halinde genel güvenliği kasten tehlikeye sokma suçu oluşmaz:
 
-5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
-
+> 5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
 
 **Soyut tehlike suçu niteliğinde genel güvenliği kasten tehlikeye düşürme (TCK m.170/2):** Soyut tehlike suçları, fiiilin cezalandırılabilmesi için somut bir tehlikenin varlığının aranmadığı, kanundaki hareketin yapılmasının yeterli görüldüğü suçlardır. Bu fıkradaki suçun cezalandırılabilmesi için, kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlike yaratması şart değildir. TCK m.170/2'ye göre soyut tehlike yaratarak genel güvenliği kasten tehlikeye düşürme suçu şu şekilde oluşur:
 
@@ -412,10 +406,9 @@ Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halin
 
 **Molotof Kokteyli Atma (Patlayıcı Madde Kullanma):** Molotof kokteyli, benzin, fitil ve şişe kullanılarak herkes tarafından yapılabilecek patlayıcı bir maddedir. Herhangi bir yere molotof kokteyli atılması halinde, yangın meydana geldği takdirde, fail TCK m.170/1-c maddesi, yangın meydana gelmediği takdirde TCK m.170/2 gereği tehlike hali nedeniyle cezalandırılmalıdır.
 
-...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
-
-26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
-
+> ...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
+>
+> 26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
 
 ### Genel Güvenliği Tehlikeye Sokma ile Diğer Suçlar Arasında İçtima
 
@@ -425,8 +418,7 @@ Genel güvenliği tehlikeye düşürme suçu ile başka suçlar arasındaki bağ
 
 - Maçtan çıktıktan sonra silahla havaya ateş etme halinde genel güvenliği kasten tehlikeye sokma suçu (TCK m.170/1); "çık ulan öldüreceğim seni" diyerek bir kimsenin evinin önünde havaya ateş etme halinde ise, genel güvenliği kasten tehlikeye sokma suçuyla birlikte aynı zamanda silahla tehdit suçu oluşur. Tek fiil ile birden fazla suç meydana geldiğinden ve silahla tehdit suçunun cezası daha ağır olduğu için, fail, sadece silahla tehdit suçu nedeniyle cezalandırılır.
 
-Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
-
+> Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
 
 - Bir kimseyi silahla yaralamak istemesine rağmen, yaralama fiili teşebbüs aşamasında kalsa bile fail, kasten yaralamaya teşebbüs suçu nedeniyle cezalandırılır. Çünkü, genel güvenliği kasten tehlikeye düşürme tehlike suçunun cezası, kasten yaralamaya teşebbüs suçundan daha azdır.
 - Eşine kızıp evi yakan kişi, TCK m.170/1'deki genel güvenliği kasten tehlikeye sokma suçu nedeniyle değil, daha fazla cezayı gerektirem kasten mala zarar verme suçu nedeniyle (TCK m.152/2-a) cezalandırılmalıdır.
@@ -709,11 +701,9 @@ Gürültüye neden olma suçunun cezası nedir? Gürültü kirliliği veya gür�
 
 **Gürültüye neden olma suçu**, 5237 sayılı TCK'nın 183. maddesinde "Çevreye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gürültüye Neden Olma Suçu
+> Gürültüye Neden Olma Suçu
 
-
-Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Gürültüye Neden Olma Suçunun Unsurları
 
@@ -848,11 +838,9 @@ Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçunun cezası
 
 **Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçu**, 5237 sayılı TCK'nın 177. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+> Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
 
-
-Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Hayvanın Tehlike Yaratabilecek Şekilde Serbest Bırakılması Suçunun Unsurları
 
@@ -953,20 +941,19 @@ Sanığa ait bulunan ineğin aniden yola çıkması üzerine maddi hasarlı traf
 
 İmar kirliliği suçunu düzenleyen TCK'nın 184. maddesi şu şekildedir:
 
-TCK m.184
-
-(1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
-
-(5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
-
-(6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
-
+> TCK m.184
+>
+> (1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
+>
+> (5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
+>
+> (6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
 
 ## İmar Kirliliği Suçunun Unsurları Nelerdir?
 
@@ -1257,11 +1244,9 @@ Sanığın adına kayıtlı binanın önüne ruhsat almaksızın profil ayaklar 
 
 **İnşaat veya yıkımla ilgili emniyet kurallarına uymama suçu**, 5237 sayılı TCK'nın 176. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnşaat veya yıkımla ilgili emniyet kurallarına uymama
+> İnşaat veya yıkımla ilgili emniyet kurallarına uymama
 
-
-Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İnşaat veya Yıkımla İlgili Emniyet Kurallarına Uymama Suçunun Unsurları
 
@@ -1352,11 +1337,9 @@ Sanığın kendisine ait inşaatta bulunan mağdurun düşerek yaralanmasıyla s
 
 **İşaret ve engel koymama suçu**, 5237 sayılı TCK'nın 178. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İşaret ve engel koymama suçu
+> İşaret ve engel koymama suçu
 
-
-Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İşaret ve Engel Koymama Suçunun Unsurları
 
@@ -1812,20 +1795,15 @@ Radyasyon yayma suçunun cezası nedir? Radyasyon yayma suçunun unsurları nele
 
 **Radyasyon yayma suçu**, 5237 sayılı TCK'nın 172. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Radyasyon yayma suçu
+> Radyasyon yayma suçu
 
+> Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
 
+> (3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
 
-(2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
-
-
-(3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-
-(4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Radyasyon Yayma Suçunun Unsurları
 
@@ -2947,11 +2925,9 @@ TCK 194'te yer alan sağlık için tehlikeli madde temini suçunun cezası nedir
 
 **Sağlık için tehlikeli madde temini suçu**, 5237 sayılı TCK'nın 194. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Sağlık için tehlikeli madde temini suçu
+> Sağlık için tehlikeli madde temini suçu
 
-
-Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
-
+> Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
 
 ## Sağlık İçin Tehlikeli Madde Temini Suçunun Unsurları
 
@@ -3030,30 +3006,27 @@ Ulaşımının güven içinde akışını sağlamak için konulmuş her türlü 
 
 Trafik güvenliğini **kasten** tehlikeye düşürme suçu TCK m.179'da düzenlenmiştir:
 
-**TCK m.179**
-
-(1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
-
-(2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
-
+> **TCK m.179**
+>
+> (1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
+>
+> (2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
 
 Karayolları Trafik Kanunu'na (KTK) göre, 1 promilin üzerinde alkollü araç sevk ve idare eden sürücüler, TCK md.179’da belirlenen **kasten** trafik güvenliğini tehlikeye düşürme suçunu işlemiş olur (Karayolları Trafik Kanunu md.48/6).
 
-**Karayolları Trafik Kanunu m.48/6-7**
-
-Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
-
-Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
-
+> **Karayolları Trafik Kanunu m.48/6-7**
+>
+> Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
+>
+> Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
 
 Trafik güvenliğini **taksirle** tehlikeye sokma suçu; dikkat ve özen yükümlülüğüne aykırı bir davranışla işlenebilen bir suçtur:
 
-Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
-
-(1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
-
+> Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
+>
+> (1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
 
 ## Trafik Güvenliğini Tehlikeye Düşürme Suçunun Unsurları
 
@@ -3243,11 +3216,9 @@ TCK 196'da yer alan usulsüz ölü gömülmesi suçunun cezası nedir? Habersiz,
 
 **Usulsüz Ölü Gömülmesi Suçu**, 5237 sayılı TCK'nın 196. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Usulsüz Ölü Gömülmesi
+> Usulsüz Ölü Gömülmesi
 
-
-Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 ## Usulsüz Ölü Gömülmesi Suçunun Unsurları
 
@@ -3299,14 +3270,11 @@ Yiyeceklere, içeceklere ve sulara zehirli madde katma veya bozma suçunun cezas
 
 **Yiyecek, içecek ve suları bozma veya zehirli madde katma suçu**, 5237 sayılı TCK'nın 185. maddesinde "Kamunun Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde katma suçu
+> Zehirli madde katma suçu
 
+> Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
 
-Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
 ## Yiyecek, İçecek ve Suları Bozma veya Zehirli Madde Katma Suçunun Unsurları
 
@@ -3387,11 +3355,9 @@ Sanıklara atılı zehirli madde katma suçunun niteliği itibariyle suçtan do�
 
 **Zehirli madde imal ve ticareti suçu**, 5237 sayılı TCK'nın 193. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde imal ve ticareti suçu
+> Zehirli madde imal ve ticareti suçu
 
-
-Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Zehirli Madde İmal ve Ticareti Suçunun Unsurları
 
@@ -4110,11 +4076,9 @@ Adil yargılamayı etkilemeye teşebbüs suçunun cezası nedir? Bir davada veya
 
 **Adil yargılamayı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 288. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Adil yargılamayı etkilemeye teşebbüs suçu
+> Adil yargılamayı etkilemeye teşebbüs suçu
 
-
-Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
-
+> Madde 288 - (1) Görülmekte olan bir davada veya yapılmakta olan bir soruşturmada, hukuka aykırı bir karar vermesi veya bir işlem tesis etmesi ya da gerçeğe aykırı beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemek amacıyla alenen sözlü veya yazılı beyanda bulunan kişi, elli günden az olmamak üzere adli para cezası ile cezalandırılır.
 
 ## Adil Yargılamayı Etkilemeye Teşebbüs Suçunun Unsurları
 
@@ -4184,11 +4148,9 @@ Başkası yerine ceza infaz kurumuna veya tutukevine girme suçunun cezası nedi
 
 **Başkası yerine ceza infaz kurumuna veya tutukevine girme suçu**, 5237 sayılı TCK'nın 291. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Başkası yerine ceza infaz kurumuna veya tutukevine girme
+> Başkası yerine ceza infaz kurumuna veya tutukevine girme
 
-
-Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 291 - (1) Kendisini, bir hükümlünün veya tutuklunun yerine koyarak ceza infaz kurumuna veya tutukevine giren kimseye altı aydan iki yıla kadar hapis cezası verilir.
 
 ## Başkası Yerine Ceza İnfaz Kurumuna veya Tutukevine Girme Suçunun Unsurları
 
@@ -4627,12 +4589,11 @@ Gerçeğe aykırı bilirkişilik veya tercümanlık suçunun cezası nedir? Mahk
 
 **Gerçeğe aykırı bilirkişilik veya tercümanlık suçu**, 5237 sayılı TCK'nın 276. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gerçeğe Aykırı Bilirkişilik veya Tercümanlık
-
-Madde 276 - (1) Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(2) Birinci fıkrada belirtilen kişi veya kurullar tarafından görevlendirilen tercümanın ifade veya belgeleri gerçeğe aykırı olarak tercüme etmesi halinde, birinci fıkra hükmü uygulanır.
-
+> Gerçeğe Aykırı Bilirkişilik veya Tercümanlık
+>
+> Madde 276 - (1) Yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalaada bulunması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (2) Birinci fıkrada belirtilen kişi veya kurullar tarafından görevlendirilen tercümanın ifade veya belgeleri gerçeğe aykırı olarak tercüme etmesi halinde, birinci fıkra hükmü uygulanır.
 
 ## Gerçeğe Aykırı Bilirkişilik veya Tercümanlık Suçunun Unsurları
 
@@ -4845,23 +4806,17 @@ Görev sırasında din hizmetlerini kötüye kullanma suçu cezası nedir? İmam
 
 **Görev sırasında din hizmetlerini kötüye kullanma suçu**, 5237 sayılı TCK'nın 219. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçu
+> Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçu
 
+> Madde 219- (1) İmam, hatip, vaiz, rahip, haham gibi dini reislerden biri vazifesini ifa sırasında alenen hükümet idaresini ve Devlet kanunlarını ve hükümet icraatını takbih ve tezyif ederse bir aydan bir seneye kadar hapis ve adlî para cezası ile cezalandırılır veya bunlardan birine hükmolunabilir.
 
-Madde 219- (1) İmam, hatip, vaiz, rahip, haham gibi dini reislerden biri vazifesini ifa sırasında alenen hükümet idaresini ve Devlet kanunlarını ve hükümet icraatını takbih ve tezyif ederse bir aydan bir seneye kadar hapis ve adlî para cezası ile cezalandırılır veya bunlardan birine hükmolunabilir.
+> (2) Yukarıdaki fıkrada gösterilen kimselerden biri işbu sıfattan bilistifade hükümetin idaresini ve kanun ve nizam ve emirleri ve dairelerden birine ait olan vazife ve salahiyeti takbih ve tezyife veya halkı kanunlara yahut hükümet emirlerini icraya veya memuru memuriyetinin vazifesi icabına karşı itaatsizliğe tahrik ve teşvik edecek olursa üç aydan iki seneye kadar hapse ve adlî para cezası ve müebbeden veya muvakkaten bilfiil o vazifeyi icradan ve onun menfaat ve aidatını almaktan memnuiyetine hükmolunur.
 
+> (3) Kendi sıfatlarından istifade ederek kanuna göre kazanılmış olan haklara muhalif iş ve sözlerde bulunmaya, bir kimseyi icbar ve ikna eden din reis ve memurları hakkında dahi baladaki fıkrada yazılı ceza tertip olunur.
 
-(2) Yukarıdaki fıkrada gösterilen kimselerden biri işbu sıfattan bilistifade hükümetin idaresini ve kanun ve nizam ve emirleri ve dairelerden birine ait olan vazife ve salahiyeti takbih ve tezyife veya halkı kanunlara yahut hükümet emirlerini icraya veya memuru memuriyetinin vazifesi icabına karşı itaatsizliğe tahrik ve teşvik edecek olursa üç aydan iki seneye kadar hapse ve adlî para cezası ve müebbeden veya muvakkaten bilfiil o vazifeyi icradan ve onun menfaat ve aidatını almaktan memnuiyetine hükmolunur.
+> (4) Bunlardan biri dini sıfatından istifade ederek, birinci fıkrada yazılı fiillerden başka bir cürüm işlerse altıda bir miktarı çoğaltılmak şartıyla o cürüm için kanunda yazılı olan ceza ile mahkûm olur.
 
-
-(3) Kendi sıfatlarından istifade ederek kanuna göre kazanılmış olan haklara muhalif iş ve sözlerde bulunmaya, bir kimseyi icbar ve ikna eden din reis ve memurları hakkında dahi baladaki fıkrada yazılı ceza tertip olunur.
-
-
-(4) Bunlardan biri dini sıfatından istifade ederek, birinci fıkrada yazılı fiillerden başka bir cürüm işlerse altıda bir miktarı çoğaltılmak şartıyla o cürüm için kanunda yazılı olan ceza ile mahkûm olur.
-
-
-(5) Şu kadar ki kanun işbu sıfatı esasen nazarı itibara almış ise cezayı çoğaltmaya mahal yoktur.
-
+> (5) Şu kadar ki kanun işbu sıfatı esasen nazarı itibara almış ise cezayı çoğaltmaya mahal yoktur.
 
 ## Görev Sırasında Din Hizmetlerini Kötüye Kullanma Suçunun Unsurları
 
@@ -4909,12 +4864,11 @@ Görevi Kötüye Kullanma Nedir? Görevi Kötüye Kullanma Suçunun Şartları, 
 
 **Görevi kötüye kullanma suçu,** kamu görevlisinin görevi kapsamındaki bir işi yapmaması, ihmal etmesi veya geciktirmesi suretiyle  görevinin gereklerine aykırı hareket etmesidir. Görevi kötüye kullanma suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.257**
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> **TCK m.257**
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 Kanun maddesindeki düzenlemeye göre *görevi kötüye kullanma suçu* iki farklı şekilde meydana gelebilir:
 
@@ -5423,14 +5377,11 @@ Hükümlü veya tutukluların ayaklanması suçunun cezası nedir? Hükümlü ve
 
 **Hükümlü veya tutukluların ayaklanması suçu**, 5237 sayılı TCK'nın 296. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hükümlü veya tutukluların ayaklanması
+> Hükümlü veya tutukluların ayaklanması
 
+> Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
 
-Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
-
-
-(2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
+> (2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
 
 ## Hükümlü veya Tutukluların Ayaklanması Suçunun Unsurları
 
@@ -5567,21 +5518,17 @@ Usulüne uygun bir şekilde hakim veya mahkemece verilmiş bir tutuklama kararı
 
 Şüpheli veya sanık hakkında yakalama kararı olsa bile, bu yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespit edilmesi gerekir. Yakalama kararı, tutukluluk veya hükümlülükten kaynaklanmıyorsa, kaçan kişi hakkında hükümlü veya tutuklunun kaçması suçu nedeniyle soruşturma ve kovuşturma yapılmaz.
 
-Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
-
+> Yakalama kararının aslı ya da onaylı sureti Yargıtay denetimine olanak verecek şekilde getirtilip incelenerek çıkarlan yakalama kararının tutukluluk veya kesinleşmiş mahkumiyet kararına ilişkin olup olmadığının tespitinden sonra sanığın hukuki durumunun tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması hukuka aykırıdır (Y8CD.-K.2018/8476).
 
 Ancak, Yargıtay sanığın savunmasının alınmasına yönelik mahkeme tarafından verilmiş yakalama kararına dayanılarak yakalanan kişinin gözaltındayken kaçmasını tutuklu veya hükümlünün kaçması suçu olarak değerlendirmektedir:
 
-Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
-
+> Tutuklu veya hükümlü olmayan, savunmasının tespiti amacıyla hakkında yakalama kararı olan sanığın gözaltında iken kolluk görevlilerinin elinden kurtularak kaçması, şeklinde gerçekleşen eyleminin TCK'nın 292/1. maddesi kapsamında düzenlenen "gözetimi altında bulunduğu görevlilerin elinden kaçma" suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması hukuka aykırıdır (Y16CD-K.2016/4578)
 
 Gözaltına alma, daha çok soruşturma aşamasında başvurulan bir koruma tedbiridir. Gözaltına alınan kişinin kaçması halinde tutuklu veya hükümlünün kaçması suçu hükümleri uygulanamaz. Çünkü, tutuklanma ihtimali yüksek olsa bile gözaltındaki kişi hakkında henüz bir tutuklama kararı mevcut değildir.
 
-Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
+> Olay tarihinde üzerinde uyuşturucu madde ile yakalandıktan sonra gözaltına alındığı ve hazırlanan tahkikat evrakı ile birlikte Cumhuriyet Başsavcılığına sevk edildikten sonra elleri kelepçeli halde adliye binasından kaçtığı anlaşılan ve hakkında tutuklama kararı veya kesinleşmiş bir hüküm bulunmayan sanığın eyleminde hükümlü veya tutuklunun firarı suçları unsurları itibariyle oluşmadığı gözetilmeksizin mahkumiyetine karar verilmesi bozma nedenidir (Y16CD-K.2016/1100).
 
-
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekirken TCK'nın 294. maddesinin yorumlanmasında yanılgıya düşülerek TCK'nın 294/8. maddesi uyarınca cezalandırılmasına karar verilmesi, bozma nedenidir (Y16CD-K.2016/1615).
 
 Adli kontrol veya hastanede gözlem altında bulunan kişilerin yükümlülükleri yerine getirmemesi veya ilgili kurumdan kaçması *firar suçu* olarak nitelendirilemez.
 
@@ -6187,44 +6134,31 @@ Sanığın İstanbul Kantinciler Esnaf Odası başkanı olduğu, suç tarihinde 
 
 Suç, 5237 sayılı TCK'nın 297. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnfaz kurumuna veya tutukevine yasak eşya sokmak
+> İnfaz kurumuna veya tutukevine yasak eşya sokmak
 
+> Madde 297 - (1) İnfaz kurumuna veya tutukevine silah, uyuşturucu veya uyarıcı madde veya elektronik haberleşme aracı sokan veya bulunduran kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Bu suçun konusunu oluşturan eşyanın, temin edilmesi veya bulundurulması ayrı bir suç oluşturduğu takdirde; fikri içtima hükümlerine göre belirlenecek ceza yarı oranında artırılır.
 
-Madde 297 - (1) İnfaz kurumuna veya tutukevine silah, uyuşturucu veya uyarıcı madde veya elektronik haberleşme aracı sokan veya bulunduran kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. Bu suçun konusunu oluşturan eşyanın, temin edilmesi veya bulundurulması ayrı bir suç oluşturduğu takdirde; fikri içtima hükümlerine göre belirlenecek ceza yarı oranında artırılır.
+> (2) Birinci fıkra kapsamı dışında kalan;
 
+> a) Firarı kolaylaştırıcı her türlü alet ve malzemeyi,
 
-(2) Birinci fıkra kapsamı dışında kalan;
+> b) Her türlü saldırı ve savunma araçları ile yangın çıkarmaya yarayan malzemeyi,
 
+> c) Alkol içeren her türlü içeceği,
 
-a) Firarı kolaylaştırıcı her türlü alet ve malzemeyi,
+> d) Kumar oynanmasına olanak sağlayan eşya ve malzemeyi,
 
+> e) 188 inci maddede tanımlanan suçlar saklı kalmak üzere, yeşil reçeteye tabi ilaçları,
 
-b) Her türlü saldırı ve savunma araçları ile yangın çıkarmaya yarayan malzemeyi,
+> f) Kurum idaresince incelenmek üzere alınanlar hariç, mahkemelerce yasaklanmış veya suç örgütlerini temsil eden yayın, afiş, pankart, resim, sembol, işaret, doküman ve benzeri malzemeler ile örgütsel haberleşme araçlarını,
 
+> g) Yetkili makamlarca izin verilenler hariç, ses ve görüntü almaya yarayan araçları,
 
-c) Alkol içeren her türlü içeceği,
+> ceza infaz kurumuna veya tutukevine sokan, buralarda bulunduran veya kullanan kişi bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
+> (3) Bir ve ikinci fıkralarda tanımlanan suçların hükümlü veya tutukluların muhafazasıyla görevli kişiler tarafından işlenmesi halinde, verilecek ceza bir kat artırılır.
 
-d) Kumar oynanmasına olanak sağlayan eşya ve malzemeyi,
-
-
-e) 188 inci maddede tanımlanan suçlar saklı kalmak üzere, yeşil reçeteye tabi ilaçları,
-
-
-f) Kurum idaresince incelenmek üzere alınanlar hariç, mahkemelerce yasaklanmış veya suç örgütlerini temsil eden yayın, afiş, pankart, resim, sembol, işaret, doküman ve benzeri malzemeler ile örgütsel haberleşme araçlarını,
-
-
-g) Yetkili makamlarca izin verilenler hariç, ses ve görüntü almaya yarayan araçları,
-
-
-ceza infaz kurumuna veya tutukevine sokan, buralarda bulunduran veya kullanan kişi bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Bir ve ikinci fıkralarda tanımlanan suçların hükümlü veya tutukluların muhafazasıyla görevli kişiler tarafından işlenmesi halinde, verilecek ceza bir kat artırılır.
-
-
-(4) Bir ve ikinci fıkralarda tanımlanan suçların konusunu oluşturan eşyayı yanında bulunduran veya kullanan hükümlü veya tutuklu, bunu kimden ve ne suretle elde ettiği hususunda bilgi verirse, verilecek ceza yarı oranında indirilir.
-
+> (4) Bir ve ikinci fıkralarda tanımlanan suçların konusunu oluşturan eşyayı yanında bulunduran veya kullanan hükümlü veya tutuklu, bunu kimden ve ne suretle elde ettiği hususunda bilgi verirse, verilecek ceza yarı oranında indirilir.
 
 ## İnfaz Kurumuna veya Tutukevine Yasak Eşya Sokmak Suçunun Unsurları
 
@@ -6387,16 +6321,15 @@ TCK md.250’de düzenlenen irtikap suçu, seçimlik hareketli bir suç olup kam
 
 İrtikap suçu ve cezası, 5237 sayılı TCK'nın 250. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m. 250**
-
-(1) Görevinin sağladığı nüfuzu kötüye kullanmak suretiyle kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi icbar eden kamu görevlisi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Kamu görevlisinin haksız tutum ve davranışları karşısında, kişinin haklı bir işinin gereği gibi, hiç veya en azından vaktinde görülmeyeceği endişesiyle, kendisini mecbur hissederek, kamu görevlisine veya yönlendireceği kişiye menfaat temin etmiş olması halinde, icbarın varlığı kabul edilir.
-
-(2) Görevinin sağladığı güveni kötüye kullanmak suretiyle gerçekleştirdiği hileli davranışlarla, kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi ikna eden kamu görevlisi, üç yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(3) İkinci fıkrada tanımlanan suçun kişinin hatasından yararlanarak işlenmiş olması halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
-
-(4) İrtikap edilen menfaatin değeri ve mağdurun ekonomik durumu göz önünde bulundurularak, yukarıdaki fıkralara göre verilecek ceza yarısına kadar indirilebilir.
-
+> **TCK m. 250**
+>
+> (1) Görevinin sağladığı nüfuzu kötüye kullanmak suretiyle kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi icbar eden kamu görevlisi, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Kamu görevlisinin haksız tutum ve davranışları karşısında, kişinin haklı bir işinin gereği gibi, hiç veya en azından vaktinde görülmeyeceği endişesiyle, kendisini mecbur hissederek, kamu görevlisine veya yönlendireceği kişiye menfaat temin etmiş olması halinde, icbarın varlığı kabul edilir.
+>
+> (2) Görevinin sağladığı güveni kötüye kullanmak suretiyle gerçekleştirdiği hileli davranışlarla, kendisine veya başkasına yarar sağlanmasına veya bu yolda vaatte bulunulmasına bir kimseyi ikna eden kamu görevlisi, üç yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) İkinci fıkrada tanımlanan suçun kişinin hatasından yararlanarak işlenmiş olması halinde, bir yıldan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (4) İrtikap edilen menfaatin değeri ve mağdurun ekonomik durumu göz önünde bulundurularak, yukarıdaki fıkralara göre verilecek ceza yarısına kadar indirilebilir.
 
 ## İrtikap Suçu Şikayet Süresi ve Dava Zamanaşımı
 
@@ -6599,11 +6532,9 @@ Kamu görevine ait araç ve gereçleri suçta kullanma suçunun cezası nedir? G
 
 **Kamu görevine ait araç ve gereçleri suçta kullanma suçu**, 5237 sayılı TCK'nın 266. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevine ait araç ve gereçleri suçta kullanma
+> Kamu görevine ait araç ve gereçleri suçta kullanma
 
-
-Madde 266 - (1) Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisi hakkında, ilgili suçun tanımında kamu görevlisi sıfatı esasen göz önünde bulundurulmamış ise, verilecek ceza üçte biri oranında artırılır.
-
+> Madde 266 - (1) Görevi gereği olarak elinde bulundurduğu araç ve gereçleri bir suçun işlenmesi sırasında kullanan kamu görevlisi hakkında, ilgili suçun tanımında kamu görevlisi sıfatı esasen göz önünde bulundurulmamış ise, verilecek ceza üçte biri oranında artırılır.
 
 ## Kamu Görevine Ait Araç ve Gereçleri Suçta Kullanma Suçunun Unsurları
 
@@ -6676,14 +6607,11 @@ Kamu görevinin terki veya yapılmaması suçunun cezası nedir? Kamu görevinin
 
 **Kamu görevinin terki veya yapılmaması suçu**, 5237 sayılı TCK'nın 260. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevinin terki veya yapılmaması
+> Kamu görevinin terki veya yapılmaması
 
+> Madde 260 - 1) Hukuka aykırı olarak ve toplu biçimde, görevlerini terk eden, görevlerine gelmeyen, görevlerini geçici de olsa kısmen veya tamamen yapmayan veya yavaşlatan kamu görevlilerinin her biri hakkında üç aydan bir yıla kadar hapis cezası verilir. Kamu görevlisi sayısının üçten fazla olmaması halinde cezaya hükmolunmaz.
 
-Madde 260 - 1) Hukuka aykırı olarak ve toplu biçimde, görevlerini terk eden, görevlerine gelmeyen, görevlerini geçici de olsa kısmen veya tamamen yapmayan veya yavaşlatan kamu görevlilerinin her biri hakkında üç aydan bir yıla kadar hapis cezası verilir. Kamu görevlisi sayısının üçten fazla olmaması halinde cezaya hükmolunmaz.
-
-
-(2) Kamu görevlilerinin mesleki ve sosyal hakları ile ilgili olarak, hizmeti aksatmayacak biçimde, geçici ve kısa süreli iş bırakmaları veya yavaşlatmaları halinde, verilecek cezada indirim yapılabileceği gibi, ceza da verilmeyebilir.
-
+> (2) Kamu görevlilerinin mesleki ve sosyal hakları ile ilgili olarak, hizmeti aksatmayacak biçimde, geçici ve kısa süreli iş bırakmaları veya yavaşlatmaları halinde, verilecek cezada indirim yapılabileceği gibi, ceza da verilmeyebilir.
 
 ## Kamu Görevinin Terki veya Yapılmaması Suçunun Unsurları
 
@@ -6746,11 +6674,9 @@ Kamu görevinin usulsüz olarak üstlenilmesi suçunun cezası nedir? Kendini po
 
 Kamu görevinin usulsüz olarak üstlenilmesi suçu 5237 sayılı TCK'nın 262. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevinin usulsüz olarak üstlenilmesi
+> Kamu görevinin usulsüz olarak üstlenilmesi
 
-
-Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
-
+> Madde 262- (1) Bir kamu görevini, kanun ve nizamlara aykırı olarak yerine getirmeye teşebbüs eden veya terk emri kendisine bildirilmiş olduğu halde görevi sürdüren kimseye üç aydan iki yıla kadar hapis cezası verilir.
 
 ## Kamu Görevinin Usulsüz Olarak Üstlenilmesi Suçunun Unsurları
 
@@ -6885,11 +6811,9 @@ Kamu görevlisinin ticareti suçunun cezası nedir? Memurun ticareti suçunun ce
 
 **Kamu görevlisinin ticareti suçu**, 5237 sayılı TCK'nın 259. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevlisinin ticareti
+> Kamu görevlisinin ticareti
 
-
-Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Kamu Görevlisinin Ticareti Suçunun Unsurları
 
@@ -6976,8 +6900,7 @@ Hükümlüler açısından TCK'nın 294/2. maddesinde düzenlenen hükümlünün
 
 Gözaltına alınan kişinin kendisinin kolluğun gözetimi altındayken kaçması herhangi bir suç teşkil etmez. Gözaltındaki kişinin kendi çabası ile kaçması kanunda suç olarak tanımlanmamıştır. Ancak, kaçma fiiline bir kimse yardım ettiği takdirde gözaltına alınan kaçmasına imkan sağlama suçu oluşur.
 
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
 
 Tutuklu veya hükümlünün; kolluğun, adli veya idari merciilerin egemenliği altındayken kendi çabası ile kaçması halinde tutuklu veya hükümlünün kaçması suçu unsurları oluşur.
 
@@ -7077,20 +7000,15 @@ Muhafaza görevini kötüye kullanma suçunun cezası nedir? Hacizli, rehinli ve
 
 **Muhafaza görevini kötüye kullanma suçu**, diğer bir deyişle yedieminlik görevini suistimal; 5237 sayılı TCK'nın 289. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Muhafaza görevini kötüye kullanma
+> Muhafaza görevini kötüye kullanma
 
+> Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
 
-Madde 289 - (1) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan mal üzerinde teslim amacı dışında tasarrufta bulunan kişi, üç aydan iki yıla kadar hapis ve üç bin güne kadar adlî para cezası ile cezalandırılır. Kişinin bu malın sahibi olması halinde, verilecek ceza yarı oranında indirilir.
+> (2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
 
+> (3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
 
-(2) Birinci fıkrada tanımlanan suçun konusunu oluşturan eşyayı kovuşturma başlamadan önce geri veren veya bunun mümkün olmaması halinde bedelini ödeyen kişi hakkında verilecek cezaların beşte dördü indirilir.
-
-
-(3) Muhafaza edilmek üzere kendisine resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan malın dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olan kişi, adlî para cezası ile cezalandırılır.
-
-
-(4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Bir suça ilişkin soruşturma veya kovuşturma kapsamında elkonulan eşyayı amacı dışında kullanan kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Muhafaza Görevini Kötüye Kullanma Suçunun Unsurları
 
@@ -7281,17 +7199,13 @@ Muhafızın görevini kötüye kullanması suçu suçunun cezası nedir? Gözalt
 
 **Muhafızın görevini kötüye kullanması suçu**, 5237 sayılı TCK'nın 295. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Muhafızın görevini kötüye kullanması
+> Muhafızın görevini kötüye kullanması
 
+> Madde 295 - (1) Gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile görevli kişilerin, görevlerinin gereklerine aykırı hareket etmeleri halinde, görevi kötüye kullanma suçuna ilişkin hükümler uygulanır.
 
-Madde 295 - (1) Gözaltına alınan, tutuklu veya hükümlünün muhafaza veya nakli ile görevli kişilerin, görevlerinin gereklerine aykırı hareket etmeleri halinde, görevi kötüye kullanma suçuna ilişkin hükümler uygulanır.
+> (2) Muhafaza veya nakli ile görevli olan kimse, görevinin gereklerine aykırı olarak gözaltına alınan, tutuklu veya hükümlünün bulunduğu yerden geçici bir süreyle uzaklaşmasına izin verirse; altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) Muhafaza veya nakli ile görevli olan kimse, görevinin gereklerine aykırı olarak gözaltına alınan, tutuklu veya hükümlünün bulunduğu yerden geçici bir süreyle uzaklaşmasına izin verirse; altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Gözaltına alınan, tutuklu veya hükümlünün bu fırsattan yararlanarak kaçması halinde, kaçmaya kasten imkan sağlama suçuna ilişkin hükümler uygulanır.
-
+> (3) Gözaltına alınan, tutuklu veya hükümlünün bu fırsattan yararlanarak kaçması halinde, kaçmaya kasten imkan sağlama suçuna ilişkin hükümler uygulanır.
 
 ## Muhafızın Görevini Kötüye Kullanması Suçunun Unsurları
 
@@ -7559,14 +7473,11 @@ Resmen teslim olunan mala elkonulması ve bozulması suçunun cezası nedir? Tes
 
 **Resmen teslim olunan mala elkonulması ve bozulması suçu**, 5237 sayılı TCK'nın 290. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Resmen teslim olunan mala elkonulması ve bozulması suçu
+> Resmen teslim olunan mala elkonulması ve bozulması suçu
 
+> Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 290 - 1) Hükmen hak sahiplerine teslim edilen taşınmaz mallara tekrar elkoyan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
-
+> (2) Muhafaza edilmek üzere başkasına resmen teslim olunan rehinli veya hacizli veya herhangi bir nedenle elkonulmuş olan taşınır malın bu kişinin elinden rızası dışında alınması halinde hırsızlık, cebren alınması halinde yağma, hileyle alınması halinde dolandırıcılık, tahrip edilmesi halinde mala zarar verme suçuna ilişkin hükümler uygulanır. Kişinin bu malın sahibi olması halinde, verilecek cezanın yarısından dörtte üçüne kadarı indirilir.
 
 ## Resmen Teslim Olunan Mala Elkonulması ve Bozulması Suçunun Unsurları
 
@@ -7685,36 +7596,35 @@ Kamu görevlisinin görevinin gereklerine uygun davranması için kişilerden ke
 
 Rüşvet suçu ve cezası, 5237 sayılı TCK'nın 252. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.252**
-
-(1) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, bir kamu görevlisine veya göstereceği bir başka kişiye menfaat sağlayan kişi, dört yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, kendisine veya göstereceği bir başka kişiye menfaat sağlayan kamu görevlisi de birinci fıkrada belirtilen ceza ile cezalandırılır.
-
-(3) Rüşvet konusunda anlaşmaya varılması halinde, suç tamamlanmış gibi cezaya hükmolunur.
-
-(4) Kamu görevlisinin rüşvet talebinde bulunması ve fakat bunun kişi tarafından kabul edilmemesi ya da kişinin kamu görevlisine menfaat temini konusunda teklif veya vaatte bulunması ve fakat bunun kamu görevlisi tarafından kabul edilmemesi hâllerinde fail hakkında, birinci ve ikinci fıkra hükümlerine göre verilecek ceza yarı oranında indirilir.
-
-(5) Rüşvet teklif veya talebinin karşı tarafa iletilmesi, rüşvet anlaşmasının sağlanması veya rüşvetin temini hususlarında aracılık eden kişi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
-
-(6) Rüşvet ilişkisinde dolaylı olarak kendisine menfaat sağlanan üçüncü kişi veya tüzel kişinin menfaati kabul eden yetkilisi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
-
-(7) Rüşvet alan veya talebinde bulunan ya da bu konuda anlaşmaya varan kişinin; yargı görevi yapan, hakem, bilirkişi, noter veya yeminli mali müşavir olması halinde, verilecek ceza üçte birden yarısına kadar artırılır.
-
-(8) Bu madde hükümleri;
-
-a) Kamu kurumu niteliğindeki meslek kuruluşları,
-
-b) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının iştirakiyle kurulmuş şirketler,
-
-c) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının bünyesinde faaliyet icra eden vakıflar,
-
-d) Kamu yararına çalışan dernekler,
-
-e) Kooperatifler,
-
-f) Halka açık anonim şirketler, adına hareket eden kişilere, kamu görevlisi sıfatını taşıyıp taşımadıklarına bakılmaksızın, görevlerinin ifasıyla ilgili bir işin yapılması veya yapılmaması amacıyla doğrudan veya aracılar vasıtasıyla, menfaat temin, teklif veya vaat edilmesi; bu kişiler tarafından talep veya kabul edilmesi; bunlara aracılık edilmesi; bu ilişki dolayısıyla bir başkasına menfaat temin edilmesi halinde de uygulanır.
-
+> **TCK m.252**
+>
+> (1) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, bir kamu görevlisine veya göstereceği bir başka kişiye menfaat sağlayan kişi, dört yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Görevinin ifasıyla ilgili bir işi yapması veya yapmaması için, doğrudan veya aracılar vasıtasıyla, kendisine veya göstereceği bir başka kişiye menfaat sağlayan kamu görevlisi de birinci fıkrada belirtilen ceza ile cezalandırılır.
+>
+> (3) Rüşvet konusunda anlaşmaya varılması halinde, suç tamamlanmış gibi cezaya hükmolunur.
+>
+> (4) Kamu görevlisinin rüşvet talebinde bulunması ve fakat bunun kişi tarafından kabul edilmemesi ya da kişinin kamu görevlisine menfaat temini konusunda teklif veya vaatte bulunması ve fakat bunun kamu görevlisi tarafından kabul edilmemesi hâllerinde fail hakkında, birinci ve ikinci fıkra hükümlerine göre verilecek ceza yarı oranında indirilir.
+>
+> (5) Rüşvet teklif veya talebinin karşı tarafa iletilmesi, rüşvet anlaşmasının sağlanması veya rüşvetin temini hususlarında aracılık eden kişi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
+>
+> (6) Rüşvet ilişkisinde dolaylı olarak kendisine menfaat sağlanan üçüncü kişi veya tüzel kişinin menfaati kabul eden yetkilisi, kamu görevlisi sıfatını taşıyıp taşımadığına bakılmaksızın, müşterek fail olarak cezalandırılır.
+>
+> (7) Rüşvet alan veya talebinde bulunan ya da bu konuda anlaşmaya varan kişinin; yargı görevi yapan, hakem, bilirkişi, noter veya yeminli mali müşavir olması halinde, verilecek ceza üçte birden yarısına kadar artırılır.
+>
+> (8) Bu madde hükümleri;
+>
+> a) Kamu kurumu niteliğindeki meslek kuruluşları,
+>
+> b) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının iştirakiyle kurulmuş şirketler,
+>
+> c) Kamu kurum veya kuruluşlarının ya da kamu kurumu niteliğindeki meslek kuruluşlarının bünyesinde faaliyet icra eden vakıflar,
+>
+> d) Kamu yararına çalışan dernekler,
+>
+> e) Kooperatifler,
+>
+> f) Halka açık anonim şirketler, adına hareket eden kişilere, kamu görevlisi sıfatını taşıyıp taşımadıklarına bakılmaksızın, görevlerinin ifasıyla ilgili bir işin yapılması veya yapılmaması amacıyla doğrudan veya aracılar vasıtasıyla, menfaat temin, teklif veya vaat edilmesi; bu kişiler tarafından talep veya kabul edilmesi; bunlara aracılık edilmesi; bu ilişki dolayısıyla bir başkasına menfaat temin edilmesi halinde de uygulanır.
 
 ## Rüşvet Alma Suçu ve Cezası
 
@@ -8536,20 +8446,15 @@ Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu cezası nedir? Tutuk
 
 **Tutuklu, hükümlü veya suç delillerinin bildirmeme suçu**, 5237 sayılı TCK'nın 284. maddesinde şu şekilde düzenlenmiştir:
 
-Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
+> Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme
 
+> Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 284 (1) Hakkında tutuklama kararı verilmiş olan veya hükümlü bir kişinin bulunduğu yeri bildiği halde yetkili makamlara bildirmeyen kimse, bir yıla kadar hapis cezası ile cezalandırılır.
+> (2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
 
+> (3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
 
-(2) İşlenmiş olan bir suça ilişkin delil ve eserlerin başkaları tarafından saklandığı yeri bildiği halde yetkili makamlara bildirmeyen kimse, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-
-(3) Bu suçların kamu görevlisi tarafından göreviyle bağlantılı olarak işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-
-(4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
-
+> (4) Bu suçların üstsoy, altsoy, eş veya kardeş tarafından işlenmesi halinde, cezaya hükmolunmaz.
 
 ## Tutuklu, Hükümlü veya Suç Delillerini Bildirmeme Suçunun Unsurları
 
@@ -8793,17 +8698,13 @@ Yalan yere yemin suçu suçunun cezası nedir? Hukuk davalarında yalan yere yem
 
 **Yalan yere yemin suçu**, 5237 sayılı TCK'nın 275. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yalan yere yemin
+> Yalan yere yemin
 
+> Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 275 - (1) Hukuk davalarında yalan yere yemin eden davacı veya davalıya bir yıldan beş yıla kadar hapis cezası verilir.
+> (2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
 
-
-(2) Dava hakkında hüküm verilmeden önce gerçeğin söylenmesi halinde, cezaya hükmolunmaz.
-
-
-(3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
-
+> (3) Hükmün icraya konulmasından veya kesinleşmesinden önce gerçeğin söylenmesi halinde, verilecek cezanın yarısı indirilir.
 
 ## Yalan Yere Yemin Suçunun Unsurları
 
@@ -8876,14 +8777,11 @@ Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçun
 
 **Yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçu**, 5237 sayılı TCK'nın 277. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
+> Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs
 
+> Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
 
-Madde 277 - (1) Görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla, davanın taraflarından birinin, sanığın, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya bir işlem tesis etmesi ya da beyanda bulunması için, yargı görevi yapanı, bilirkişiyi veya tanığı hukuka aykırı olarak etkilemeye teşebbüs eden kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır. Teşebbüs iltimas derecesini geçmediği takdirde verilecek ceza altı aydan iki yıla kadardır.
-
-
-(2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
-
+> (2) Birinci fıkradaki suçu oluşturan fiilin başka bir suçu da oluşturması halinde, fikri içtima hükümlerine göre verilecek ceza yarısına kadar artırılır.
 
 ## Yargı Görevi Yapanı, Bilirkişiyi veya Tanığı Etkilemeye Teşebbüs Suçunun Unsurları
 
@@ -9020,14 +8918,13 @@ Zimmet suçu, ancak kamu görevlisi (devlet memuru, avukat, bilirkişi vs.) tara
 
 Zimmet suçu ve cezası, 5237 sayılı TCK'nın 247. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.247**
-
-(1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-(3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
-
+> **TCK m.247**
+>
+> (1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+>
+> (3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
 
 TCK md.247'de düzenlenen zimmet suçu; rüşvet suçu (TCK md.252), irtikap suçu (TCK md.250) ve görevi kötüye kullanma suçu (TCK md.257) ile karıştırılmamalıdır.
 
@@ -9252,11 +9149,9 @@ Zor kullanma yetkisine ilişkin sınırın aşılması suçunun cezası nedir? J
 
 **Zor kullanma yetkisine ilişkin sınırın aşılması suçu**; 5237 sayılı TCK'nın 256. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
+> Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
 
-
-Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Zor Kullanma Yetkisine İlişkin Sınırın Aşılması Suçunun Unsurları
 
@@ -9471,14 +9366,11 @@ Polis memuru olarak görev yapan sanığın, yapılan ihbar üzerine olay yerine
 
 **Özel işaret ve kıyafetleri usulsüz kullanma suçu**, 5237 sayılı TCK'nın 264. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Özel işaret ve kıyafetleri usulsüz kullanma
+> Özel işaret ve kıyafetleri usulsüz kullanma
 
+> Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 264 - (1) Bir rütbe veya kamu görevinin veya mesleğin, resmi elbisesini yetkisi olmaksızın alenen ve başkalarını yanıltacak şekilde giyen veya hakkı olmayan nişan veya madalyaları takan kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
-
+> (2) Elbisenin sağlayacağı kolaylık ve olanaklardan yararlanarak bir suç işlenirse, yalnız bu fiilden ötürü yukarıdaki fıkrada belirtilen cezalar üçte biri oranında artırılarak hükmolunur.
 
 ## Özel İşaret ve Kıyafetleri Usulsüz Kullanma Suçunun Unsurları
 
@@ -9510,8 +9402,7 @@ Uzlaşma, suç isnadı altındaki şahıs ile suçun mağduru olan şahsın bir 
 
 Özel işaret ve kıyafetleri usulsüz kullanma suçu, önödeme kapsamında olan suçlardandır.
 
-Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
-
+> Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK'nin 75. maddesi uyarınca sanığa yüklenen özel işaret ve kıyafetleri usulsüz kullanma suçunun temas ettiği 5237 sayılı Kanun'un 264/1. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak sanığın hukuki durumunun buna göre değerlendirilmesi gerekir (Yargıtay 5. Ceza Dairesi 2018/6978 E. , 2022/3557 K.)
 
 ### Görevli Mahkeme
 

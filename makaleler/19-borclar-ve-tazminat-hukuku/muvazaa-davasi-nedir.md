@@ -24,18 +24,17 @@ Muvazaa, Türk Borçlar Kanununun 19. maddesinde düzenlenmiş olup bir sözleş
 
 **Genel muvazaa**, 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 19. maddesinde şu şekilde düzenlenmiştir:
 
-D. Sözleşmelerin yorumu, muvazaalı işlemler
-
-MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
-
-tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
-
-gerçek ve ortak iradeleri esas alınır.
-
-Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
-
-karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
-
+> D. Sözleşmelerin yorumu, muvazaalı işlemler
+>
+> MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
+>
+> tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
+>
+> gerçek ve ortak iradeleri esas alınır.
+>
+> Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
+>
+> karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
 
 (HGK-K.2012/618)
 

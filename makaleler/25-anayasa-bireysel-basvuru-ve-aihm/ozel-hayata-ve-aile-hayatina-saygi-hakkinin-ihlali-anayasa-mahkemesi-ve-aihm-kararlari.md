@@ -26,15 +26,13 @@ Av. Mehmet Erbil<sup>1</sup>
 
 **Özel hayata ve aile hayatına saygı hakkı**, TC Anayasası m.20  ve Avrupa İnsan Hakları Sözleşmesinin 8. maddesinde düzenlenmiştir. *Özel hayata ve aile hayatına saygı hakkı*, Anayasa ve sözleşmenin (AİHS) ortak koruma alanında yer almaktadır. Bu nedenle, bu hakkı ihlal eden eylem veya işlemler aleyhine bireysel başvuru yapılabilir.
 
-ANAYASA MADDE 20 - Özel hayatın gizliliği
+> ANAYASA MADDE 20 - Özel hayatın gizliliği
+>
+> Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
 
-Herkes, özel hayatına ve aile hayatına saygı gösterilmesini isteme hakkına sahiptir. Özel hayatın ve aile hayatının gizliliğine dokunulamaz.
-
-
-AİHS m.8 - Özel ve aile hayatına saygı hakkı
-
-Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
-
+> AİHS m.8 - Özel ve aile hayatına saygı hakkı
+>
+> Herkes özel ve aile hayatına, konutuna ve yazışmasına saygı gösterilmesi hakkına sahiptir.
 
 Özel hayata ve aile hayatına saygı hakkının ihlal edilmesi halinde, kimi zaman özel hayatın gizliliğini ihlal suçu da vücut bulabilir.
 

@@ -24,14 +24,11 @@ Halk arasında korku ve panik yaratmak amacıyla tehdit suçunun cezası nedir? 
 
 **Halk arasında korku ve panik yaratmak amacıyla tehdit suçu**, 5237 sayılı TCK'nın 213. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
+> Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
 
+> Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
-
+> (2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
 
 ## Halk Arasında Korku ve Panik Yaratmak Amacıyla Tehdit Suçunun Unsurları
 

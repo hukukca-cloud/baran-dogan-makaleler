@@ -6,7 +6,7 @@ ust_grup: "Ceza ve Ceza Muhakemesi Hukuku"
 site_kategorisi: ceza-hukuku
 kaynak_url: https://barandogan.av.tr/blog/ceza-hukuku/ev-hapsi-konutu-terk-etmeme-tedbiri-nedir
 yayim_tarihi: 2024-08-06
-son_guncelleme: 2024-08-06
+son_guncelleme: 2026-11-02
 anilan_maddeler: ["CMK 109/3", "CMK 109/2", "CMK 100/2", "CMK 109", "CMK 110/1", "CMK 109/1", "CMK 100/1", "CMK 100/3", "TCK 76", "TCK 81", "TCK 87", "TCK 94"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
@@ -22,8 +22,7 @@ Konutu terk etmeme, diğer bir deyişle ev hapsi; tutuklama kararından sonra ki
 
 ## Konutu Terk Etmeme (Ev Hapsi) Tedbiri Nedir?
 
-**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan
-bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
+**Konutu terk etmeme**, diğer bir deyişle **ev hapsi** tedbiri; suç şüphesi altındaki kişi hakkında mahkemelerce verilen şüpheli veya sanığın yargı mercii tarafından belirlenen konutunu **mazereti olmaksızın veya izin almaksızın** terk etmemeyi kapsayan bir adli kontrol tedbiridir (CMK m.109/3-j). Adli kontrol, bir suç sebebiyle yürütülen soruşturmada veya kovuşturmada, tutuklama sebeplerinin varlığı halinde, şüpheli veya sanığın tutuklanarak cezaevine konulması yerine cezaevi dışında denetim altında tutulmasına karar verilmesidir. Suç şüphesi altındaki kişinin tutuklanması yerine cezaevi dışında denetim altına alınma biçimlerinden biri de mahkemenin karar verdiği *konutunu terk etmeme/ev hapsi* şeklindeki adli kontrol tedbiridir.
 
 Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli veya sanığın konutunda denetim altında tutulmasıdır. Tedbirin bu amaca uygun bir şekilde konulması gerekir. Bu nedenle öncelikle şüpheli ve sanığın konutu belirlenmeli, konut belirlendikten sonra bir adli kontrol tedbiri olarak konutu terk etmeme (ev hapsi) tedbirine karar verilmelidir. Şüpheli veya sanığın konutu terk etmeme şeklindeki adli kontrol tedbirine uyup uymadığı Denetimli Serbestlik Müdürlüğü görevlileri tarafından şüpheli veya sanığa elektronik kelepçe takılarak denetlenir.
 
@@ -31,32 +30,31 @@ Konutu terk etmeme/ev hapsi şeklindeki adli kontrol tedbirinin amacı şüpheli
 
 Konutu terk etmeme (ev hapsi) tedbiri soruşturma aşamasında Cumhuriyet savcılığı tarafından kovuşturmaya yer olmadığına dair karar (KYOK) verilmesiyle, kovuşturma aşamasında mahkeme tarafından beraat kararı verilmesiyle kendiliğinden kalkar.
 
-## Mevzuatta Konutu Terk Etmeme (Ev Hapsi)
+## Ev Hapsinin Hukuki Dayanağı
 
 Konutu terk etmeme (ev hapsi), bir adli kontrol tedbiri olarak 5271 sayılı Ceza Muhakemesi Kanunu'nun (CMK) 109. maddesinin 3. fıkrasının J bendinde şu şekilde düzenlenmiştir:
 
-CMK m.109
-
-Adli kontrol
-
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
-
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-a) Yurt dışına çıkamamak.
-
-b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
-
-...
-
-**j) Konutunu terk etmemek.**
-
-k) Belirli bir yerleşim bölgesini terk etmemek.
-
-l) Belirlenen yer veya bölgelere gitmemek.
-
+> CMK m.109
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> a) Yurt dışına çıkamamak.
+>
+> b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.
+>
+> ...
+>
+> **j) Konutunu terk etmemek.**
+>
+> k) Belirli bir yerleşim bölgesini terk etmemek.
+>
+> l) Belirlenen yer veya bölgelere gitmemek.
 
 ## Konutunu Terk Etmeme (Ev Hapsi) Kararı Vermeye Yetkili ve Görevli Mahkeme
 
@@ -86,7 +84,7 @@ Konutunu terk etmeme (ev hapsi) kararı verebilmek için bir tutuklama nedeninin
 
 ## Hangi Suçlarda Konutunu Terk Etmeme (Ev Hapsi) Kararı Verilebilir?
 
-Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2).
+Konutunu terk etmeme (ev hapsi), **tüm suçlar** açısından uygulanabilecek bir tedbirdir. Tutuklama yasağı olan hallerde de şüpheli veya sanık hakkında konutunu terk etmeme (ev hapsi) şeklindeki adli kontrol tedbirine başvurulabilir (CMK m.109/2). Kanunda ev hapsi karar verilebilmesi için ceza türü veya ceza alt/üst sınırı  bakımından getirilmiş bir kısıtlama yoktur.
 
 Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebilse de, en çok konutunu terk etmeme (ev hapsi) tedbirine karar verilen suçlar, tutuklamanın katalog suçları olan aşağıdaki suçlardır:
 
@@ -114,9 +112,9 @@ Tüm suçlarda şartları varsa konutunu terk etmeme (ev hapsi) kararı verilebi
 - 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanununun 33. maddesinde sayılan suçlar,
 - 3713 sayılı Terörle Mücadele Kanununun md. 7/3'te belirtilen suçlar.
 
-## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi En Fazla Ne Kadardır?
+## Konutunu Terk Etmeme (Ev Hapsi) Tedbirinin Süresi
 
-Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine göre aşağıdaki şekilde belirlenir:
+Konutunu terk etmeme (ev hapsi) bir adli kontrol biçimidir, bu nedenle konutu terk etmeme tedbirinin süresi veya ne kadar süreceği adli kontrol hükümlerine tabi olarak aşağıdaki şekilde belirlenir:
 
 1. Ağır ceza mahkemesinin görevine girmeyen işlerde (örneğin, asliye ceza mahkemesinde yapılan yargılamalarda) konutunu terk etmeme (ev hapsi) tedbiri süresi en çok **iki yıldır.** Ancak bu süre, zorunlu hâllerde gerekçesi gösterilerek bir yıl daha uzatılabilir.
 2. Ağır ceza mahkemesinin görevine giren işlerde, adli kontrol süresi en çok **üç yıldır.** Bu süre, zorunlu hâllerde, gerekçesi gösterilerek uzatılabilir; uzatma süresi toplam üç yılı, Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar ile Terörle Mücadele Kanunu kapsamına giren suçlarda dört yılı geçemez. Bu maddede öngörülen adli kontrol süreleri, çocuklar bakımından yarı oranında uygulanır (CMK m.110/A)

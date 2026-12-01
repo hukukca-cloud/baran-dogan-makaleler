@@ -24,41 +24,38 @@ Soykırım suçu nedir? 5237 sayılı TCK'da soykırım suçunun cezası nedir? 
 
 **Soykırım suçu**, 5237 sayılı TCK'nın 76. maddesinde şu şekilde düzenlenmiştir:
 
-Soykırım Suçu
+> Soykırım Suçu
 
-
-Madde 78 - (1) Bir planın icrası suretiyle, milli, etnik, ırki veya dini bir grubun tamamen veya kısmen yokedilmesi
-maksadıyla, bu grupların üyelerine karşı aşağıdaki fiillerden birinin işlenmesi, soykırım suçunu oluşturur:
-
-a) Kasten öldürme.
-
-b) Kişilerin bedensel veya ruhsal bütünlüklerine ağır zarar verme.
-
-c) Grubun, tamamen veya kısmen yokedilmesi sonucunu doğuracak koşullarda yaşamaya zorlanması.
-
-d) Grup içinde doğumlara engel olmaya yönelik tedbirlerin alınması.
-
-e) Gruba ait çocukların bir başka gruba zorla nakledilmesi.
-
-(2) Soykırım suçu failine ağırlaştırılmış müebbet hapis cezası verilir. Ancak, soykırım kapsamında işlenen kasten
-öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
-
-(3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(4) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Madde 78 - (1) Bir planın icrası suretiyle, milli, etnik, ırki veya dini bir grubun tamamen veya kısmen yokedilmesi
+> maksadıyla, bu grupların üyelerine karşı aşağıdaki fiillerden birinin işlenmesi, soykırım suçunu oluşturur:
+>
+> a) Kasten öldürme.
+>
+> b) Kişilerin bedensel veya ruhsal bütünlüklerine ağır zarar verme.
+>
+> c) Grubun, tamamen veya kısmen yokedilmesi sonucunu doğuracak koşullarda yaşamaya zorlanması.
+>
+> d) Grup içinde doğumlara engel olmaya yönelik tedbirlerin alınması.
+>
+> e) Gruba ait çocukların bir başka gruba zorla nakledilmesi.
+>
+> (2) Soykırım suçu failine ağırlaştırılmış müebbet hapis cezası verilir. Ancak, soykırım kapsamında işlenen kasten
+> öldürme ve kasten yaralama suçları açısından, belirlenen mağdur sayısınca gerçek içtima hükümleri uygulanır.
+>
+> (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (4) Bu suçlardan dolayı zamanaşımı işlemez.
 
 Soykırım suçunun örgütlü işlenmesi halinde aşağıdaki şekilde cezalandırılacağı kabul edilmiştir:
 
-Örgüt
-
-Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
-onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
-
-(2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(3) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Örgüt
+>
+> Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
+> onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
+>
+> (2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (3) Bu suçlardan dolayı zamanaşımı işlemez.
 
 ## Uluslararası Ceza Hukukunda Soykırım Suçu
 

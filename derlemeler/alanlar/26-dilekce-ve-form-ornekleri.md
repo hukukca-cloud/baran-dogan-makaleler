@@ -145,13 +145,12 @@ Adli sicil kaydınızı iki şekilde sildirebilirsiniz:
 1. Adli sicil kaydınızı sildirmek için online olarak E-devlet üzerinden Adli Sicil Silme ve Düzeltme Talebi sekmesinden silme talebinde bulunabilirsiniz.
 2. Adli sicil kaydınızı sildirmek için dilekçeyle Adli Sicil ve İstatistik Genel Müdürlüğü'ne başvurabilirsiniz. *Adli Sicil Kaydının Silinmesi Dilekçe Örneği aşağıdadır. Dilekçe PTT vasıtasıyla iadeli taahhütlü bir şekilde "Adli Sicil ve İstatistik Genel Müdürlüğü -Adres: Devlet Mahallesi, Vekaletler Caddesi, 06420 Çankaya/Ankara" adresine gönderilmelidir.*
 
-**T.C.
-ADALET BAKANLIĞI**
-
-**ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
-
-**ANKARA**
-
+> **T.C.
+> ADALET BAKANLIĞI**
+>
+> **ADLİ SİCİL ve İSTATİSTİK GENEL MÜDÜRLÜĞÜNE**
+>
+> **ANKARA**
 
 **İSTEMDE
 BULUNAN         	:** ( İsim-soyad-kısa kimlik-adres bilgileri )
@@ -174,9 +173,9 @@ Yukarıda açıkladığım üzere Adil Sicil Kaydımda yer alan tüm kayıtları
 
 EK : 1- Cumhuriyet Başsavcılığı Sabıka kaydı,
 
-```
-                                                                              İSTEMDE BULUNAN
-```
+> ```
+>                                                                               İSTEMDE BULUNAN
+> ```
 
 ```
                                                                                (İsim ve İmza)
@@ -561,8 +560,7 @@ AÇIKLAMALAR :
 
 Mahkumiyet kararının gerekçesi, arama işlemi nitecesinde elde edildiği iddia edilen maddi bulgulara dayanmaktadır. 19.10.2014 tarihli Arama Tutanağı incelendiğinde görüleceği üzere, arama işlemine Cumhuriyet Savcısının “sözlü talimatı” ile başlanmıştır. Tutanağın 2. sayfasında açıkça görüleceği üzere arama işlemi devam ederken Büyükçekmece ... Sulh Ceza Hakimliği'nin ...değişik iş sayılı kararı arama mahaline sonradan ulaştırılmıştır. Somut olayda arama işlemine başlanırken kolluğun elinde Cumhuriyet savcısının yazılı emri dahi yoktur. Cumhuriyet savcısının sözlü talimatı ile kapalı mekan niteliğindeki işyerinde arama yapılması hukuka aykırıdır.
 
-CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
-
+> CMK md. 119/1 “…Hâkim kararı üzerine veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının, Cumhuriyet savcısına ulaşılamadığı hallerde ise kolluk amirinin yazılı emri ile kolluk görevlileri arama yapabilirler. Ancak, konutta, işyerinde ve kamuya açık olmayan kapalı alanlarda arama, hâkim kararı veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emri ile yapılabilir…” hükmünü içermektedir.
 
 Tanık olarak mahkeme huzurunda dinlenen tüm kolluk görevlileri içeri girdikten hemen sonra maddi birtakım delillere ulaştıklarını beyan etmişlerdir. Yani, kolluk arama işlemine başlayıp elde edildiği varsayılan delillerle temas ettikten sonra Büyükçekmece .. Sulh Ceza Hakimliği'nin .....değişik iş sayılı arama kararı arama mahaline ulaşmıştır.
 
@@ -574,8 +572,7 @@ Arama tutanağı incelendiğinde Nevzat Ergenç isimli şahsın “binayı tesli
 
 Hazurun olarak arama tutanağını imzalayan şahıs olan komşu işyeri sahibi İsmail Başaran, 5 Nolu Celsede yeminli tanık beyanıyla; arama mahaline girmediğini, polisin arama yapmadan önce ve sonra kendisiyle konuştuğunu söyleyerek şu şekilde beyanda bulunmuştur: “…….bir kez çağırırlar tutanağı imzalar mısın diye sordu, ben bir olay görmedim dedim, memur sadece gördüğünü söyleyeceksin dedi, hangi saatte geldiğimizi, hangi saatte ne gördüğünü söyleyeceksin,…. Benim bulunduğum yerde operasyon görünmüyordu, ancak operasyon olduğu belliydi...”
 
-CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
-
+> CMK 119/4 maddesi “Cumhuriyet savcısı hazır olmaksızın konut, işyeri veya diğer kapalı yerlerde arama yapabilmek için o yer ihtiyar heyetinden veya komşulardan iki kişi bulundurulur.” hükmünü amirdir.
 
 Polis, kanunen arama mahalinde hazır bulundurulması gereken iki kişiyi hazır bulundurmadan arama işlemini yapmıştır. Kolluk, arama mahaline girer girmez müvekkillerin başına çuval geçirerek yere yatırmış, daha sonra birtakım deliller elde ettiğini iddia etmiştir. Arama mahalinde kural olarak cumhuriyet savcısının hazır bulunmasının nedeni, cumhuriyet savcısının soruşturma işlemlerini yaparken tarafsız işlem yapacağının kabul edilmesidir. Cumhuriyet savcısı hazır olamadığında ise CMK 119/4 gereği tarafsız iki gözlemcinin bu fonksiyonu yerine getirmesi sağlanmak istenmiştir.
 
@@ -1111,16 +1108,13 @@ AÇIKLAMALAR :
 2. Müvekkil sanık, "ekşisözlük" isimli sitede "Eşcinsel Hastasıyla Dalga Geçen Doktor" başlığı altında açılan konuyla ilgili "a dan z ye çivisi çıkmış bir toplumda şaşılmaması gereken terbiyesiz ve ahlaksız bir doktor. Toplumun hamuru bu ne yapacaksın" şeklinde bir yorum yazmıştır. Müvekkilin yazdığı yorum en fazla ağır eleştiri olarak nitelenebilir. Müvekkilin hakaret kastı yoktur.
 3. Yargıtay'ın yerleşik içtihatları bir fiilin hakaret teşkil etmesi için davranışın muhatabını küçük düşürmeye yönelik olmasını şart koşmaktadır. Müvekkilin amacı hiç tanımadığı bir kimseyi küçük düşürmek değil, hastasının cinsel yönelimi ile alay eden bir doktoru eleştirmektir. Müvekkilin yaptığı yorum Yargıtay tarafından "ağır eleştiri" olarak nitelendirilmektedir. Nitekim, Yargıtay tüm hakaret suçları açısından uygulanmak üzere genel kriterler belirlemiştir:
 
-"...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
-
+> "...Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir..."
 
 Yargıtay uygulamasına göre, "terbiyesiz", "ahlaksız" şeklindeki eleştiri amaçlı sözler hakaret suçu teşkil etmemektedir:
 
-Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
+> Somut olayda sanığın katılana yönelik kullanmış olduğu “terbiyesiz, saygısız” şeklinde, kaba ifade ve ağır eleştiri niteliğindeki sözlerin, katılanın onur, şeref ve saygınlığını rencide edici boyutta olmaması nedeniyle hakaret suçunu oluşturmayacağı gözetilmelidir (Yargıtay 18. Ceza Dairesi - 2016/6745 karar).
 
-
-Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
-
+> Ceza infaz kurumunda bulunan eşine para yatırmak için gelen sanığın, ziyaret günü olmadığı için çocuğunun kendisiyle birlikte cezaevine girmesine izin verilmemesi üzerine, cezaevi çevresinin başı boş köpeklerin dolaştığı ıssız bir yer olması ve 6 yaşındaki çocuğunun korkması nedeniyle, nizamiyede görevli bulunan müştekiye, kendisine yapıldığını düşündüğü haksızlığı eleştiri amaçlı olarak söylediği kabul edilen, "terbiyesizlik yapıyorsun" biçimindeki sözlerin, müştekinin onur, şeref ve saygınlığını rencide edici boyutta olmayıp, ağır eleştiri, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı (Yargıtay 4. Ceza Dairesi - Karar: 2014/32605).
 
 SONUÇ ve İSTEM : Yukarida arz ve izah ettiğimiz üzere, hukuka açıkça aykırı olan İstanbul 23. Asliye Ceza Mahkemesi'nin ......... esas, ............karar sayılı kesinleşmiş mahkumiyet hükmünün bozulması amacıyla kanun yararına bozma istemiyle Yargıtay Cumhuriyet Başsavcılığı'na başvurulmasını talep ediyoruz.26.03.2018
 
@@ -1378,10 +1372,9 @@ Ceza Temyiz Başvurusu, ancak bir temyiz dilekçesi ile talepte bulunulması hal
 
 **Temyiz dilekçesi,** bizzat yargılanan sanık, sanığın eşi, yasal temsilcisi veya avukat aracılığıyla kararı veren mahkemeye verilebilir. Temyiz dilekçesini alan yerel mahkeme, temyiz dilekçesiyle birlikte dava dosyasını  karar vermek üzere Yargıtay'a  gönderir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
-
-BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
+>
+> BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
 
 DOSYA NO :.....................
 
@@ -1451,8 +1444,7 @@ Temyiz dilekçesi, kararı veren mahkemeye verilerek başvuru yapılabilir. Kara
 
 Aşağıda yer alan temyiz dilekçesi mağdurların sanık aleyhine yaptıkları bir temyiz başvurusuna ilişkindir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
 
 **DOSYA NO		:**
 
@@ -1525,11 +1517,9 @@ Uygulamada, iddianamede yer verilmeyen yeni delillerin duruşma evresinde araşt
 
 Uygulamada Yargıtay tarafında tevsii tahkikat/soruşturmanın genişletilmesi kavramı da kullanılmakta ise de; yerel mahkemedeki yargılama faaliyetinin soruşturma ve kovuşturma şeklinde ikiye ayrılması nedeniyle "*kovuşturmanın genişletilmesi*" kavramının kullanılması daha doğrudur. Zira, soruşturmanın genişletilmesi kavramı 5271 sayılı CMK m.173/3'te soruşturma işlemlerinin eksik yapılması halinde de kullanılan bir kavramdır:
 
-Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
+> Sulh ceza hâkimliği, kararını vermek için **soruşturmanın genişletilmesine** gerek görür ise bu hususu açıkça belirtmek suretiyle, o yer Cumhuriyet Başsavcılığından talepte bulunabilir; kamu davasının açılması için yeterli nedenler bulunmazsa, istemi gerekçeli olarak reddeder (CMK m.173/3).
 
-
-5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
-
+> 5271 sayılı Kanun'un 160. maddesi uyarınca, bir suçun işlendiği ihbarını alan Cumhuriyet savcısı, delil toplayıp maddi gerçeği araştırmaya başlayarak, suçun işlendiği hususunda yeterli şüphe bulunması halinde, aynı Kanun'un 170/2. maddesi uyarınca iddianame düzenleyip kamu davasını açmakla, yeterli şüphe bulunmaması halinde ise Kanun'un 172. maddesi uyarınca kovuşturmaya yer olmadığına karar vermekle görevli bulunmaktadır. Buna karşın Cumhuriyet savcısının kararına itiraz üzerine Sulh Ceza Hakimliğince Cumhuriyet savcısı tarafından gerekli delillerin toplanmadığı veya araştırmanın olayın özelliğine göre yetersiz ve yüzeysel kaldığının açıkça anlaşıldığı durumlarda, soruşturmanın eksik yapıldığından bahisle, genişletilmesine gerek görürse bu hususu açıkça belirtmek suretiyle CMK’nın 173/3. maddesi uyarınca soruşturmanın genişletilmesi kararı vererek, o yer Cumhuriyet başsavcılığından talepte bulunabilir, Cumhuriyet başsavcılığı belirtilen eksikleri tamamlayıp delilleri topladıktan sonra itirazı incelemek üzere dosyayı yeniden Sulh Ceza Hakimliğine gönderecektir. Sulh Ceza Hakimi bu kez dosyayı inceleyip itirazı kabul veya reddedecektir. (Y2CD-K.2018/6733).
 
 Özetle, soruşturma aşaması için soruşturmanın genişletilmesi, kovuşturma aşaması için tevsii tahkikat veya kovuşturmanın genişletilmesi kavramlarının kullanılması uygulamanın kanuna uygun şekillenmesini ve kavram kargaşasının ortadan kalkmasını sağlayacaktır.
 
@@ -1539,8 +1529,7 @@ Sanık veya müdafiinin tevsii tahkikat talepleri mahkeme tarafından değerlend
 
 Sanık veya avukatının tevsii tahkikat talepleri ileri sürmesi ve mahkemenin tevsii tahkikat taleplerini reddetmesi halinde, dosya karar aşamasında ise esas hakkında savunmalarını hazırlamaları için kendilerine ayrıca uygun bir süre verilmelidir. Aksi takdirde, yani tevsii tahkikat talepleri reddedilen sanık veya avukatına süre verilmeden karar verilmesi halinde savunma hakkı kısıtlandığından yerel mahkeme kararı istinaf veya Yargıtay incelemesi neticesinde bozulacaktır.
 
-Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
-
+> Delillerin tartışılması başlığıyla duruşmada sonuç çıkarma evresini düzenleyen CMK'nın 216. maddesine göre, deliller ortaya konup tek tek tartışıldıktan sonra uyuşmazlığı çözecek ve hüküm verecek olan mahkemeye ışık tutmak üzere, taraflara istemleri aranmaksızın maddede belirtilen sıra dahilinde son kararın nasıl olması gerekeceği hususunda görüşlerini bildirme imkanı verilmesi gerektiği halde, C. Savcısının esas hakkındaki mütalaasını takiben vaki tevsii tahkikat talebi reddedilen sanık müdafiine esas hakkındaki görüşünü bildirme olanağı verilmeden hüküm kurulması suretiyle savunma hakkının ihlal edilmesi (Y5CD-K.2009/4179).
 
 Uygulamada genellikle, savcılık makamının esas hakkındaki mütalaasına karşı sanık avukatları tevsii tahkikat talebinde bulunmaktadır. İşte bu tevsii tahkikat talepleri mahkeme tarafından reddedildiği takdirde, istemleri halinde avukatlara esas hakkında savunma hazırlayabilmeleri için makul bir süre verilmesi savunma hakkından kaynaklanan hukuki bir zorunluluktur.
 
@@ -1552,18 +1541,15 @@ Eksik araştırma ve soruşturmaya dayalı mahkûmiyet kararı verilmesi kadar b
 
 ## Tevsii Tahkikat (Kovuşturmanın Genişletilmesi) Dilekçesi Örneği
 
-İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
+> İSTANBUL 14. AĞIR CEZA MAHKEMESİ’NE
 
+> DOSYA NO    	 :
+>
+> SANIK	  	 :
+>
+> Vekaletnameli Müdafi:
 
-DOSYA NO    	 :
-
-SANIK	  	 :
-
-Vekaletnameli Müdafi:
-
-
-D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
-
+> D.KONUSU : Yeni delillerin yargılamaya dahil edilmesi taleplerimiz hakkında kovuşturma yapılmasına (tevsii tahkikat/kovuşturmanın genişletilmesi) ilişkindir.
 
 AÇIKLAMALAR :
 
@@ -1571,13 +1557,11 @@ AÇIKLAMALAR :
 
 Müvekkil aleyhine beyanda bulunan "Gizli Tanık" isimli gizli tanığın beyanlarını içeren tutanaklar dosyada olmadığından duruşmada okunamamıştır.
 
-".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
-
+> ".....delil olarak kullanılacak belgeler ve diğer yazılar...... duruşmada okunur." (CMK m.209).
 
 Gizli tanığın beyanları duruşmada hakim huzurunda tartışılmadığı halde mütalaada suçlamanın önemli bir dayanağı olarak kabul edilmiştir.
 
-Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
-
+> Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. (CMK m.217/1).
 
 Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı döneminde alınmış ve hakkında takipsizlik kararı verilmiştir. Bu nedenle aşağıdaki hususların kovuşturulmasını talep ediyoruz:
 
@@ -1588,8 +1572,7 @@ Müvekkilin söz konusu teşhis ve beyan ile ilgili savunması DGM savcılığı
 
 Yargıtay uygulamasına göre tutanaklar ile sanığın beyanı arasında en ufak bir çelişki olduğunda tutanak imzacıları dinlenmelidir.
 
-“….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
-
+> “….Suç tutanağında dava konusu yerde yulaf ekili görüldüğü ve sorulduğunda da sanık S. A.’nın ‘ekecek yerim az olduğu için hayvanlarıma besi yemi üretmek için yulaf ektim’ şeklinde beyanda bulunduğunun yazılı olmasına göre, tutanakta adı geçen imzacı tanıklar dinlenilmeden eksik inceleme ile karar verilmesi….” (Yargıtay 3. Ceza Dairesi - 2006/8014 karar).
 
 Arama tutanaklarında hazirunlara ilişkin oldukça ciddi çelişkiler mevcuttur:
 

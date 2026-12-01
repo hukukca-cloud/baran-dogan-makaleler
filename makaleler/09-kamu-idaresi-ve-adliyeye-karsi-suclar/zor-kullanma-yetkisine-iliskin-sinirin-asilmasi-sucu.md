@@ -24,11 +24,9 @@ Zor kullanma yetkisine ilişkin sınırın aşılması suçunun cezası nedir? J
 
 **Zor kullanma yetkisine ilişkin sınırın aşılması suçu**; 5237 sayılı TCK'nın 256. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
+> Zor Kullanma Yetkisine İlişkin Sınırın Aşılması
 
-
-Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> Madde 256 - (1) Zor kullanma yetkisine sahip kamu görevlisinin, görevini yaptığı sırada, kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması halinde, kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Zor Kullanma Yetkisine İlişkin Sınırın Aşılması Suçunun Unsurları
 

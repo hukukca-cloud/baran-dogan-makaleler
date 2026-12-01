@@ -885,14 +885,11 @@ Askeri yasak bölgelere girme suçunun cezası nedir? TCK 332. madde metni, dava
 
 **Askerî yasak bölgelere girme suçu**, 5237 sayılı TCK'nın 332. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî Yasak Bölgelere Girme
+> Askerî Yasak Bölgelere Girme
 
+> Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Askeri Yasak Bölgelere Girme Suçunun Unsurları
 
@@ -942,17 +939,13 @@ Askerleri itaatsizliğe teşvik suçunun cezası nedir? TCK 319. madde metni, da
 
 **Askerleri itaatsizliğe teşvik suçu**, 5237 sayılı TCK'nın 319. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerleri İtaatsizliğe Teşvik Suçu
+> Askerleri İtaatsizliğe Teşvik Suçu
 
+> Madde 319 - (1) Askerleri veya askerî idareye bağlı olarak görev yapan diğer kişileri kanunlara karşı itaatsizliğe veya yeminlerini bozmaya veya askerî disiplini veya askerlik hizmetine ilişkin görevlerini ihlale yönelten ve tahrik edenler ile kanunlara, yeminlere veya disiplin veya diğer görevlere aykırı hareketleri askerler önünde öven veya iyi gördüğünü söyleyen kimselere, bir yıldan üç yıla kadar hapis cezası verilir.
 
-Madde 319 - (1) Askerleri veya askerî idareye bağlı olarak görev yapan diğer kişileri kanunlara karşı itaatsizliğe veya yeminlerini bozmaya veya askerî disiplini veya askerlik hizmetine ilişkin görevlerini ihlale yönelten ve tahrik edenler ile kanunlara, yeminlere veya disiplin veya diğer görevlere aykırı hareketleri askerler önünde öven veya iyi gördüğünü söyleyen kimselere, bir yıldan üç yıla kadar hapis cezası verilir.
+> (2) Fiil, aleni olarak işlenmişse iki yıldan beş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, aleni olarak işlenmişse iki yıldan beş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, savaş zamanında işlenmiş ise ceza bir katı oranında artırılır.
-
+> (3) Fiil, savaş zamanında işlenmiş ise ceza bir katı oranında artırılır.
 
 ## Askerleri İtaatsizliğe Teşvik Suçunun Unsurları
 
@@ -996,14 +989,11 @@ Askeri Komutanlıkların Gasbı suçunun cezası nedir? TCK 317. madde metni, za
 
 **Askerî Komutanlıkların Gasbı Suçu**, 5237 sayılı TCK'nın 317. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî Komutanlıkların Gasbı
+> Askerî Komutanlıkların Gasbı
 
+> Madde 317 - (1) Kanunen yetkili olmadıkları veya Devlet tarafından memur edilmedikleri halde, bir asker kıtasının veya donanmasının veya savaş gemisinin veya savaş hava filosunun veya bir kale veya müstahkem mevkiin veya bir asker üssün veya tesisin, bir liman veya şehrin komutasını alanlara müebbet hapis cezası verilir.
 
-Madde 317 - (1) Kanunen yetkili olmadıkları veya Devlet tarafından memur edilmedikleri halde, bir asker kıtasının veya donanmasının veya savaş gemisinin veya savaş hava filosunun veya bir kale veya müstahkem mevkiin veya bir asker üssün veya tesisin, bir liman veya şehrin komutasını alanlara müebbet hapis cezası verilir.
-
-
-(2) Kanunen yetkili olmaları veya Devlet tarafından görevlendirilmeleri suretiyle yukarıda gösterilen yerlerin komutanı bulunanlardan, yetkili makamlarca komutanlığı terk etmeleri için verilen emirlere uymayanlara da aynı ceza verilir.
-
+> (2) Kanunen yetkili olmaları veya Devlet tarafından görevlendirilmeleri suretiyle yukarıda gösterilen yerlerin komutanı bulunanlardan, yetkili makamlarca komutanlığı terk etmeleri için verilen emirlere uymayanlara da aynı ceza verilir.
 
 ## Askerî Komutanlıkların Gasbı Suçunun Unsurları
 
@@ -1031,35 +1021,25 @@ Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma suç
 
 **Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma suçu**, 5237 sayılı TCK'nın 307. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma
+> Askerî tesisleri tahrip ve düşman askerî hareketleri yararına anlaşma
 
+> Madde 305 - (1) Devletin silahlı kuvvetlerine ait olan veya hizmetine verilmiş bulunan kara, deniz ve hava ulaşım araçlarını, yolları, müesseseleri, depoları ve diğer askerî tesisleri, bunlar henüz tamamlanmamış bulunsalar bile, kısmen veya tamamen tahrip eden veya geçici bir süre için olsa bile kullanılmayacak hale getiren kişiye, altı yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 305 - (1) Devletin silahlı kuvvetlerine ait olan veya hizmetine verilmiş bulunan kara, deniz ve hava ulaşım araçlarını, yolları, müesseseleri, depoları ve diğer askerî tesisleri, bunlar henüz tamamlanmamış bulunsalar bile, kısmen veya tamamen tahrip eden veya geçici bir süre için olsa bile kullanılmayacak hale getiren kişiye, altı yıldan oniki yıla kadar hapis cezası verilir.
+> (2) Suçun;
 
+> a) Türkiye ile savaş halinde bulunan bir devletin çıkarı için işlenmiş olması,
 
-(2) Suçun;
+> b) Devletin savaş hazırlıklarını veya savaş kudret ve yeteneğini veya askerî hareketlerini tehlikeye koymuş olması, Halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
+> (3) Tahrip veya kullanılamaz hale gelme, birinci fıkrada belirtilen bina, tesis veya eşyayı elinde bulunduran veya korumak ve gözetlemekle yükümlü olan kimsenin taksiri sonucunda meydana gelmiş veya bu nedenle suçun işlenmesi kolaylaşmış ise, bu kişi hakkında bir yıldan beş yıla kadar hapis cezasına hükmolunur.
 
-a) Türkiye ile savaş halinde bulunan bir devletin çıkarı için işlenmiş olması,
+> (4) Savaş zamanında Türkiye Devleti zararına olmak üzere, düşman askerî hareketlerini kolaylaştırmak veya Türkiye Devletinin askerî hareketlerine zarar vermek maksadıyla yabancıyla anlaşan veya anlaşma olmasa da aynı sonuçları meydana getirmeye yönelik fiilleri işleyen kişiye on yıldan onbeş yıla kadar hapis cezası verilir.
 
+> (5) Dördüncü fıkrada tanımlanan fiil sonucunda, düşman askerî hareketleri fiilen kolaylaşmış veya Türk Devletinin askerî hareketleri zarar görmüş ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
-b) Devletin savaş hazırlıklarını veya savaş kudret ve yeteneğini veya askerî hareketlerini tehlikeye koymuş olması, Halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
+> (6) Dört ve beşinci fıkralarda yazılı suçları işleyen kimse ile anlaşan yabancıya da aynı ceza verilir.
 
-
-(3) Tahrip veya kullanılamaz hale gelme, birinci fıkrada belirtilen bina, tesis veya eşyayı elinde bulunduran veya korumak ve gözetlemekle yükümlü olan kimsenin taksiri sonucunda meydana gelmiş veya bu nedenle suçun işlenmesi kolaylaşmış ise, bu kişi hakkında bir yıldan beş yıla kadar hapis cezasına hükmolunur.
-
-
-(4) Savaş zamanında Türkiye Devleti zararına olmak üzere, düşman askerî hareketlerini kolaylaştırmak veya Türkiye Devletinin askerî hareketlerine zarar vermek maksadıyla yabancıyla anlaşan veya anlaşma olmasa da aynı sonuçları meydana getirmeye yönelik fiilleri işleyen kişiye on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(5) Dördüncü fıkrada tanımlanan fiil sonucunda, düşman askerî hareketleri fiilen kolaylaşmış veya Türk Devletinin askerî hareketleri zarar görmüş ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
-
-(6) Dört ve beşinci fıkralarda yazılı suçları işleyen kimse ile anlaşan yabancıya da aynı ceza verilir.
-
-
-(7) Yukarıdaki fıkralarda yazılı fiillerin Türkiye Devleti ile aralarında savaş için ittifak veya iştirak olan devlet zararına olarak Türkiye'de işlenmesi halinde de bu madde hükümleri uygulanır.
-
+> (7) Yukarıdaki fıkralarda yazılı fiillerin Türkiye Devleti ile aralarında savaş için ittifak veya iştirak olan devlet zararına olarak Türkiye'de işlenmesi halinde de bu madde hükümleri uygulanır.
 
 ## Askerî Tesisleri Tahrip ve Düşman Askerî Hareketleri Yararına Anlaşma Suçunun Unsurları
 
@@ -1114,26 +1094,25 @@ Mustafa Kemal Atatürk aleyhine işlenen tüm suçlar, özel bir kanun olan 5816
 
 Atatürk'e hakaret suçu en çok internetten sosyal medya (twitter, facebook, instagram vb.) üzerinden işlenmektedir.
 
-**5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
-
-Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
-
-cezalandırılır.
-
-Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
-
-kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
-
-Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
-
-Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
-
-umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
-
-Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
-
-verilecek ceza bir misli artırılır.
-
+> **5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
+>
+> Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
+>
+> cezalandırılır.
+>
+> Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
+>
+> kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
+>
+> Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
+>
+> Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
+>
+> umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
+>
+> Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
+>
+> verilecek ceza bir misli artırılır.
 
 ## Atatürk'ün Hatırasına Hakaret Suçu ve Cezası
 
@@ -1256,14 +1235,13 @@ Cumhurbaşkanına hakaret suçu nedeniyle kovuşturma yapılması Adalet Bakanl�
 
 Cumhurbaşkanına hakaret suçu, 5237 sayılı TCK'nın 299. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.299**
-
-(1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
-
-(3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> **TCK m.299**
+>
+> (1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
+>
+> (3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Cumhurbaşkanına Hakaret Suçunun Unsurları
 
@@ -1531,14 +1509,11 @@ Cumhurbaşkanına suikast ve fiilî saldırı (tehdit, yaralama, şantaj, özel 
 
 **Cumhurbaşkanına suikast ve fiili saldırı suçu**, 5237 sayılı TCK'nın 310. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Cumhurbaşkanına suikast ve fiilî saldırı
+> Cumhurbaşkanına suikast ve fiilî saldırı
 
+> Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
 
-Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
-
-
-(2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
-
+> (2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
 
 ## Cumhurbaşkanına Suikast ve Fiili Saldırı (Tehdit, Yaralama vb.) Suçunun Unsurları
 
@@ -1948,14 +1923,11 @@ Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçunun cezası nedir
 
 **Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçu**, 5237 sayılı TCK'nın 339. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devlet güvenliği ile ilgili belgeleri elinde bulundurma
+> Devlet güvenliği ile ilgili belgeleri elinde bulundurma
 
+> Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Devlet Güvenliği ile İlgili Belgeleri Elinde Bulundurma Suçunun Unsurları
 
@@ -1989,20 +1961,15 @@ Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik suçunun cez
 
 **Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik Suçu**, 5237 sayılı TCK'nın 333. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik
+> Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik
 
+> Madde 333 - (1) Görevi dolayısıyla öğrendiği ve Devletin güvenliğinin gizli kalmasını gerektirdiği fenni keşif veya yeni buluşları veya sınai yenilikleri kendisinin veya başkasının yararına kullanan veya kullanılmasını sağlayan kişi, beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılır.
 
-Madde 333 - (1) Görevi dolayısıyla öğrendiği ve Devletin güvenliğinin gizli kalmasını gerektirdiği fenni keşif veya yeni buluşları veya sınai yenilikleri kendisinin veya başkasının yararına kullanan veya kullanılmasını sağlayan kişi, beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası ile cezalandırılır.
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenir veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokacak olursa, faile müebbet hapis cezası verilir.
 
+> (3) Türkiye Devleti tarafından yabancı bir memlekette Devlete ait belirli bir işi görmek için görevlendirilen kimse, bu görevi sadakatle yerine getirmediği ve bu fiilden dolayı zarar meydana gelebildiği takdirde faile beş yıldan on yıla kadar hapis cezası verilir.
 
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenir veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokacak olursa, faile müebbet hapis cezası verilir.
-
-
-(3) Türkiye Devleti tarafından yabancı bir memlekette Devlete ait belirli bir işi görmek için görevlendirilen kimse, bu görevi sadakatle yerine getirmediği ve bu fiilden dolayı zarar meydana gelebildiği takdirde faile beş yıldan on yıla kadar hapis cezası verilir.
-
-
-(4) Bu maddede tanımlanan suçların işleneceğini haber alıp da bunları zamanında yetkililere ihbar etmeyenlere, suç teşebbüs derecesinde kalmış olsa bile altı aydan iki yıla kadar hapis cezası verilir.
-
+> (4) Bu maddede tanımlanan suçların işleneceğini haber alıp da bunları zamanında yetkililere ihbar etmeyenlere, suç teşebbüs derecesinde kalmış olsa bile altı aydan iki yıla kadar hapis cezası verilir.
 
 ## Devlet Sırlarından Yararlanma, Devlet Hizmetlerinde Sadakatsizlik Suçunun Unsurları
 
@@ -2044,17 +2011,13 @@ Devlete karşı savaşa tahrik suçunun cezası nedir? Türkiye Cumhuriyeti Devl
 
 **Devlete karşı savaşa tahrik suçu**, 5237 sayılı TCK'nın 304. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Devlete karşı savaşa tahrik suçu
+> Devlete karşı savaşa tahrik suçu
 
+> Madde 304 - (1) Türkiye Cumhuriyeti Devletine karşı savaş açması veya hasmane hareketlerde bulunması için yabancı devlet yetkililerini tahrik eden veya bu amaca yönelik olarak yabancı devlet yetkilileri ile işbirliği yapan kişi, on yıldan yirmi yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 304 - (1) Türkiye Cumhuriyeti Devletine karşı savaş açması veya hasmane hareketlerde bulunması için yabancı devlet yetkililerini tahrik eden veya bu amaca yönelik olarak yabancı devlet yetkilileri ile işbirliği yapan kişi, on yıldan yirmi yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu madde uygulamasında, Türkiye Cumhuriyeti Devletinin güvenliğine karşı suç işlemek üzere oluşturulmuş örgütlerin doğrudan veya dolaylı olarak desteklenmesi, hasmane hareket olarak kabul edilir.
 
-
-(2) Bu madde uygulamasında, Türkiye Cumhuriyeti Devletinin güvenliğine karşı suç işlemek üzere oluşturulmuş örgütlerin doğrudan veya dolaylı olarak desteklenmesi, hasmane hareket olarak kabul edilir.
-
-
-(3) Bu maddede tanımlanan suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
-
+> (3) Bu maddede tanımlanan suçun işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.
 
 ## Devlete Karşı Savaşa Tahrik Suçunun Unsurları
 
@@ -2266,17 +2229,13 @@ Devletin egemenlik alametlerini aşağılama suçunun cezası nedir? TC Bayrağ�
 
 **Devletin egemenlik alametlerini aşağılama suçu**, 5237 sayılı TCK'nın 300. maddesinde "Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Egemenlik Alametlerini Aşağılama
+> Devletin Egemenlik Alametlerini Aşağılama
 
+> Madde 300 - (1) Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen aşağılayan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Anayasada belirlenen beyaz ay yıldızlı al bayrak özelliklerini taşıyan ve Türkiye Cumhuriyeti Devletinin egemenlik alameti olarak kullanılan her türlü işaret hakkında uygulanır.
 
-Madde 300 - (1) Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen aşağılayan kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Anayasada belirlenen beyaz ay yıldızlı al bayrak özelliklerini taşıyan ve Türkiye Cumhuriyeti Devletinin egemenlik alameti olarak kullanılan her türlü işaret hakkında uygulanır.
+> (2) İstiklal Marşını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) İstiklal Marşını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Bu maddede tanımlanan suçların yabancı bir ülkede bir Türk vatandaşı tarafından işlenmesi halinde, verilecek ceza üçte bir oranında artırılır.
-
+> (3) Bu maddede tanımlanan suçların yabancı bir ülkede bir Türk vatandaşı tarafından işlenmesi halinde, verilecek ceza üçte bir oranında artırılır.
 
 ## Devletin Egemenlik Alametlerini Aşağılama Suçunun Unsurları
 
@@ -2371,14 +2330,11 @@ Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik 
 
 **Devletin güvenliğine ilişkin belgeleri yok etme, tahrip etme veya sahtecilik yapma suçu**, 5237 sayılı TCK'nın 326. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin güvenliğine ilişkin belgeler
+> Devletin güvenliğine ilişkin belgeler
 
+> Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 321- 1) Devletin güvenliğine veya iç veya dış siyasal yararlarına ilişkin belge veya vesikaları kısmen veya tamamen yok eden, tahrip eden veya bunlar üzerinde sahtecilik yapan veya geçici de olsa, bunları tahsis olundukları yerden başka bir yerde kullanan, hileyle alan veya çalan kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
-
+> (2) Yukarıdaki yazılı fiiller, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuş ise müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Belgeleri Yok Etme, Tahrip Etme veya Sahtecilik Suçunun Unsurları
 
@@ -2416,14 +2372,11 @@ Devletin güvenliğine ilişkin bilgileri temin etme suçu suçunun cezası nedi
 
 **Devletin güvenliğine ilişkin bilgileri temin etme suçu**, 5237 sayılı TCK'nın 327. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Güvenliğine İlişkin Bilgileri Temin Etme
+> Devletin Güvenliğine İlişkin Bilgileri Temin Etme
 
+> Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
 
-Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Bilgileri Temin Etme Suçunun Unsurları
 
@@ -2461,17 +2414,13 @@ Devletin güvenliğine ve siyasal yararlarına ilişkin bilgileri açıklama su�
 
 **Devletin güvenliğine ve siyasal yararlarına ilişkin bilgileri açıklama suçu**, 5237 sayılı TCK'nın 329. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama
+> Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama
 
+> Madde 329 - 1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri açıklayan kimseye beş yıldan on yıla kadar hapis cezası verilir.
 
-Madde 329 - 1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri açıklayan kimseye beş yıldan on yıla kadar hapis cezası verilir.
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa, faile on yıldan onbeş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa, faile on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, failin taksiri sonucu meydana gelmiş ise birinci fıkrada yazılı olan halde, faile altı aydan iki yıla, ikinci fıkrada yazılı hallerden birinin varlığı halinde ise üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (3) Fiil, failin taksiri sonucu meydana gelmiş ise birinci fıkrada yazılı olan halde, faile altı aydan iki yıla, ikinci fıkrada yazılı hallerden birinin varlığı halinde ise üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Devletin Güvenliğine ve Siyasal Yararlarına İlişkin Bilgileri Açıklama Suçunun Unsurları
 
@@ -2507,20 +2456,15 @@ Düşman devlete maddi ve mali yardım suçunun cezası nedir? TCK 308. madde me
 
 **Düşman devlete maddi ve mali yardım suçu**, 5237 sayılı TCK'nın 308. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşman Devlete Maddi ve Mali Yardım
+> Düşman Devlete Maddi ve Mali Yardım
 
+> Madde 308 - (1) Türkiye Cumhuriyeti Devletinin savaş halinde olduğu devlete, savaşta Türkiye Cumhuriyeti Devletinin aleyhine kullanılabilecek her türlü eşyayı karşılıklı veya karşılıksız, doğrudan veya dolaylı olarak veren vatandaş, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Türkiye'de oturan yabancı hakkında da uygulanır.
 
-Madde 308 - (1) Türkiye Cumhuriyeti Devletinin savaş halinde olduğu devlete, savaşta Türkiye Cumhuriyeti Devletinin aleyhine kullanılabilecek her türlü eşyayı karşılıklı veya karşılıksız, doğrudan veya dolaylı olarak veren vatandaş, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır. Bu hüküm, Türkiye'de oturan yabancı hakkında da uygulanır.
+> (2) Savaş zamanında, düşman devlet yararına yapılan borçlanmalara veya her ne nedenle olursa olsun ödemelere katılan veya bunlara ilişkin işlemleri kolaylaştıran vatandaşa veya Türkiye'de oturan yabancıya aynı ceza verilir.
 
+> (3) Savaştan evvel başlamış olsa bile, birinci fıkrada yazılı haller dışında, nerede bulunursa bulunsun düşman devlet vatandaşıyla veya düşman devlet topraklarında oturan diğer kimselerle Türkiye Devleti zararına veya düşman devletin savaş gücüne olumlu etki yapacak nitelikte doğrudan doğruya veya dolaylı olarak ticaret yapan vatandaşa veya Türkiye'de oturan yabancıya iki yıldan beş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
-(2) Savaş zamanında, düşman devlet yararına yapılan borçlanmalara veya her ne nedenle olursa olsun ödemelere katılan veya bunlara ilişkin işlemleri kolaylaştıran vatandaşa veya Türkiye'de oturan yabancıya aynı ceza verilir.
-
-
-(3) Savaştan evvel başlamış olsa bile, birinci fıkrada yazılı haller dışında, nerede bulunursa bulunsun düşman devlet vatandaşıyla veya düşman devlet topraklarında oturan diğer kimselerle Türkiye Devleti zararına veya düşman devletin savaş gücüne olumlu etki yapacak nitelikte doğrudan doğruya veya dolaylı olarak ticaret yapan vatandaşa veya Türkiye'de oturan yabancıya iki yıldan beş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
-
-
-(4) Yukarıdaki fıkralarda yazılı fiillerin düşman devletle aralarında savaş için ittifak veya iştirak olan devlet yararına işlenmesi halinde de bu madde hükümleri uygulanır.
-
+> (4) Yukarıdaki fıkralarda yazılı fiillerin düşman devletle aralarında savaş için ittifak veya iştirak olan devlet yararına işlenmesi halinde de bu madde hükümleri uygulanır.
 
 ## Düşman Devlete Maddi ve Mali Yardım Suçunun Unsurları
 
@@ -2560,11 +2504,9 @@ Düşmandan Unvan ve Benzeri Payeler Kabulü suçunun cezası nedir? TCK 325. ma
 
 **Düşmandan Unvan ve Benzeri Payeler Kabulü Suçu**, 5237 sayılı TCK'nın 325. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşmandan Unvan ve Benzeri Payeler Kabulü
+> Düşmandan Unvan ve Benzeri Payeler Kabulü
 
-
-Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Düşmandan Unvan ve Benzeri Payeler Kabulü Suçunun Unsurları
 
@@ -2600,20 +2542,15 @@ Düşmanla işbirliği yapma suçunun cezası nedir? Düşmanla işbirliği yapm
 
 **Düşmanla işbirliği yapma suçu**, 5237 sayılı TCK'nın 303. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşmanla işbirliği yapma
+> Düşmanla işbirliği yapma
 
+> Madde 303 - (1) Türkiye Cumhuriyeti Devleti ile savaş halinde olan devletin ordusunda hizmet kabul eden, düşman devletin yanında Türkiye Cumhuriyeti Devletine karşı silahlı mücadeleye giren vatandaş, müebbet hapis cezası ile cezalandırılır.
 
-Madde 303 - (1) Türkiye Cumhuriyeti Devleti ile savaş halinde olan devletin ordusunda hizmet kabul eden, düşman devletin yanında Türkiye Cumhuriyeti Devletine karşı silahlı mücadeleye giren vatandaş, müebbet hapis cezası ile cezalandırılır.
+> (2) Düşman devlet ordusunda herhangi bir komuta görevi üstlenen vatandaş, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
 
+> (3) Bir ve ikinci fıkralarda tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
 
-(2) Düşman devlet ordusunda herhangi bir komuta görevi üstlenen vatandaş, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
-
-
-(3) Bir ve ikinci fıkralarda tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
-
-
-(4) Savaş zamanında düşman devlet toprağında bulunup da bu devlet ordusunda hizmete alınmak mecburiyetinde kalan vatandaş hakkında, bu nedenle cezaya hükmolunmaz.
-
+> (4) Savaş zamanında düşman devlet toprağında bulunup da bu devlet ordusunda hizmete alınmak mecburiyetinde kalan vatandaş hakkında, bu nedenle cezaya hükmolunmaz.
 
 ## Düşmanla İşbirliği Yapma Suçunun Unsurları
 
@@ -2653,14 +2590,11 @@ Gizli kalması gereken bilgileri açıklama suçunun cezası nedir? TCK 330. mad
 
 **Gizli kalması gereken bilgileri açıklama suçu**, 5237 sayılı TCK'nın 330. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Gizli Kalması Gereken Bilgileri Açıklama
+> Gizli Kalması Gereken Bilgileri Açıklama
 
+> Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
 
-Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Gizli Kalması Gereken Bilgileri Açıklama Suçunun Unsurları
 
@@ -2692,14 +2626,11 @@ Halk arasında korku ve panik yaratmak amacıyla tehdit suçunun cezası nedir? 
 
 **Halk arasında korku ve panik yaratmak amacıyla tehdit suçu**, 5237 sayılı TCK'nın 213. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
+> Halk arasında korku ve panik yaratmak amacıyla tehdit suçu
 
+> Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 213 - (1) Halk arasında endişe, korku ve panik yaratmak amacıyla hayat, sağlık, vücut veya cinsel dokunulmazlık ya da malvarlığı bakımından alenen tehditte bulunan kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
-
+> (2) Suçun silahla işlenmesi halinde, verilecek ceza, kullanılan silahın niteliğine göre yarı oranına kadar artırılabilir.
 
 ## Halk Arasında Korku ve Panik Yaratmak Amacıyla Tehdit Suçunun Unsurları
 
@@ -2795,14 +2726,11 @@ Halkı Askerlikten Soğutma suçunun cezası nedir? TCK 318. madde metni, zamana
 
 **Halkı askerlikten soğutma suçu**, 5237 sayılı TCK'nın 318. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halkı Askerlikten Soğutma Suçu
+> Halkı Askerlikten Soğutma Suçu
 
+> Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
 
-Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
-
+> (2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
 
 ## Halkı Askerlikten Soğutma Suçunun Unsurları
 
@@ -2844,14 +2772,13 @@ Halkı kin ve düşmanlığa tahrik veya aşağılama suçunun cezası nedir? Ha
 
 **Halkı kin ve düşmanlığa tahrik veya aşağılama suçu**, 5237 sayılı TCK'nın 216. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçu
-
-Madde 216 (1) Halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik eden kimse, bu nedenle kamu güvenliği açısından açık ve yakın bir tehlikenin ortaya çıkması halinde, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Halkın bir kesimini, sosyal sınıf, ırk, din, mezhep, cinsiyet veya bölge farklılığına dayanarak alenen aşağılayan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-(3) Halkın bir kesiminin benimsediği dini değerleri alenen aşağılayan kişi, fiilin kamu barışını bozmaya elverişli olması halinde, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçu
+>
+> Madde 216 (1) Halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik eden kimse, bu nedenle kamu güvenliği açısından açık ve yakın bir tehlikenin ortaya çıkması halinde, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Halkın bir kesimini, sosyal sınıf, ırk, din, mezhep, cinsiyet veya bölge farklılığına dayanarak alenen aşağılayan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) Halkın bir kesiminin benimsediği dini değerleri alenen aşağılayan kişi, fiilin kamu barışını bozmaya elverişli olması halinde, altı aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Halkı Kin ve Düşmanlığa Tahrik veya Aşağılama Suçunun Unsurları
 
@@ -3052,11 +2979,9 @@ Halkı kanunlara uymamaya tahrik suçunun cezası nedir? Kanunlara uymamaya tahr
 
 **Halkı kanunlara uymamaya tahrik suçu**, 5237 sayılı TCK'nın 217. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kanunlara Uymamaya Tahrik Suçu
+> Kanunlara Uymamaya Tahrik Suçu
 
-
-Madde 217- (1) Halkı kanunlara uymamaya alenen tahrik eden kişi, tahrikin kamu barışını bozmaya elverişli olması halinde, altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 217- (1) Halkı kanunlara uymamaya alenen tahrik eden kişi, tahrikin kamu barışını bozmaya elverişli olması halinde, altı aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Kanunlara Uymamaya Tahrik Suçunun Unsurları
 
@@ -3153,17 +3078,13 @@ Kıta sahanlığında veya münhasır ekonomik bölgedeki sabit platformların i
 
 **Kıt'a sahanlığında veya münhasır ekonomik bölgedeki sabit platformların işgali suçu**; 5237 sayılı TCK'nın 223. maddesinde "Ulaşım Araçlarına veya Sabit Platformlara Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali
+> Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali
 
+> Madde 224 - (1) Kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit bir platformu cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla ele geçiren, zapteden veya kontrolü altına alan kişi, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 224 - (1) Kıt'a sahanlığında veya münhasır ekonomik bölgede kurulmuş sabit bir platformu cebir veya tehdit kullanarak ya da hukuka aykırı başka bir davranışla ele geçiren, zapteden veya kontrolü altına alan kişi, beş yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Bu suçun işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
 
-
-(2) Bu suçun işlenmesi sırasında kişilerin hürriyetinin tahdit edilmesi dolayısıyla ayrıca cezaya hükmolunur.
-
-
-(3) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
-
+> (3) Bu suçun işlenmesi sırasında kasten yaralama suçunun neticesi sebebiyle ağırlaşmış hallerinin gerçekleşmesi durumunda, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.
 
 ## Kıt'a Sahanlığında veya Münhasır Ekonomik Bölgedeki Sabit Platformların İşgali Suçunun Unsurları
 
@@ -3213,23 +3134,17 @@ Nefret ve ayırımcılık suçunun cezası nedir? Dil, ırk, milliyet, renk, cin
 
 **Nefret ve ayırımcılık suçu**, 5237 sayılı TCK'nın 122. maddesinde "Hürriyete Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Nefret ve Ayırımcılık
+> Nefret ve Ayırımcılık
 
+> Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
 
-Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
+> a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
 
+> b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
 
-a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
+> c) Bir kişinin işe alınmasını,
 
-
-b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
-
-
-c) Bir kişinin işe alınmasını,
-
-
-d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Nefret ve Ayırımcılık Suçunun Unsurları
 
@@ -3350,11 +3265,9 @@ Savaş zamanında emirlere uymama suçunun cezası nedir? TCK 321. madde metni, 
 
 **Savaş zamanında emirlere uymama suçu**, 5237 sayılı TCK'nın 321. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaş zamanında emirlere uymama
+> Savaş zamanında emirlere uymama
 
-
-Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
-
+> Madde 321- (1) Savaş zamanında Devletin yetkili makam ve mercilerinin emir veya kararlarına bilerek aykırı harekette bulunan kimseye bir yıldan altı yıla kadar hapis cezası verilir.
 
 ## Savaş Zamanında Emirlere Uymama Suçunun Unsurları
 
@@ -3388,20 +3301,15 @@ Savaş zamanında yükümlülüklere aykırılık suçunun cezası nedir? TCK 32
 
 **Savaş zamanında yükümlülüklere aykırılık suçu**, 5237 sayılı TCK'nın 322. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaş zamanında yükümlülükler
+> Savaş zamanında yükümlülükler
 
+> Madde 322- (1) Savaş zamanında, Devletin silahlı kuvvetlerinin veya halkın ihtiyaçları için Devlet veya bir kamu kuruluşu veya kamu hizmetleri yapan veya kamu ihtiyaçlarını sağlayan bir kuruluş ile iş yapmak veya eşya vermek üzere yaptıkları sözleşmedeki yükümlülükleri kısmen veya tamamen yerine getirmeyen kimseye üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
-Madde 322- (1) Savaş zamanında, Devletin silahlı kuvvetlerinin veya halkın ihtiyaçları için Devlet veya bir kamu kuruluşu veya kamu hizmetleri yapan veya kamu ihtiyaçlarını sağlayan bir kuruluş ile iş yapmak veya eşya vermek üzere yaptıkları sözleşmedeki yükümlülükleri kısmen veya tamamen yerine getirmeyen kimseye üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
+> (2) Yükümlülüklerin kısmen veya tamamen yerine getirilmemesi taksirden ileri gelmişse, cezanın dörtte üçüne kadarı indirilebilir.
 
+> (3) Yükümlülüğün kısmen veya tamamen yerine getirilmemesine asıl yükümlüler ile aralarında sözleşme bulunan aracılar veya bunların temsilcileri neden olmuşsa, bunlar hakkında da aynı cezalar uygulanır.
 
-(2) Yükümlülüklerin kısmen veya tamamen yerine getirilmemesi taksirden ileri gelmişse, cezanın dörtte üçüne kadarı indirilebilir.
-
-
-(3) Yükümlülüğün kısmen veya tamamen yerine getirilmemesine asıl yükümlüler ile aralarında sözleşme bulunan aracılar veya bunların temsilcileri neden olmuşsa, bunlar hakkında da aynı cezalar uygulanır.
-
-
-(4) Savaş zamanında yükümlülüklerin yerine getirilmesinde hile yapan yukarıdaki fıkralarda yazılı kişilere on yıldan onbeş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
-
+> (4) Savaş zamanında yükümlülüklerin yerine getirilmesinde hile yapan yukarıdaki fıkralarda yazılı kişilere on yıldan onbeş yıla kadar hapis ve onbin güne kadar adlî para cezası verilir.
 
 ## Savaş Zamanında Yükümlülüklere Aykırılık Suçunun Unsurları
 
@@ -3441,32 +3349,23 @@ Savaşta yalan haber yayma suçunun cezası nedir? TCK 323. madde metni, dava za
 
 **Savaşta yalan haber yayma suçu**, 5237 sayılı TCK'nın 323. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaşta yalan haber yayma
+> Savaşta yalan haber yayma
 
+> Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
 
-Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
+> (2) Eğer fiil;
 
+> a) Propagandayla,
 
-(2) Eğer fiil;
+> b) Askerlere yönelik olarak,
 
+> c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
 
-a) Propagandayla,
+> (3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
 
+> (4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
 
-b) Askerlere yönelik olarak,
-
-
-c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
-
-
-(3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
-
-
-(4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
-
-
-(5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
-
+> (5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
 
 ## Savaşta Yalan Haber Yayma Suçunun Unsurları
 
@@ -3518,11 +3417,9 @@ Seferberlikle ilgili görevin ihmali suçunun cezası nedir? TCK 324. madde metn
 
 **Seferberlikle ilgili görevin ihmali suçu**, 5237 sayılı TCK'nın 324. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Seferberlikle İlgili Görevin İhmali
+> Seferberlikle İlgili Görevin İhmali
 
-
-Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 - (1) Sulh zamanında seferberlikle ilgili görevlerini ihmal eden veya geciktiren kamu görevlisine altı aydan üç yıla kadar hapis cezası verilir.
 
 ## Seferberlikle İlgili Görevin İhmali Suçunun Unsurları
 
@@ -3558,20 +3455,15 @@ Siyasal veya askeri casusluk suçunun cezası nedir? TCK 328. madde metni, dava 
 
 **Siyasal veya askeri casusluk suçu**, 5237 sayılı TCK'nın 328. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Siyasal veya Askerî Casusluk
+> Siyasal veya Askerî Casusluk
 
+> Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
 
-Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
+> (2) Fiil;
 
+> a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
 
-(2) Fiil;
-
-
-a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
-
-
-b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
-
+> b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
 
 ## Siyasal veya Askerî Casusluk Suçunun Unsurları
 
@@ -3763,14 +3655,11 @@ Suç için anlaşma suçunun cezası nedir? TCK 316. madde metni, zamanaşımı 
 
 **Suç için anlaşma suçu**, 5237 sayılı TCK'nın 316. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İçin Anlaşma
+> Suç İçin Anlaşma
 
+> Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
-
+> (2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
 
 ## Suç İçin Anlaşma Suçunun Unsurları
 
@@ -3814,17 +3703,13 @@ Suç işlemeye tahrik etme suçunun cezası nedir? Halkı, insanları suç işle
 
 **Suç işlemeye tahrik suçu**, 5237 sayılı TCK'nın 214. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İşlemeye Tahrik Suçu
+> Suç İşlemeye Tahrik Suçu
 
+> Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
-
+> (3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
 
 ## Suç İşlemeye Tahrik Suçunun Unsurları
 
@@ -3960,15 +3845,13 @@ Yasadışı PKK örgütünün simgesinin veya liderinin resminin taşınması Ya
 
 5237 sayılı TCK'da "aleniyet" pek çok suçun unsuru olduğu gibi suçu ve suçluyu övmenin de unsuru olarak düzenlenmiştir. Aleniyet unsurunun gerçekleştiğinden bahsedebilmek için başkalarının fiilin işlendiği yerde bulunması yeterli olmayıp, övme fiilinin belirlenemeyen sayıda kişi tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekir. Örneğin, youtube, twitter, facebook, instagram gibi sosyal medya hesapları üzerinden hesap ayarları herkese açık bir şekilde işlenen övme fiilleri suça vücut verir. Ayrıca, gazete köşesi, internet sitesi vb. üzerinden yazılan yazılar, sokakta açılan pankartlar, hoparlör kullanarak vb. yollarla yapılan övme fiillerinde de aleniyetin gerçekleştiği kabul edilmektedir. Yargıtay da dar bir çerçevede kalan fiillerin aleniyet şartını içermemesi nedeniyle suç teşkil etmeyeceğine karar vermektedir:
 
-Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
-
+> Cezaevinde hükümlü olarak bulunan sanığın yazdığı ve muhatabına ulaşmadan Cezaevi İdaresi tarafından elkoyulan dilekçelerin içerikleri itibariyle terör örgütünün propagandası niteliğinde olmayıp, 5237 sayılı TCK’nın 215. maddesinde tanımlanan suçluyu övme fiilini oluşturacağı, ancak; olayda aleniyet unsurunun gerçekleşmemesi nedeniyle bu suçun da unsurları itibariyle oluşmadığı gözetilmeden beraatı yerine yazılı şekilde mahkumiyet hükmü kurulması, bozma nedenidir (Y9.CD-2010/3652 K.).
 
 **3. Açık ve Yakın Tehlike:**
 
 Suç ve suçluyu övme, somut bir tehlike suçudur. Çünkü, kamu düzeni açısından açık ve yakın bir tehlikenin ortaya çıkması şartı, suçun "objektif cezalandırılabilme şartı" olarak kabul edilmiştir. Yargıtay kararlarında da "objektif cezalandırma şartı"na değinilmektedir:
 
-Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
-
+> Sanık hakkında TCK’nın 215. maddesinde tanımlanan suçu ve suçluyu övme "suçunun unsurları" ve "cezalandırılma şartlarının" gerçekleşip gerçekleşmediği tartışılarak sanığın hukuki durumunun takdiri gerekir (Y16CD-2017/5379K.).
 
 Açık ve yakın tehlike kavramı, unsurları tamamlanan suçun cezalandırılabilmesi için zorunlu bir şart olduğu halde; yargı uygulamasında açık ve yakın tehlikenin teorik bir tanımından kaçınılmaktadır. Suç özgülünde açıklık, kamu düzenini bozacak derecede bir tehlikenin mevcudiyetini; yakınlık ise, tehlikenin kamu düzenine zarar verme ihtimalinin yakın olması anlamına gelir.
 
@@ -4119,14 +4002,11 @@ Taksir sonucu casusluk fiillerinin işlenmesi suçunun cezası nedir? TCK 338. m
 
 **Taksir sonucu casusluk fiillerinin işlenmesi suçu**, 5237 sayılı TCK'nın 338. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Taksir Sonucu Casusluk Fiillerinin İşlenmesi
+> Taksir Sonucu Casusluk Fiillerinin İşlenmesi
 
+> Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
 
-Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Taksir Sonucu Casusluk Fiillerinin İşlenmesi Suçunun Unsurları
 
@@ -4172,16 +4052,15 @@ Türkiye’de **spor alanlarında veya çevresinde tehdit veya hakaret içeren t
 
 Makalemizde 6222 sayılı kanunun 14. maddesindedüzenlenen "tehdit veya hakaret içeren tezahürat" başlıklı suç tipini inceleyeceğiz. Kanunun 14.maddesi, ilk fıkrasıyla tehdit veya hakaret içeren tezahüratı, ikinci fıkrasıyla halkı aşağılama suçu olarak adlandırabileceğimiz suç tipini şu şekilde düzenlemiştir:
 
-**Tehdit veya hakaret içeren tezahürat**
-
-MADDE 14 – (1) Spor alanlarında taraftarların grup halinde veya münferiden belirli bir kişiyi hedef veya muhatap alıp almadığına bakılmaksızın duyan veya gören kişiler tarafından tehdit veya hakaret olarak algılanacak tarzda aleni olarak söz ve davranışlarda bulunmaları halinde, fiilleri daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, şikayet şartı aranmaksızın, failler hakkında elli günden az olmamak üzere adli para cezasına hükmolunur.
-
-(2) Spor alanlarında toplum kesimlerini din, dil, ırk, etnik köken, cinsiyet veya mezhep farkı gözeterek hakaret oluşturan söz ve davranışlarda bulunan kişi, fiili daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, bir yıldan üç yıla hapis cezası ile cezalandırılır.
-
-(3) Birinci ve ikinci fıkralarda tanımlanan suçların yazılı pankart taşınması veya asılması ya da duvarlara yazı yazılması suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-(4) Birinci ve ikinci fıkralarda belirtilen fiillerin; her türlü yazılı, görsel, işitsel veya elektronik kitle iletişim aracıyla işlenmesi hâlinde de bu madde hükümleri uygulanır.
-
+> **Tehdit veya hakaret içeren tezahürat**
+>
+> MADDE 14 – (1) Spor alanlarında taraftarların grup halinde veya münferiden belirli bir kişiyi hedef veya muhatap alıp almadığına bakılmaksızın duyan veya gören kişiler tarafından tehdit veya hakaret olarak algılanacak tarzda aleni olarak söz ve davranışlarda bulunmaları halinde, fiilleri daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, şikayet şartı aranmaksızın, failler hakkında elli günden az olmamak üzere adli para cezasına hükmolunur.
+>
+> (2) Spor alanlarında toplum kesimlerini din, dil, ırk, etnik köken, cinsiyet veya mezhep farkı gözeterek hakaret oluşturan söz ve davranışlarda bulunan kişi, fiili daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, bir yıldan üç yıla hapis cezası ile cezalandırılır.
+>
+> (3) Birinci ve ikinci fıkralarda tanımlanan suçların yazılı pankart taşınması veya asılması ya da duvarlara yazı yazılması suretiyle işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+>
+> (4) Birinci ve ikinci fıkralarda belirtilen fiillerin; her türlü yazılı, görsel, işitsel veya elektronik kitle iletişim aracıyla işlenmesi hâlinde de bu madde hükümleri uygulanır.
 
 **a-Fail**:
 
@@ -4279,8 +4158,7 @@ TCK m.174'de yer alan seçimlik hareketlerden bazıları özellik arz etmektedir
 
 **Tehlikeli Madde İmal Etme:** Tehlikeli madde imal etme fiili, tehlikeli maddenin elle veya makine kullanılarak üretilmesidir. Bu bağlamda el ile molotof kokteyli hazırlamak veya bazı kimyasalları karıştırarak patlayıcı madde üretmek de "tehlikeli madde imal etme" fiili olarak kabul edilir. Fail, bir kereye mahsus olarak ürettiği patlayıcı madde nedeniyle imal etme fiilinden sorunlu tutulamaz. Fail bu fiil  yerine patlayıcı madde bulundurma veya şartları varsa patlayıcı nakletme suçu nedeniyle cezalandırlabilir.  Failin "imal etme" fiili nedeniyle cezalandırılabilmesi için imalata yönelik bir alt yapı ve sistem kurduğu ispatlanmalıdır.
 
-Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
-
+> Adı geçen sanıkların imalata yönelik herhangi bir alt yapı ve oluşum ortaya koymaksızın tek bir olaya özgü olarak potasyun nitrat ve potasyum klorat, kablo, pil kullanarak patlayıcı madde elde etme eylemlerinin yasal anlamda patlayıcı madde imali sayılamayacağı gözetilmeden, adı geçen sanıklar haklarında patlayıcı madde imal etmekten ceza tayini, bozma nedneidir (Y8CD-K.2001/2102)
 
 **Tehlikeli Madde Nakletme:** Nakletme fiili, tehlikeli maddenin bir yerden başka bir yere taşınmasıdır. Tehlikeli maddenin taşınacağı mesafenin uzunluğunun hiçbi önemi yoktur. Örneğin, bir yerde imal edilen molotof kokteyllerinin 100 metre ilerideki bir binaya çuval içerisinde taşınması sırasında yakalanan fail, tehlikeli madde nakletme seçimlik hareketi nedeniyle cezalandırılır.
 
@@ -4296,8 +4174,7 @@ Tehlikeli maddeleri izinsiz olarak bulundurma, el değiştirme veya nakletme su�
 
 Tehlikeli maddeleri izinsiz bulundurma veya el değiştirme suçu, 3713 sayılı Terörle Mücadele Kanunu'nun ihlali yoluyla işlendiği takdirde infaz oranı 2/3 ve denetimli serbestlik süresi 1 yıl olarak uygulanmalıdır:
 
-Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
-
+> Mahkumiyetin 3713 sayılı Kanun kapsamına giren, 5237 sayılı Türk Ceza Kanununun 174. maddesinde düzenlenen tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçuna ilişkin olduğu cihetle, hükümlünün iş bu mahkumiyete konu cezasının infazında şartla tahliye tarihinin 2/3 oranı üzerinden hesaplanacağı ve şartla tahliye tarihine 1 yıl kala denetimli serbestlik tedbiri uygulanmak suretiyle infazına karar verilebileceği cihetle, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan mahkumiyeti bulunan hükümlü hakkında, 671 sayılı Kanun Hükmünde Kararnamenin 32. maddesi ile 5275 sayılı Kanuna eklenen geçici 6. madde uyarınca denetimli serbestlik tedbiri uygulanmak suretiyle infaz kararı verilmesinde isabet görülmediğinden (Y1CD-K.2018/608).
 
 ### Suçun Şikayet Süresi ve Zamanaşımı
 
@@ -4428,20 +4305,15 @@ Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçunun
 
 **Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçu**, 5237 sayılı TCK'nın 305. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
+> Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
 
+> Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
 
-Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
+> (2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
 
+> (3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
 
-(2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
-
-
-(3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
-
-
-(4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
-
+> (4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
 
 ## Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama Suçunun Unsurları
 
@@ -4967,6 +4839,9 @@ Yukarıda alıntıladığımız ve burada yer veremediğimiz pek çok AİHM, Ana
 
 ## Footnotes
 
+1. **Avukat Yıldız İmrek**, İstanbul Üniversitesi Hukuk Fakültesinden mezun olmuştur. İstanbul'da serbest avukatlık yapmaktadır. ↩
+2. **Avukat Murat Arksak**, İstanbul Üniversitesi Hukuk Fakültesinde hukuk eğitimi almıştır. İstanbul Barosu'na kayıtlı olarak serbest avukatlık yapmaktadır. ↩
+
 
 ---
 
@@ -4981,20 +4856,15 @@ Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını
 
 **Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçu**, 5237 sayılı TCK'nın 301. maddesinde "Devletin Egemenlik Alametlerine ve Organlarının Saygınlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
+> Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama
 
+> TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
-TCK Madde 301 - (1) Türk Milletini, Türkiye Cumhuriyeti Devletini, Türkiye Büyük Millet Meclisini, Türkiye Cumhuriyeti Hükümetini ve Devletin yargı organlarını alenen aşağılayan kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+> (2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
 
+> (3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
 
-(2) Devletin askerî veya emniyet teşkilatını alenen aşağılayan kişi, birinci fıkra hükmüne göre cezalandırılır.
-
-
-(3) Eleştiri amacıyla yapılan düşünce açıklamaları suç oluşturmaz.
-
-
-(4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> (4) Bu suçtan dolayı soruşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Türk Milletini, Türkiye Cumhuriyeti Devletini, Devletin Kurum ve Organlarını Aşağılama Suçunun Unsurları
 
@@ -5099,20 +4969,15 @@ Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan suçunun cezası nedi
 
 **Türkiye Cumhuriyeti Hükümetine Karşı Silâhlı İsyan Suçu**, 5237 sayılı TCK'nın 313. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
+> Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan
 
+> (1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
 
-(1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.
+> (2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
 
+> (3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-(2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.
-
-
-(3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
-
+> (4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.
 
 ## Türkiye Cumhuriyeti Hükûmetine Karşı Silâhlı İsyan Suçunun Unsurları
 
@@ -5172,19 +5037,18 @@ Ulaşım araçlarının kaçırılması veya alıkonulması suçunun cezası ned
 
 **Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması**; konusu tüm kara, deniz, hava ulaşım araçları olan bir suç tipidir. Suç, 5237 sayılı TCK'nın 223. maddesinde "Ulaşım Araçlarına veya Sabit Platformlara Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-**Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması
-TCK m.223**
-
-(1) Hukuka aykırı bir davranışla kara ulaşım aracının hareket etmesini engelleyen veya bu aracı hareket halinde iken durduran kişi, bir yıldan üç yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun konusunun deniz veya demiryolu ulaşım aracı olması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Hukuka aykırı bir davranışla hava ulaşım aracının hareket etmesini engelleyen kişi, beş yıldan on yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, yedi yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(4) Yukarıdaki fıkralarda tanımlanan suçların işlenmesi amacıyla veya sırasında başka bir suçun işlenmesi halinde ayrıca bu suçtan dolayı ceza verilir.
-
-(5) Kanunda öngörülen şekil, şart ve usullere uygun olarak düzenlenen toplantı ve gösteri yürüyüşleri esnasında birinci ve ikinci fıkrada belirtilen fillerin işlenmesi halinde bu fıkralardaki suç oluşmaz.
-
+> **Ulaşım araçlarının hareketinin engellenmesi, kaçırılması veya alıkonulması
+> TCK m.223**
+>
+> (1) Hukuka aykırı bir davranışla kara ulaşım aracının hareket etmesini engelleyen veya bu aracı hareket halinde iken durduran kişi, bir yıldan üç yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun konusunun deniz veya demiryolu ulaşım aracı olması halinde, üç yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Hukuka aykırı bir davranışla hava ulaşım aracının hareket etmesini engelleyen kişi, beş yıldan on yıla kadar, bu aracı gitmekte olduğu yerden başka yere götüren kişi, yedi yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (4) Yukarıdaki fıkralarda tanımlanan suçların işlenmesi amacıyla veya sırasında başka bir suçun işlenmesi halinde ayrıca bu suçtan dolayı ceza verilir.
+>
+> (5) Kanunda öngörülen şekil, şart ve usullere uygun olarak düzenlenen toplantı ve gösteri yürüyüşleri esnasında birinci ve ikinci fıkrada belirtilen fillerin işlenmesi halinde bu fıkralardaki suç oluşmaz.
 
 ## Ulaşım Araçlarının Hareketinin Engellenmesi, Kaçırılması veya Alıkonulması Suçunun Unsurları
 
@@ -5279,11 +5143,9 @@ Uluslararası casusluk suçunun cezası nedir? TCK 331. madde metni, dava zamana
 
 **Uluslararası casusluk suçu**, 5237 sayılı TCK'nın 331. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Uluslararası casusluk suçu
+> Uluslararası casusluk suçu
 
-
-Madde 331 - (1) Yabancı bir devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri, diğer bir yabancı devlet lehine siyasal veya askerî casusluk maksadıyla temin eden vatandaşa veya bunu Türkiye'de temin etmiş bulunan yabancıya bir yıldan dört yıla kadar hapis cezası verilir.
-
+> Madde 331 - (1) Yabancı bir devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri, diğer bir yabancı devlet lehine siyasal veya askerî casusluk maksadıyla temin eden vatandaşa veya bunu Türkiye'de temin etmiş bulunan yabancıya bir yıldan dört yıla kadar hapis cezası verilir.
 
 ## Uluslararası Casusluk Suçunun Unsurları
 
@@ -5315,26 +5177,19 @@ Yabancı devlet aleyhine asker toplama suçunun cezası nedir? TCK 306. madde me
 
 **Yabancı devlet aleyhine asker toplama suçu**, 5237 sayılı TCK'nın 306. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Aleyhine Asker Toplama
+> Yabancı Devlet Aleyhine Asker Toplama
 
+> Madde 306 - (1) Türkiye Devletini savaş tehlikesi ile karşı karşıya bırakacak şekilde, yetkisiz olarak, yabancı bir devlete karşı asker toplayan veya diğer hasmane hareketlerde bulunan kimseye beş yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 306 - (1) Türkiye Devletini savaş tehlikesi ile karşı karşıya bırakacak şekilde, yetkisiz olarak, yabancı bir devlete karşı asker toplayan veya diğer hasmane hareketlerde bulunan kimseye beş yıldan oniki yıla kadar hapis cezası verilir.
+> (2) Fiil sonucu savaş meydana gelirse faile müebbet hapis cezası verilir.
 
+> (3) Fiil, sadece yabancı devletle siyasal ilişkileri bozacak veya Türkiye Devleti veya Türk vatandaşlarını misilleme tehlikesi ile karşı karşıya bırakacak nitelikte ise faile iki yıldan sekiz yıla kadar hapis cezası verilir.
 
-(2) Fiil sonucu savaş meydana gelirse faile müebbet hapis cezası verilir.
+> (4) Siyasal ilişki kesilir veya misilleme meydana gelirse üç yıldan on yıla kadar hapis cezasına hükmolunur.
 
+> (5) Bu maddede yer alan suçun kovuşturulması Adalet Bakanının iznine bağlıdır.
 
-(3) Fiil, sadece yabancı devletle siyasal ilişkileri bozacak veya Türkiye Devleti veya Türk vatandaşlarını misilleme tehlikesi ile karşı karşıya bırakacak nitelikte ise faile iki yıldan sekiz yıla kadar hapis cezası verilir.
-
-
-(4) Siyasal ilişki kesilir veya misilleme meydana gelirse üç yıldan on yıla kadar hapis cezasına hükmolunur.
-
-
-(5) Bu maddede yer alan suçun kovuşturulması Adalet Bakanının iznine bağlıdır.
-
-
-(6) Bu madde hükümleri, fiili savaş halinde ülke topraklarının tamamını veya bir kısmını işgal eden yabancı devlet kuvvetlerine karşı meşru müdafaa amaçlı direniş hareketleri hakkında uygulanmaz.
-
+> (6) Bu madde hükümleri, fiili savaş halinde ülke topraklarının tamamını veya bir kısmını işgal eden yabancı devlet kuvvetlerine karşı meşru müdafaa amaçlı direniş hareketleri hakkında uygulanmaz.
 
 ## Yabancı Devlet Aleyhine Asker Toplama Suçunun Unsurları
 
@@ -5378,14 +5233,11 @@ Yabancı Devlet Bayrağına Karşı Hakaret Suçunun cezası nedir? Başka ülke
 
 **Yabancı Devlet Bayrağına Karşı Hakaret Suçu**, 5237 sayılı TCK'nın 341. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Bayrağına Karşı Hakaret Suçu
+> Yabancı Devlet Bayrağına Karşı Hakaret Suçu
 
+> Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
-
+> (2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 
@@ -5423,14 +5275,11 @@ Yabancı devlet başkanına karşı suçun cezası nedir? TCK 340. madde metni, 
 
 **Yabancı devlet başkanına karşı suç**, 5237 sayılı TCK'nın 340. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Başkanına Karşı Suç
+> Yabancı Devlet Başkanına Karşı Suç
 
+> Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
-
+> (2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 
@@ -5466,14 +5315,11 @@ Yabancı Devlet Temsilcilerine Karşı Suçun cezası nedir? Yabancı devlet gö
 
 **Yabancı Devlet Temsilcilerine Karşı Suç**, 5237 sayılı TCK'nın 342. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Temsilcilerine Karşı Suç
+> Yabancı Devlet Temsilcilerine Karşı Suç
 
+> Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
 
-Madde 342 - (1) Türkiye Cumhuriyetinde sürekli veya geçici olarak görevlendirilmiş yabancı devlet temsilcileri ile bunların diplomasi memurları veya uluslararası kuruluşların temsilcileri ile bunların diplomatik ayrıcalık ve bağışıklık tanınan memurları, kendilerine karşı görevlerinden dolayı işlenen suçlar bakımından, kamu görevlisi kabul edilerek; suç işleyen kişiler hakkında, bu Kanunun ilgili hükümlerine göre cezaya hükmolunur.
-
-
-(2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
-
+> (2) İşlenen suç hakaret ise, soruşturma ve kovuşturma yapılması, mağdurun şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır. (TCK m.443).
 
@@ -5507,17 +5353,13 @@ Yabancı hizmetine asker yazma, yazılma suçunun cezası nedir? TCK 320. madde 
 
 **Yabancı hizmetine asker yazma, yazılma suçu**, 5237 sayılı TCK'nın 320. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı hizmetine asker yazma, yazılma
+> Yabancı hizmetine asker yazma, yazılma
 
+> Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
 
-Madde 320 - (1) Hükûmetin izni olmaksızın bir yabancı veya yabancı Devlet hizmetinde veya bunların lehinde çalışmak üzere Ülke içinde vatandaşlardan asker yazan veya vatandaşları silahlandıran kimseye üç yıldan altı yıla kadar hapis cezası verilir.
+> (2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
 
-
-(2) Asker yazılanlar veya silahlandırılanlar arasından asker veya askerlik çağında olanlar varsa ceza üçte biri oranında artırılır.
-
-
-(3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
+> (3) Birinci fıkradaki hizmeti kabul eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Yabancı Hizmetine Asker Yazma, Yazılma Suçunun Unsurları
 
@@ -5561,17 +5403,13 @@ Yasaklanan bilgileri açıklama suçunun cezası nedir? TCK 336. madde metni, da
 
 **Yasaklanan bilgileri açıklama suçu**, 5237 sayılı TCK'nın 336. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgileri Açıklama Suçu
+> Yasaklanan Bilgileri Açıklama Suçu
 
+> Madde 335 - 1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri açıklayan kimseye üç yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 335 - 1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri açıklayan kimseye üç yıldan beş yıla kadar hapis cezası verilir.
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuş ise faile on yıldan onbeş yıla kadar hapis cezası verilir.
 
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuş ise faile on yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(3) Fiil, failin taksiri sonucu meydana gelmiş ise, birinci fıkrada yazılı olan halde faile altı aydan iki yıla, ikinci fıkrada yazılı halde üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (3) Fiil, failin taksiri sonucu meydana gelmiş ise, birinci fıkrada yazılı olan halde faile altı aydan iki yıla, ikinci fıkrada yazılı halde üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Açıklama Suçunun Unsurları
 
@@ -5603,14 +5441,11 @@ Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçunu
 
 **Yasaklanan bilgileri siyasal veya askeri casusluk maksadıyla açıklama suçu**, 5237 sayılı TCK'nın 337. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
+> Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama
 
+> Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 337 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Siyasal veya Askerî Casusluk Maksadıyla Açıklama Suçunun Unsurları
 
@@ -5642,14 +5477,11 @@ Yasaklanan bilgileri temin suçunun cezası nedir? TCK 334. madde metni, dava za
 
 **Yasaklanan bilgileri temin etme suçu**, 5237 sayılı TCK'nın 334. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan bilgileri temin suçu
+> Yasaklanan bilgileri temin suçu
 
+> Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
 
-Madde 334 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri temin eden kimseye bir yıldan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
-
+> (2) Fiil, Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile beş yıldan on yıla kadar hapis cezası verilir.
 
 ## Yasaklanan Bilgileri Temin Suçunun Unsurları
 
@@ -5685,14 +5517,11 @@ Yasaklanan bilgilerin casusluk maksadıyla temini suçunun cezası nedir? TCK 33
 
 **Yasaklanan bilgilerin casusluk maksadıyla temini suçu**, 5237 sayılı TCK'nın 335. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçu
+> Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçu
 
+> Madde 335 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 335 - (1) Yetkili makamların kanun ve düzenleyici işlemlere göre açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla temin eden kimseye sekiz yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, Türkiye ile savaş halinde bulunan bir devletin yararına işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Yasaklanan Bilgilerin Casusluk Maksadıyla Temini Suçunun Unsurları
 
@@ -6272,23 +6101,19 @@ Propaganda yapma suçunun unsurları, siyasal iktidarların suç politikalarına
 
 3713 sayılı Terörle Mücadele Kanunu'nun 7/2 maddesinin son haliyle Yargıtay uygulamasına göre yasadışı örgüt propagandası suçunun unsurları şu şekilde ifade edilmiştir:
 
-3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
+> 3713 sayılı Terörle Mücadele Kanununun 7/2. maddesindeki propaganda suçu,  11.04.2013 tarih ve 6459 sayılı Kanunun 8. maddesi ile yapılan değişiklik sonucu; terör örgütünün propagandası suçunun oluşabilmesi için; propagandanın  **örgütün "cebir, şiddet veya tehdit içeren yöntemlerini meşru gösterecek veya övecek ya da teşvik edecek şekilde”** yapılması zorunlu kılınarak, sınırlamanın Avrupa İnsan Hakları Sözleşmesi'ne uygun hale getirilmesi amaçlanmıştır.
 
+> Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
 
-Ancak, aynı kanunun 7. maddesinin 2. fıkranın b bendinde ise; toplantı ve gösteri yürüyüşünde gerçekleşmese dahi, terör örgütünün üyesi veya destekçisi olduğunu belli edecek şekilde;
+> 1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
+>
+> 2- Slogan atılması,
+>
+> 3- Ses cihazları ile yayın yapılması,
+>
+> 4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
 
-
-1- Örgüte ait resim veya işaretlerin asılması ya da taşınması,
-
-2- Slogan atılması,
-
-3- Ses cihazları ile yayın yapılması,
-
-4- Terör örgütüne ait amblem, resim veya işaretlerin üzerinde bulunduğu üniformanın giyilmesi,
-
-
-şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
-
+> şeklindeki fiil ve davranışlar propaganda suçundan cezalandırılacaktır. Bu düzenleme ile kanun koyucu herhangi bir unsurun varlığına bağlı olmaksızın bu suçun oluşacağı kabul edilmek suretiyle ifade özgürlüğü parametrelerini dışlayan tipe uygun eylem tanımlaması yapmıştır. Toplantı veya gösteri yürüyüşünde olsun veya olmasın; yazı veya sözler (atılan slogan, taşınan pankart veya giyilen üniforma) ile verilen mesajın şiddete çağrı, tahrik ve teşvik edici ya da silahlı direnişe ve isyana davet şeklinde veya insanda saldırgan duygular oluşturacak biçimde anlamsız bir nefret yaratarak şiddetin doğmasına uygun bir ortamı kışkırtacak nefret söylemi olup olmadığı değerlendirilmeli, doğrudan veya dolaylı şiddete çağrı var ise sanığın kimliği, konumu, konuşulan yer ve zamanı gibi açık ve yakın tehlike testi bakımından analize tabi tutulmalıdır.(Y16CD-K.2017/3434)
 
 ## Örgüt Propagandası Suçu Teşkil Etmeyen Fiiller Nelerdir?
 
@@ -6358,8 +6183,7 @@ Dava zamanaşımı, suçun işlendiği tarihten itibaren belli bir süre geçti�
 - **Denetimli Serbestlik Uygulaması:** Propaganda suçunun infazı sırasında koşullu salıverilmeye bir yıl kala hükümlünün denetimli serbestlik  uygulamasından yararlanması mümkündür. Ancak,  Yargıtay kararlarının aksine uygulamada hükümlülerin açık cezaevine geçişleri idare ve gözlem kurulu kararıyla zorlaştırılmakta, böylece hükümlünün denetimli serbestlikten yararlanma imkanını ortadan kaldırılmaktadır.
 - **Mükerrirlere Özgü İnfaz Rejimi:** Örgüt propagandası suçu nedeniyle mükerrirlere özgü infaz rejimi ve cezanın tamamen infazından sonra bu rejim nedeniyle uygulanması gereken denetimli serbestlik tedbiri uygulanamaz.
 
-Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
-
+> Silahlı terör örgütünün propagandasını yapma suçunda kurulan hükümde örgüt mensubu olmayan sanık hakkında TCK'nın 58/9 uyarınca tekerrür hükümlerinin uygulanamayacağının gözetilmemesi hukuka aykırıdır (Y16CD-K.2015/1761).
 
 
 ## Terörle Mücadele Kanunu (TMK 7) Silahlı Örgüt Propagandası Suçu Yargıtay Kararları

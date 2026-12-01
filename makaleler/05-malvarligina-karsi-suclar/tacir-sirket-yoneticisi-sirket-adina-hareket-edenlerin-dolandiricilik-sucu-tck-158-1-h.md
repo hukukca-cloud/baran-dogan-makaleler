@@ -26,16 +26,15 @@ Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin
 
 Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında işledikleri nitelikli dolandırıcılık suçu ve cezası, 5237 sayılı TCK'nın 158/1-h-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 TCK m.158/1-h'de düzenlenenen diğer bir suç olan kooperatif dolandırıcılığı suçu ayrı bir yazıda değerlendirildiğinden, bu yazımızda kooperatif dolandırıcılığı suçuna değinilmeyecektir.
 

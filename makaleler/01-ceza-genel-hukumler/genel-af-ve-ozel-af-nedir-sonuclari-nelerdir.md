@@ -42,14 +42,13 @@ Sadece orman suçları için genel ve özel af çıkarılamaz. Ormanları yakmak
 
 Genel af ve özel af, 5237 sayılı Türk Ceza Kanununun (TCK) 65. maddesinde şu şekilde düzenlenmiştir :
 
-**TCK m.65**
-
-(1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
-
-(2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
-
-(3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
-
+> **TCK m.65**
+>
+> (1) Genel af halinde, kamu davası düşer, hükmolunan cezalar bütün neticeleri ile birlikte ortadan kalkar.
+>
+> (2) Özel af ile hapis cezasının infaz kurumunda çektirilmesine son verilebilir veya infaz kurumunda çektirilecek süresi kısaltılabilir ya da adlî para cezasına çevrilebilir.
+>
+> (3) Cezaya bağlı olan veya hükümde belirtilen hak yoksunlukları, özel affa rağmen etkisini devam ettirir.
 
 ## Genel Af ile Özel Af Arasındaki Fark Nedir?
 

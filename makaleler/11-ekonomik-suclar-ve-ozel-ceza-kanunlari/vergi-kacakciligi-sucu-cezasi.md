@@ -50,19 +50,18 @@ Vergi kaçakçılığı suçları, 213 sayılı Vergi Usul Kanunu'nun (VUK) 359.
 
 Vergi kaçakçılığı suçları, Vergi Usul Kanunu'nun (VUK) 359. maddesinde şu şekilde düzenlenmiştir:
 
-**VUK m.359**
-
-a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
-
-1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
-2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
-
-Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
-
-b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
-
-c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
-
+> **VUK m.359**
+>
+> a) Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecburiyeti bulunan;
+>
+> 1. Defter ve kayıtlarda hesap ve muhasebe hileleri yapanlar, gerçek olmayan veya kayda konu işlemlerle ilgisi bulunmayan kişiler adına hesap açanlar veya defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydedenler,
+> 2. Defter, kayıt ve belgeleri tahrif edenler veya gizleyenler veya muhteviyatı itibariyle yanıltıcı belge düzenleyenler veya bu belgeleri kullananlar,
+>
+> Hakkında on sekiz aydan beş yıla kadar hapis cezasına hükmolunur. Varlığı noter tasdik kayıtları veya sair suretlerle sabit olduğu halde, inceleme sırasında vergi incelemesine yetkili kimselere defter ve belgelerin ibraz edilmemesi, bu fıkra hükmünün uygulanmasında gizleme olarak kabul edilir. Gerçek bir muamele veya duruma dayanmakla birlikte bu muamele veya durumu mahiyet veya miktar itibariyle gerçeğe aykırı şekilde yansıtan belge ise, muhteviyatı itibariyle yanıltıcı belgedir.
+>
+> b) Vergi kanunları uyarınca tutulan veya düzenlenen ve saklama ve ibraz mecburiyeti bulunan defter, kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiç yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar, üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır. Gerçek bir muamele veya durum olmadığı halde bunlar varmış gibi düzenlenen belge, sahte belgedir.
+>
+> c) Bu Kanun hükümlerine göre ancak Maliye Bakanlığı ile anlaşması bulunan kişilerin basabileceği belgeleri, Bakanlık ile anlaşması olmadığı halde basanlar veya bilerek kullananlar iki yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.
 
 ### Vergi Kaçakçılığı Suçunda Etkin Pişmanlık Ceza İndirimi
 

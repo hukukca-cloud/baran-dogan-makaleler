@@ -24,17 +24,15 @@ Hakaret suçunda İddia ve savunma dokunulmazlığı nedir? Avukatın duruşmada
 
 **İddia ve savunma dokunulmazlığı**, bir yargılama sürecine katılan tüm tarafların özgürce iddia ve savunmalarını ortaya koymasını sağlayan hukuksal bir güvence mekanizmasıdır. İddia ve savunma dokunulmazlığı kapsamındaki söz ve davranışlar *hakaret suçu* teşkil etmez (TCK m.128). Hakaret suçu unsurlarının oluşup oluşmadığı değerlendirilirken iddia ve savunma dokunulmazlığı kapsamındaki fiiller bir hukuka uygunluk sebebi olarak kabul edilir. Örneğin, avukatın duruşmada söylediği sözler veya dilekçesinde ileri sürdüğü iddia ve savunmalar dokunulmazlık kapsamındadır.
 
-İddia ve savunma dokunulmazlığı
-
-TCK MADDE 128 -  (1) Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez. Ancak, bunun için isnat ve değerlendirmelerin, gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir.
-
+> İddia ve savunma dokunulmazlığı
+>
+> TCK MADDE 128 -  (1) Yargı mercileri veya idari makamlar nezdinde yapılan yazılı veya sözlü başvuru, iddia ve savunmalar kapsamında, kişilerle ilgili olarak somut isnadlarda ya da olumsuz değerlendirmelerde bulunulması halinde, ceza verilmez. Ancak, bunun için isnat ve değerlendirmelerin, gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir.
 
 Davada taraf olan; davalı, davacı, şahsi davacı, katılan, sanık ve savcının iddianın ve savunmanın gerektiği şekilde yapılabilmesi için belirli koşullar dahilinde bazı isnadlarda bulunabilecekleri, bunu yaparken de bazen muhataplarını küçük düşürücü ifadeler kullanabilecekleri öngörülmekle, iddia ve savunmanın gerekliliği ile orantılı olmak şartıyla bu şekilde ortaya çıkan eylemleri hukuka uygun sayılır (Y18CD-K.2017/7314).
 
 İddia ve savunma dokunulmazlığı hakaret suçu açısından hukuka uygunluk nedeni olarak düzenlendiğinden, bu kapsamda sanık hakkında "ceza verilmesine yer olmadığı" kararı değil, beraat kararı verilmelidir.
 
-İddia ve savunma dokunulmazlığını, hakaret suçunda hukuka uygunluk sebebi olarak düzenleyen TCK'nın 128. maddesi ile CMK'nın 223/2-d maddesi uyarınca sanığın beraatine karar verilmesi gerektiği gözetilmeden, ceza verilmesine yer olmadığına hükmedilmesi hukuka aykırıdır (Y18CD-K.2017/2946).
-
+> İddia ve savunma dokunulmazlığını, hakaret suçunda hukuka uygunluk sebebi olarak düzenleyen TCK'nın 128. maddesi ile CMK'nın 223/2-d maddesi uyarınca sanığın beraatine karar verilmesi gerektiği gözetilmeden, ceza verilmesine yer olmadığına hükmedilmesi hukuka aykırıdır (Y18CD-K.2017/2946).
 
 ## Hakaret Suçunda İddia ve Savunma Dokunulmazlığının Kapsamı
 

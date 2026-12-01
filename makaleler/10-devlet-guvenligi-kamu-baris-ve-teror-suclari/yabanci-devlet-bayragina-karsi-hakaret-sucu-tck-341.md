@@ -24,14 +24,11 @@ Yabancı Devlet Bayrağına Karşı Hakaret Suçunun cezası nedir? Başka ülke
 
 **Yabancı Devlet Bayrağına Karşı Hakaret Suçu**, 5237 sayılı TCK'nın 341. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Bayrağına Karşı Hakaret Suçu
+> Yabancı Devlet Bayrağına Karşı Hakaret Suçu
 
+> Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
 
-Madde 341 - (1) Resmen çekilmiş olan yabancı devlet bayrağını veya diğer egemenlik alametlerini alenen tahkir eden kimseye üç aydan bir yıla kadar hapis cezası verilir.
-
-
-(2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
-
+> (2) Bu suçtan dolayı soruşturma ve kovuşturma yapılması, ilgili devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 

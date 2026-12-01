@@ -24,20 +24,15 @@ Siyasal veya askeri casusluk suçunun cezası nedir? TCK 328. madde metni, dava 
 
 **Siyasal veya askeri casusluk suçu**, 5237 sayılı TCK'nın 328. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Siyasal veya Askerî Casusluk
+> Siyasal veya Askerî Casusluk
 
+> Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
 
-Madde 328 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri, siyasal veya askerî casusluk maksadıyla temin eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir.
+> (2) Fiil;
 
+> a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
 
-(2) Fiil;
-
-
-a) Türkiye ile savaş halinde bulunan bir devletin yararına işlenmişse,
-
-
-b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
-
+> b) Savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye sokmuşsa, Fail, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.
 
 ## Siyasal veya Askerî Casusluk Suçunun Unsurları
 

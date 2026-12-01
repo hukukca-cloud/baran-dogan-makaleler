@@ -24,14 +24,11 @@ Atom enerjisi ile patlamaya sebebiyet verme suçunun cezası nedir? Atom enerjis
 
 **Atom enerjisi ile patlamaya sebebiyet verme suçu**, 5237 sayılı TCK'nın 173. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
+> Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
 
+> Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
 
-Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
-
-
-(2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
 
 ## Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçunun Unsurları
 

@@ -25,12 +25,11 @@ Mağaza içerisinde mağazada bulunan kişilerin kişisel eşyalarının (çanta
 
 Mağazalardan hırsızlık suçunun cezası TCK 142/2-h maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.142/2-h**
-
-(2) Suçun;
-
-h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
-
+> **TCK m.142/2-h**
+>
+> (2) Suçun;
+>
+> h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
 
 Özellikle belirtelim ki, AVM ve cadde mağazalarının eklentisi mahiyetindeki depo, otopark vb. yerlerde hırsızlık suçunun işlenmesi halinde de 5237 sayılı TCK'nın 142/2-h maddesi hükümleri uygulanacaktır.
 
@@ -655,16 +654,15 @@ Banka veya kredi kurumlarının araç olarak kullanılması suretiyle nitelikli 
 
 Banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-f bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin, **banka veya kredi kurumlarının araç olarak kullanılması suretiyle,**,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adli para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Banka veya Kredi Kurumlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 
@@ -682,8 +680,7 @@ Nitelikli dolandırıcılık suçunun bu şeklinde, dikkat edilmesi gereken husu
 
 Failin aldatma teşkil eden eylemi işledikten sonra bankayı bir ödeme aracı olarak kullanması halinde banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Örneğin, facebook, twitter, instagram vb. sosyal medya uygulamaları üzerinden ulaştığı mağdura "bana 1000 tl gönderirsen sana iphone telefon gönderirim" diyerek mağduru aldatan fail, mağduru ikna ettikten sonra, mağdurun parayı banka üzerinden kendisine göndermesini sağladığında banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Çünkü, banka bir aldatma aracı olarak kullanılmamış, sadece ödeme aracı olarak kullanılmıştır.
 
-Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
-
+> Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
 
 Başkasına ait banka veya kredi kartının haksız bir şekilde ele geçirilerek hesaplardan para çekilmesi TCK m.158/1-f'de düzenlenen nitelikli dolandırıcılık suçu değil, TCK 245. maddede düzenlenen Banka veya Kredi Kartının İzinsiz Kullanılması suçu oluşur.
 
@@ -834,10 +831,9 @@ Hile, maddi olmayan yollarla karşısındakini aldatan, hataya düşüren, düze
 
 Basit dolandırıcılık suçu ve cezası, TCK'nın 157. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.157**
-
-1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
+> **TCK m.157**
+>
+> 1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
 
 Basit dolandırıcılık suçu, failin hileli davranışlarla mağduru aldatarak, mağdurun zararına kendi yararına haksız menfaat temin etmesiyle oluşur. Basit dolandırıcılık suçunda da failin hileli davranışları belli oranda ağır, yoğun ve ustacadır. Fail hileli hareketleri öyle bir şekilde sergiler ki mağdurun hareketlerin doğruluğunu denetleme veya inceleme olanağı ortadan kalkar. Ancak, basit dolandırıcılık suçunda fail hileli hareketi karmaşıklaştıran araçlar kullanmadan dolandırıcılık teşkil eden fiilleri daha çok yeteneklerini kullanarak basit bir şekilde sergiler. Örneğin, fiilin basit dolandırıcılık suçu olarak kabul edilebilmesi için failin hileli hareketleri yaparken bilişim sistemlerini, dini duyguları, banka veya kredi kurumlarını araç olarak kullanmaması veya kendisini polis, savcı vb. bir kamu görevlisi olarak tanıtmaması gerekir. Çünkü bu fiillerin hileli hareket yapılırken kullanılması halinde TCK m.158'deki açık düzenleme nedeniyle nitelikli dolandırıcılık suçu oluşur.
 
@@ -872,40 +868,39 @@ Yargıtay uygulamasında göre basit dolandırıcılık suçu oluşturan fiiller
 
 Nitelikli dolandırıcılık suçu ve cezası, 5237 sayılı TCK'nın 158. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
-
-b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
-
-c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
-
-d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
-
-g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
-
-j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
-
-k) Sigorta bedelini almak maksadıyla,
-
-l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
+>
+> b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
+>
+> c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
+>
+> d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
+>
+> g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
+>
+> j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
+>
+> k) Sigorta bedelini almak maksadıyla,
+>
+> l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 **Nitelikli dolandırıcılık suçları aşağıda ayrı ayrı açıklanmıştır:**
 
@@ -915,8 +910,7 @@ Din, bir inanç sistemi; dini inanç ise bir dine inanan ve o dine üye olan ki�
 
 TCK'nın 158. maddesinin birinci fıkrasının (a) bendinde, dolandırıcılık suçunun dini inanç ve duyguların istismar edilmesi suretiyle işlenmesi nitelikli hâl olarak kabul edilirken, dinin, dini inanç ve duyguların ya da başkaları için iyilik yapma hislerinin bir aldatma aracı olarak kullanılması aranmıştır. Önemli olan, dini inanç ve duyguların kötüye kullanılması suretiyle insanların aldatılması olup aldatma aracı olarak kullanılan din veya mezhebin hangi din veya mezhep olduğunun bir önemi bulunmamaktadır. Örneğin, fitre ya da zekat verileceğinden bahisle para toplanması, gerçekte cami yaptırma niyetinde olmayan bir kimsenin cami yaptıracağından veya yarım kalan camiyi bitireceğinden bahisle izinsiz olarak yardım toplaması ya da cemevi ya da kiliseye yardım duyurusuyla para istenmesi veya Hz. İsa'nın dünyaya dönüşünü sağlamak için altyapı oluşturmak üzere para toplanması, cenaze için Kur'an-ı Kerim okunacağı ve ardından zekat verileceğinden ya da söz konusu okumanın değerli bir ziynet eşyası üzerine yapılacağından bahisle yardım toplanması gibi durumlarda bir kısım dini inanç ve duyguların istismar edildiğinden söz edilebilecektir (CGK-K.2021/111).
 
-*"... Sanık hayali bir yaratıkla işbirliği yaptığını, kendisine verilen paranın Allah'a verildiğini, yabancı istihbarat birimlerinin peşinde olduğu gibi yalanlarla mağdurları aldattığından TCK'nın 158/1-a maddesinde düzenlenen dini inanç ve duyguların İstismar edilmesi suretiyle nitelikli dolandırıcılık suçu meydana gelmiştir* (Yargıtay 15. Ceza Dairesi - 2012/39544 karar).
-
+> *"... Sanık hayali bir yaratıkla işbirliği yaptığını, kendisine verilen paranın Allah'a verildiğini, yabancı istihbarat birimlerinin peşinde olduğu gibi yalanlarla mağdurları aldattığından TCK'nın 158/1-a maddesinde düzenlenen dini inanç ve duyguların İstismar edilmesi suretiyle nitelikli dolandırıcılık suçu meydana gelmiştir* (Yargıtay 15. Ceza Dairesi - 2012/39544 karar).
 
 ### Kişinin İçinde Bulunduğu Tehlikeli Durum veya Zor Şartlardan Yararlanarak Nitelikli Dolandırıcılık Suçu (TCK 158/1-b)
 
@@ -928,8 +922,7 @@ TCK 158/1 maddenin (b) bendinin uygulanabilmesi için, mağdurun içinde bulundu
 
 Mağdurun algılama yeteneği yaşlılık, sarhoşluk, akıl zayıflığı, akıl hastalığı nedenleriyle veya şok geçirdiği bir kaza anında zayıflamış olabilir. Aynı şekilde mağdurun yaş küçüklüğü nedeniyle algılama yeteneği zayıflamış olabilir. Mağdurun algılama yeteneğinin zayıflığından yararlanılarak dolandırılması TCK 158/1-c’de düzenlenen nitelikli dolandırıcılık suçu şartlarının gerçekleşmesine neden olur.
 
-*...Sanığın, suç tarihinde, daha önceden tanıdığı olan, algılama yeteneği zayıf ve %99 oranında özürlü olan mağdurun yanına gelerek, Selma isminde bir dul bayan olduğunu ve bu bayan ile kendisini evlendirebileceğini, bunun içinde yüzük almaları gerektiğini söyleyerek mağdurun inanmasını sağladıktan sonra, mağdur  adına Bakanlık tarafından yatırılan özürlü maaşını PTT şubesinden çektirerek aldığı, sanığın bu surette hileli eylemlerle mağdurun algılama yeteneği zayıflığından faydalanarak haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan, mağdur ve tanık beyanı, rapor, kamera kayıt görüntüleri ve tüm dosya kapsamından anlaşıldığından, nitelikli dolandırıcılık suçunun oluşmuştur* (Yargıtay 23. Ceza Dairesi - Karar :2016/11042).
-
+> *...Sanığın, suç tarihinde, daha önceden tanıdığı olan, algılama yeteneği zayıf ve %99 oranında özürlü olan mağdurun yanına gelerek, Selma isminde bir dul bayan olduğunu ve bu bayan ile kendisini evlendirebileceğini, bunun içinde yüzük almaları gerektiğini söyleyerek mağdurun inanmasını sağladıktan sonra, mağdur  adına Bakanlık tarafından yatırılan özürlü maaşını PTT şubesinden çektirerek aldığı, sanığın bu surette hileli eylemlerle mağdurun algılama yeteneği zayıflığından faydalanarak haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan, mağdur ve tanık beyanı, rapor, kamera kayıt görüntüleri ve tüm dosya kapsamından anlaşıldığından, nitelikli dolandırıcılık suçunun oluşmuştur* (Yargıtay 23. Ceza Dairesi - Karar :2016/11042).
 
 ### Kamu Kurum ve Kuruluşları Araç Yapılarak Nitelikli Dolandırıcılık Suçu (TCK 158/1-d)
 
@@ -937,11 +930,9 @@ Mağdurun algılama yeteneği yaşlılık, sarhoşluk, akıl zayıflığı, akı
 
 Kamu kurumu niteliğinde meslek kuruluşları kullanılarak, örneğin barolar, odalar, sendikalar araç olarak kullanılarak dolandırıcılık suçu işlenmesi halinde de TCK 158/1-d uygulanır. Siyasi partiler, dernekler veya vakıflar araç olarak kullanılarak nitelikli dolandırıcılık suçu işlenmesi halinde yine TCK 158/1-d maddesi uygulanır. Bu kurum veya kuruluşların araç olarak kullanılması, isimlerinin kullanılması şeklinde değil, bu kuruluş veya kurumlara ait basılı kağıt, evrak, tanıtım kartı, kıyafetler vb. maddi varlıklarının kullanılması şeklinde mümkündür. TCK 158/1-d fıkrasındaki suç, ancak söz konusu kurumların bu "maddi varlıkları" kullanılarak işlenebilir.
 
-*"...Sanık, mağdurun hesabından para çekmek için mağdura ait sahte nüfus cüzdanı ibraz etmiş, fotokopi çeken banka görevlisi şüphelenerek ilgili şubeden teyit aldığında nüfus cüzdanının sahte olduğu ortaya çıkmıştır. Sanık, resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçu nedeniyle cezalandırılmıştır. Hükmün, sanığın resmi evrakta sahtecilik suçu nedeniyle cezalandırılmasına ilişkin kısmı yerindedir. Ancak, banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu nedeniyle TCK 158/1-f maddesi gereği sanığa verilen ceza yerinde değildir. Sanık, bankanın maddi varlıklarını değil, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanını kullanmıştır. Bu nedenle sanığın TCK 158/1-d maddesi gereği kamu kurum ve kuruluşlarının araç yapılarak nitelikli dolandırıcılık suçu nedeniyle cezalandırılması gerekir* (Y15CD- K.2014/13241).
+> *"...Sanık, mağdurun hesabından para çekmek için mağdura ait sahte nüfus cüzdanı ibraz etmiş, fotokopi çeken banka görevlisi şüphelenerek ilgili şubeden teyit aldığında nüfus cüzdanının sahte olduğu ortaya çıkmıştır. Sanık, resmi evrakta sahtecilik ve nitelikli dolandırıcılık suçu nedeniyle cezalandırılmıştır. Hükmün, sanığın resmi evrakta sahtecilik suçu nedeniyle cezalandırılmasına ilişkin kısmı yerindedir. Ancak, banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu nedeniyle TCK 158/1-f maddesi gereği sanığa verilen ceza yerinde değildir. Sanık, bankanın maddi varlıklarını değil, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanını kullanmıştır. Bu nedenle sanığın TCK 158/1-d maddesi gereği kamu kurum ve kuruluşlarının araç yapılarak nitelikli dolandırıcılık suçu nedeniyle cezalandırılması gerekir* (Y15CD- K.2014/13241).
 
-
-*Sanıkların  dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması* (Y14. CD-K.2014/15973).
-
+> *Sanıkların  dolandırıcılık eylemini nüfus müdürlüğünün maddi varlığı olan sahte nüfus cüzdanı ve tapu müdürlüğünün maddi varlığı olan tapu belgesini kullanarak gerçekleştirmeleri karşısında, sanıkların eyleminin 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğu gözetilmeden yazılı madde ile hüküm kurulması* (Y14. CD-K.2014/15973).
 
 ### Kamu Kurum ve Kuruluşları Zararına Nitelikli Dolandırıcılık Suçu (TCK 158/1-e)
 
@@ -951,8 +942,7 @@ Kamu kurum ve kuruluşları zararına dolandırıcılık suçunun oluşabilmesi 
 
 TCK'nın 158/1-e bendinde belirtilen, kamu kurum ve kuruluşlarının zararına olarak dolandırıcılık suçunun işlenmesi, nitelikli hal kabul edilmiştir. Hangi kurum ve kuruluşların, kamusal nitelik taşıdığı, o kurumun kadro bakımından bağlı olduğu durumu düzenleyen mevzuata göre belirlenir. Bu nitelikli halin oluşması için, eylemin kamu kurum ve kuruluşlarının mal varlığına zarar vermek amacıyla işlenmesi gerekir. Zarar vermek, kamu kurum ve kuruluşlarından hakkı olmayan bir parayı almak ya da bir borcu geri vermemek şeklinde olabilir. Bu suçun zarar göreni kamu kurum ve kuruluşunun tüzel kişiliğidir. Kamu kurum ve kuruluşlarının zarar görmesi söz konusu değilse bu suç oluşmayacaktır. Dolandırıcılık suçunun kamu yararına çalışan hayır kurumlarının zararına işlenmesi madde kapsamında değildir (Y15CD-2014/15897 K.).
 
-*"... Sanık sosyal güvenceden yararlanmak için kendisini gerçekte çalışmadığı bir işyerinde çalışıyormuş gibi göstermiş, ancak sosyal güvenlik kumununun (SGK) sağladığı sağlık hizmetinden yararlanmak için kuruma  başvurmamıştır. Kurumun herhangi bir zararı oluşmadığından, sanık nitelikli dolandırıcılık suçundan değil özel evrakta sahtecilik suçundan cezalandırılmalıdır* (Yargıtay 23. Ceza Dairesi - 2015/149 karar).
-
+> *"... Sanık sosyal güvenceden yararlanmak için kendisini gerçekte çalışmadığı bir işyerinde çalışıyormuş gibi göstermiş, ancak sosyal güvenlik kumununun (SGK) sağladığı sağlık hizmetinden yararlanmak için kuruma  başvurmamıştır. Kurumun herhangi bir zararı oluşmadığından, sanık nitelikli dolandırıcılık suçundan değil özel evrakta sahtecilik suçundan cezalandırılmalıdır* (Yargıtay 23. Ceza Dairesi - 2015/149 karar).
 
 ### Bilişim Sistemlerinin Kullanılması Suretiyle Nitelikli Dolandırıcılık Suçu (TCK 158/1-f)
 
@@ -960,8 +950,7 @@ Bilişim sistemleri kullanılarak dolandırıcılık suçu işlenmesi halinde fa
 
 Günümüzde bilişim sistemleri ile sesli-görüntülü haberleşme, elektronik imzanın kabulü, yeni ticari ilişkiler, internet bankacılığı hizmeti ile para transferleri ve bunlar gibi pek çok yenilik toplumsal hayata girmiş, bilişim gerek iş gerekse günlük hayatta vazgeçilemeyecek kadar önemli bir noktaya ulaşmış, bilişim teknolojileri daha hızlı ve ucuz bir nitelik arz etmesi nedeniyle, klasik yöntemlere nazaran daha fazla tercih edilir duruma gelmiştir. Bu sistemlerin güvenle kullanılması, aynı anda hızlı ve kolayca birçok kişiye ulaşılması ve diğer taraftaki failin kontrol imkanını azaltması nedeniyle nitelikli hal sayılmıştır. Bilişim sisteminin aldatılmasından söz edilemeyeceği için, ancak bu sistemin araç olarak kullanılarak bir insanın aldatılması yani dolandırılması halinde bu TCK 158/1-f gereği nitelikli dolandırıcılık suçu oluşacaktır. Aksi halde yani sisteme girilerek bir kişi aldatılmayıp sistemden yararlanılarak çıkar sağlanmışsa bilişim suçu veya bilişim sistemi kullanılmak suretiyle nitelikli hırsızlık suçunun oluşması sözkonusu olacaktır (CGK-K.2022/506).
 
-*"...Sanık, bir internet sitesi üzerinden araç satışı için ilan vermiş, mağdurun alıcı olarak araması üzerine önce kapora bedeli adı altında bir miktar parayı hesabına yatırtmış, daha sonra eşinin hastanede olması nedeniyle acil paraya ihtiyacı olduğunu söyleyerek mağdurdan tekrar para almış ancak daha sonra ortadan kaybolmuştur. Sanığın eylemi bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu teşkil etmektedir...*(Yargıtay 15. Ceza Dairesi -  2012/31436 karar).
-
+> *"...Sanık, bir internet sitesi üzerinden araç satışı için ilan vermiş, mağdurun alıcı olarak araması üzerine önce kapora bedeli adı altında bir miktar parayı hesabına yatırtmış, daha sonra eşinin hastanede olması nedeniyle acil paraya ihtiyacı olduğunu söyleyerek mağdurdan tekrar para almış ancak daha sonra ortadan kaybolmuştur. Sanığın eylemi bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu teşkil etmektedir...*(Yargıtay 15. Ceza Dairesi -  2012/31436 karar).
 
 ### Banka veya Kredi Kurumunun Araç Olarak Kullanılması Suretiyle Nitelikli Dolandırıcılık Suçu (TCK 158/1-f)
 
@@ -973,15 +962,13 @@ Nitelikli dolandırıcılık suçunun bu şeklinde, dikkat edilmesi gereken husu
 
 Failin aldatma teşkil eden eylemi işledikten sonra bankayı bir ödeme aracı olarak kullanması halinde banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Örneğin, facebook, twitter, instagram vb. sosyal medya uygulamaları üzerinden ulaştığı mağdura "bana 1000 tl gönderirsen sana iphone telefon gönderirim" diyerek mağduru aldatan fail, mağduru ikna ettikten sonra, mağdurun parayı banka üzerinden kendisine göndermesini sağladığında banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu oluşmaz. Çünkü, banka bir aldatma aracı olarak kullanılmamış, sadece ödeme aracı olarak kullanılmıştır.
 
-Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
-
+> Sanığın, gazeteye satış ilanı vererek, kendisini telefonla arayan katılandan, kapora adı altında banka hesabına havale yaptırmak suretiyle para almaktan ibaret eyleminde, bankanın sadece ödeme aracı olduğu, katılanın aldatılmasında etkisinin bulunmadığı cihetle eylemin, 5237 sayılı TCK’nin 157/1. maddesinde tarif edilen dolandırıcılık suçunun oluştuğu gözetilmeden, yazılı şekilde 5237 sayılı TCK’nin 158/1-f maddesi ile hüküm kurularak fazla ceza tayini, bozma nedenidir (Y15CD-K.2014/361).
 
 Başkasına ait banka veya kredi kartının haksız bir şekilde ele geçirilerek hesaplardan para çekilmesi nitelikli dolandırıcılık suçu değil, TCK 245. maddede düzenlenen Banka veya Kredi Kartının İzinsiz Kullanılması suçu oluşur.
 
 Banka görevlisinin ihmali, kusuru veya görevi kapsamında uygulaması gereken prosedürü uygulamaması nedeniyle bir kredi açılması veya bankanın herhangi bir nedenle zarar görmesi halinde TCK m.158/1-f'deki nitelikli dolandırıcılık suçunun unsurları meydana gelmez:
 
-Banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun oluşabilmesi için kredi alan şahsın banka veya diğer kredi kuruluşu görevlisini hileyle kandırıması gerekir. Krediyi alan kişinin aldatıcı herhangi bir eylemi yoksa, sırf banka görevlisinin kendi görevini gereği gibi yerine getirmemesi sebebiyle bir kredi açılmışsa, nitelikli dolandırıcılık suçu oluşmaz. Sanık, suça konu karşılıksız çekleri kredinin teminatı olarak vermiştir. Sanık, çekleri kredi sözleşmesi imzalandıktan sonra bankaya teminat olarak vermişse nitelikli dolandırıcılık suçunun hile unsuru gerçekleşmediğinden beraatine karar verilmesi gerekir (Y15CD-K.2015/22518).
-
+> Banka veya kredi kurumunun araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunun oluşabilmesi için kredi alan şahsın banka veya diğer kredi kuruluşu görevlisini hileyle kandırıması gerekir. Krediyi alan kişinin aldatıcı herhangi bir eylemi yoksa, sırf banka görevlisinin kendi görevini gereği gibi yerine getirmemesi sebebiyle bir kredi açılmışsa, nitelikli dolandırıcılık suçu oluşmaz. Sanık, suça konu karşılıksız çekleri kredinin teminatı olarak vermiştir. Sanık, çekleri kredi sözleşmesi imzalandıktan sonra bankaya teminat olarak vermişse nitelikli dolandırıcılık suçunun hile unsuru gerçekleşmediğinden beraatine karar verilmesi gerekir (Y15CD-K.2015/22518).
 
 Banka veya kredi kurumlarının araç olarak kullanıldığından söz edilebilmesi için, dolandırıcılık fiili gerçekleştirilirken, banka veya diğer kredi kurumlarının olağan faaliyetleri ya da bu faaliyetleri yürüten sujelerinden yararlanılması veya banka ve kredi kurumlarının mutad faaliyetleri nedeniyle ürettikleri maddi varlıklarının suçta araç olarak kullanılması gerekmektedir. Banka ve diğer kredi kurumlarının olağan faaliyet konuları 5411 sayılı Bankacılık Kanununun 4. maddesinde sayılmış olup bunlara; mevduat kabul etmek, kredi vermek, çek ve diğer kambiyo senetlerinin iştirası, alım satımı, kredi kartları, banka kartları ve seyahat çekleri gibi ödeme vasıtalarının ihracı ve bunlarla ilgili faaliyetlerin yürütülmesi işlemlerini örnek göstermek mümkündür. Banka ve diğer kredi kurumlarının maddi varlıkları ise; bu kurumlara ait olan dekont, teminat mektubu, basılı evrak, kimlik belgesi, giriş kartı, banka cüzdanı, çek, kredi kartı gibi, ilgili kurumda etkin bir işlevi bulunan maddi varlıklardır. Kullanılan maddi varlığın belge niteliğinde bulunması şart olmayıp, belge niteliğinde olanların da özel belge vasfını taşıması ile resmi belge niteliğinde olması arasında bir fark bulunmamaktadır (YCGK-K.2014/434).
 
@@ -999,8 +986,7 @@ TCK'nun 158. maddesinin birinci fıkrasının (h) bendi uyarınca tacir veya şi
 
 Şahıs işletmesi işleten kişinin ticari faaliyetleri nedeniyle icra ettiği hileli hareketler TCK 158/1-h kapsamında nitelikli dolandırıcılık suçu teşkil etmez. Çünkü, şahıs işletmesi ticari şirket niteliğinde olmadığı gibi şahıs işletmesi işleten kişi de tacir sayılamaz.
 
-5237 sayılı TCK’nın 158/1-h maddesinde düzenlenen suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiğinden hareketle, sanık savunmaları, tanık anlatımı, müşteki beyanları, Maslak Vergi Dairesi Müdürlüğü’nün cevabi yazısı ve tüm dosya kapsamından, sanık …’ın işlettiği iş yerinin TCK’nin 158/1-h maddesi kapsamında ticari şirket olmayıp, şahıs işletmesi olması karşısında, sanıkların eylemlerinin TCK'nin 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı kabul edilmelidir (Y11CD-K.2022/265)
-
+> 5237 sayılı TCK’nın 158/1-h maddesinde düzenlenen suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiğinden hareketle, sanık savunmaları, tanık anlatımı, müşteki beyanları, Maslak Vergi Dairesi Müdürlüğü’nün cevabi yazısı ve tüm dosya kapsamından, sanık …’ın işlettiği iş yerinin TCK’nin 158/1-h maddesi kapsamında ticari şirket olmayıp, şahıs işletmesi olması karşısında, sanıkların eylemlerinin TCK'nin 157/1. maddesinde düzenlenen basit dolandırıcılık suçunu oluşturacağı kabul edilmelidir (Y11CD-K.2022/265)
 
 ### Serbest Meslek Sahibi Kişilerin İşlediği Nitelikli Dolandırıcılık Suçu (TCK 158/1-i)
 
@@ -1014,8 +1000,7 @@ Banka veya kredi kurumlarından kredi almak için belli prosedürlerin yerine ge
 
 Uygulamada sahte nüfus cüzdanı, ehliyet veya geçerli diğer kimlik belgelerinin önce sahte olarak üretildiği, daha sonra bu belgelerle kredi temini için bankalara başvurulduğu görülmektedir. Aynı şekilde bazı şirketler, yüksek miktarlarda kredi alabilmek için aktiflerinde mevcut olmayan malvarlığı değerlerine sahip olduklarına dair defter veya evrak tanzim etmekte, sahte bilançolar düzenleyerek kredi başvurusunda bulunmaktadır. Tüm bu haller TCK 158/1-j maddesinde düzenlenen suçun nitelikli halinin meydana gelmesine yol açar.
 
-"*...Sanığın, katılan Ünal İbrahim Ölmez'e ait nüfus cüzdanı üzerine kendisine ait fotoğrafı yapıştırmak suretiyle, 11/06/2013 tarihinde ING Bank Karşıyaka Bostanlı şubesine müracaat edip 20.000 TL tüketici kredisi talebinde bulunduğu, bankanın müracaatı kabul etmesi üzerine, katılan adına düzenlenmiş tüketici kredisi kullanım sözleşmesi, başvuru formu ve ekli belgeleri imzalayarak krediyi çektiği, ayrıca bu kredi sözleşmesine istinaden açılan hesapla ilişkili olarak yine katılan adına kredi kartı talebinde bulunduğu, düzenlenen kredi kartının katılanın MERNİS adresine gönderilmesi üzerine katılanın olaydan haberdar olduğu anlaşılmakla; sanığın eyleminin TCK'nın 158/1-j maddesinde düzenlenen tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.*" (Y15CD-K.2017/11558).
-
+> "*...Sanığın, katılan Ünal İbrahim Ölmez'e ait nüfus cüzdanı üzerine kendisine ait fotoğrafı yapıştırmak suretiyle, 11/06/2013 tarihinde ING Bank Karşıyaka Bostanlı şubesine müracaat edip 20.000 TL tüketici kredisi talebinde bulunduğu, bankanın müracaatı kabul etmesi üzerine, katılan adına düzenlenmiş tüketici kredisi kullanım sözleşmesi, başvuru formu ve ekli belgeleri imzalayarak krediyi çektiği, ayrıca bu kredi sözleşmesine istinaden açılan hesapla ilişkili olarak yine katılan adına kredi kartı talebinde bulunduğu, düzenlenen kredi kartının katılanın MERNİS adresine gönderilmesi üzerine katılanın olaydan haberdar olduğu anlaşılmakla; sanığın eyleminin TCK'nın 158/1-j maddesinde düzenlenen tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiştir.*" (Y15CD-K.2017/11558).
 
 ### Sigorta Bedelini Almak Amacıyla Nitelikli Dolandırıcılık Suçu (TCK 158/1-k)
 
@@ -1025,8 +1010,7 @@ Kanun koyucu hangi tür sigorta olursa olsun, ayrım yapmadan sigorta bedelinin 
 
 Hemen belirtelim ki; sigorta bedelini almak amacıyla nitelikli dolandırıcılık suçunun faili sadece "sigorta ettiren" olmak zorunda değildir. Sigorta eden şirketten haksız yarar sağlamak isteyen "herkes" bu suçun faili olabilir. Örneğin; ortada bir trafik kazası olmadığı halde, trafik kazası tutanağı düzenleyerek sigorta şirketinden maddi zarar teminatını almaya çalışan üçüncü kişi de sigorta bedelini almak amacıyla nitelikli dolandırıcılık suçu işlemiş olur.
 
-*"... Sanık, trafik kazası yaptığı gerekçesiyle olay mahaline polis çağırmış, polis trafik kazasının gerçekleşip gerçekleşmediği konusunda şüphe duyduğu için trafik kazası tespit tutanağı tutmamıştır. Sanık, bunun üzerine kasko şirketine aynı içerikli beyanda bulunarak hasarı talep etmiş ve hasar bedeli kendisine ödenmiştir. Polisin trafik kazasının şüpheli olduğunu beyan ederek trafik kazası tespit tutanağı düzenlememesi, sanığın tek başına sigorta bedelini almak maksadıyla nitelikli dolandırıcılık suçunu işlediğini ispatlamaz..."* (YCGK-K.2015/42).
-
+> *"... Sanık, trafik kazası yaptığı gerekçesiyle olay mahaline polis çağırmış, polis trafik kazasının gerçekleşip gerçekleşmediği konusunda şüphe duyduğu için trafik kazası tespit tutanağı tutmamıştır. Sanık, bunun üzerine kasko şirketine aynı içerikli beyanda bulunarak hasarı talep etmiş ve hasar bedeli kendisine ödenmiştir. Polisin trafik kazasının şüpheli olduğunu beyan ederek trafik kazası tespit tutanağı düzenlememesi, sanığın tek başına sigorta bedelini almak maksadıyla nitelikli dolandırıcılık suçunu işlediğini ispatlamaz..."* (YCGK-K.2015/42).
 
 ### Kamu Görevlisi, Banka, Sigorta veya Kredi Kurumları ile İrtibatı Olduğunu Söyleyerek Dolandırıcılık Suçu (TCK 158/1-L)
 
@@ -1034,8 +1018,7 @@ Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumların�
 
 TCK md.158/1-l hükümleri, 6763 sayılı kanun ile nitelikli dolandırıcılık suçunun bir unsuru haline gelmiş olup, 24.11.2016 tarihinden itibaren işlenen fiillere uygulanacaktır.
 
-"*...Sanığın şikayetçiyi telefon ile arayarak kendisini polis memuru olarak tanıttığı ve telefonu “savcı bey” diyerek birisine verdiği, arkadan telsiz seslerinin geldiği, şikayetçiye “sizin telefon numarasına 28-29 tane telefon açılmış sizi dolandırıyorlar, bu hatları kullanan şahısları yakalamamız için size vereceğim hesap numaralarına para yatırın, parayı çekerken şahısları yakalayacağız” dediği, şikayetçinin de 15.925 TL ve 15.800 TL’yi sanığın adına olan hesap numarasına yatırdığı, paranın sanık tarafından çekildiği iddia olunan olayda; kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK’nın 158. maddesine “l” bendi olarak eklenmiş olması, 5235 sayılı Kanunun 11. maddesi gereğince bu maddede yazılı suçlarla ilgili davaya bakma görevinin asliye ceza mahkemesine ait olmayıp üst dereceli ağır ceza mahkemesine ait ve bu düzenlemenin sanık lehine olması karşısında, görevsizlik kararı verilmesi gerekir.*" (Y23CD-K:2016/11250).
-
+> "*...Sanığın şikayetçiyi telefon ile arayarak kendisini polis memuru olarak tanıttığı ve telefonu “savcı bey” diyerek birisine verdiği, arkadan telsiz seslerinin geldiği, şikayetçiye “sizin telefon numarasına 28-29 tane telefon açılmış sizi dolandırıyorlar, bu hatları kullanan şahısları yakalamamız için size vereceğim hesap numaralarına para yatırın, parayı çekerken şahısları yakalayacağız” dediği, şikayetçinin de 15.925 TL ve 15.800 TL’yi sanığın adına olan hesap numarasına yatırdığı, paranın sanık tarafından çekildiği iddia olunan olayda; kişinin kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumu çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle” dolandırıcılık suçunun, 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile TCK’nın 158. maddesine “l” bendi olarak eklenmiş olması, 5235 sayılı Kanunun 11. maddesi gereğince bu maddede yazılı suçlarla ilgili davaya bakma görevinin asliye ceza mahkemesine ait olmayıp üst dereceli ağır ceza mahkemesine ait ve bu düzenlemenin sanık lehine olması karşısında, görevsizlik kararı verilmesi gerekir.*" (Y23CD-K:2016/11250).
 
 Kişinin kendisini kamu görevlisi olarak tanıtması, banka veya kredi kurumu çalışanı olarak göstermesi ya da bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi muhatabın kendisinden talep edilen hususu ciddi bir şekilde sorgulamasının önüne geçmekte, olayın inandırıcılığını artırmaktadır. Böylelikle dolandırıcılık kamu görevlilerine, sigorta veya kredi kurumlarına olan güvenin istismarı suretiyle kolaylıkla işlenmiş olmaktadır. Kanun koyucu bu suiistimali önleyebilmek ve bu tür dolandırıcılıkla etkin bir şekilde mücadele edebilmek için bu nitelikli hali ihdas etmiştir (Mahmut Koca/İlhan Üzülmez, Türk Ceza Hukuku Özel Hükümler, ... Yayınevi, 7. Baskı, ... 2020, s. 755.).
 
@@ -1059,8 +1042,7 @@ Hukuki ilişkiye dayanan herhangi bir alacağı tahsil amacıyla dolandırıcıl
 
 Mağdurun bu fiil nedeniyle şikayetçi olması halinde, faile 6 aydan 1 yıla kadar hapis cezası veya adli para cezası verilir. Bu maddedeki cezalar seçimliktir, yani mahkeme ya hapis cezası vermeli ya da adli para cezası vermelidir. Suçu işleyen kişiye her iki cezanın aynı anda verilmesi mümkün değildir.
 
-"*...Sanığın aşamalarda değişmeyen ifadesinde, yaptıkları iş nedeniyle katılandan alacağı olduğunu savunması, katılanın ise sanıkla ortak iş yaptıklarını ancak herhangi bir borcu olmadığını belirtmesi, tanıkların da tarafların ortak iş yaptıklarını beyan etmeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, alacak iddiaları ile ilgili olarak sanığın ve katılanın birbirlerine karşı açmış oldukları hukuk davalarının olup olmadığının taraflara sorularak tespit edilmesi, sanığın alacağı olduğu yönündeki iddiasını doğrular mahiyette belge ve kayıtların bulunup bulunmadığının araştırılması, gerekli görüldüğü takdirde toplanan delillerle dosyanın bilirkişiye tevdiinin sağlanarak sanığın katılandan icra takibine konu ettiği tutarda alacağının olup olmadığının kesin olarak tespitinden sonra eylemin TCK'nın 159. maddesi kapsamında bir hukuki ilişkiye dayanan alacağı tahsil amacıyla dolandırıcılık suçu oluşturup oluşturmadığının tartışılmaması bozma nedenidir.*" (Y11CD-K:2017/1907).
-
+> "*...Sanığın aşamalarda değişmeyen ifadesinde, yaptıkları iş nedeniyle katılandan alacağı olduğunu savunması, katılanın ise sanıkla ortak iş yaptıklarını ancak herhangi bir borcu olmadığını belirtmesi, tanıkların da tarafların ortak iş yaptıklarını beyan etmeleri karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, alacak iddiaları ile ilgili olarak sanığın ve katılanın birbirlerine karşı açmış oldukları hukuk davalarının olup olmadığının taraflara sorularak tespit edilmesi, sanığın alacağı olduğu yönündeki iddiasını doğrular mahiyette belge ve kayıtların bulunup bulunmadığının araştırılması, gerekli görüldüğü takdirde toplanan delillerle dosyanın bilirkişiye tevdiinin sağlanarak sanığın katılandan icra takibine konu ettiği tutarda alacağının olup olmadığının kesin olarak tespitinden sonra eylemin TCK'nın 159. maddesi kapsamında bir hukuki ilişkiye dayanan alacağı tahsil amacıyla dolandırıcılık suçu oluşturup oluşturmadığının tartışılmaması bozma nedenidir.*" (Y11CD-K:2017/1907).
 
 ## Dolandırıcılık Suçuna Teşebbüs
 
@@ -2537,16 +2519,15 @@ Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandır�
 
 Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-d bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> d) **Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının**, siyasi parti, vakıf veya dernek tüzel kişiliklerinin **araç olarak kullanılması suretiyle**,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Araç Olarak Kullanılması Suretiyle Dolandırıcılık Suçunun Unsurları
 
@@ -2671,16 +2652,15 @@ Kamu kurum ve kuruluşlarının zararına olarak işlenen dolandırıcılık su�
 
 Kamu kurum ve kuruluşlarının zararına olarak işlenen nitelikli dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-e-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Zararına Nitelikli Dolandırıcılık Suçunun Unsurları
 
@@ -3051,11 +3031,9 @@ Kişilerin malları üzerinde usulsüz tasarruf suçunun cezası nedir? Kamulaş
 
 **Kişilerin malları üzerinde usulsüz tasarruf suçu**, 5237 sayılı TCK'nın 261. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kişilerin malları üzerinde usulsüz tasarruf
+> Kişilerin malları üzerinde usulsüz tasarruf
 
-
-Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 261- (1) İlgili kanunlarda belirlenen koşullara aykırı olduğunu bilerek, kişilerin taşınır veya taşınmaz malları üzerinde, karşılık ödenmek suretiyle de olsa, zorla tasarrufta bulunan kamu görevlisi, fiil daha ağır cezayı gerektiren bir suç oluşturmadığı takdirde, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
 
 ## Kişilerin Malları Üzerinde Usulsüz Tasarruf Suçunun Unsurları
 
@@ -3136,16 +3114,15 @@ Kooperatif dolandırıclığı suçu; yalnızca kooperatif yöneticileri tarafı
 
 Kooperatif dolandırıcılığı suçu, 5237 sayılı TCK'nın 158/1-h-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; **kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında**,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; **kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında**,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kooperatif Dolandırıcılığı Suçunun Unsurları
 
@@ -3589,12 +3566,11 @@ Market içerisinde yapılan alışveriş sırasında markette bulunan diğer ki�
 
 Marketten hırsızlık yapma suçunun cezası, TCK 142/2-h maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.142/2-h**
-
-(2) Suçun;
-
-h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
-
+> **TCK m.142/2-h**
+>
+> (2) Suçun;
+>
+> h) Herkesin girebileceği bir yerde bırakılmakla birlikte kilitlenmek suretiyle ya da **bina** veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında, işlenmesi hâlinde, **beş yıldan on yıla kadar hapis cezasına** hükmolunur.
 
 Özellikle belirtelim ki, marketlerin **eklentisi** mahiyetindeki depo, otopark vb. yerlerde hırsızlık suçunun işlenmesi halinde de fail hakkında 5237 sayılı TCK'nın 142/2-h maddesi hükümleri uygulanacaktır.
 
@@ -3729,16 +3705,15 @@ Sigorta dolandırıcılığı suçunun cezası, **4 yıldan 10 yıla kadar** hap
 
 *Sigorta dolandırıcılığı suçu*, TCK 158/1-k ve TCK 158/1-L bentlerinde nitelikli dolandırıcılık suçu olarak şu şekilde düzenlenmiştir:
 
-**TCK m.158/1**
-
-(1) Dolandırıcılık suçunun;
-
-k) Sigorta bedelini almak maksadıyla
-
-L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
+> **TCK m.158/1**
+>
+> (1) Dolandırıcılık suçunun;
+>
+> k) Sigorta bedelini almak maksadıyla
+>
+> L) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.  Ancak, (e), (f), (j), **(k)** ve **(l)** bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
 
 ## Sigorta Dolandırıcılığı Suçunun Unsurları
 
@@ -4016,16 +3991,15 @@ Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin
 
 Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında işledikleri nitelikli dolandırıcılık suçu ve cezası, 5237 sayılı TCK'nın 158/1-h-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> h) **Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında**; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 TCK m.158/1-h'de düzenlenenen diğer bir suç olan kooperatif dolandırıcılığı suçu ayrı bir yazıda değerlendirildiğinden, bu yazımızda kooperatif dolandırıcılığı suçuna değinilmeyecektir.
 
@@ -4387,47 +4361,45 @@ Telefonla dolandırıcılık suçu, diğer bir deyişle **telefon dolandırıcı
 
 **1. Telefonla Basit Dolandırıcılık Suçu:** Telefon dolandırıcılığı suçunda sergilenen hareketlerin basit dolandırıcılık kapsamında kalması halinde fail TCK m.157 gereği basit dolandırıcılık suçu nedeniyle cezalandırılacaktır. Telefonla basit dolandırıcılık suçunun cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.157**
-
-1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
-
+> **TCK m.157**
+>
+> 1. Hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlayan kişiye **bir yıldan beş yıla** kadar hapis ve beşbin güne kadar adlî para cezası verilir.
 
 **2. Telefonla Nitelikli Dolandırıcılık Suçu:** Telefonla dolandırıcılık suçunun aşağıdaki nitelikli dolandırıcılık fiilleri kapsamında kalması halinde fail  TCK m.158 gereği nitelikli dolandırıcılık suçunun cezasıyla cezalandırılacaktır. Telefonla nitelikli dolandırıcılık suçunun unsurları ve cezası kanunda şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
-
-b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
-
-c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
-
-d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
-
-g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
-
-h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
-
-i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
-
-j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
-
-k) Sigorta bedelini almak maksadıyla,
-
-l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> a) Dinî inanç ve duyguların istismar edilmesi suretiyle,
+>
+> b) Kişinin içinde bulunduğu tehlikeli durum veya zor şartlardan yararlanmak suretiyle,
+>
+> c) Kişinin algılama yeteneğinin zayıflığından yararlanmak suretiyle,
+>
+> d) Kamu kurum ve kuruluşlarının, kamu meslek kuruluşlarının, siyasi parti, vakıf veya dernek tüzel kişiliklerinin araç olarak kullanılması suretiyle,
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> f) Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle,
+>
+> g) Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle,
+>
+> h) Tacir veya şirket yöneticisi olan ya da şirket adına hareket eden kişilerin ticari faaliyetleri sırasında; kooperatif yöneticilerinin kooperatifin faaliyeti kapsamında,
+>
+> i) Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle,
+>
+> j) Banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla,
+>
+> k) Sigorta bedelini almak maksadıyla,
+>
+> l) Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması veya bu kurum ve kuruluşlarla ilişkili olduğunu söylemesi suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (2) Kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Telefonla Dolandırıcılık Suçunun Unsurları ve Örnekler
 
@@ -5670,14 +5642,13 @@ Sanığın eylemini internet ilanı vererek gerçekleştirmesi karşısında, ey
 
 İnternet ve sosyal medya üzerinden işlenen her türlü dolandırıcılık suçu, TCK m.158/1-f maddesine göre bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu hükümleri gereği cezalandırılacaktır:
 
-**TCK m.158/1-f**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
-
+> **TCK m.158/1-f**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
 
 ## Bilişim Yoluyla İnternet Üzerinden Nitelikli Dolandırıcılık Suçunun Unsurları
 
@@ -6533,24 +6504,23 @@ Sosyal medya veya internet üzerinden işlenen hakaret suçu iki farklı eylem b
 
 Hakaret suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka yöntemlerle de internet üzerinden işlenebilmektedir. İnternet üzerinden hakaret suçu işleyen kişi TCK m.125 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.125**
-
-(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
-
-(2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
-
-(3) Hakaret suçunun;
-
-a) Kamu görevlisine karşı görevinden dolayı,
-
-b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
-
-c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
-
-(4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
-
-(5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
-
+> **TCK m.125**
+>
+> (1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
+>
+> (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
+>
+> (3) Hakaret suçunun;
+>
+> a) Kamu görevlisine karşı görevinden dolayı,
+>
+> b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
+>
+> c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
+>
+> (4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
+>
+> (5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
 
 ## Hangi Sözlerle İnternetten Hakaret Suçu İşlenebilir?
 
@@ -6639,8 +6609,7 @@ Genel bir ceza hukuku kurumu olan haksız tahrik, hakaret suçunda özel bir şe
 
 Sosyal medya veya internet üzerinden hakaret suçunun kasten yaralama, tehdit, şantaj vb. **haksız bir fiile tepki olarak işlenmesi halinde** faile ceza verilmeyebilir:
 
-Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
-
+> Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
 
 ### İnternet Yoluyla Hakaret Suçunda Mağdurun Belirlenmesi (TCK m.126)
 
@@ -6793,24 +6762,23 @@ Sosyal medya veya internet üzerinden işlenen tehdit suçunun temel şekli; fai
 
 Tehdit suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü tehdit suçu TCK m.106 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.106**
-
-1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## İnternet Üzerinden Tehdit Suçunun Unsurları
 
@@ -6937,12 +6905,11 @@ Sosyal medya veya internet üzerinden işlenen şantaj suçu, facebook üzerinde
 
 Şantaj suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen şantaj suçu TCK m.107 hükümleri gereği cezalandırılmaktadır:
 
-**TCK m.107**
-
-(1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
-
-(2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
-
+> **TCK m.107**
+>
+> (1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
+>
+> (2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
 
 ## İnternet Üzerinden Şantaj Suçunun Unsurları
 
@@ -7092,12 +7059,11 @@ Sosyal medya veya internet üzerinden işlenen özel hayatın gizliliğini ihlal
 
 Özel hayatın gizliliğini ihlal suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet ve sosyal medya üzerinden işlenen her türlü özel hayatın gizliliğini ihlal suçu TCK m.134 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.134**
-
-(1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-(2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> (1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 ## İnternet Üzerinden Özel Hayatın Gizliliğini İhlal Suçunun Unsurları
 
@@ -7363,18 +7329,17 @@ Dosyanın incelenmesinde; olay gecesi yapılan isimsiz ihbar sonrasında kolluk 
 
 7258 sayılı kanunun 5. maddesi, yurtiçinde ve yurtdışında yasadışı bahis veya şans oyunu oynatılmasını, oynanmasına yer ve imkan sağlanmasını cezalandırmaktadır.
 
-**7258 sayılı Kanun m.5**
-
-a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
-
-b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
-
-c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
-
-ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
-
-d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
-
+> **7258 sayılı Kanun m.5**
+>
+> a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
+>
+> c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
 
 7258 sayılı kanunun 5. maddesine göre *yasadışı bahis suçu* ve kabahati teşkil eden fiiller şunlardır:
 
@@ -7401,8 +7366,7 @@ Türkiye'de spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis ve
 
 Yasadışı bahis oynatma suçlarına ilişkin soruşturmalarda şüphelilerin zilyetliğindeki yerlerde arama işlemi yapılmakta, arama neticesinde suçta kullanıldığı şüphesiyle elde edilen materyallere el konulmaktadır. Şüpheli veya sanığa ait bilgisayar, cep telefonu, tablet vb. araçlara el konulduğunda mutlaka uzman bir bilirkişi marifetiyle incelenmek suretiyle rapor hazırlanmalıdır:
 
-Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
-
+> Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
 
 **Yasadışı bahis oynatma suçunun cezası**,  üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıdır (7258 sayılı kanun m.5/1-a).
 
@@ -8733,38 +8697,37 @@ Denetimli serbestlik tedbiri, soruşturma aşamasında savcılık tarafından ka
 
 Uyuşturucu madde kullanma veya bulundurma suçlarında denetimli serbestlik tedbiri, 5237 sayılı TCK'nın 191/3. maddesinde düzenlenmiştir:
 
-**TCK m.191**
-
-1\) Kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran ya da uyuşturucu veya uyarıcı madde kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Bu suçtan dolayı başlatılan soruşturmada şüpheli hakkında 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 171 inci maddesindeki şartlar aranmaksızın, beş yıl süreyle kamu davasının açılmasının ertelenmesine karar verilir. Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır.(Ek cümle:28/3/2023-7445/18 md.) Erteleme kararı kolluk birimlerine de bildirilir.
-
-(3) (Değişik:28/3/2023-7445/18 md.) Erteleme süresi zarfında şüpheli hakkında asgari bir yıl süreyle denetimli serbestlik tedbiri uygulanır. Bu süre denetimli serbestlik müdürlüğünün teklifi üzerine veya resen Cumhuriyet savcısının kararı ile altışar aylık sürelerle en fazla iki yıl daha uzatılabilir. Hakkında denetimli serbestlik tedbiri verilen kişi, gerek görülmesi hâlinde denetimli serbestlik süresi içinde tedaviye tabi tutulabilir. Cumhuriyet savcısı, erteleme süresi zarfında uyuşturucu veya uyarıcı madde kullanıp kullanmadığını tespit etmek için yılda en az iki defa şüphelinin ilgili kuruma sevkine karar verir.
-
-(4) Kişinin, erteleme süresi zarfında;
-
-a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
-
-b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
-
-c) Uyuşturucu veya uyarıcı madde kullanması, hâlinde, hakkında kamu davası açılır.
-
-(5) Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.
-
-(6) Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez.
-
-(7) Şüpheli erteleme süresi zarfında dördüncü fıkrada belirtilen yükümlülüklere aykırı davranmadığı ve yasakları ihlal etmediği takdirde, hakkında kovuşturmaya yer olmadığı kararı verilir.
-
-(8) Bu Kanunun;
-
-a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
-
-b) 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.
-
-(9) Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır.
-
-(10) Birinci fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi hâlinde verilecek ceza yarı oranında artırılır.
-
+> **TCK m.191**
+>
+> 1\) Kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran ya da uyuşturucu veya uyarıcı madde kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Bu suçtan dolayı başlatılan soruşturmada şüpheli hakkında 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanununun 171 inci maddesindeki şartlar aranmaksızın, beş yıl süreyle kamu davasının açılmasının ertelenmesine karar verilir. Cumhuriyet savcısı, bu durumda şüpheliyi, erteleme süresi zarfında kendisine yüklenen yükümlülüklere uygun davranmadığı veya yasakları ihlal ettiği takdirde kendisi bakımından ortaya çıkabilecek sonuçlar konusunda uyarır.(Ek cümle:28/3/2023-7445/18 md.) Erteleme kararı kolluk birimlerine de bildirilir.
+>
+> (3) (Değişik:28/3/2023-7445/18 md.) Erteleme süresi zarfında şüpheli hakkında asgari bir yıl süreyle denetimli serbestlik tedbiri uygulanır. Bu süre denetimli serbestlik müdürlüğünün teklifi üzerine veya resen Cumhuriyet savcısının kararı ile altışar aylık sürelerle en fazla iki yıl daha uzatılabilir. Hakkında denetimli serbestlik tedbiri verilen kişi, gerek görülmesi hâlinde denetimli serbestlik süresi içinde tedaviye tabi tutulabilir. Cumhuriyet savcısı, erteleme süresi zarfında uyuşturucu veya uyarıcı madde kullanıp kullanmadığını tespit etmek için yılda en az iki defa şüphelinin ilgili kuruma sevkine karar verir.
+>
+> (4) Kişinin, erteleme süresi zarfında;
+>
+> a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
+>
+> b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
+>
+> c) Uyuşturucu veya uyarıcı madde kullanması, hâlinde, hakkında kamu davası açılır.
+>
+> (5) Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz.
+>
+> (6) Dördüncü fıkraya göre kamu davasının açılmasından sonra, birinci fıkrada tanımlanan suçun tekrar işlendiği iddiasıyla açılan soruşturmalarda ikinci fıkra uyarınca kamu davasının açılmasının ertelenmesi kararı verilemez.
+>
+> (7) Şüpheli erteleme süresi zarfında dördüncü fıkrada belirtilen yükümlülüklere aykırı davranmadığı ve yasakları ihlal etmediği takdirde, hakkında kovuşturmaya yer olmadığı kararı verilir.
+>
+> (8) Bu Kanunun;
+>
+> a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti,
+>
+> b) 190 ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.
+>
+> (9) Bu maddede aksine düzenleme bulunmayan hâllerde, Ceza Muhakemesi Kanununun kamu davasının açılmasının ertelenmesine ilişkin 171 inci maddesi veya hükmün açıklanmasının geri bırakılmasına ilişkin 231 inci maddesi hükümleri uygulanır.
+>
+> (10) Birinci fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi hâlinde verilecek ceza yarı oranında artırılır.
 
 ### Soruşturma Aşamasında Kamu Davası Açılmasının Ertelenmesi ve Denetimli Serbestlik Tedbiri
 
@@ -8994,22 +8957,21 @@ Esrar, eroin, kokain, metamfetamin vb. uyuşturucu maddelerin ticareti suçunun 
 
 Uyuşturucu veya uyarıcı madde imal ve ticareti suçu ve cezası 5237 sayılı TCK'nın 188. maddesinde düzenlenmiştir.  Uyuşturucu madde ticareti suçunun **üç veya daha fazla kişi tarafından birlikte işlenmesi** hali,  TCK'nın 188. maddesinin **5. fıkrasında** cezanın arttırılması nedeni olarak düzenlenmiştir:
 
-**Uyuşturucu veya Uyarıcı Madde İmal ve Ticareti Suçu**
-
-**TCK m.188**
-
-(1) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(2) Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye’de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.
-
-(3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
-
-(4) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,
-
-b) Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır.
-
-(5) Yukarıdaki fıkralarda gösterilen suçların, **üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında**, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.
-
+> **Uyuşturucu veya Uyarıcı Madde İmal ve Ticareti Suçu**
+>
+> **TCK m.188**
+>
+> (1) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (2) Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye’de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.
+>
+> (3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.
+>
+> (4) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,
+>
+> b) Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır.
+>
+> (5) Yukarıdaki fıkralarda gösterilen suçların, **üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında**, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.
 
 ## Uyuşturucu Madde Ticareti Suçunun Üç veya Daha Fazla Kişi Tarafından İşlenmesi Halinde Ceza Arttırımı Şartları
 

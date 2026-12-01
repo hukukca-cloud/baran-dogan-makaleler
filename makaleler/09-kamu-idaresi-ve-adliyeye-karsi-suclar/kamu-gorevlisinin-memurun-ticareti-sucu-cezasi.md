@@ -24,11 +24,9 @@ Kamu görevlisinin ticareti suçunun cezası nedir? Memurun ticareti suçunun ce
 
 **Kamu görevlisinin ticareti suçu**, 5237 sayılı TCK'nın 259. maddesinde "Kamu İdaresinin Güvenilirliğine ve İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Kamu görevlisinin ticareti
+> Kamu görevlisinin ticareti
 
-
-Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 259 - (1) Yürüttüğü görevin sağladığı nüfuzdan yararlanarak, bir başkasına mal veya hizmet satmaya çalışan kamu görevlisi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Kamu Görevlisinin Ticareti Suçunun Unsurları
 

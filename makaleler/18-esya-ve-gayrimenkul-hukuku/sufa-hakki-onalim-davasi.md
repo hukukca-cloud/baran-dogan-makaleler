@@ -6,7 +6,7 @@ ust_grup: "Özel Hukuk"
 site_kategorisi: gayrimenkul-hukuku
 kaynak_url: https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi
 yayim_tarihi: 2016-04-25
-son_guncelleme: 2026-09-04
+son_guncelleme: 2026-11-06
 anilan_maddeler: ["TMK 733/1", "TMK 734/2", "TMK 733/4", "TBK 237/3", "TMK 735", "HMK 259/2"]
 lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 ---
@@ -24,7 +24,7 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **Şufa hakkı,** diğer bir deyişle önalım hakkı paylı mülkiyette herhangi bir paydaşın payını üçüncü kişilere satması halinde diğer paydaşlara söz konusu payı öncelikle satın alma hakkı veren bir haktır. Şufa hakkı, paylı mülkiyetin kurulmasıyla doğar ve herhangi bir payın üçüncü kişilere satışıyla kullanılabilir hale gelir.
 
-Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur.
+Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur. (**Önemli Not:** Taşınmazın rayiç bedeli üzerinde önalım hakkının kullanılabileceğine ilişkin MK m.734/2 hükmü Anayasa Mahkemesi'nin 2026/23 esas ve 2026/162 karar  sayılı kararıyla İPTAL edilmiştir. İptal kararı hükmün 06.11.2026 tarihinde resmi gazetede yayınlanmasından 9 ay sonra yürürlüğe girecektir.).
 
 Önalım hakkı kullanılınca paydaş payını yasal ön alım hakkını kullanan diğer paydaşa devretme yükümlülüğü altına girmektedir. Böylece önalım hakkı taşınmaz mülkiyetinin dolaylı sınırlama biçimlerinden birisidir. Bu hak kullanılmadığı sürece ortada bir kısıtlama olmayıp, önalım hakkının kullanılmasıyla birlikte ortaya çıkar. Yasal önalım hakkının kullanılması, ancak paydaş olmayan birisine yapılan satışta söz konusu olur. Önalım hakkı eskisi gibi irade bildirimi ile değil ancak alıcıya karşı dava açılarak kullanılabilir. Bu hakkın dava dışında kullanılması olanaklı değildir. Önalım davası yenilik doğuran bir dava, kararı da yenilik doğuran bir karardır (HGK-K.2021/646).
 

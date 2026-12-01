@@ -24,14 +24,11 @@ Hükümlü veya tutukluların ayaklanması suçunun cezası nedir? Hükümlü ve
 
 **Hükümlü veya tutukluların ayaklanması suçu**, 5237 sayılı TCK'nın 296. maddesinde "Adliyeye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hükümlü veya tutukluların ayaklanması
+> Hükümlü veya tutukluların ayaklanması
 
+> Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
 
-Madde 296- (1) Hükümlü veya tutukluların toplu olarak ayaklanması halinde, her biri hakkında altı aydan üç yıla kadar hapis cezasına hükmolunur. Hükümlü veya tutuklu sayısının üçten fazla olmaması halinde, bu suçtan dolayı cezaya hükmedilmez.
-
-
-(2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
-
+> (2) Ayaklanma sırasında başka suçların işlenmesi halinde, ayrıca bu suçlara ilişkin hükümlere göre cezaya hükmolunur.
 
 ## Hükümlü veya Tutukluların Ayaklanması Suçunun Unsurları
 

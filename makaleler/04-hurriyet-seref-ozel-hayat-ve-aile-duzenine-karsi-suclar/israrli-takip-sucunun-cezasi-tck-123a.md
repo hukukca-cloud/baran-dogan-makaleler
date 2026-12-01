@@ -22,26 +22,25 @@ Israrlı takip suçu, fiziken takip etmek veya telefon, e-mail gibi iletişim ar
 
 **Israrlı takip suçu**, 5237 sayılı TCK'nın 123/A maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.123/A Israrlı Takip**
-
-(1) Israrlı bir şekilde; fiziken takip etmek ya da haberleşme ve iletişim araçlarını, bilişim sistemlerini veya üçüncü kişileri kullanarak temas kurmaya çalışmak suretiyle bir kimse üzerinde ciddi bir huzursuzluk oluşmasına ya da kendisinin veya yakınlarından birinin güvenliğinden endişe duymasına neden olan faile altı aydan iki yıla kadar hapis cezası verilir.
-
-(2) Suçun;
-
-a) Çocuğa ya da ayrılık karan verilen veya boşandığı eşe karşı işlenmesi,
-
-b) Mağdurun okulunu, işyerini, konutunu değiştirmesine ya da okulunu veya işini
-
-bırakmasına neden olması,
-
-c) Hakkında uzaklaştırma ya da konuta, okula veya iş yerine yaklaşmama tedbirine karar
-
-verilen fail tarafından işlenmesi,
-
-halinde faile bir yıldan üç yıla kadar hapis cezası verilir.
-
-(3) Bu maddede düzenlenen suçun soruşturulması ve kovuşturulması şikâyete bağlıdır.
-
+> **TCK m.123/A Israrlı Takip**
+>
+> (1) Israrlı bir şekilde; fiziken takip etmek ya da haberleşme ve iletişim araçlarını, bilişim sistemlerini veya üçüncü kişileri kullanarak temas kurmaya çalışmak suretiyle bir kimse üzerinde ciddi bir huzursuzluk oluşmasına ya da kendisinin veya yakınlarından birinin güvenliğinden endişe duymasına neden olan faile altı aydan iki yıla kadar hapis cezası verilir.
+>
+> (2) Suçun;
+>
+> a) Çocuğa ya da ayrılık karan verilen veya boşandığı eşe karşı işlenmesi,
+>
+> b) Mağdurun okulunu, işyerini, konutunu değiştirmesine ya da okulunu veya işini
+>
+> bırakmasına neden olması,
+>
+> c) Hakkında uzaklaştırma ya da konuta, okula veya iş yerine yaklaşmama tedbirine karar
+>
+> verilen fail tarafından işlenmesi,
+>
+> halinde faile bir yıldan üç yıla kadar hapis cezası verilir.
+>
+> (3) Bu maddede düzenlenen suçun soruşturulması ve kovuşturulması şikâyete bağlıdır.
 
 TCK'daki "ısrarlı takip suçu" düzenlemesinin temel amacı, özellikle kadına yönelik şiddet içeren fiiller henüz işlenmeden failin cezalandırılarak mağdurun korunmasıdır. Ancak, ısrarlı takip suçu TCK 123/A maddesinde failin ve mağdurun cinsiyetinden bağımsız bir şekilde herkesin herkese karşı işleyebileceği bir suç olarak düzenlenmiştir.
 

@@ -62,8 +62,7 @@ Suçta tekerrür hükümleri, birinci suç nedeniyle verilen ceza kesinleştikte
 
 Tekerrür uygulanan sonuç cezanın hapis cezası olması gerekir. Adli para cezası hakkında tekerrür hükümleri uygulanamaz.
 
-*Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
-
+> *Sanık hakkında hükmolunan kısa süreli hapis cezasının, 5237 sayılı TCK'nin 50/1-a maddesi uyarınca adli para cezası seçenek yaptırımına çevrilmiş olması karşısında, tekerrür hükümlerinin uygulanabilmesi için tayin edilecek sonuç cezanın hapis cezası olması gerektiği gözetilmeksizin sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesi, bozma nedenidir* (Y3CD-K.2015/11511).
 
 ### 01.06.2005 Tarihinden Önce ve Sonra İşlenen Suçlarda Tekerrür
 

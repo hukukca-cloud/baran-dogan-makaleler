@@ -29,26 +29,25 @@ Mustafa Kemal Atatürk aleyhine işlenen tüm suçlar, özel bir kanun olan 5816
 
 Atatürk'e hakaret suçu en çok internetten sosyal medya (twitter, facebook, instagram vb.) üzerinden işlenmektedir.
 
-**5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
-
-Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
-
-cezalandırılır.
-
-Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
-
-kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
-
-Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
-
-Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
-
-umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
-
-Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
-
-verilecek ceza bir misli artırılır.
-
+> **5816 Sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun**
+>
+> Madde 1 – Atatürk'ün hatırasına alenen hakaret eden veya söven kimse bir yıldan üç yıla kadar hapis cezası ile
+>
+> cezalandırılır.
+>
+> Atatürk'ü temsil eden heykel, büst ve abideleri veyahut Atatürk'ün kabrini tahrip eden, kıran, bozan veya kirleten
+>
+> kimseye bir yıldan beş yıla kadar ağır hapis cezası verilir.
+>
+> Yukardaki fıkralarda yazılı suçları işlemeye başkalarını teşvik eden kimse asıl fail gibi cezalandırılır.
+>
+> Madde 2 – Birinci maddede yazılı suçlar; iki veya daha fazla kimseler tarafından toplu olarak veya umumi veya
+>
+> umuma açık mahallerde yahut basın vasıtasiyle işlenirse hükmolunacak ceza yarı nispetinde artırılır.
+>
+> Birinci maddenin ikinci fıkrasında yazılı suçlar zor kullanılarak işlenir veya bu suretle işlenmesine teşebbüs olunursa
+>
+> verilecek ceza bir misli artırılır.
 
 ## Atatürk'ün Hatırasına Hakaret Suçu ve Cezası
 

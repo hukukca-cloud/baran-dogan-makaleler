@@ -26,10 +26,9 @@ Ceza Temyiz Başvurusu, ancak bir temyiz dilekçesi ile talepte bulunulması hal
 
 **Temyiz dilekçesi,** bizzat yargılanan sanık, sanığın eşi, yasal temsilcisi veya avukat aracılığıyla kararı veren mahkemeye verilebilir. Temyiz dilekçesini alan yerel mahkeme, temyiz dilekçesiyle birlikte dava dosyasını  karar vermek üzere Yargıtay'a  gönderir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
-
-BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE
+>
+> BÖLGE ADLİYE MAHKEMESİ (iSTİNAF) CEZA DAİRESİ'NE
 
 DOSYA NO :.....................
 

@@ -63,10 +63,9 @@ Meşru savunma ceza sorumluluğunu ortadan kaldıran bir nedendir. Hukuka uygunl
 
 Meşru savunma (meşru müdafaa), 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.25/1 - Meşru Savunma
-
-(1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.25/1 - Meşru Savunma
+>
+> (1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **2- Hukuka Uygunluk Nedeni Olarak Kanunun Hükmünü Yerine Getirme**
 
@@ -74,10 +73,9 @@ Kanun hükmünü yerine getirme, diğer bir deyişle görevi yerine getirme, cez
 
 Kanun hükmünü yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.24/1 - Kanun Hükmünü Yerine Getirme
-
-(1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
-
+> TCK m.24/1 - Kanun Hükmünü Yerine Getirme
+>
+> (1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.
 
 **3- Hukuka Uygunluk Nedeni Olarak Hakkın Kullanılması**
 
@@ -85,10 +83,9 @@ Hakkın kullanılması, ceza sorumluluğunu ortadan kaldıran bir hukuka uygunlu
 
 Hakkın kullanılması, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/1 - Hakkın Kullanılması
-
-(1) Hakkını kullanan kimseye ceza verilmez.
-
+> TCK m.26/1 - Hakkın Kullanılması
+>
+> (1) Hakkını kullanan kimseye ceza verilmez.
 
 **4- Hukuka Uygunluk Nedeni Olarak İlgilinin Rızası**
 
@@ -96,10 +93,9 @@ TCK m.26/1 - Hakkın Kullanılması
 
 İlgilinin rızası, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.26/2 - İlgilinin Rızası
-
-(2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
-
+> TCK m.26/2 - İlgilinin Rızası
+>
+> (2) Kişinin üzerinde mutlak surette tasarruf edebileceği bir hakkına ilişkin olmak üzere, açıkladığı rızası çerçevesinde işlenen fiilden dolayı kimseye ceza verilmez.
 
 **5- Kusurluluğu Azaltan Bir Neden Olarak Haksız Tahrik**
 
@@ -107,10 +103,9 @@ Haksız tahrik, ceza sorumluluğunu azaltan bir nedendir. Haksız tahrik, failin
 
 Haksız tahrik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.29 - Haksız Tahrik
-
-Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
-
+> TCK m.29 - Haksız Tahrik
+>
+> Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmidört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hallerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.
 
 Haksız tahrikin ceza sorumluluğunu azaltan bir neden olarak unsurları Yargıtay uygulamasında şu şekildedir (CGK-K.2023/109):
 
@@ -140,14 +135,13 @@ Hukuka aykırı ancak bağlayıcı olan amirin emrini ifa etmek kusurluluğu ort
 
 Amirin emrini yerine getirme, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
-
-(2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
-
-(3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
-
-(4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
-
+> TCK m.TCK m.24/2-4 - Amirin Emrini Yerine Getirme
+>
+> (2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.
+>
+> (3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.
+>
+> (4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.
 
 **7- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Zorunluluk Hali**
 
@@ -155,10 +149,9 @@ Zorunluluk hali, kusurluluğu ortadan kaldırdığından ceza sorumluluğunu da 
 
 Zorunluluk hali, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.TCK m.25/2 - Zorunluluk Hali
-
-(2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
-
+> TCK m.TCK m.25/2 - Zorunluluk Hali
+>
+> (2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.
 
 **8- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Cebir ve Şiddet, Korkutma ve Tehdit**
 
@@ -166,10 +159,9 @@ Cebir ve şiddet, korkutma ve tehdit, kusurluluğu ortadan kaldırdığından fa
 
 Cebir ve şiddet, korkutma ve tehdit, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
-
-Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
-
+> TCK m.28 - Cebir ve Şiddet, Korkutma ve Tehdit
+>
+> Karşı koyamayacağı veya kurtulamayacağı cebir ve şiddet veya muhakkak ve ağır bir korkutma veya tehdit sonucu suç işleyen kimseye ceza verilmez. Bu gibi hallerde cebir ve şiddet, korkutma ve tehdidi kullanan kişi suçun faili sayılır.
 
 **9- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Kusurluluğu Etkileyen Sebeplerde Hata**
 
@@ -177,10 +169,9 @@ Kusurluluğu etkileyen sebeplerde hata, bazı hallerde kusurluluğu azaltarak ce
 
 Kusurluluğu etkileyen sebeplerde hata, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **10- Ceza Sorumluluğunu Azaltan veya Ortadan Kaldıran Nedenlerde Hata**
 
@@ -188,10 +179,9 @@ Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, bazı ha
 
 Ceza sorumluluğunu azaltan veya ortadan kaldıran nedenlerde **hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
-
-1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
-
+> TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
+>
+> 1. Ceza sorumluluğunu kaldıran veya azaltan nedenlere ait koşulların gerçekleştiği hususunda kaçınılmaz bir hataya düşen kişi, bu hatasından yararlanır.
 
 **11- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -199,10 +189,9 @@ TCK m.30/3 - Kusurluluğu Etkileyen Sebeplerde Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **12- İşlediği Fiilin Haksızlık Oluşturtuğu Hususunda Kaçınılmaz Hata**
 
@@ -210,10 +199,9 @@ TCK m.30/4 - Kaçınılmaz Hata
 
 İşlediği fiilin haksızlık oluşturduğu hususunda **kaçınılmaz hata**, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.30/4 - Kaçınılmaz Hata
-
-1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
-
+> TCK m.30/4 - Kaçınılmaz Hata
+>
+> 1. İşlediği fiilin haksızlık oluşturduğu hususunda kaçınılmaz bir hataya düşen kişi, cezalandırılmaz.
 
 **13- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Yaş Küçüklüğü**
 
@@ -221,14 +209,13 @@ Yaş küçüklüğü, failin içinde bulunduğu yaş grubuna göre kusurluluğu 
 
 Yaş küçüklüğü, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.31- Yaş Küçüklüğü
-
-(1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
-
-(2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
-
-(3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
-
+> TCK m.31- Yaş Küçüklüğü
+>
+> (1) Fiili işlediği sırada oniki yaşını doldurmamış olan çocukların ceza sorumluluğu yoktur. Bu kişiler hakkında, ceza kovuşturması yapılamaz; ancak, çocuklara özgü güvenlik tedbirleri uygulanabilir.
+>
+> (2) Fiili işlediği sırada oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanların işlediği fiilin hukukî anlam ve sonuçlarını algılayamaması veya davranışlarını yönlendirme yeteneğinin yeterince gelişmemiş olması hâlinde ceza sorumluluğu yoktur. Ancak bu kişiler hakkında çocuklara özgü güvenlik tedbirlerine hükmolunur. İşlediği fiilin hukukî anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin varlığı hâlinde, bu kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla; müebbet hapis cezasını gerektirdiği takdirde dokuz yıldan onbir yıla kadar hapis cezasına hükmolunur. Diğer cezaların yarısı indirilir ve bu hâlde her fiil için verilecek hapis cezası yedi yıldan fazla olamaz.
+>
+> (3) Fiili işlediği sırada onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan kişiler hakkında suç, ağırlaştırılmış müebbet hapis cezasını gerektirdiği takdirde onsekiz yıldan yirmidört yıla; müebbet hapis cezasını gerektirdiği takdirde oniki yıldan onbeş yıla kadar hapis cezasına hükmolunur. Diğer cezaların üçte biri indirilir ve bu hâlde her fiil için verilecek hapis cezası oniki yıldan fazla olamaz.
 
 **14- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Akıl Hastalığı**
 
@@ -236,10 +223,9 @@ Akıl hastalığı, türüne ve derecesine göre kusurluluğu azalttığı halle
 
 Akıl hastalığı, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.32 - Akıl Hastalığı
-
-(1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
-
+> TCK m.32 - Akıl Hastalığı
+>
+> (1) Akıl hastalığı nedeniyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez. Ancak, bu kişiler hakkında güvenlik tedbirine hükmolunur.
 
 **15- Kusurluluğu Azaltan veya Ortadan Kaldıran Bir Neden Olarak Sağır ve Dilsizlik**
 
@@ -247,10 +233,9 @@ Sağır ve dilsizlik, kusurluluğu azalttığı hallerde ceza indirimi, kusurlul
 
 Sağır ve dilsizlik konusundaki ceza sorumluluğunu azaltan veya ortadan kaldıran düzenleme, yukarıda açıkladığımız çocuklara ilişkin yaş küçüklüğü nedeniyle belirlenen sorumluluk esas alınarak yapılmıştır. Sağır ve dilsizlik, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.33 - Sağır ve Dilsizlik
-
-Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
-
+> TCK m.33 - Sağır ve Dilsizlik
+>
+> Bu Kanunun, fiili işlediği sırada oniki yaşını doldurmamış olan çocuklara ilişkin hükümleri, onbeş yaşını doldurmamış olan sağır ve dilsizler hakkında; oniki yaşını doldurmuş olup da onbeş yaşını doldurmamış olanlara ilişkin hükümleri, onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olan sağır ve dilsizler hakkında; onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olanlara ilişkin hükümleri, onsekiz yaşını doldurmuş olup da yirmibir yaşını doldurmamış olan sağır ve dilsizler hakkında da uygulanır.
 
 **16- Kusurluluğu Ortadan Kaldıran Bir Neden Olarak Geçici Nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma**
 
@@ -258,11 +243,11 @@ Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, kusurluluğu orta
 
 Geçici nedenler, alkol veya uyuşturucu madde etkisinde olma, 5237 sayılı TCK'da şu şekilde düzenlenmiştir:
 
-TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
-
-(1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
-
-(2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
+> TCK m.34 - Geçici nedenler, Alkol veya Uyuşturucu Madde Etkisinde Olma
+>
+> (1) Geçici bir nedenle ya da irade dışı alınan alkol veya uyuşturucu madde etkisiyle, işlediği fiilin hukuki anlam ve sonuçlarını algılayamayan veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneği önemli derecede azalmış olan kişiye ceza verilmez.
+>
+> (2) İradi olarak alınan alkol veya uyuşturucu madde etkisinde suç işleyen kişi hakkında birinci fıkra hükmü uygulanmaz.
 
 ---
 *Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/ceza-sorumlulugunu-ve-kusurlulugu-azaltan-veya-ortadan-kaldiran-nedenler*

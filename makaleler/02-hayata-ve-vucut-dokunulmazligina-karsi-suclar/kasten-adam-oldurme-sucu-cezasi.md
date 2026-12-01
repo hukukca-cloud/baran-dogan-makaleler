@@ -152,8 +152,7 @@ Hemen belirtmek gerekir ki herhangi bir insan da olayın özelliklerine göre be
 
 Bazı durumlarda, mağdurun beden ve ruh bakımından kendisini savunamayacak durumda olup olmadığı Adli Tıp Kurumu'nun raporuyla tespit edilmelidir:
 
-Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
-
+> Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
 
 ### Kasten Adam Öldürme Suçunun Üstsoy veya Altsoydan Birine veya Eş, Boşandığı Eşe veya Kardeşe Karşı İşlenmesi ve Cezası
 

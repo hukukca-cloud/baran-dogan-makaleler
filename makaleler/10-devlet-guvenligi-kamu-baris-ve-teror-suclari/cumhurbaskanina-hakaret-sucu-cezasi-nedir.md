@@ -32,14 +32,13 @@ Cumhurbaşkanına hakaret suçu nedeniyle kovuşturma yapılması Adalet Bakanl�
 
 Cumhurbaşkanına hakaret suçu, 5237 sayılı TCK'nın 299. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.299**
-
-(1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
-
-(3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
-
+> **TCK m.299**
+>
+> (1) Cumhurbaşkanına hakaret eden kişi, bir yıldan dört yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun alenen işlenmesi hâlinde, verilecek ceza altıda biri oranında artırılır.
+>
+> (3) Bu suçtan dolayı kovuşturma yapılması, Adalet Bakanının iznine bağlıdır.
 
 ## Cumhurbaşkanına Hakaret Suçunun Unsurları
 

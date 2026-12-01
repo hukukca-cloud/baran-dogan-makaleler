@@ -24,32 +24,23 @@ Savaşta yalan haber yayma suçunun cezası nedir? TCK 323. madde metni, dava za
 
 **Savaşta yalan haber yayma suçu**, 5237 sayılı TCK'nın 323. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Savaşta yalan haber yayma
+> Savaşta yalan haber yayma
 
+> Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
 
-Madde 323- (1) Savaş sırasında kamunun endişe ve heyecan duymasına neden olacak veya halkın maneviyatını sarsacak veya düşman karşısında ülkenin direncini azaltacak şekilde asılsız veya abartılmış veya özel maksada dayalı havadis veya haber yayan veya nakleden veya temel milli yararlara zarar verebilecek herhangi bir faaliyette bulunan kimseye beş yıldan on yıla kadar hapis cezası verilir.
+> (2) Eğer fiil;
 
+> a) Propagandayla,
 
-(2) Eğer fiil;
+> b) Askerlere yönelik olarak,
 
+> c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
 
-a) Propagandayla,
+> (3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
 
+> (4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
 
-b) Askerlere yönelik olarak,
-
-
-c) Bir yabancı ile anlaşma neticesi, işlenmişse, verilecek ceza on yıldan yirmi yıla kadar hapistir.
-
-
-(3) Fiil, düşmanla anlaşma neticesi işlenmişse müebbet hapis cezası verilir.
-
-
-(4) Savaş zamanında düşman karşısında milletin direncini tehlikeyle karşı karşıya bırakacak şekilde yabancı paraların değerini düşürmeye veya itibarı amme kağıtlarının değeri üzerinde etki yapmaya yönelik hareketlerde bulunan kimseye beş yıldan on yıla kadar hapis ve üçbin güne kadar adlî para cezası verilir.
-
-
-(5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
-
+> (5) Dördüncü fıkrada yazılı fiil, bir yabancı ile anlaşma sonucu işlenmişse ceza yarısı; düşmanla anlaşma sonucu işlenmiş ise bir katı oranında artırılır.
 
 ## Savaşta Yalan Haber Yayma Suçunun Unsurları
 

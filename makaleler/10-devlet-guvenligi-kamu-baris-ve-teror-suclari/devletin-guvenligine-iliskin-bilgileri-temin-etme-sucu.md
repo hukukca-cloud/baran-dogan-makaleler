@@ -24,14 +24,11 @@ Devletin güvenliğine ilişkin bilgileri temin etme suçu suçunun cezası nedi
 
 **Devletin güvenliğine ilişkin bilgileri temin etme suçu**, 5237 sayılı TCK'nın 327. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devletin Güvenliğine İlişkin Bilgileri Temin Etme
+> Devletin Güvenliğine İlişkin Bilgileri Temin Etme
 
+> Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
 
-Madde 327- (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından, niteliği itibarıyla, gizli kalması gereken bilgileri temin eden kimseye üç yıldan sekiz yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeye koymuşsa müebbet hapis cezası verilir.
 
 ## Devletin Güvenliğine İlişkin Bilgileri Temin Etme Suçunun Unsurları
 

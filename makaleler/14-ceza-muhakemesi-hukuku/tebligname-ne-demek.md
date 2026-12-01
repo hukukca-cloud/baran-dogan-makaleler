@@ -60,13 +60,11 @@ Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğname, hükmü temyi
 
 Ek tebliğname, Yargıtay Cumhuriyet savcısının tebliğnamesinde yer alan eksikliklerin giderilmesi amacıyla düzenlenir. Yargıtay Cumhuriyet başsavcılığının taraflardan herhangi birinin temyiz istemi hakkında görüş bildirmemesi ek tebliğname düzenlenmesini gerektiren bir eksikliktir.
 
-Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
-
+> Sanıklar hakkında 6831 sayılı Kanun’un 93/1-2. madde hükmüne aykırılık suçundan açılan davada beraat hükmü verildiği ve bu hükmün O Yer Cumhuriyet savcısı tarafından temyiz edildiği halde tebliğnamede söz konusu temyiz istemine ilişkin görüş bulunmadığı anlaşılmakla, bu hususta ek tebliğname düzenlendikten sonra iadesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/02/2020 tarihinde oy birliğiyle karar verildi. (Y19CD-K.2020/1229).
 
 Temyiz edilen yerel mahkeme veya istinaf mahkemesi (bölge adliye mahkemesi) kararının mahiyeti ne olursa olsun, tarafların temyiz istemine ilişkin Yargıtay Cumhuriyet Başsavcılığı görüş belirtmelidir. Örneğin, beraat veya mahkumiyet kararı dışında bir karar olan ceza verilmesine yer olmadığına dair karar temyiz edildiğinde, savcılık temyiz talebine yönelik görüşünü belirtmemişse, ek tebliğname düzenlenmelidir.
 
-Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
-
+> Sanığa yükletilen 5809 sayılı Kanun’a aykırılık suçundan zarar görmesi nedeniyle davaya katılma ve duruşmadan haberdar edilme hakkı bulunan ancak duruşmaya çağrılmayan Bilgi Teknolojileri ve İletişim Kurumu'na gıyabında verilen kararın tebliğ olunması gerektiği, Anlaşıldığından, dosyanın anılan kuruma gerekçeli kararların tebliğ işlemleri gerçekleştirildikten sonra temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/02/2020 tarihinde oy birliği ile karar verildi (Y19CD-K.2020/1320).
 
 
 ## Yargıtay Başsavcılığı Tebliğnamesi Yargıtay Kararları

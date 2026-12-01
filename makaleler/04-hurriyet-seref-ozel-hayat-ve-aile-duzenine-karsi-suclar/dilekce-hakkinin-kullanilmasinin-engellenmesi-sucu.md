@@ -24,11 +24,9 @@ Dilekçe hakkının kullanılmasının engellenmesi suçunun cezası nedir? Dile
 
 **Dilekçe hakkının kullanılmasının engellenmesi suçu**, 5237 sayılı TCK'nın 121. maddesinde "Hürriyete Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Dilekçe Hakkının Kullanılmasının Engellenmesi
+> Dilekçe Hakkının Kullanılmasının Engellenmesi
 
-
-Madde 121 - (1) Kişinin belli bir hakkı kullanmak için yetkili kamu makamlarına verdiği dilekçenin hukuki bir neden olmaksızın kabul edilmemesi halinde, fail hakkında altı aya kadar hapis cezasına hükmolunur.
-
+> Madde 121 - (1) Kişinin belli bir hakkı kullanmak için yetkili kamu makamlarına verdiği dilekçenin hukuki bir neden olmaksızın kabul edilmemesi halinde, fail hakkında altı aya kadar hapis cezasına hükmolunur.
 
 ## Dilekçe Hakkının Kullanılmasının Engellenmesi Suçunun Unsurları
 

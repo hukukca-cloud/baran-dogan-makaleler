@@ -24,11 +24,9 @@ Düşmandan Unvan ve Benzeri Payeler Kabulü suçunun cezası nedir? TCK 325. ma
 
 **Düşmandan Unvan ve Benzeri Payeler Kabulü Suçu**, 5237 sayılı TCK'nın 325. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Düşmandan Unvan ve Benzeri Payeler Kabulü
+> Düşmandan Unvan ve Benzeri Payeler Kabulü
 
-
-Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
-
+> Madde 324 -(1) Türkiye ile savaş halinde bulunan bir devletten akademik derece veya şeref, unvan, nişan ve diğer fahri rütbe veya bunlara ait maaş veya başka yararlar kabul eden vatandaşa bir yıldan üç yıla kadar hapis cezası verilir.
 
 ## Düşmandan Unvan ve Benzeri Payeler Kabulü Suçunun Unsurları
 

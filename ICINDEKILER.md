@@ -1,6 +1,6 @@
 # İçindekiler — Av. Baran Doğan Makale Arşivi
 
-Toplam **649** yazı.
+Toplam **650** yazı.
 
 ## Ceza ve Ceza Muhakemesi Hukuku
 
@@ -593,7 +593,7 @@ Derleme: [derlemeler/alanlar/18-esya-ve-gayrimenkul-hukuku.md](derlemeler/alanla
 - [Üst Hakkı (İnşaat Hakkı)](makaleler/18-esya-ve-gayrimenkul-hukuku/ust-hakki-irtifaki-davasi.md) — [kaynak](https://barandogan.av.tr/blog/gayrimenkul-hukuku/ust-hakki-irtifaki-davasi)
 - [Şufa (Önalım) Hakkı Davası](makaleler/18-esya-ve-gayrimenkul-hukuku/sufa-hakki-onalim-davasi.md) — [kaynak](https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi)
 
-### Borçlar ve Tazminat Hukuku (38)
+### Borçlar ve Tazminat Hukuku (39)
 
 Derleme: [derlemeler/alanlar/19-borclar-ve-tazminat-hukuku.md](derlemeler/alanlar/19-borclar-ve-tazminat-hukuku.md)
 
@@ -628,6 +628,7 @@ Derleme: [derlemeler/alanlar/19-borclar-ve-tazminat-hukuku.md](derlemeler/alanla
 - [Noterlerin Hukuki Sorumluluğu ve Tazminat Davası](makaleler/19-borclar-ve-tazminat-hukuku/notere-tazminat-davasi-acma-ve-sorumluluk-sartlari.md) — [kaynak](https://barandogan.av.tr/blog/tazminat-hukuku/notere-tazminat-davasi-acma-ve-sorumluluk-sartlari)
 - [On (10) Yıllık Kiracının Tahliyesi](makaleler/19-borclar-ve-tazminat-hukuku/kiracinin-on-10-yillik-sure-sonunda-tahliyesi-davasi.md) — [kaynak](https://barandogan.av.tr/blog/borclar-hukuku/kiracinin-on-10-yillik-sure-sonunda-tahliyesi-davasi)
 - [Sebepsiz Zenginleşme Davası (TBK 77)](makaleler/19-borclar-ve-tazminat-hukuku/sebepsiz-zenginlesme-davasi-nedir.md) — [kaynak](https://barandogan.av.tr/blog/borclar-hukuku/sebepsiz-zenginlesme-davasi-nedir)
+- [Sözleşmenin Devri Nedir?](makaleler/19-borclar-ve-tazminat-hukuku/sozlesmenin-devri-nedir.md) — [kaynak](https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir)
 - [Teslim Fiili/İşleminin İspatı](makaleler/19-borclar-ve-tazminat-hukuku/teslimin-ispati.md) — [kaynak](https://barandogan.av.tr/blog/borclar-hukuku/teslimin-ispati)
 - [Trafik Kazası Tazminat Davası](makaleler/19-borclar-ve-tazminat-hukuku/olumlu-ve-yaralamali-trafik-kazasi-tazminat-davasi.md) — [kaynak](https://barandogan.av.tr/blog/tazminat-hukuku/olumlu-ve-yaralamali-trafik-kazasi-tazminat-davasi)
 - [Trafik Kazasında Olay Yerini Terk Nedeniyle Sigorta Şirketinin Rücu Etmesi](makaleler/19-borclar-ve-tazminat-hukuku/trafik-kazasinda-olay-yerini-terk-nedeniyle-rucu.md) — [kaynak](https://barandogan.av.tr/blog/borclar-hukuku/trafik-kazasinda-olay-yerini-terk-nedeniyle-rucu)

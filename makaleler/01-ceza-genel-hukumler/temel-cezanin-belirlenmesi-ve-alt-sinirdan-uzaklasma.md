@@ -30,55 +30,39 @@ Cezanın belirlenmesi işlemi, 5237 sayılı TCK m.61/1'de yer alan ölçütler 
 
 1\) Hakim, somut olayda;
 
-a) Suçun işleniş biçimini,
+> a) Suçun işleniş biçimini,
 
+> b) Suçun işlenmesinde kullanılan araçları,
 
-b) Suçun işlenmesinde kullanılan araçları,
+> c) Suçun işlendiği zaman ve yeri,
 
+> d) Suçun konusunun önem ve değerini,
 
-c) Suçun işlendiği zaman ve yeri,
+> e) Meydana gelen zarar veya tehlikenin ağırlığını,
 
+> f) Failin kast veya taksire dayalı kusurunun ağırlığını,
 
-d) Suçun konusunun önem ve değerini,
-
-
-e) Meydana gelen zarar veya tehlikenin ağırlığını,
-
-
-f) Failin kast veya taksire dayalı kusurunun ağırlığını,
-
-
-g) Failin güttüğü amaç ve saiki,
-
+> g) Failin güttüğü amaç ve saiki,
 
 Göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler.
 
-(2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
+> (2) Suçun olası kastla ya da bilinçli taksirle işlenmesi nedeniyle indirim veya artırım, birinci fıkra hükmüne göre belirlenen ceza üzerinden yapılır.
 
+> (3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
 
-(3) Birinci fıkrada belirtilen hususların suçun unsurunu oluşturduğu hallerde, bunlar temel cezanın belirlenmesinde ayrıca göz önünde bulundurulmaz.
+> (4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
 
+> (5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
 
-(4) Bir suçun temel şekline nazaran daha ağır veya daha az cezayı gerektiren birden fazla nitelikli hallerin gerçekleşmesi durumunda; temel cezada önce artırma sonra indirme yapılır.
+> (6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
 
+> (7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
 
-(5) Yukarıdaki fıkralara göre belirlenen ceza üzerinden sırasıyla teşebbüs, iştirak, zincirleme suç, haksız tahrik, yaş küçüklüğü, akıl hastalığı ve cezada indirim yapılmasını gerektiren şahsi sebeplere ilişkin hükümler ile takdiri indirim nedenleri uygulanarak sonuç ceza belirlenir.
+> (8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
 
+> (9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
 
-(6) Hapis cezasının süresi gün, ay ve yıl hesabıyla belirlenir. Bir gün, yirmidört saat; bir ay, otuz gündür. Yıl, resmi takvime göre hesap edilir. Hapis cezası için bir günün, adlî para cezası için bir Türk Lirasının artakalanı hesaba katılmaz ve bu cezalar infaz edilmez.
-
-
-(7) Süreli hapis cezasını gerektiren bir suçtan dolayı bu madde hükümlerine göre belirlenen sonuç ceza, otuz yıldan fazla olamaz.
-
-
-(8) Adlî para cezası hesaplanırken, bu madde hükmüne göre cezanın belirlenmesi ve bireyselleştirilmesine yönelik artırma ve indirimler, gün üzerinden yapılır. Adlî para cezası, belirlenen sonuç gün ile kişinin bir gün karşılığı ödeyebileceği miktarın çarpılması suretiyle bulunur.
-
-
-(9) Adlî para cezasının seçimlik ceza olarak öngörüldüğü suçlarda bu cezaya ilişkin gün biriminin alt sınırı, o suç tanımındaki hapis cezasının alt sınırından az; üst sınırı da, hapis cezasının üst sınırından fazla olamaz.
-
-
-(10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
-
+> (10) Kanunda açıkça yazılmış olmadıkça cezalar ne artırılabilir, ne eksiltilebilir, ne de değiştirilebilir.
 
 ## Temel Cezanın Belirlenmesi Usulü
 
@@ -90,8 +74,7 @@ Hakim, cezayı bireyselleştirerek somut hale getirmelidir. Cezanın bireyselle�
 
 **3-) Temel Cezanın Belirlenmesi:** Temel ceza, suçun kanunda belirlenen cezasının alt ve üst sınırları arasında belirlenen cezadır. Örneğin, TCK m.157'ye göre dolandırıcılık suçunun cezası 1 yıl ile 5 yıl arasındadır. Hakim, fiilin ve failin özelliklerine göre, 1 yıl ile 5 yıl arasında bir ceza miktarı belirledikten sonra arttırım ve indirimleri belirlenen bu temel ceza üzerinden yapacaktır.
 
-Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
-
+> Sanığın bilgisayarından 1207 adet kupon yazdırıldığının tespit edilmiş olması karşısında, TCK 61. maddesi kapsamında suç konusunun önem ve değeri, suç kastının yoğunluğu nazara alınarak temel cezanın belirlenmesinde alt sınırın aşılarak ceza tayin edilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y19CD-K.2018/9368).
 
 Hakim, temel cezayı bazı kriterlere göre belirler. Örneğin, TCK m.157'de düzenlenen basit dolandırıcılık suçunda hapis cezası yaptırımının 1 yıl ile 5 yıl arasında kaç yıl olarak belirleneceğine hakim bazı kriterleri dikkate alarak karar verir. **Alt sınırdan uzaklaşma**, temel cezanın belirlendiği bu aşamada tartışılacaktır. Hakimin temel cezayı belirlerken göz önünde bulunduracağı bu kriterler şunlardır (TCK m.61/1):
 

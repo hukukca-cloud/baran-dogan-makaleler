@@ -182,8 +182,7 @@ Tanığın dinlenmesi sırasında elde edilen ses ve görüntü kayıtları, sad
 
 Mahkeme başkanı veya hâkim, sanığın veya katılanın gösterdiği tanık veya uzman kişinin çağrılması hakkındaki dilekçeyi reddettiğinde, sanık veya katılan o kişileri mahkemeye getirebilir. Bu kişiler duruşmada dinlenir (CMK m.178).
 
-Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
-
+> Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre dosya kapsamına ve delil durumuna göre sanıklar müdafilerinin sanıkların iletişim kayıtlarına göre görüştükleri tespit edilen kişilerin dinlenilmemesi esasa ve sonuca etkili bulunmamıştır. Kaldı ki mahkemece, esas hakkında savunma için süre verilen sanık müdafilerinin esasa ve sonuca etkili olmamasına rağmen duruşmada hazır ettikleri tanık dinlenilmek suretiyle CMK’nın 178. maddesinin uygulanmasına özen gösterilmiştir. (Y16CD-K.2017/3341).
 
 ### Devlet Sırrı Niteliğindeki Bilgilerle İlgili Tanıklık (md.47)
 

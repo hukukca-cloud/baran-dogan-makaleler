@@ -53,16 +53,16 @@ Hemen belirtelim ki, yürürlükteki mal ayrılığı rejiminde "değer artış 
 Boşanmada mal paylaşımı, evlilik içerisinde edinilmiş olan malların paylaşılması esasına dayanır. Bu nedenle evlilikten önce elde edilen mallar hiçbir surette mal paylaşımına dahil edilemez. Evlilik içerisinde elde edilen malların paylaşımında kural, malların yarı yarıya paylaşımı ise de bu kuralın paylaşım oranını değiştiren bazı uygulama esasları vardır. Boşanma sırasında mallar paylaşılırken anahatlarıyla şöyle bir prosedür işlemeye başlar:
 
 1. Boşanmada mal paylaşımı yapılırken öncelikle her eş kendi kişisel mallarını geri alır, yani bu mallar paylaşıma dahil edilmez. Kişisel mal sayılan bu mallar şunlardır: 
-  - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
-  - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
-  - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
-  - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
+   - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
+   - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
+   - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
+   - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
 2. Her eş kendi kişisel mallarını aldıktan sonra evlilik içerisinde elde edilen “edinilmiş mallar” yarı yarıya paylaşılır. Evlilik içerisinde elde edilen “edinilmiş mallar” kanunda şu şekilde tarif edilmiştir: 
-  - Çalışmasının karşılığı olan edimler,
-  - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
-  - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
-  - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
-  - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
+   - Çalışmasının karşılığı olan edimler,
+   - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
+   - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
+   - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
+   - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
 3. Bir eşin kişisel mallarına ilişkin borçları evlilik içinde edinilmiş mallardan veya evlilik içinde edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, o eşin kişisel malı ile evlilik içinde edinilmiş malı arasında oluşan yarar veya zararı dengelemek için "denkleştirme" yapılmalıdır.
 4. Eşler, nelerin kişisel mal sayılacağını evlilik içerisinde sözleşme yaparak kararlaştırabilirler. Eşler, mal rejimi sözleşmesi yaparak bir eşin mesleğini icra ederken kazandığı malvarlığı değerlerini veya bir işletmeden faaliyetinden elde edilen malvarlığı değerleri “kişisel mal” sayılarak boşanma sırasında paylaşım dışında tutulabilir.
 5. Eşlerden biri herhangi bir malın kişisel mal olduğu iddiasında ise bu iddiasını ispat etmek mecburiyetindedir. Çünkü evlilik içerisinde elde edilen malların kural olarak kişisel mal değil, edinilmiş mal olduğu kabul edilir. Eşlerden biri evlilik içerisinde elde edilen malın kişisel mal olduğunu ispat edemezse, o mal edinilmiş mal olarak paylaşıma dahil edilir.

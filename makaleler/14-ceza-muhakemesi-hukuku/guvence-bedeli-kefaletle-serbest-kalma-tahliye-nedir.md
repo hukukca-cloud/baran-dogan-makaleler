@@ -30,57 +30,53 @@ Güvence bedeli yatırılması şeklindeki adli kontrol tedbirine uygulamada mah
 
 Güvence bedeli (kefalet) şeklindeki adli kontrol tedbiri 5271 sayılı Ceza Muhakemesi Kanunu'nun CMK m.109/3-f, CMK m.113, m.114 ve m.115'te şu şekilde düzenlenmiştir:
 
-**CMK m.109**
+> **CMK m.109**
+>
+> Adli kontrol
+>
+> (1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+>
+> (2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
+>
+> (3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
+>
+> ...
+>
+> **f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
 
-Adli kontrol
+> **CMK m.113**
+>
+> **Güvence**
+>
+> (1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
+>
+> a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
+>
+> b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
+>
+> 1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
+> 2. Kamusal giderler.
+> 3. Para cezaları.
+>
+> (2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
 
-(1) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.
+> **CMK m.114**
+>
+> **Önceden ödetme**
+>
+> (1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
+>
+> (2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
 
-(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.
-
-(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:
-
-...
-
-**f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.**
-
-
-**CMK m.113**
-
-**Güvence**
-
-(1) Şüpheli veya sanık tarafından gösterilecek güvence, aşağıda yazılı hususların yerine getirilmesini sağlar:
-
-a) Şüpheli veya sanığın bütün usul işlemlerinde, hükmün infazında veya altına alınabileceği diğer yükümlülükleri yerine getirmek üzere hazır bulunması.
-
-b) Aşağıda gösterilen sıraya göre ödemelerin yapılması:
-
-1. Katılanın yaptığı masraflar, suçun neden olduğu zararların giderilmesi ve eski hâle getirme; şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları.
-2. Kamusal giderler.
-3. Para cezaları.
-
-(2) Şüpheli veya sanığı güvence göstermeye zorunlu kılan kararda, güvencenin karşıladığı kısımlar ayrı ayrı gösterilir.
-
-
-**CMK m.114**
-
-**Önceden ödetme**
-
-(1) Hâkim, mahkeme veya Cumhuriyet savcısı, şüpheli veya sanığın rızasıyla güvencenin mağdurun haklarını karşılayan veya nafaka borcuna ilişkin bulunan kısımlarının, istedikleri takdirde, mağdura veya nafaka alacaklılarına verilmesini emredebilir.
-
-(2) Soruşturma ve kovuşturmanın konusunu oluşturan olaylar nedeniyle, mağdur veya nafaka alacaklısı lehinde bir yargı kararı verilmiş ise, şüpheli veya sanığın rızası olmasa da ödemenin yapılması emredilebilir.
-
-
-**CMK m.115**
-
-**Güvencenin geri verilmesi**
-
-(1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
-
-(2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
-
-(3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
-
+> **CMK m.115**
+>
+> **Güvencenin geri verilmesi**
+>
+> (1) Hükümlü, 113 üncü maddenin birinci fıkrasının (a) bendinde yazılı bütün yükümlülükleri yerine getirmiş ise güvencenin 113 üncü maddenin birinci fıkrasının (a) bendini karşılayan ve aynı maddenin ikinci fıkrasına göre verilecek kararda belirtilen kısmı kendisine geri verilir.
+>
+> (2) Güvencenin, suç mağduruna veya nafaka alacaklısına verilmemiş olan ikinci kısmı, kovuşturmaya yer olmadığı veya beraat kararları verildiğinde de şüpheli veya sanığa geri verilir. Aksi hâlde, geçerli mazereti dışında, güvence Devlet Hazinesine gelir yazılır.
+>
+> (3) Hükümlülük hâlinde güvence 113 üncü maddenin birinci fıkrasının (b) bendinde yer alan hükümlere göre kullanılır, fazlası geri verilir.
 
 ## Güvence (Kefalet) Bedeline Hangi Mahkeme Hükmeder?
 
@@ -120,23 +116,17 @@ Güvence (kefalet) bedeli aşağıdaki hususlarda bir güvence sağlar (CMK m.11
 
 **4. Güvence (kefalet) bedeli alınarak sırasıyla aşağıda gösterilen ödemelerin yapılması sağlanır:**
 
-**a.** Katılanın yaptığı masraflar,
+> **a.** Katılanın yaptığı masraflar,
 
+> **b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
-**b.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
 
+> **d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
 
-**c.** Suçun neden olduğu zararların giderilmesi ve eski hâle getirme,
+> **e.** Kamusal giderler,
 
-
-**d.** Şüpheli veya sanık nafaka borçlarını ödememeleri nedeniyle kovuşturuluyorlarsa nafaka borçları,
-
-
-**e.** Kamusal giderler,
-
-
-**f.** Para Cezaları.
-
+> **f.** Para Cezaları.
 
 ## Hangi Suçlarda Kefalet (Güvence) Bedeli Yatırılması Kararı Verilebilir?
 

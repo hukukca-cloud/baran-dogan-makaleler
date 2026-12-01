@@ -22,7 +22,7 @@ Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçunun ce
 
 ## Kişiler Arasındaki Konuşmaların Dinlenmesi ve Kayda Alınması Suçu Nedir? (TCK md.133)
 
-*Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu*,   iki veya daha fazla kişinin, başkalarının bilmeyeceği ve sınırlı bir dinleyici çevresi dışına çıkmayacağı inancıyla yaptığı konuşmaların dinlenmesi, kayda alınması veya kaydedilen verilerin hukuka aykırı olarak ifşa edilmesi ile oluşur.
+*Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu*,   iki veya daha fazla kişinin, başkalarının bilmeyeceği ve sınırlı bir dinleyici çevresi dışına çıkmayacağı inancıyla yaptığı konuşmaların bir aletle dinlenmesi veya bunları bir ses alma cihazı ile kayda alınması veya kaydedilen verilerin hukuka aykırı olarak ifşa edilmesi ile oluşur.
 
 Kişiler arasındaki konuşmaların dinlenmesi veya kayda alınması suçu, “Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar” arasında TCK md. 133’de düzenlenmiştir.
 

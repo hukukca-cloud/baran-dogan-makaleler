@@ -1,6 +1,6 @@
 # Av. Baran Doğan — Özel Hukuk
 
-Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 118 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
+Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 119 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
 
 Yapay zekâ ile kullanırken: yanıtların yalnızca bu metinlere dayanmasını ve her tespitin yanında ilgili yazının kaynak bağlantısının belirtilmesini isteyiniz.
 
@@ -623,10 +623,9 @@ Av. Kasım Balcı - Av. Baran Doğan
 
 Anlaşmalı boşanma davası, 4721 sayılı Türk Medeni Kanunu'nun 166. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TMK m.166/3**
-
-"**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
-
+> **TMK m.166/3**
+>
+> "**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
 
 Çekişmeli boşanma davası ise, taraflar arasında boşanmada hangi tarafın kusurlu olduğu, maddi ve manevi tazminat, nafaka, velayet, ev eşyalarının paylaşımı vb. gibi konularda çekişmenin yaşandığı bir dava türüdür. Çekişmeli boşanma davası, genel veya özel boşanma sebepleri olmak üzere iki kategorik sebebe dayanılarak açılabilir.
 
@@ -744,8 +743,7 @@ Zorunlu olmamakla birlikte; eşler, anlaşmalı boşanma davasında mal rejimini
 
 Eşler, mal rejiminin tasfiyesine dair birbirlerinden herhangi bir talepte bulunmayacaksa, anlaşmalı boşanma protokolüne şu ibarelerin kısaca yazılması gerekmektedir:
 
-"*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
-
+> "*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
 
 Eşler, boşanma protokolü ile evlilik içinde edinilmiş malları diledikleri gibi aralarında paylaşma hakkına sahiptir. Örneğin, evlilik içerisinde edinilmiş 5 evi bulunan erkek eşe ait 3 evin kadın eşe bırakılması, 2 evin de erkek eşte kalması yönünde protokol yapılabilir.
 
@@ -785,13 +783,11 @@ Anlaşmalı olarak boşanmak isteyen eşlerin boşanmanın mali sonuçları ile 
 
 Hakim tarafların ve çocuğun menfaatini göz önünde tutarak anlaşmalı boşanma protokolünde gerekli gördüğü değişiklikleri tarafların onayını alarak yapabilir. Hakim, boşanma protokolünde değişiklik yapmak istiyorsa, taraflara değişiklik yapma önerisinde bulunmalıdır, taraflar öneriyi kabul ettiklerinde hakim anlaşmalı boşanma kararı vermelidir. Hakimin önerisi taraflarca kabul edilmediği takdirde davaya çekişmeli boşanma davası olarak devam edilmelidir:
 
-**Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
-
+> **Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
 
 Eşlerin hazırladığı anlaşmalı boşanma protokolünü mahkemeye sunmalarından sonra anlaşmanın özgür iradelerine dayandığını hakim huzurunda bizzat açıklamaları gereklidir. Hakim tarafları dinler ve boşanma protokolünün tarafların özgür iradelerine uygun olduğunu görürse, protokol içeriğine müdahale edilecek bir husus da yoksa, anlaşmalı boşanma kararı verir. Tarafların özgür iradelerine dayanmayan zor ve baskı kullanılarak hazırlanan protokoller hukuka aykırı olup hukuken hiçbir sonuç doğurmazlar:
 
-**Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
-
+> **Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
 
 Özetle, Yargıtaya uygulamasına göre, anlaşmalı boşanma protokolü çerçevesinde boşanmaya karar verilebilmesi için şu şartların gerçekleşmesi gerekir:
 
@@ -824,8 +820,7 @@ Tarafların müşterek çocuğu Alican'ın (TC Kimlik No:....) velayeti davacı 
 
 Müşterek çocuk velayet kendisine verilen davacı Ayşe Demir'le birlikte yaşayacaktır. Müşterek çocuk ile davalı baba arasında kişisel ilişki şu şekilde tesis edilecektir:
 
-*Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
-
+> *Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
 
 **5. Müşterek Çocuğun Giderleri**
 
@@ -1776,13 +1771,11 @@ Türk Medeni Kanunu m. 161-165 maddeleri arasında düzenlenen özel boşanma se
 
 Boşanma davası hem genel boşanma sebeplerine hem de özel bir boşanma sebebine dayalı olarak açılmışsa, mahkeme, genel ve özel sebepler hakkında ayrı ayrı karar vermelidir:
 
-Davacı-karşı davalı erkek karşı dava dilekçesinde "kadının zinası" ve "evlilik birliğinin temelinden sarsılması" sebeplerine dayalı olarak boşanma talebinde bulunmuştur. Bu durumda davacı-karşı davalı erkek boşanma sebebi olarak hem zina (m.161) hem de evlilik birliğinin temelinden sarsılmasını (m.166/1) göstermek suretiyle özel ve genel boşanma sebeplerine birlikte dayanmak suretiyle dava açmıştır. Mahkemece evlilik birliğinin temelinden sarsılması hukuki sebebine dayalı olarak boşanma kararı verilmiş, zina sebebiyle açılan boşanma davası yönünden olumlu ya da olumsuz bir karar verilmemiştir. Mahkeme, tarafların talep sonuçlarıyla bağlı olup; her bir talep hakkında ayrı ayrı verilen hükmü, kararın sonuç kısmında göstermesi gerekir (m.26). O halde davacı-karşı davalı erkeğin zina hukuki sebebine dayalı boşanma istemi hakkında olumlu ya da olumsuz bir hüküm kurulması gerekirken, bu husus üzerinde durulmadan karar verilmesi bozmayı gerektirmiştir (Y2HD-K.2017/8145).
-
+> Davacı-karşı davalı erkek karşı dava dilekçesinde "kadının zinası" ve "evlilik birliğinin temelinden sarsılması" sebeplerine dayalı olarak boşanma talebinde bulunmuştur. Bu durumda davacı-karşı davalı erkek boşanma sebebi olarak hem zina (m.161) hem de evlilik birliğinin temelinden sarsılmasını (m.166/1) göstermek suretiyle özel ve genel boşanma sebeplerine birlikte dayanmak suretiyle dava açmıştır. Mahkemece evlilik birliğinin temelinden sarsılması hukuki sebebine dayalı olarak boşanma kararı verilmiş, zina sebebiyle açılan boşanma davası yönünden olumlu ya da olumsuz bir karar verilmemiştir. Mahkeme, tarafların talep sonuçlarıyla bağlı olup; her bir talep hakkında ayrı ayrı verilen hükmü, kararın sonuç kısmında göstermesi gerekir (m.26). O halde davacı-karşı davalı erkeğin zina hukuki sebebine dayalı boşanma istemi hakkında olumlu ya da olumsuz bir hüküm kurulması gerekirken, bu husus üzerinde durulmadan karar verilmesi bozmayı gerektirmiştir (Y2HD-K.2017/8145).
 
 Ancak, özel bir boşanma sebebine (örneğin, zina sebebi) dayalı olarak açılan davada; mahkeme özel sebeble açılan davayı reddederek yargılamada ortaya çıkan genel boşanma nedenlerine dayanarak boşanma kararı veremez. Çünkü, genel boşanma sebeplerine dayalı bir boşanma davası açılmadan mahkeme kendiliğinden genel boşanam sebeplerini dikkate alarak boşanma kararı veremez. Ancak, özel sebebe dayalı boşanma davası ıslah yoluyla genel sebeplerle açılan boşanma davasına dönüştürülebilir:
 
-Davacı erkek tarafından açılan dava, Türk Medeni Kanununun 161. maddesinde düzenlenen zina hukuksal sebebine dayalıdır. Davacı erkeğin Türk Medeni Kanununun 166. maddesinde yer alan evlilik birliğinin temelinden sarsılması nedenine dayalı bir davası bulunmadığı gibi usulüne uygun olarak yapılmış bir ıslah da bulunmamaktadır. Münhasıran özel boşanma sebebine dayalı olarak açılan bir boşanma davasında genel boşanma sebebine (TMK m.166/1) dayalı olarak karar verilmesi mümkün değildir. Zira hakim tarafların talep sonuçlarıyla bağlıdır (HMK m.26/1). Ondan fazlasına veya başka bir şeye karar veremez. Gerçekleşen duruma göre, mahkemece delillerin zina hukuksal sebebine dayalı dava çerçevesinde değerlendirilerek gerçekleşecek sonucu uyarınca bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir (Y2HD-K.2018/6770).
-
+> Davacı erkek tarafından açılan dava, Türk Medeni Kanununun 161. maddesinde düzenlenen zina hukuksal sebebine dayalıdır. Davacı erkeğin Türk Medeni Kanununun 166. maddesinde yer alan evlilik birliğinin temelinden sarsılması nedenine dayalı bir davası bulunmadığı gibi usulüne uygun olarak yapılmış bir ıslah da bulunmamaktadır. Münhasıran özel boşanma sebebine dayalı olarak açılan bir boşanma davasında genel boşanma sebebine (TMK m.166/1) dayalı olarak karar verilmesi mümkün değildir. Zira hakim tarafların talep sonuçlarıyla bağlıdır (HMK m.26/1). Ondan fazlasına veya başka bir şeye karar veremez. Gerçekleşen duruma göre, mahkemece delillerin zina hukuksal sebebine dayalı dava çerçevesinde değerlendirilerek gerçekleşecek sonucu uyarınca bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir (Y2HD-K.2018/6770).
 
 Makalemizde, çekişmeli bir boşanma davasına esas teşkil eden  **1-Genel boşanma sebepleri** ile **2- Özel boşanma sebeplerini** sırasıyla ayrıntılı bir şekilde inceleyeceğiz.
 
@@ -1857,8 +1850,7 @@ e. Akıl Hastalığı sebebiyle boşanma davası (TMK m. 165).
 
 Zina (aldatma) nedeniyle çekişmeli boşanma davası, uygulamada özel boşanma nedenleri arasında en çok açılan dava türüdür. Zina; eşlerden birinin, karşı cinsten eşi dışında biri ile kurduğu cinsel ilişki anlamına gelmektedir. Zina, aile birliğinde eşlerin birbirlerine karşı sadakat yükümlülüklerinin açık bir ihlalidir. Zinanın kelime anlamında her ne kadar cinsel birleşmenin gerçekleşmesi sonucu çıksa bile, Yargıtay teşebbüs aşamasında kalan, zina yapıldığı intibaını uyandıran olayların bulunması durumunda da zina sebebine dayalı açılan boşanma davasının kabulü gerektiğini kabul etmektedir.
 
-"Davalı-karşı davacı (kadın)'ın ortak konuta erkek aldığı, bu şahsın banyoda yarı çıplak vaziyette gizlenmiş halde bulunduğu anlaşılmaktadır. Bu vakıa mahkemece de sabit kabul edilmiştir. Kadının, yalnızken bir başka erkeği ortak konuta alması ve bu şahsın yarı çıplak vaziyette gizlenirken yakalanması zinanın varlığına delalet eder. Bu bakımdan zina kanıtlanmıştır. Davacı-karşı davalı kocanın çekişmeli boşanma davasının zina sebebiyle kabulü gerekir." (Y2HD-K.2013/17864).
-
+> "Davalı-karşı davacı (kadın)'ın ortak konuta erkek aldığı, bu şahsın banyoda yarı çıplak vaziyette gizlenmiş halde bulunduğu anlaşılmaktadır. Bu vakıa mahkemece de sabit kabul edilmiştir. Kadının, yalnızken bir başka erkeği ortak konuta alması ve bu şahsın yarı çıplak vaziyette gizlenirken yakalanması zinanın varlığına delalet eder. Bu bakımdan zina kanıtlanmıştır. Davacı-karşı davalı kocanın çekişmeli boşanma davasının zina sebebiyle kabulü gerekir." (Y2HD-K.2013/17864).
 
 Eşlerden biri, hem zina sebebine hem de genel boşanma sebebine dayalı olarak çekişmeli boşanma davası açabilir. Bu şekilde iki nedene dayalı olarak açılan çekişmeli boşanma davasında, zina sebebi ile davanın süresinde açılmaması sebebi ile reddi halinde, zinanın ispatlanması durumunda hakim süre nedeniyle doğrudan zina sebebine dayanamasa bile genel boşanma (ortak hayatın temelinden sarsılması) sebebi ile boşanmaya karar verebilecektir.
 
@@ -1868,8 +1860,7 @@ Zina sebebi ile eşini affeden diğer eşin dava hakkı yoktur. Af, örtülü ya
 
 Eşlerden birinin zina gerçekleşmeden önce zinaya izin vermesi, af niteliğinde olmayıp ancak fiil gerçekleştikten sonra af mümkün olabilmektedir (doğmamış bir haktan feragat edilemez). Ancak, zinaya açıkça izin veren ya da zina esnasında sessiz kalarak örtülü olarak onay veren eşin genel boşanma sebeplerine dayanılarak açılacak boşanma davasında davaya itiraz etmesini, Yargıtay, hakkın kötüye kullanılması olarak kabul ederek boşanma kararı verilmesi gerektiğini belirtmiştir.
 
-“Davacının sadakat yükümlülüğüne (TMK.md.185/3) aykırı davrandığı, davalının (koca) da aile içinde gerçekleşen bu durumu öğrendiği halde, kayıtsız kaldığı anlaşılmaktadır. Bu halde taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan bırakmayacak nitelikte bir geçimsizlik mevcut ve sabittir. Gerçekleşen olaylara göre, davacı (kadın) daha fazla kusurlu ise de davalı (koca) da kusurlu olup, davalının davaya itirazı hakkın kötüye kullanılması niteliğinde olup, evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamış, Türk Medeni Kanununun 166/2. maddesi koşulları oluşmuştur. Öyleyse davacının boşanma davasının kabulü ile tarafların boşanmalarına (TMK.md.166/1-2) karar verilmesi gerekirken isteğin reddi doğru bulunmamıştır" (Y2HD-K.2010/20775).
-
+> “Davacının sadakat yükümlülüğüne (TMK.md.185/3) aykırı davrandığı, davalının (koca) da aile içinde gerçekleşen bu durumu öğrendiği halde, kayıtsız kaldığı anlaşılmaktadır. Bu halde taraflar arasında ortak hayatı temelinden sarsacak derecede ve birliğin devamına imkan bırakmayacak nitelikte bir geçimsizlik mevcut ve sabittir. Gerçekleşen olaylara göre, davacı (kadın) daha fazla kusurlu ise de davalı (koca) da kusurlu olup, davalının davaya itirazı hakkın kötüye kullanılması niteliğinde olup, evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamış, Türk Medeni Kanununun 166/2. maddesi koşulları oluşmuştur. Öyleyse davacının boşanma davasının kabulü ile tarafların boşanmalarına (TMK.md.166/1-2) karar verilmesi gerekirken isteğin reddi doğru bulunmamıştır" (Y2HD-K.2010/20775).
 
 Zina sebebi ile açılan çekişmeli boşanma davalarında diğer eş zina yapan eşten tazminat hukukunun genel esaslarına göre manevi tazminat talep edebilir.
 
@@ -1901,8 +1892,7 @@ Davalının, on iki yaşında bir kız çocuğuna cinsel tacizde bulunduğu, su�
 
 **Haysiyetsiz Hayat Sürme**; basit bir ifade ile namus, şeref ve itibar değerlerine aykırı bir yaşam tarzı benimseme ve ona göre yaşamını idame ettirme olarak açıklanabilir. Bu yaşam tarzının süreklilik arz eden bir yaşam tarzı olması gerekir. Ayyaşlık, genelev işletmeciliği, jigololuk, kumarbazlık haysiyetsiz hayat sürme olgusuna örnek olarak verilebilir.
 
-Davacı kocanın boşanma davası münhasıran “haysiyetsiz hayat sürme” sebebine ( TMK md. 163 )dayanmaktadır. Haysiyetsiz hayatın varlığından söz edilebilmesi ve bu sebeple boşanma kararı verilebilmesi için, başkalarıyla ilişkinin bir yaşam tarzı olarak benimsenmiş ve bu şekilde yaşamanın devamlılık göstermesi gerekir. Davalı-davacı kadının bir başka erkekle cep telefonu ile konuştuğu ve mesajlaştığı toplanan delillerle ve dinlenen tanık beyanlarıyla anlaşılmaktadır. Gerçekleşen bu eylem koca bakımından, eşiyle birlikte yaşamayı çekilmez hale getirirse de haysiyetsiz yaşam olarak kabul edilemez. Öyleyse davanın reddi gerekirken, yetersiz gerekçe ile Türk Medeni Kanunu’nun 163. maddesindeki boşanma sebebi sabit kabul edilerek yazılı şekilde hüküm kurulması doğru bulunmamıştır (Y2.HD-K.2011/23825).
-
+> Davacı kocanın boşanma davası münhasıran “haysiyetsiz hayat sürme” sebebine ( TMK md. 163 )dayanmaktadır. Haysiyetsiz hayatın varlığından söz edilebilmesi ve bu sebeple boşanma kararı verilebilmesi için, başkalarıyla ilişkinin bir yaşam tarzı olarak benimsenmiş ve bu şekilde yaşamanın devamlılık göstermesi gerekir. Davalı-davacı kadının bir başka erkekle cep telefonu ile konuştuğu ve mesajlaştığı toplanan delillerle ve dinlenen tanık beyanlarıyla anlaşılmaktadır. Gerçekleşen bu eylem koca bakımından, eşiyle birlikte yaşamayı çekilmez hale getirirse de haysiyetsiz yaşam olarak kabul edilemez. Öyleyse davanın reddi gerekirken, yetersiz gerekçe ile Türk Medeni Kanunu’nun 163. maddesindeki boşanma sebebi sabit kabul edilerek yazılı şekilde hüküm kurulması doğru bulunmamıştır (Y2.HD-K.2011/23825).
 
 Küçük düşürücü suç işlenmesi veya haysiyetsiz hayat süreme hukuki sebeplerine dayalı boşanma davası her zaman açılabilir. Yukarıdaki boşanma sebeplerinin aksine eşlerden birisinin diğer eşi affetmiş olması, bu sebebe dayanarak boşanma davası açmasına engel teşkil etmez. Af olsa bile bu sebeple boşanma davası açılabilir.
 
@@ -1929,8 +1919,7 @@ Usulüne uygun bir ihtardan bahsedilebilmesi için Yargıtay bazı kriterler get
 
 Terk Sebebine dayalı olarak açılacak boşanma davasında usulüne uygun olarak bir ihtarname göndermek dava şartıdır. Bu sebeple usulüne uygun olarak ihtarname gönderilip gönderilmediğini, ihtarnamenin kanuni unsurları taşıyıp taşımadığını hakim re'sen dikkate alır.
 
-"...İhtar isteğinde bulunabilmenin koşulu; boşanma davası açmak için belirli sürenin (dördüncü ayının) bitmesi yani, eşin terk eyleminin üzerinden en az dört ay geçmiş olmasıdır. Bu halde mahkemece verilecek ihtar kararında; davet edilen evin açık -ayrıntılı- adresi gösterilmeli, davet eden eş evde bulunmayacaksa evin anahtarının bulunduğu yer belirtilmeli; davet edilenin yol gideri konutta ödemeli olarak gönderilmeli ve özellikle davete iki ay içinde uyulması gerektiği, aksi halde bunun doğuracağı sonuçların neler olduğu, açıklanmalıdır..." (YHGK-K.2013/67).
-
+> "...İhtar isteğinde bulunabilmenin koşulu; boşanma davası açmak için belirli sürenin (dördüncü ayının) bitmesi yani, eşin terk eyleminin üzerinden en az dört ay geçmiş olmasıdır. Bu halde mahkemece verilecek ihtar kararında; davet edilen evin açık -ayrıntılı- adresi gösterilmeli, davet eden eş evde bulunmayacaksa evin anahtarının bulunduğu yer belirtilmeli; davet edilenin yol gideri konutta ödemeli olarak gönderilmeli ve özellikle davete iki ay içinde uyulması gerektiği, aksi halde bunun doğuracağı sonuçların neler olduğu, açıklanmalıdır..." (YHGK-K.2013/67).
 
 İhtarname ile ortak konuta dönen eşin kusurlarını diğer eşin affettiği ya da en azından hoşgörü ile karşıladığı kabul edilir. Bu sebeple İhtarname gönderen eş, diğer eş ortak konuta döndükten sonra ihtarnamedeki sebeplere dayanarak boşanma davası açamaz.
 
@@ -1974,8 +1963,7 @@ Ev eşyalarının aynen iadesi mümkün değilse, örneğin davalı söz konusu 
 
 Ev eşyaları, kişisel eşyalar ve çeyiz eşyalarının iade edilmesi veya bedelinin ödenmesi talebi boşanmanın eki niteliğinde olmayan bağımsız talepler olduğundan, bu taleplerle ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı-karşı davalı kadın dava dilekçesi ile kişisel eşyaları ile çeyiz eşyalarının da iade edilmesi talebinde bulunmuştur. Bu talep boşanmanın fer'i (eki) niteliğinde olmayıp ayrı harca tabi bağımsız bir taleptir. Başvurma harcı dava dilekçesindeki bütün istekleri kapsar. Davacı-karşı davalı kadına bu talepleri de açıklattırılarak ve bu taleplerle ilgili nispi peşin harcın tamamlattırılması (Harçlar Kanunu m. 30 - 32) harç tamamlandığı takdirde gösterilen deliller değerlendirilip gerçekleşecek sonucu uyarınca karar verilmelidir.(Y2HD-K.2016/10808).
-
+> Davacı-karşı davalı kadın dava dilekçesi ile kişisel eşyaları ile çeyiz eşyalarının da iade edilmesi talebinde bulunmuştur. Bu talep boşanmanın fer'i (eki) niteliğinde olmayıp ayrı harca tabi bağımsız bir taleptir. Başvurma harcı dava dilekçesindeki bütün istekleri kapsar. Davacı-karşı davalı kadına bu talepleri de açıklattırılarak ve bu taleplerle ilgili nispi peşin harcın tamamlattırılması (Harçlar Kanunu m. 30 - 32) harç tamamlandığı takdirde gösterilen deliller değerlendirilip gerçekleşecek sonucu uyarınca karar verilmelidir.(Y2HD-K.2016/10808).
 
 Boşanma davası kesinleştikten sonra ev eşyası, çeyiz veya şahsi eşyanın iadesi talebini içeren davalar ile ilgili yargılama görevi de aile mahkemesi tarafından yerine getirilir.
 
@@ -1993,8 +1981,7 @@ Düğün takıları kişisel mal olarak kabul edildiği için boşanmada mal pay
 
 Düğün takılarının evlilik içinde ortak ihtiyaçlara veya düğün masraflarına harcanması, takılarla erkeğin borcunun ödenmesi vb. gibi nedenlerle elden çıkması halinde dahi kadının boşanma halinde düğün takılarını erkek eşten talep hakkı vardır. Kadın, özgür iradesiyle düğün takılarını “iade edilememek” şartıyla erkeğe vermişse, artık takıları geri isteyemez. Ancak erkek, takıların iade edilmemek üzere kadın tarafından kendisine verildiğini ispatlamak zorundadır.
 
-Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
-
+> Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
 
 Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şeklinde açılmasında yarar vardır. Yani, mümkünse ziynet eşyalarının aynen iadesi, mümkün olmaması halinde takıların bedelinin ödenmesine karar verilmesi talep edilmelidir. Örneğin, dava dilekçesinde şu şekilde talepte bulunulmalıdır:
 
@@ -2002,13 +1989,11 @@ Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şekli
 
 Düğün takılarının aynen iadesi veya iadesi mümkün değilse bedelinin ödenmesi talebi, boşanmanın eki niteliğinde olmayan bağımsız bir taleptir. Bu nedenle, boşanma davasında ziynet eşyaları talep edildiğinde, bu taleple ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
-
+> Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
 
 Özellikle belirtelim ki, boşanma davası dilekçesi ile talep edilmeyen ziynet eşyaları, ıslah dilekçesi verilmek suretiyle talep edilemez. Bu durumda, ıslah yerine ziynet eşyaları için ek dava açılarak açılan davanın boşanma davası ile birleştirilmesi istenmelidir.
 
-Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
-
+> Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
 
 ## Çekişmeli Boşanma Davasında Nafaka
 
@@ -2065,8 +2050,7 @@ Boşanma davasına bakmaya yetkili aile mahkemesi şu şekilde belirlenir:
 1. *Boşanma davası*, davacı veya davalı eşlerden birinin ikametgahı aile mahkemesinde açılabilir (Medeni Kanun m.168). Yerleşim yeri, kişinin yaşamını sürdürmek ve kalıcı bir şekilde oturmak üzere yerleştiği yerdir. Örneğin, eşiyle kavga eden kadının geçici olarak kaldığı bir yerdeki aile mahkemesinde dava açması halinde, boşanma davası hakkında yetkisizlik kararı verilmelidir.
 2. Boşanma davası açılmadan önce eşlerin son defa 6 aydan beri birlikte oturdukları yerin aile mahkemesi de yetkili mahkemedir (MK m.168). Örneğin, eşler en son 2016 yılında birlikte Bakırköy'de aynı evde 7 ay yaşamış ise, 2018 yılında açılan boşanma davası Bakırköy Aile Mahkemesi'nde de açılabilir.
 
-Boşanma veya ayrılık davaları, eşlerden birinin yerleşim yeri mahkemesinde açılabileceği gibi, davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesinde de açılabilir (T.M.K. madde 168). Bu yerlerden birini tercih davayı açana aittir. Davalı, süresinde yetki itirazında bulunmuş; Bor Mahkemesini yetkili göstermiştir. Davacı ise "davadan önce son defa altı aydan beri birlikte oturdukları yerin Şişli olduğunu, nitekim bu davaya mesnet yapılan reddedilen boşanma davasının da Şişli'de görüldüğünü, sözü edilen davadan sonra hiçbir zaman bir araya gelmediklerini" ileri sürerek yetki itirazına karşı çıkmıştır. Bu iddia ve savunma karşısında taraflar arasında yetkiye dair ön sorunda uyuşmazlık bulunmaktadır. Öyleyse, taraflardan ön soruna dair delilleri sorulup, göstermeleri halinde toplanması ve hasıl olacak sonucuna göre ön sorunun çözümü gerekirken, taraflara bu hususa dair delil bildirme hakkı tanınmadan, eksik incelemeyle hüküm kurulması doğru bulunmamıştır (Y2HD-K:2014/4023).
-
+> Boşanma veya ayrılık davaları, eşlerden birinin yerleşim yeri mahkemesinde açılabileceği gibi, davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesinde de açılabilir (T.M.K. madde 168). Bu yerlerden birini tercih davayı açana aittir. Davalı, süresinde yetki itirazında bulunmuş; Bor Mahkemesini yetkili göstermiştir. Davacı ise "davadan önce son defa altı aydan beri birlikte oturdukları yerin Şişli olduğunu, nitekim bu davaya mesnet yapılan reddedilen boşanma davasının da Şişli'de görüldüğünü, sözü edilen davadan sonra hiçbir zaman bir araya gelmediklerini" ileri sürerek yetki itirazına karşı çıkmıştır. Bu iddia ve savunma karşısında taraflar arasında yetkiye dair ön sorunda uyuşmazlık bulunmaktadır. Öyleyse, taraflardan ön soruna dair delilleri sorulup, göstermeleri halinde toplanması ve hasıl olacak sonucuna göre ön sorunun çözümü gerekirken, taraflara bu hususa dair delil bildirme hakkı tanınmadan, eksik incelemeyle hüküm kurulması doğru bulunmamıştır (Y2HD-K:2014/4023).
 
 
 ## Çekişmeli Boşanma Davası ve Sebepleri Yargıtay Kararları
@@ -2451,16 +2435,16 @@ Anlaşmalı veya çekişmeli boşanma davası sonucunda verilen boşanma kararı
 *Boşanmada mal paylaşımı*, tarafların evlilik birliği içinde edindiği malların paylaşıması esasına dayanır. Bu nedenle evlilikten önce elde edilen mallar hiçbir surette mal paylaşımına dahil edilemez. Evlilik birliği içinde edinilen malların paylaşımında kural, malların yarı yarıya paylaşımı ise de bu kuralın paylaşım oranını değiştiren bazı uygulama esasları vardır. Boşanma sırasında mallar paylaşılırken anahatlarıyla şöyle bir prosedür işlemeye başlar:
 
 1. Boşanmada mal paylaşımı yapılırken öncelikle her eş kendi kişisel mallarını geri alır, yani bu mallar paylaşıma dahil edilmez. Kişisel mal sayılan bu mallar şunlardır: 
-  - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
-  - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
-  - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
-  - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
+   - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
+   - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
+   - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
+   - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
 2. Her eş kendi kişisel mallarını aldıktan sonra evlilik içerisinde elde edilen “edinilmiş mallar” yarı yarıya paylaşılır. Evlilik içerisinde elde edilen “edinilmiş mallar” kanunda şu şekilde tarif edilmiştir: 
-  - Çalışmasının karşılığı olan edimler,
-  - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
-  - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
-  - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
-  - Edinilmiş malların yerine geçen değerler.
+   - Çalışmasının karşılığı olan edimler,
+   - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
+   - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
+   - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
+   - Edinilmiş malların yerine geçen değerler.
 3. Eşler, nelerin kişisel mal sayılacağını evlilik içerisinde sözleşme yaparak kararlaştırabilirler. Eşler, mal rejimi sözleşmesi yaparak bir eşin mesleğini icra ederken kazandığı malvarlığı değerlerini veya bir işletmenin faaliyetinden elde edilen malvarlığı değerleri “kişisel mal” sayılarak boşanma sırasında paylaşım dışında tutulabilir.
 4. Eşlerden biri herhangi bir malın kişisel mal olduğu iddiasında ise bu iddiasını ispat etmek mecburiyetindedir. Çünkü evlilik içerisinde elde edilen malların kural olarak kişisel mal değil, edinilmiş mal olduğu kabul edilir. Eşlerden biri evlilik içerisinde elde edilen malın kişisel mal olduğunu ispat edemezse, o mal edinilmiş mal olarak paylaşıma dahil edilir.
 5. Bazen kişisel mallar ile edinilmiş mallar arasında bir denkleştirme hesabı yapılması gerekebilir. Bir eşin kişisel mallara ilişkin borçları edinilmiş mallardan veya edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, tasfiye sırasında denkleştirme istenebilir (MK m.230). Örneğin, evlilikten önce ev alan bir eş, bu evin satış parası ve evlilik içinde kazandığı bir miktar parasını bir araya getirerek yeni bir ev satın alırsa; evlilikten önce satın alınan ev kişisel mal olarak kabul edildiğinden, somut olayda kişisel maldan edinilmiş mala bir geçiş olmuştur. Denkleştirme yapılarak bu geçişin hak kaybına yol açması engellenir.
@@ -2511,8 +2495,7 @@ Zina (aldatma) nedeniyle boşanma davası, özel bir boşanma sebebi olarak Mede
 
 Eşlerden birinin ölümü halinde, eşin ölüm tarihi edinilmiş mallara katılma rejiminin tasfiye tarihi olarak belirlenir. Sağ kalan eş, ölüm tarihine kadar evlilik içinde edinilen malların yarısı üzerinde katılma alacağı hakkına sahiptir. Sağ kalan eş, ölenin terekesinden hem mirasçı olması nedeniyle hem de edinilen mallara katılma rejimi nedeniyle alacaklı konumundadır. Ölen eşin terekesinden öncelikle sağ kalan eşin katılma alacağı hakkı ödenmeli, daha sonra sağ kalan eşin de dahil olduğu mirasçılar arasında miras paylaşılmalıdır.
 
-İddianın ileri sürülüş şekline göre dava, sağ eş tarafından, diğer mirasçılara karşı açılan artık değere katılma alacak isteğine ilişkindir. Mal rejiminin tasfiyesi sonucunda belirlenecek katılma alacağı terekeye ait borç olup, mirasçıların miras paylaşımından önce ödenmesi gerektiği kabul edilmektedir. Terekeye ait borç ödendikten sonra kalan miktar, mirasçılar arasında miras payları oranında paylaşılır. Tereke borçlarından bu sıfatını kaybetmemiş tüm mirasçılar, kişisel olarak ( 4721 s.lı 599/2 m ) ve müteselsilen ( 641 m ) sorumludurlar. Mirasçılık sıfatına sahip olduğundan ( 499 ) alacaklı ve borçlu sıfatı davacı sağ eş de birleşmiştir. Tüm bu açıklamalar nedeniyle, davacı mirasçı sağ eşin mal rejiminin tasfiyesi nedeniyle talep ettiği ve terekeye ait borç sayılan alacak miktarından, davanın mirasçılar arasında görülmesi nedeniyle, davacı da dahil bütün mirasçılar miras payları oranında sorumludurlar (Y8HD-K. 2017/11614)
-
+> İddianın ileri sürülüş şekline göre dava, sağ eş tarafından, diğer mirasçılara karşı açılan artık değere katılma alacak isteğine ilişkindir. Mal rejiminin tasfiyesi sonucunda belirlenecek katılma alacağı terekeye ait borç olup, mirasçıların miras paylaşımından önce ödenmesi gerektiği kabul edilmektedir. Terekeye ait borç ödendikten sonra kalan miktar, mirasçılar arasında miras payları oranında paylaşılır. Tereke borçlarından bu sıfatını kaybetmemiş tüm mirasçılar, kişisel olarak ( 4721 s.lı 599/2 m ) ve müteselsilen ( 641 m ) sorumludurlar. Mirasçılık sıfatına sahip olduğundan ( 499 ) alacaklı ve borçlu sıfatı davacı sağ eş de birleşmiştir. Tüm bu açıklamalar nedeniyle, davacı mirasçı sağ eşin mal rejiminin tasfiyesi nedeniyle talep ettiği ve terekeye ait borç sayılan alacak miktarından, davanın mirasçılar arasında görülmesi nedeniyle, davacı da dahil bütün mirasçılar miras payları oranında sorumludurlar (Y8HD-K. 2017/11614)
 
 ### Evlenmeden Önce Krediyle Alınan Mallar Nasıl Paylaşılır?
 
@@ -2536,8 +2519,7 @@ Hemen belirtelim ki, boşanmada mal paylaşımı davasında borçlu çıkan eşi
 
 Boşanma davası açıldıktan sonra mallar kendisine devredilen üçüncü kişi de belli koşullarda hukuki sorumluluk altına girer:
 
-Davalı eski eşin, diğer davalı H'ye edinilmiş mal niteliğinde olan aracı devretmesi, TMK m. 229/2 uyarınca artık değere katılma alacağı hesabında eklenecek değer niteliğindedir. Aynı maddenin son fıkrasında (TMK m. 229/2-son) ise; bu gibi kazandırma veya devirlere ilişkin uyuşmazlıklarda mahkeme kararının, davanın kendisine ihbar edilmiş olması koşuluyla, kazandırma veya devirden yararlanan üçüncü kişilere karşı da ileri sürülebileceği öngörülmüştür. Bu tasarruflardan kaynaklanan katılma alacağından öncelikle, davalı eski eş... sorumludur. Bu aşamada diğer davalı ile birlikte müteselsil sorumluluğu oluşmamıştır. Diğer yandan, bu gibi kazandırma veya devirden yararlanan üçüncü kişilere karşı dava açılabilmesinin koşulları da, TMK 241. maddesinde düzenlenmiştir. İşte, belirtilen bu ihbarın yapılmış olmasının yaratacağı hukuki sonuç; üçüncü kişi aleyhine sonradan aynı Kanun'un 241. maddesine dayanılarak alacak davası açıldığında, 229. maddedeki kazandırma veya devir koşullarının gerçekleşip gerçekleşmediğinin yeniden araştırma konusu yapılmamasıdır. Eşin talep hakkı, edinilmiş malın mülkiyetine yönelik bir ayni hak olmayıp, malın değeri üzerinden hesaplanan bir alacak hakkı niteliğinde olduğundan; karşılıksız kazandırma veya devrin yapıldığının tespit edilmesi halinde, işlemin (tasarrufun) iptaline karar verilemez ve eşle birlikte üçüncü kişi davalı olarak gösterilse bile, bu aşamada davacı lehine hüküm altına alınan katılma alacağından üçüncü kişi sorumlu tutulmaz. Üçüncü kişi hakkında eşle birlikte dava açılması halinde; kararda TMK. 229. maddesindeki amaç ve doğrultuda üçüncü kişi lehine kazandırma veya devir yapıldığının tespit edilmiş olması yeterlidir. İlk aşamada hüküm davalı eski eş yönünden karara bağlanacak ve davalı eski eş yanında davalı gösterilen üçüncü kişi yönünden bu dava aynı zamanda TMK.229/2-son maddesindeki ihbar işlevini de yerine getirmiş olacaktır. Bu sonuç, ancak hüküm altına alınan katılma alacağının tahsili aşamasında borçlu eşin malvarlığı ya da terekesinin borcu ödemeye yetmediğinin anlaşılması durumunda, sonradan üçüncü kişi aleyhine eksik kalan ve kazanılan miktarla sınırlı olarak alacak davası açılabileceği; bir başka anlatımla, borçlu eşin malvarlığı veya terekesi tasfiye borcunu ödemeye yetiyorsa, hiçbir zaman lehine kazandırma yapılan üçüncü kişi davacıya ödenecek katılma alacağından sorumlu tutulmayacağına ilişkin TMK. 241. maddesi hükmüyle de uyumlu olacaktır (Y8HD-K.2017/2301).
-
+> Davalı eski eşin, diğer davalı H'ye edinilmiş mal niteliğinde olan aracı devretmesi, TMK m. 229/2 uyarınca artık değere katılma alacağı hesabında eklenecek değer niteliğindedir. Aynı maddenin son fıkrasında (TMK m. 229/2-son) ise; bu gibi kazandırma veya devirlere ilişkin uyuşmazlıklarda mahkeme kararının, davanın kendisine ihbar edilmiş olması koşuluyla, kazandırma veya devirden yararlanan üçüncü kişilere karşı da ileri sürülebileceği öngörülmüştür. Bu tasarruflardan kaynaklanan katılma alacağından öncelikle, davalı eski eş... sorumludur. Bu aşamada diğer davalı ile birlikte müteselsil sorumluluğu oluşmamıştır. Diğer yandan, bu gibi kazandırma veya devirden yararlanan üçüncü kişilere karşı dava açılabilmesinin koşulları da, TMK 241. maddesinde düzenlenmiştir. İşte, belirtilen bu ihbarın yapılmış olmasının yaratacağı hukuki sonuç; üçüncü kişi aleyhine sonradan aynı Kanun'un 241. maddesine dayanılarak alacak davası açıldığında, 229. maddedeki kazandırma veya devir koşullarının gerçekleşip gerçekleşmediğinin yeniden araştırma konusu yapılmamasıdır. Eşin talep hakkı, edinilmiş malın mülkiyetine yönelik bir ayni hak olmayıp, malın değeri üzerinden hesaplanan bir alacak hakkı niteliğinde olduğundan; karşılıksız kazandırma veya devrin yapıldığının tespit edilmesi halinde, işlemin (tasarrufun) iptaline karar verilemez ve eşle birlikte üçüncü kişi davalı olarak gösterilse bile, bu aşamada davacı lehine hüküm altına alınan katılma alacağından üçüncü kişi sorumlu tutulmaz. Üçüncü kişi hakkında eşle birlikte dava açılması halinde; kararda TMK. 229. maddesindeki amaç ve doğrultuda üçüncü kişi lehine kazandırma veya devir yapıldığının tespit edilmiş olması yeterlidir. İlk aşamada hüküm davalı eski eş yönünden karara bağlanacak ve davalı eski eş yanında davalı gösterilen üçüncü kişi yönünden bu dava aynı zamanda TMK.229/2-son maddesindeki ihbar işlevini de yerine getirmiş olacaktır. Bu sonuç, ancak hüküm altına alınan katılma alacağının tahsili aşamasında borçlu eşin malvarlığı ya da terekesinin borcu ödemeye yetmediğinin anlaşılması durumunda, sonradan üçüncü kişi aleyhine eksik kalan ve kazanılan miktarla sınırlı olarak alacak davası açılabileceği; bir başka anlatımla, borçlu eşin malvarlığı veya terekesi tasfiye borcunu ödemeye yetiyorsa, hiçbir zaman lehine kazandırma yapılan üçüncü kişi davacıya ödenecek katılma alacağından sorumlu tutulmayacağına ilişkin TMK. 241. maddesi hükmüyle de uyumlu olacaktır (Y8HD-K.2017/2301).
 
 ### Mal Paylaşımı için Evlilikten Önce Sözleşme Yapmak Gerekir mi?
 
@@ -2549,8 +2531,7 @@ Ancak, eşler malların yarı yarıya paylaşımı dışında bir oran belirleme
 
 01.01.2002 tarihinden sonra edinilen şirket hisseleri, edinilmiş mallara katılma rejimi gereği mal paylaşımına dahil edilir. Şirket hisselerinin gerçek piyasa değeri belirlendikten sonra, belirlenen bu değer üzerinden diğer eşin katılma alacağı hesaplanır. Mal bölüşümü konusu yapılan şirket hissesinin, limited şirket, anonim şirket, komandit şirket vb. şirketlerden herhangi biri olmasının hiçbir önemi yoktur. 01.01.2002 tarihinden önce edinilen şirket hisseleri kişisel mal olarak kabul edildiğinden mal bölüşümüne dahil edilemez. Her halukarda şirket hisseleri nedeniyle 01.01.2002 tarihinden sonra elde edilen her türlü gelir veya kar üzerinde diğer eşin katılma alacağı mal bölüşümü yapılırken hesaba katılır. Örneğin, 1999 yılından anonim şirket hisseleri bulunan eşin, bu hisse nedeniyle 2002-2018 yılları arasında 100.000 TL kazanç elde ettiğini varsayalım. Şirket hisseleri, edinilmiş mallara katılma rejiminin geçerli olduğu 01.01.2002 tarihinden önce satın alındığından eşler arasında mal bölüşümüne dahil edilemezler. Ancak, şirket hisseleri nrdeniyle elde edilen gelirin yarısı, yani somut örneğimizde 50.000 TL'nin diğer eşin katılma alacağı olarak kendisine verilmesi gerekir.
 
-Eşler, 07.05.2000 tarihinde evlenmiş, 22.05.2009 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün, kesinleşmesiyle boşanmışlardır. Mal rejimi boşanma davasının açıldığı tarih itibarıyla sona ermiştir (TMK m. 225/son). Sözleşmeyle başka mal rejiminin seçildiği ileri sürülmediğinden evlilik tarihinden 4721 sayılı TM'nun yürürlüğe girdiği 01.01.2002 tarihine kadar mal ayrılığı (743 sayılı m. TKM 170), bu tarihten mal rejiminin sona erdiği tarihe kadar ise, edinilmiş mallara katılma rejimi geçerlidir (4722 sayılı yasanın m. 10, TMK m. 202). Tasfiyeye konu ... Limited Şirketi ise, eşler arasında mal ayrılığı rejiminin geçerli olduğu 08.06.1998 tarihinde kurulmuştur ve kişisel maldır. Mal rejiminin tasfiyesinde eşlerin bağlı bulunduğu rejime ilişkin hükümler uygulanır (TMK m. 179). Mal rejiminin başlangıcında eşlerden birine ait bulunan malvarlığı değerleri, o eşin kişisel malıdır (4721 s.lı TMK'nun m. 220/2) Aksi mal rejimi sözleşmesiyle kararlaştırılmamışsa kişisel malların gelirleri edinilmiş maldır (TMK’nun m. 219/4 ve 221/2). Mal rejiminin sona erdiği sırada mevcut edinilmiş mallar tasfiye edilir (4721 s.lı TMK’nun m. 235/1). Malvarlıkları, mal rejiminin sonra ermesi anındaki durumlarına (nitelik, seviye, aşama vs.) göre değerlendirilir (TMK’nun m. 228/1). Bu malların, kural olarak tasfiye anındaki (TMK’nun m. 227/1 ve 235/1), sürüm (rayiç) değerleri (TMK’nun m. 232, 239/1) hesaba katılır. Yargıtay uygulamalarına göre, tasfiye tarihi karar tarihidir. Mahkemece, tasfiye konusu malın karara en yakın tarihteki sürüm değeri belirlenmelidir. Kişisel mal niteliğindeki şirket üzerinde davacı eşin mal rejiminin tasfiyesi sonucu oluşacak alacak hakkı bulunmamaktadır. Ne var ki; aksi kararlaştırılmadığından şirket geliri edinilmiş mal olduğundan, mevcut ise tasfiye davasının konusu olabilir. Mahkemece yapılacak iş; öncelikle yukarıda açıklanan yasal düzenleme, ilke ve esaslar çerçevesinde, 4721 sayılı TMK’nun yürürlüğe girdiği 01.01.2002 tarihinden mal rejiminin sona erdiği 22.05.2009 tarihine kadar, dava konusu şirketin kar edip etmediğinin, kar etmişse davalı eşe şirket kar payı (temettü=kazanç) ödenip ödenmediğinin, ödenmişse mevcut olup olmadığının ya da her hangi bir yatırıma dönüştürülüp dönüştürülmediğinin, kar payı ödemesi yapılmamışsa karın şirkete yatırım olarak kullanılıp kullanılmadığının araştırılıp belirlenmesidir. Kar payı ödemesi yapılmış veya karın şirkete yatırım olarak kullanılması durumunda, bu miktarların mal rejiminin sona erdiği tarih itibarıyla ulaştığı reel değer belirlenerek mal rejiminin tasfiyesinde göz önünde bulundurulmalıdır (Y8HD-K.2016/13500)
-
+> Eşler, 07.05.2000 tarihinde evlenmiş, 22.05.2009 tarihinde açılan boşanma davasının kabulüne ilişkin hükmün, kesinleşmesiyle boşanmışlardır. Mal rejimi boşanma davasının açıldığı tarih itibarıyla sona ermiştir (TMK m. 225/son). Sözleşmeyle başka mal rejiminin seçildiği ileri sürülmediğinden evlilik tarihinden 4721 sayılı TM'nun yürürlüğe girdiği 01.01.2002 tarihine kadar mal ayrılığı (743 sayılı m. TKM 170), bu tarihten mal rejiminin sona erdiği tarihe kadar ise, edinilmiş mallara katılma rejimi geçerlidir (4722 sayılı yasanın m. 10, TMK m. 202). Tasfiyeye konu ... Limited Şirketi ise, eşler arasında mal ayrılığı rejiminin geçerli olduğu 08.06.1998 tarihinde kurulmuştur ve kişisel maldır. Mal rejiminin tasfiyesinde eşlerin bağlı bulunduğu rejime ilişkin hükümler uygulanır (TMK m. 179). Mal rejiminin başlangıcında eşlerden birine ait bulunan malvarlığı değerleri, o eşin kişisel malıdır (4721 s.lı TMK'nun m. 220/2) Aksi mal rejimi sözleşmesiyle kararlaştırılmamışsa kişisel malların gelirleri edinilmiş maldır (TMK’nun m. 219/4 ve 221/2). Mal rejiminin sona erdiği sırada mevcut edinilmiş mallar tasfiye edilir (4721 s.lı TMK’nun m. 235/1). Malvarlıkları, mal rejiminin sonra ermesi anındaki durumlarına (nitelik, seviye, aşama vs.) göre değerlendirilir (TMK’nun m. 228/1). Bu malların, kural olarak tasfiye anındaki (TMK’nun m. 227/1 ve 235/1), sürüm (rayiç) değerleri (TMK’nun m. 232, 239/1) hesaba katılır. Yargıtay uygulamalarına göre, tasfiye tarihi karar tarihidir. Mahkemece, tasfiye konusu malın karara en yakın tarihteki sürüm değeri belirlenmelidir. Kişisel mal niteliğindeki şirket üzerinde davacı eşin mal rejiminin tasfiyesi sonucu oluşacak alacak hakkı bulunmamaktadır. Ne var ki; aksi kararlaştırılmadığından şirket geliri edinilmiş mal olduğundan, mevcut ise tasfiye davasının konusu olabilir. Mahkemece yapılacak iş; öncelikle yukarıda açıklanan yasal düzenleme, ilke ve esaslar çerçevesinde, 4721 sayılı TMK’nun yürürlüğe girdiği 01.01.2002 tarihinden mal rejiminin sona erdiği 22.05.2009 tarihine kadar, dava konusu şirketin kar edip etmediğinin, kar etmişse davalı eşe şirket kar payı (temettü=kazanç) ödenip ödenmediğinin, ödenmişse mevcut olup olmadığının ya da her hangi bir yatırıma dönüştürülüp dönüştürülmediğinin, kar payı ödemesi yapılmamışsa karın şirkete yatırım olarak kullanılıp kullanılmadığının araştırılıp belirlenmesidir. Kar payı ödemesi yapılmış veya karın şirkete yatırım olarak kullanılması durumunda, bu miktarların mal rejiminin sona erdiği tarih itibarıyla ulaştığı reel değer belirlenerek mal rejiminin tasfiyesinde göz önünde bulundurulmalıdır (Y8HD-K.2016/13500)
 
 ### Evlilik İçinde Alınan Malları Boşanmada Mal Paylaşımı Dışında Tutmak İçin Ne Yapılmalı?
 
@@ -2803,8 +2784,7 @@ Düğün takıları ile ilgili açılan davanın terditli (kademeli) dava şekli
 
 Düğün takılarının aynen iadesi veya iadesi mümkün değilse bedelinin ödenmesi talebi, boşanmanın eki niteliğinde olmayan bağımsız bir taleptir. Bu nedenle, boşanma davasında ziynet eşyaları talep edildiğinde, bu taleple ilgili ayrıca nispi harç ödenmelidir.
 
-Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
-
+> Davacı; dava dilekçesinde boşanmanın yanı sıra ziynet eşyası alacağı talebinde de bulunmuştur. Dava açılırken alınan başvuru harcı, dava dilekçesindeki isteklerin tümünü kapsar. Davacının ziynet alacağı talebi boşanmanın eki niteliğinde olmayıp ayrıca nispi harca tabidir. Bu talep sebebiyle davanın açılması esnasında nispi harç alınmadığı gibi bu eksiklik yargılama sırasında da giderilmemiştir. Nispi harç tamamlattırılmadan müteakip işlemler yapılamaz. O halde, talep edilen ziynetlerin bedeli üzerinden nispi harcın peşin kısmının yatırılması için davacıya usulüne uygun olarak süre verilmeli, (Harçlar Kanunu madde 30-32) harç noksanlığı giderildiği takdirde, bu talebin esası incelenmeli ve hasıl olacak sonuca göre karar verilmelidir (Y2HD-K.2015/4638).
 
 ### Düğün Takıları (Ziynet Eşyası) Boşanma Halinde Mal Paylaşımına Dahil Edilir mi?
 
@@ -2812,15 +2792,13 @@ Düğün takıları kişisel mal olarak kabul edildiği için boşanmada mal pay
 
 Düğün takılarının evlilik içinde ortak ihtiyaçlara veya düğün masraflarına harcanması, takılarla erkeğin borcunun ödenmesi vb. gibi nedenlerle elden çıkması halinde dahi kadının boşanma halinde düğün takılarını erkek eşten talep hakkı vardır. Kadın, özgür iradesiyle düğün takılarını “iade edilememek” şartıyla erkeğe vermişse, artık takıları geri isteyemez. Ancak erkek, takıların iade edilmemek üzere kadın tarafından kendisine verildiğini ispatlamak zorundadır.
 
-Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
-
+> Düğünde takılan takı paraları ve ziynet eşyaları, taraflar arasında aksine bir anlaşma yoksa kadına ait sayılır. İade edilmeme koşuluyla verildiği kanıtlanmadıkça; bunların koca tarafından borçları için bozdurulup harcanması; onu iade borcundan kurtarmaz. Davacı-davalı koca, kadının takı ve ziynet alacağı taleplerine verdiği cevapta "onların hepsinin nişan, düğün ve ev eşyası borçları için kullanıldığını'' beyan ve kabul etmiş ; takı parasının, kadın tarafından iade edilmemek üzere kendisine verildiğini de ispatlayamamıştır. Bu nedenlerle, kadının takı parası talebine ilişkin davasının kabulü gerekir (Y2HD-K.2014/26223).
 
 ### Islah Yoluyla Ziynet Eşyaları Talep edilebilir mi?
 
 Boşanma davası dilekçesi ile talep edilmeyen ziynet eşyaları, ıslah dilekçesi verilmek suretiyle talep edilemez. Bu durumda, ıslah yerine ziynet eşyaları için ek dava açılarak açılan davanın boşanma davası ile birleştirilmesi istenmelidir.
 
-Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
-
+> Davacı kadın dava dilekçesinde 20.000,00 TL ziynet bedeli istemiş, düğünde takılan para yönünden talepte bulunmamıştır. Yargılama devam ederken 20.9.2012 tarihinde ziynet talebini ıslah ederken davaya konu yapmadığı düğünde takılan 10.000,00 TL parayı da istemiş, ıslahla yeni bir talepte bulunmuştur. Islahla talep değiştirilebilir, fakat yeni bir talep eklenemez. Kaldı ki; bu konuda yargılama harcı da alınmamıştır. Davacının düğünde takılan paraya dair talebi hakkında karar verilmesine yer olmadığına karar vermek gerekirken, yazılı şekilde kabulü doğru görülmemiştir (Y2HD - Karar: 2013/21102).
 
 ### Düğün Takıları (Ziynet Eşyaları) Dava Açma/Zamanaşımı Süresi Nedir?
 
@@ -3413,16 +3391,16 @@ Hemen belirtelim ki, yürürlükteki mal ayrılığı rejiminde "değer artış 
 Boşanmada mal paylaşımı, evlilik içerisinde edinilmiş olan malların paylaşılması esasına dayanır. Bu nedenle evlilikten önce elde edilen mallar hiçbir surette mal paylaşımına dahil edilemez. Evlilik içerisinde elde edilen malların paylaşımında kural, malların yarı yarıya paylaşımı ise de bu kuralın paylaşım oranını değiştiren bazı uygulama esasları vardır. Boşanma sırasında mallar paylaşılırken anahatlarıyla şöyle bir prosedür işlemeye başlar:
 
 1. Boşanmada mal paylaşımı yapılırken öncelikle her eş kendi kişisel mallarını geri alır, yani bu mallar paylaşıma dahil edilmez. Kişisel mal sayılan bu mallar şunlardır: 
-  - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
-  - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
-  - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
-  - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
+   - Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri,
+   - Eşlerin üçüncü kişilerden olan manevi tazminat alacakları,
+   - Eşlerden birinin yalnız kişisel kullanımına hasredilebilecek eşyalar,
+   - Yukarıdaki kişisel mallar yerine geçen değerler (Satış, takas vs. yoluyla kişisel mallar yerine geçen para veya diğer değerler).
 2. Her eş kendi kişisel mallarını aldıktan sonra evlilik içerisinde elde edilen “edinilmiş mallar” yarı yarıya paylaşılır. Evlilik içerisinde elde edilen “edinilmiş mallar” kanunda şu şekilde tarif edilmiştir: 
-  - Çalışmasının karşılığı olan edimler,
-  - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
-  - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
-  - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
-  - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
+   - Çalışmasının karşılığı olan edimler,
+   - Yukarıda saydığımız kişisel malların gelirleri (malın kendisi değil, geliri hesaba katılır mesela kişisel malın kira geliri),
+   - SGK veya sosyal yardım kurum ve kuruluşlarının veya personele yardım amacıyla kurulan sandık ve benzerlerinin yaptığı ödemeler,
+   - Çalışma gücünün kaybı nedeniyle ödenen maddi tazminatlar (Örneğin çalışan eşin iş kazası geçirmesi nedeniyle elde ettiği maddi tazminat),
+   - Edinilmiş malların yerine geçen değerler (Örneğin, evlilik içinde alınan malın satılması halinde elde edilen parasal değer).
 3. Bir eşin kişisel mallarına ilişkin borçları evlilik içinde edinilmiş mallardan veya evlilik içinde edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, o eşin kişisel malı ile evlilik içinde edinilmiş malı arasında oluşan yarar veya zararı dengelemek için "denkleştirme" yapılmalıdır.
 4. Eşler, nelerin kişisel mal sayılacağını evlilik içerisinde sözleşme yaparak kararlaştırabilirler. Eşler, mal rejimi sözleşmesi yaparak bir eşin mesleğini icra ederken kazandığı malvarlığı değerlerini veya bir işletmeden faaliyetinden elde edilen malvarlığı değerleri “kişisel mal” sayılarak boşanma sırasında paylaşım dışında tutulabilir.
 5. Eşlerden biri herhangi bir malın kişisel mal olduğu iddiasında ise bu iddiasını ispat etmek mecburiyetindedir. Çünkü evlilik içerisinde elde edilen malların kural olarak kişisel mal değil, edinilmiş mal olduğu kabul edilir. Eşlerden biri evlilik içerisinde elde edilen malın kişisel mal olduğunu ispat edemezse, o mal edinilmiş mal olarak paylaşıma dahil edilir.
@@ -4387,8 +4365,7 @@ Kararda aksi belirtilmedikçe, velayetin kaldırılması mevcut ve doğacak büt
 
 Mahkeme, bir çocuk hile ilgili velayet hakkının kaldırılmasına karar verirken, velayetin kaldırılması gerekmeyen diğer çocuklar hakkında da velayetin kaldırılmasına yer olmadığına karar vermelidir, aksi takdirde diğer çocuklar açısından da velayet kaldırılmış olur:
 
-Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
-
+> Medeni Kanunun 348/son maddesi; kararda aksi belirtilmedikçe, velayetin kaldırılmasının mevcut ve doğacak bütün çocukları da kapsayacağını hükme bağlamıştır. Toplanan delillerden davalının ikinci evliliğinden 28.02.2003 doğumlu bir çocuğunun olduğu anlaşılmaktadır. Annenin bu çocuğa karşı ilgisizliği, yükümlülüklerini ağır bir şekilde savsakladığını gösterir herhangi bir delil de gösterilmemiştir. Mahkemece; hüküm fıkrasında velayetin kaldırılmasının yalnızca 4.7.1998 doğumlu Alperen’e ait olduğuna işaret edilmesi gerekirken yazılı şeklide karar verilmesi isabetsizdir. Velayet anneden kaldırıldığına göre küçük Alperen’e vasi tayin edilmesi için vesayet makamına (Sulh Mahkemesine) gerekli ihbarın düşünülmemesi de yerinde değildir. (MK. md. 404)
 
 ### Ana veya Babanın Yeniden Evlenmesi Halinde Velayetin Kaldırılması
 
@@ -5238,8 +5215,8 @@ Ancak, ilk iki şart gerçekleşmesine rağmen boşanma davasını açan davacı
 1. **Kusursuz eş**; diğer tarafın az da olsa kusurlu olduğunu ispatladığı takdirde, evlilik birliğinin temelinden sarsıldığı, yani şiddetli geçimsizlik olduğu kabul edilerek boşanma kararı verilir. Kusursuz eş hakkında açılan boşanma davası ise reddedilir.
 2. **Az kusurlu eş**; diğer tarafın daha fazla kusurlu olduğunu ispatlarsa şiddetli geçimsizlik nedeniyle boşanma kararı verilir.
 3. **Daha fazla kusurlu eş**; diğer eşin kendisinden az da olsa kusurlu olduğunu ispatlarsa ve diğer eş boşanmaya karşı çıkmazsa boşanma kararı verilir. Ancak, daha fazla kusurlu eşin açtığı boşanma davasının reddedilmesi, az kusurlu eş tarafından talep edildiğinde; yani az kusurlu eş boşanmak istemediğinde şu şartların da birarada gerçekleşmesi gerekir:
-  - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
-  - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
+   - Boşanmak istemeyen az kusurlu eşin karşı çıkmasının, hakkın kötüye kullanılması (MK m.2) niteliğinde olduğunun ispatlanması gerekir.
+   - Eş ve çocuklar açısından evliliğin sürdürülmesinin korunmaya değer olmadığının anlaşılması gerekir.
 4. **Eşit kusur** halinde tarafların boşanmasına karar verilir.
 5. **Tamamen kusurlu** eşin açtığı boşanma davası da reddedilir. Tamamen kusurlu eşin boşanma davasının reddedilmesinin nedeni, bir kimsenin kendi eylemine ve tamamen kendi kusuruna dayanarak bir hak elde etmesinin hukuka aykırı olmasıdır.
 
@@ -6660,38 +6637,37 @@ Mirastan yoksunluğun (mahrumiyetin) tespiti davası, mirasçılık belgesi iste
 
 **Mirastan yoksunluk (mahrumiyet)** sebepleri ve sonuçları, 4721 sayılı Türk Medeni Kanunu'un (TMK) 578. ve 579. maddelerinde şu şekilde düzenlenmiştir :
 
-**TMK m.578**
-
-**2. Mirastan yoksunluk**
-
-**a. Sebepleri**
-
-Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
-
-herhangi bir hak da edinemezler:
-
-1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
-
-2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
-
-yapamayacak duruma getirenler,
-
-3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
-
-aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
-
-4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
-
-tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
-
-Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
-
-**b. Altsoya etkisi**
-
-Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
-
-Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
-
+> **TMK m.578**
+>
+> **2. Mirastan yoksunluk**
+>
+> **a. Sebepleri**
+>
+> Madde 578- Aşağıdaki kimseler, mirasçı olamayacakları gibi; ölüme bağlı tasarrufla
+>
+> herhangi bir hak da edinemezler:
+>
+> 1\. Mirasbırakanı kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler,
+>
+> 2\. Mirasbırakanı kasten ve hukuka aykırı olarak sürekli şekilde ölüme bağlı tasarruf
+>
+> yapamayacak duruma getirenler,
+>
+> 3\. Mirasbırakanın ölüme bağlı bir tasarruf yapmasını veya böyle bir tasarruftan dönmesini
+>
+> aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler,
+>
+> 4\. Mirasbırakanın artık yeniden yapamayacağı bir durumda ve zamanda ölüme bağlı bir
+>
+> tasarrufu kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar.
+>
+> Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar.
+>
+> **b. Altsoya etkisi**
+>
+> Madde 579- Mirastan yoksunluk, yalnız yoksun olanı etkiler.
+>
+> Mirastan yoksun olanın altsoyu, mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur.
 
 ## Mirastan Yoksunluğun Tespiti Davasında Görevli Mahkeme
 
@@ -6962,29 +6938,27 @@ Mirastan ıskat (mirasçılıktan çıkarma), murisin tek taraflı ölüme bağl
 
 **1. Cezai ıskat**, yani mirasçılıktan çıkarmanın cezai sebeplere dayandığı haller Türk Medeni Kanununun (TMK) 510. maddesinde şu şekilde düzenlenmiştir:
 
-TMK m.510
-
-B. Mirasçılıktan çıkarma
-
-I. Sebepleri
-
-Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
-
-1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
-
-2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
-
+> TMK m.510
+>
+> B. Mirasçılıktan çıkarma
+>
+> I. Sebepleri
+>
+> Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:
+>
+> 1\. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,
+>
+> 2\. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.
 
 **2. Koruyucu ıskat**, mirasbırakanın hakkında borç ödemeden aciz belgesi bulunan alt soyun çocuklarını koruma amacıyla, alt soyun saklı payının yarısının mirasçının çocuklarına özgülenmesine yöneliktir. Mirasbırakanın altsoyu hakkında borç ödemeden aciz belgesi düzenlenmişse, belli koşullarla altsoy olan mirasçısını mirasçılıktan çıkarabilir. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma 4721 sayılı Türk Medeni Kanunu'nun (TMK) 513. maddesinde düzenlenmiştir:
 
-TMK m.513
-
-IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
-
-1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
-
-2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
-
+> TMK m.513
+>
+> IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+>
+> 1\. Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.
+>
+> 2\. Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.
 
 ## Mirasçılıktan Çıkarmanın Konusu Olan Saklı Paylar
 
@@ -10833,8 +10807,7 @@ Medeni Kanun’un aile konutu nedeniyle sağladığı korumadan eksiksiz yararla
 
 Tapu kütüğünde aile konutu şerhi konulmamış olması halinde; tapudaki devir işleminin tarafı olan iyiniyetli üçüncü kişinin hakkı korunur (MK md.1023). Yargısal kararlar, bu halde üçüncü iyiniyetli kişinin taşınmaz iktisabının korunacağı yönündedir (HGK - K. 2013/579; K. 2015/528 ). Üzerinde aile konutu şerhi olmayan taşınmaz devralan, aile konutu olduğunu bilmeyen ya da bilemeyecek durumda olan üçüncü kişinin tapuya güven ilkesinden yararlanması asıldır. Ancak, tapuda aile konut şerhi olmasa bile, bunu bilebilecek durumda olan veya bilen kişinin iyiniyetinin bulunduğunun kabul edilmesi mümkün değildir. Örneğin, bankalar kredi verirken yaptıkları araştırmalarda taşınmazın ne şekilde kullanıldığını raporlamak durumundadır. Taşınmazın mesken olarak kullanıldığı hallerde bankanın iyiniyet savunması dinlenmez. Diğer eşin açık rızası alınmadan ödenen kredi nedeniyle taşınmaza konulan ipotek kaldırılır.
 
-Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
-
+> Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
 
 
 ## Tapu İptal ve Tescil Davası Yargıtay Kararları
@@ -11414,7 +11387,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 ## Şufa (Önalım) Hakkı Davası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-11-06)*
 
 Şufa Hakkı (Önalım Hakkı) Nedir? Şufa Davası veya Önalım Davası, Şufa hakkını kullanma şartları ve Kullanma Süresi, Paydaşlar Arasında Şufa Hakkı, Noterle Bildirim Yükümlülüğü, Şufa Hakkı Bedelde Muvazaa İddiası Yargıtay Kararları
 
@@ -11423,7 +11396,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 **Şufa hakkı,** diğer bir deyişle önalım hakkı paylı mülkiyette herhangi bir paydaşın payını üçüncü kişilere satması halinde diğer paydaşlara söz konusu payı öncelikle satın alma hakkı veren bir haktır. Şufa hakkı, paylı mülkiyetin kurulmasıyla doğar ve herhangi bir payın üçüncü kişilere satışıyla kullanılabilir hale gelir.
 
-Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur.
+Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur. (**Önemli Not:** Taşınmazın rayiç bedeli üzerinde önalım hakkının kullanılabileceğine ilişkin MK m.734/2 hükmü Anayasa Mahkemesi'nin 2026/23 esas ve 2026/162 karar  sayılı kararıyla İPTAL edilmiştir. İptal kararı hükmün 06.11.2026 tarihinde resmi gazetede yayınlanmasından 9 ay sonra yürürlüğe girecektir.).
 
 Önalım hakkı kullanılınca paydaş payını yasal ön alım hakkını kullanan diğer paydaşa devretme yükümlülüğü altına girmektedir. Böylece önalım hakkı taşınmaz mülkiyetinin dolaylı sınırlama biçimlerinden birisidir. Bu hak kullanılmadığı sürece ortada bir kısıtlama olmayıp, önalım hakkının kullanılmasıyla birlikte ortaya çıkar. Yasal önalım hakkının kullanılması, ancak paydaş olmayan birisine yapılan satışta söz konusu olur. Önalım hakkı eskisi gibi irade bildirimi ile değil ancak alıcıya karşı dava açılarak kullanılabilir. Bu hakkın dava dışında kullanılması olanaklı değildir. Önalım davası yenilik doğuran bir dava, kararı da yenilik doğuran bir karardır (HGK-K.2021/646).
 
@@ -12686,8 +12659,7 @@ Genel olarak **tıbbi malpraktis**, diğer bir deyişle *doktorun tıbbi uygulam
 
 Tıbbi malpraktis (kötü hekim uygulaması) kavramı, Türk Tabipleri Birliği (TTB) Hekimlik Meslek Etiği Kuralları'nın 13. maddesinde genel olarak şu şekilde tanımlanmıştır:
 
-Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
-
+> Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
 
 ## Tıbbi Malpraktis (Doktor Hatası) Nedeniyle Tazminat Davası Şartları
 
@@ -14160,18 +14132,17 @@ HGK, 14.12.2011, E. 2011/ 14-707-K. 2011 / 769
 
 6098 sayılı Türk Borçlar Kanunu (TBK), "konut ve çatılı işyeri kiralarında sözleşmenin sona ermesi" başlığı altında 350. ve 351. maddelerinde konut ve işyeri ihtiyacı nedeniyle tahliye davası açılması şartlarını şu şekilde düzenlemiştir:
 
-**a. Gereksinim, yeniden inşa ve imar**
-
-**MADDE 350-** Kiraya veren, kira sözleşmesini;
-
-1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
-
-2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
-
-**b. Yeni malikin gereksinimi**
-
-**MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
-
+> **a. Gereksinim, yeniden inşa ve imar**
+>
+> **MADDE 350-** Kiraya veren, kira sözleşmesini;
+>
+> 1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
+>
+> 2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
+>
+> **b. Yeni malikin gereksinimi**
+>
+> **MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
 
 ## İşyeri İhtiyacı Nedeniyle Tahliye Davasında İhtiyacın İspatlanması
 
@@ -14684,8 +14655,7 @@ Kira sözleşmesinde, Kira bedeli aylık net bir rakamın ödenmesi şeklinde be
 
 Kira sözleşmelerinde, kira bedelinin belirlenmesi dışında kiracı aleyhine değişiklik yapılamaz. (BK 343) Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır. Sözleşmeye buna aykırı hüküm konulamaz. Taraflarca bu konuda bir anlaşma yapılmamışsa, kira bedeli, bir önceki kira yılının “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir. Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda, yeni kira yılında uygulanacak kira bedeli, hâkim tarafından “tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim” oranı, kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir (BK 344).
 
-Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
-
+> Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
 
 Döviz ile belirlenen kira bedelleri, 5 yıl geçmedikçe değişiklik yapılamaz. Beş yılın sonunda açılacak kira bedelinin tespiti davasında; hakim, döviz kurundaki -/+ hareketlenme, kiralananın durumu, emsal kira bedellerini gözönünde bulundurarak yeni kira bedelini belirleyecektir.
 
@@ -14707,33 +14677,25 @@ Kira bedelinin tespiti davası yenilenen kira sözleşmesinde yeni kira bedelini
 
 Mahkemece tespit edilen kira bedeli yeni kira sözleşmesinin başından itibaren uygulanır.
 
-01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
-
+> 01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
 
 ## Kira Sözleşmesinde Kiracı Aleyhine Düzenleme Yasağı (BK m.346)
 
 Kira Sözleşmesinde, kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilesi durumunda bu hüküm geçersizdir. Bu kanun maddesi lafzından da anlaşılacağı üzere emredici bir hükümdür. Kira sözleşmesi ticari bir işletme için yapılmadığı sürece, kira sözleşmesine konulan cezai şart, muacceliyet şartı ve yan giderler (aidat) dışında kiracıya ek mali yükümlülükler getiren hükümler geçersizdir.
 
-6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
+> 6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
 
+> TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
 
-TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
+> 5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
 
+> Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
 
-5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
+> 1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
 
+> 2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
 
-Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
-
-
-1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
-
-
-2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
-
-
-Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
-
+> Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
 
 ## Konut ve Çatılı İşyeri Kiralarında Kira Sözleşmesinin Sona Ermesi
 
@@ -14745,16 +14707,13 @@ Kanun Koyucu 6098 Sayılı Borçlar Kanunu ile kiraya verenin kira akdini sona e
 
 Belirli kira sözleşmesinin kiracı tarafından süresinden önce haklı sebep olmadan fesih edilmesi durumunda kiraya veren erken tahliyeden dolayı "kira kaybı alacağı" davası açabilir. Bu dava genel yetki kuralları gereğince davalının ikametgahı ya da taşınmazın bulunduğu yer sulh hukuk mahkemesinde açılır. Kiraya veren tarafından açılan bu kira kaybı alacağı davasında; uzman bilirkişiler tarafından kiralananın cinsi, özellikleri, o muhitte benzer nitelikteki taşınmaza duyulan ihtiyaç ile somut olaya özgü başlıca diğer özelliklere göre kira süresi belirlenir ve buna uygun olarak bir kira kaybı hesabı yapılır. Kiraya verenin de kiralananı yeniden kiraya verebilmek için kendinden beklenen özen ve çabayı göstermesi gerekir.
 
-Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
+> Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
 
-
-Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
-
+> Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
 
 Taraflar kira sözleşmesinde kiracıya, kira sözleşmesini önel vererek tek taraflı fesih etme hakkı tanımışlar ise, Yargıtay makul sürenin önel süresini geçemeyeceğini kabul etmektedir.
 
-Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
-
+> Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
 
 ### B-) Kira Sözleşmesinin Dava Yolu İle Sona Ermesi ( BK m.350 vd.)
 
@@ -15541,18 +15500,17 @@ Muvazaa, Türk Borçlar Kanununun 19. maddesinde düzenlenmiş olup bir sözleş
 
 **Genel muvazaa**, 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 19. maddesinde şu şekilde düzenlenmiştir:
 
-D. Sözleşmelerin yorumu, muvazaalı işlemler
-
-MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
-
-tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
-
-gerçek ve ortak iradeleri esas alınır.
-
-Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
-
-karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
-
+> D. Sözleşmelerin yorumu, muvazaalı işlemler
+>
+> MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
+>
+> tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
+>
+> gerçek ve ortak iradeleri esas alınır.
+>
+> Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
+>
+> karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
 
 (HGK-K.2012/618)
 
@@ -16116,6 +16074,40 @@ Bu durumda kredi sözleşmesinin imzalandığı sırada borçlunun fiil ehliyeti
 O halde Mahkemece; davanın 6098 sayılı Türk Borçlar Kanunu'nun 77-82 maddelerinde yer alan sebepsiz zenginleşme hükümleri esas alınmak suretiyle araştırma yapılarak oluşacak sonuca göre hüküm kurulması gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir (Yargıtay 3HD - E.2025/3339 - K.2025/4408).
 
 **İstanbul Av. Baran Doğan Hukuk Bürosu**
+
+
+---
+
+## Sözleşmenin Devri Nedir?
+
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir (son güncelleme: 2026-11-27)*
+
+Sözleşmenin devri, sözleşmeden kaynaklanan bütün hak ve borçları devralana geçiren, devreden, devralan ve sözleşmede kalanın taraf olduğu bir anlaşmadır.
+
+
+## Sözleşmenin Devri Nedir?
+
+(Y6HD-E:2026/1649, K: 2026/3263)
+
+818 sayılı Borçlar Kanunu'nda düzenlenmeyen sözleşmenin devri kurumuna yeni bir düzenleme olarak Türk Borçlar Kanununda (TBK) yer verilmiştir. Önceki Kanunda (BK) sözleşmenin devri düzenlenmemiş olsa da Türk öğreti ve uygulamasında, sözleşmenin devri açıkça kabul edilmiştir. Hattâ bazı kanunlarda, meselâ 2886 sayılı Devlet İhale Kanununun 66 ncı maddesi ile 4735 sayılı Kamu İhale Sözleşmeleri Kanununun 16 ncı maddesinde, sözleşmenin devri düzenlenmiştir.
+
+Sözleşmenin devri, sözleşmeyi devralan ile devreden ve sözleşmede kalan taraf arasında yapılan ve devredenin bu sözleşmeden doğan taraf olma sıfatı ile birlikte bütün hak ve borçlarını devralana geçiren bir anlaşmadır (TBK 205/1). Sözleşmeyi devralan ile devreden arasında yapılan ve sözleşmede kalan diğer tarafça önceden verilen izne dayanan veya sonradan onaylanan anlaşma da, sözleşmenin devri hükümlerine tabidir (TBK 205/2). Sözleşmenin devrinin geçerliliği, devredilen sözleşmenin şekline bağlıdır (TBK 205/3). Kanundan doğan halefiyet hâlleri ile diğer özel hükümler saklıdır (TBK 205/4).
+
+Sözleşmenin devrinde taraflardan biri aynı kalmakta, diğer taraf ise tümüyle sözleşmeden çıkmakta, sözleşmeden doğan hak ve borçlar da tümüyle devralana geçmekte, muaccel hale gelen ve ifa edilmemiş edimleri de kapsayan bütünsel bir değişim meydana gelmektedir. Bu değişim hem geçmişe hem de geleceğe etkili olan külli bir değişimdir. Diğer bir ifadeyle, sözleşmenin devri halinde devralan asıl sözleşmenin tarafı konumuna geçer ve sözleşmeden doğan hak ve yükümlülükler de devralana geçer.
+
+Bu düzenlemelerin sonucu olarak sözleşmeyi devralan davacı, sözleşmenin tarafı haline geldiği kadar, devraldığı sözleşme bakımından devredenin de halefi (ardılı) haline gelmektedir. Bu halefiyet sözleşmeden kaynaklanan bir halefiyettir.
+
+6101 sayılı Türk Borçlar Kanunu'nun (TBK) Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1 ila 6. maddelerinde Kanun'un kural olarak geriye yürümeyeceği belirtildikten sonra hangi hallerde TBK hükümlerinin uygulama alanı bulacağı 2 vd. maddelerinde açıklanmıştır. Kanunun geçmişe etkili olmama başlıklı 1. maddesi hükmüne göre; "Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanunu'nun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tabidir."
+
+Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; davalı-karşı davacı yüklenici H.T. ile dava dışı arsa sahibi T.Y. arasında 06.03.2002 tarihinde yapılmış olan kat karşılığı inşaat sözleşmesi, T.Y. ile davacı-karşı davalı Y.Y. arasında ise 22.01.2015 tarihli Temlik Sözleşmesi bulunmaktadır. Temlik Sözleşmesi 06.03.2002 tarihli sözleşmeyle ilgili olup bu sözleşmeye konu arsanın tapuda Y.Y'a satıldığı belirtildikten sonra 3. bendinde sözleşmeden doğan hak ve alacakların temlik edildiği, tüm hakları halef olarak müteahhitten isteyebileceği 4. Bendinde ise müteahhit tarafından bir hak ve alacak talep edildiğine temlik alanın yerine getireceği hükümlerine yer verilmiştir. 3. bentte hak ve alacakların temlikinden söz edilmiş iken 4. bentte borçlardan da temlik alanın sorumlu olacağı kararlaştırılmış olup hak ve borçları kapsar şekilde devir yapıldığından son sözleşmenin önceki sözleşmenin devri amacıyla yapıldığı açıkça anlaşılmaktadır.
+
+Devire konu sözleşme TBK'nın yürürlüğünden önce yapılmış olsa da sözleşmenin devri TBK döneminde yapıldığından geçerliliği ve sonuçları bakımından uyuşmazlığa TBK hükümleri uygulanmalıdır.
+
+Devir sözleşmesi asıl sözleşmenin şekline bağlı olarak noterde düzenleme şeklinde yapılması gerekirken adi yazılı yapılmış ise de sözleşmenin devri yanında tapu devri de yapıldığından şekil koşulu bakımından bir geçersizlikten söz edilemeyecektir
+
+Sözleşmenin devrinden söz edebilmek için devredilen sözleşmenin tarafları ile sözleşmeyi devralan tarafın katıldığı bir sözleşme olması gerekirken (TBK 205/1) yüklenici taraf olarak yer almadığından bu hükme göre sözleşmenin devrinin gerçekleştiğinden söz edilemez ise de sözleşmede kalan (yüklenici) tarafça, önceden verilen izne dayanan veya sonradan onaylanan anlaşmanın da sözleşmenin devri hükümlerine tabi olduğu (TBK 205/2) hükmüne göre bu sözleşmenin hüküm doğurması mümkün olabilecektir. Önceden verilen bir izin bulunduğu ileri sürülüp ispatlanmamış olsa da yüklenici devir sözleşmesine karşı çıkmadığı gibi hem 2002 tarihli hem de 2015 tarihli sözleşmeye dayanarak karşı dava açmak suretiyle tapu iptali talebinde bulunmuş olduğundan sözleşmenin devrine örtülü de olsa onay verdiğinin kabulü gerekir.
+
+Bu durumda geçerli bir sözleşmenin devri ilişkisi kurulduğu, devralan davacının asıl davayı açmakta aktif husumet ehliyeti bulunduğu kabul edilip işin esası incelenerek bir karar verilmesi gerekirken devir sözleşmesinin onaylandığı iddia ve ispat edilmediği için geçerli bir devir sözleşmesi bulunmadığı kabul edilmek suretiyle asıl davanın aktif husumet yokluğu nedeniyle reddine karar verilmiş olması doğru olmayıp bozmayı gerektirmiştir.
 
 
 ---
@@ -17099,8 +17091,7 @@ Taraflar arasında sözleşme ile başkaca kararlaştırılmamışsa saat ücret
 
 **1.** Fazla çalışma ücretinin hesaplanabilmesi için öncelikle işçinin 1 saatlik normal çalışma ücretinin bulunması gerekir. İşçinin 1 saatlik normal çalışma ücreti şu şekilde hesaplanır:
 
-1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
-
+> 1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
 
 **2.** İşçinin 1 saatlik normal çalışma ücreti bulunduktan sonra, 4857 sayılı İş Kanunu'nu md.41/2 uyarınca, normal çalışma süresi 45 saatin altında olan işyerlerinde normal çalışma ücretinin %25 fazlası; normal çalışma süresi 45 saat olan işyerlerinde normal çalışma ücretinin %50 fazlası, *fazla mesai ücreti* olarak belirlenir. Örneğin, 1 saatlik normal çalışma ücreti 8 TL olan ve normal çalışma süresi haftalık 45 saat çalışılan işyerlerinde 1 saatlik mesai ücreti 12 TL olacaktır.
 
@@ -17904,7 +17895,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temy
 
 ## Kıdem Tazminatı Almanın Şartları
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-11-23)*
 
 Kıdem Tazminatı, işçinin işyerinde çalıştığı süre boyunca kazandığı kıdemi karşılığında ödenen bir tazminat olup, işçinin son aldığı brüt ücret üzerinden hesaplanır. Fesih ve diğer haller dışında evlilik, askerlik ve emeklilik gibi haller de kıdem tazminatı alma hakkı doğurur.
 
@@ -17958,6 +17949,32 @@ Yukarıdaki örnekte kıdem tazminatına esas 26.005,5 TL'lik aylık brüt ücre
 ## İşçi Hangi Hallerde Kıdem Tazminatına Hak Kazanır?
 
 İşçi, iş sözleşmesini haklı nedenle feshetmişse her şekilde kıdem tazminatı almaya hak kazanacaktır. İşverenin iş sözleşmesini feshetmesi halinde, işçinin kıdem tazminatı alabilmesi için bu feshin haksız olması gerekir. İşveren haklı nedenlerle iş sözleşmesini feshetmişse veya işçinin yaptığı fesih haksız bir fesih ise işçi, kıdem tazminatına hak kazanamaz.
+
+Süresi belirli olsun veya olmasın işçi, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I. Sağlık sebepleri:**
+
+a) İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa.
+
+b) İşçinin sürekli olarak yakından ve doğrudan buluşup görüştüğü işveren yahut başka bir işçi bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa tutulursa.
+
+**II. Ahlak ve iyiniyet kurallarına uymayan haller ve benzerleri:**
+
+a) İşveren iş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri hakkında yanlış vasıflar veya şartlar göstermek yahut gerçeğe uygun olmayan bilgiler vermek veya sözler söylemek suretiyle işçiyi yanıltırsa.
+
+b) İşveren işçinin veya ailesi üyelerinden birinin şeref ve namusuna dokunacak şekilde sözler söyler, davranışlarda bulunursa veya işçiye cinsel tacizde bulunursa.
+
+c) İşveren işçiye veya ailesi üyelerinden birine karşı sataşmada bulunur veya gözdağı verirse, yahut işçiyi veya ailesi üyelerinden birini kanuna karşı davranışa özendirir, kışkırtır, sürükler, yahut işçiye ve ailesi üyelerinden birine karşı hapsi gerektiren bir suç işlerse yahut işçi hakkında şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa.
+
+d) İşçinin diğer bir işçi veya üçüncü kişiler tarafından işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa.
+
+e) İşveren tarafından işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse,
+
+f) Ücretin parça başına veya iş tutarı üzerinden ödenmesi kararlaştırılıp da işveren tarafından işçiye yapabileceği sayı ve tutardan az iş verildiği hallerde, aradaki ücret farkı zaman esasına göre ödenerek işçinin eksik aldığı ücret karşılanmazsa, yahut çalışma şartları uygulanmazsa.
+
+**III. Zorlayıcı sebepler:**
+
+İşçinin çalıştığı işyerinde bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler ortaya çıkarsa.
 
 ### 1. Sağlık Sebebiyle Fesih Halinde Kıdem Tazminatı Hakkı
 
@@ -18044,6 +18061,44 @@ Parça başı iş yapan işçiye daha az ücret ödeyerek işten ayrılmasını 
 Parça başı çalışılan işyerlerinde işveren, işçinin işi kendiliğinden bırakması için daha az iş veremez. İşçi, diğer işçilerden farklı muamele görüyorsa iş akdini feshederek kıdem tazminatına hak kazanır.
 
 ## İşçi Hangi Hallerde Kıdem Tazminatı Alamaz?
+
+Süresi belirli olsun veya olmasın işveren, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I- Sağlık sebepleri:**
+
+a) İşçinin kendi kastından veya derli toplu olmayan yaşayışından yahut içkiye düşkünlüğünden doğacak bir hastalığa yakalanması veya engelli hâle gelmesi durumunda, bu sebeple doğacak devamsızlığın ardı ardına üç iş günü veya bir ayda beş iş gününden fazla sürmesi.
+
+b) İşçinin tutulduğu hastalığın tedavi edilemeyecek nitelikte olduğu ve işyerinde çalışmasında sakınca bulunduğunun Sağlık Kurulunca saptanması durumunda.
+
+(a) alt bendinde sayılan sebepler dışında işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı; belirtilen hallerin işçinin işyerindeki çalışma süresine göre 17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar. Doğum ve gebelik hallerinde bu süre 74 üncü maddedeki sürenin bitiminde başlar. Ancak işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez.
+
+**II- Ahlak ve iyi niyet kurallarına uymayan haller ve benzerleri:**
+
+a) İş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri için gerekli vasıflar veya şartlar kendisinde bulunmadığı halde bunların kendisinde bulunduğunu ileri sürerek, yahut gerçeğe uygun olmayan bilgiler veya sözler söyleyerek işçinin işvereni yanıltması.
+
+b) İşçinin, işveren yahut bunların aile üyelerinden birinin şeref ve namusuna dokunacak sözler sarfetmesi veya davranışlarda bulunması, yahut işveren hakkında şeref ve haysiyet kırıcı asılsız ihbar ve isnadlarda bulunması.
+
+c) İşçinin işverenin başka bir işçisine cinsel tacizde bulunması.
+
+d) İşçinin işverene yahut onun ailesi üyelerinden birine yahut işverenin başka işçisine sataşması, işyerine sarhoş yahut uyuşturucu madde almış olarak gelmesi ya da işyerinde bu maddeleri kullanması.\[8\]
+
+e) İşçinin, işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak gibi doğruluk ve bağlılığa uymayan davranışlarda bulunması.
+
+f) İşçinin, işyerinde, yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemesi.
+
+g) İşçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç işgünü işine devam etmemesi.
+
+h) İşçinin yapmakla ödevli bulunduğu görevleri kendisine hatırlatıldığı halde yapmamakta ısrar etmesi.
+
+ı) İşçinin kendi isteği veya savsaması yüzünden işin güvenliğini tehlikeye düşürmesi, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin tutarıyla ödeyemeyecek derecede hasara ve kayba uğratması.
+
+**III- Zorlayıcı sebepler:**
+
+İşçiyi işyerinde bir haftadan fazla süre ile çalışmaktan alıkoyan zorlayıcı bir sebebin ortaya çıkması.
+
+**IV-** İşçinin gözaltına alınması veya tutuklanması halinde devamsızlığın 17 nci maddedeki bildirim süresini aşması.
+
+İşçi feshin yukarıdaki bentlerde öngörülen sebeplere uygun olmadığı iddiası ile 18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir.
 
 ### 1. İşçinin Sadakat Yükümlülüğü ve Rekabet Yasağı
 
@@ -18389,8 +18444,7 @@ Olayın meslek hastalığı olup olmadığı ve maluliyet oranına ilişkin SGK 
 
 SGK tarafından işçinin maruz kaldığı olay meslek hastalığı olarak kabul edilmediği takdirde, meslek hastalığının tespiti amacıyla dava açılabilir. Meslek hastalığının tespiti davasını yürütmeye iş mahkemesi görevlidir. Meslek hastalığının tespiti davasında hem işveren hem de SGK'ya birlikte dava açılmalıdır.
 
-506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
-
+> 506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
 
 ### Meslek Hastalığı Tazminat Davasında Zamanaşımı
 

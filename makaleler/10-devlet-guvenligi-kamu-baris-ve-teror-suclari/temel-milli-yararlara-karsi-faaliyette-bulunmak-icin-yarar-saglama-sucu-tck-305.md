@@ -24,20 +24,15 @@ Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçunun
 
 **Temel millî yararlara karşı faaliyette bulunmak için yarar sağlama suçu**, 5237 sayılı TCK'nın 305. maddesinde "Devletin Güvenliğine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
+> Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama
 
+> Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
 
-Madde 305 - (1) Temel millî yararlara karşı fiillerde bulunmak maksadıyla veya bu nedenle, yabancı kişi veya kuruluşlardan doğrudan doğruya veya dolaylı olarak kendisi veya başkası için maddi yarar sağlayan vatandaşa ya da Türkiye'de bulunan yabancıya, üç yıldan on yıla kadar hapis ve onbin güne kadar adlî para cezası verilir. Yarar sağlayan veya vaat eden kişi hakkında da aynı cezaya hükmolunur.
+> (2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
 
+> (3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
 
-(2) Fiilin savaş sırasında işlenmiş olması hâlinde, verilecek ceza yarı oranında artırılır.
-
-
-(3) Suç savaş hali dışında işlendiği takdirde, bu nedenle kovuşturma yapılması Adalet Bakanının iznine bağlıdır.
-
-
-(4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
-
+> (4) Temel milli yararlar deyiminden; bağımsızlık, toprak bütünlüğü, milli güvenlik ve Cumhuriyetin Anayasada belirtilen temel nitelikleri anlaşılır.
 
 ## Temel Millî Yararlara Karşı Faaliyette Bulunmak İçin Yarar Sağlama Suçunun Unsurları
 

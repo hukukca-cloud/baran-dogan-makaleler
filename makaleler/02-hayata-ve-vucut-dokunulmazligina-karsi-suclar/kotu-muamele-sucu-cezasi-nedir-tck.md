@@ -26,14 +26,11 @@ Kötü Muamele Suçu Nedir? Kötü Muamele Suçu Cezası, Şartları ve Unsurlar
 
 *Kötü muamele suçu*, TCK m. 232’de “Aile Düzenine Karşı Suçlar” bölümünde düzenlenmiştir. Bu nedenle, TCK m.232’de düzenlenen kötü muamele suçu ile Avrupa İnsan Hakları Sözleşmesi’nin 3. maddesinde yer alan kötü muamele kavramlarının kısmi bir benzerliği vardır. AİHS m.3’te yer alan kötü muamele kavramı, kamu görevlisi tarafından görevinden dolayı işlenen fiilleri tarif etmek üzere kullanılmaktadır.
 
-Kötü muamele
+> Kötü muamele
 
+> Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
-
+> (2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
 
 ## Kötü Muamele Suçunun Unsurları ve Şartları
 

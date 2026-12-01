@@ -24,14 +24,11 @@ Suç için anlaşma suçunun cezası nedir? TCK 316. madde metni, zamanaşımı 
 
 **Suç için anlaşma suçu**, 5237 sayılı TCK'nın 316. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İçin Anlaşma
+> Suç İçin Anlaşma
 
+> Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
 
-Madde 316 - (1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçlardan herhangi birini elverişli vasıtalarla işlemek üzere iki veya daha fazla kişi, maddi olgularla belirlenen bir biçimde anlaşırlarsa, suçların ağırlık derecesine göre üç yıldan oniki yıla kadar hapis cezası verilir.
-
-
-(2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
-
+> (2) Amaçlanan suç işlenmeden veya anlaşma dolayısıyla soruşturmaya başlanmadan önce bu ittifaktan çekilenlere ceza verilmez.
 
 ## Suç İçin Anlaşma Suçunun Unsurları
 

@@ -24,23 +24,17 @@ Nefret ve ayırımcılık suçunun cezası nedir? Dil, ırk, milliyet, renk, cin
 
 **Nefret ve ayırımcılık suçu**, 5237 sayılı TCK'nın 122. maddesinde "Hürriyete Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Nefret ve Ayırımcılık
+> Nefret ve Ayırımcılık
 
+> Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
 
-Madde 122 - (1) Dil, ırk, milliyet, renk, cinsiyet, engellilik, siyasi düşünce, felsefi inanç, din veya mezhep farklılığından kaynaklanan nefret nedeniyle;
+> a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
 
+> b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
 
-a) Bir kişiye kamuya arz edilmiş olan bir taşınır veya taşınmaz malın satılmasını, devrini veya kiraya verilmesini,
+> c) Bir kişinin işe alınmasını,
 
-
-b) Bir kişinin kamuya arz edilmiş belli bir hizmetten yararlanmasını,
-
-
-c) Bir kişinin işe alınmasını,
-
-
-d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> d) Bir kişinin olağan bir ekonomik etkinlikte bulunmasını, engelleyen kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Nefret ve Ayırımcılık Suçunun Unsurları
 

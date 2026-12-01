@@ -24,11 +24,9 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **İnşaat veya yıkımla ilgili emniyet kurallarına uymama suçu**, 5237 sayılı TCK'nın 176. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnşaat veya yıkımla ilgili emniyet kurallarına uymama
+> İnşaat veya yıkımla ilgili emniyet kurallarına uymama
 
-
-Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İnşaat veya Yıkımla İlgili Emniyet Kurallarına Uymama Suçunun Unsurları
 

@@ -24,14 +24,11 @@ Gizli kalması gereken bilgileri açıklama suçunun cezası nedir? TCK 330. mad
 
 **Gizli kalması gereken bilgileri açıklama suçu**, 5237 sayılı TCK'nın 330. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Gizli Kalması Gereken Bilgileri Açıklama
+> Gizli Kalması Gereken Bilgileri Açıklama
 
+> Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
 
-Madde 330 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından niteliği itibarıyla gizli kalması gereken bilgileri siyasal veya askerî casusluk maksadıyla açıklayan kimseye müebbet hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, faile ağırlaştırılmış müebbet hapis cezası verilir.
 
 ## Gizli Kalması Gereken Bilgileri Açıklama Suçunun Unsurları
 

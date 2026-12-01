@@ -26,8 +26,7 @@ Temyiz dilekçesi, kararı veren mahkemeye verilerek başvuru yapılabilir. Kara
 
 Aşağıda yer alan temyiz dilekçesi mağdurların sanık aleyhine yaptıkları bir temyiz başvurusuna ilişkindir.
 
-YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
-
+> YARGITAY CEZA DAİRESİ'NE GÖNDERİLMEK ÜZERE BÖLGE ADLİYE MAHKEMESİ CEZA DAİRESİ'NE
 
 **DOSYA NO		:**
 

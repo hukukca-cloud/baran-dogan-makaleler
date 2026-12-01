@@ -18,14 +18,11 @@ Atom enerjisi ile patlamaya sebebiyet verme suçunun cezası nedir? Atom enerjis
 
 **Atom enerjisi ile patlamaya sebebiyet verme suçu**, 5237 sayılı TCK'nın 173. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
+> Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçu
 
+> Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
 
-Madde 173 - (1) Atom enerjisini serbest bırakarak bir patlamaya ve bu suretle bir başkasının hayatı, sağlığı veya malvarlığı hakkında önemli ölçüde tehlikeye sebebiyet veren kişi, beş yıldan az olmamak üzere hapis cezası ile cezalandırılır.
-
-
-(2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada tanımlanan fiilin taksirle işlenmesi halinde, iki yıldan beş yıla kadar hapis cezasına hükmolunur.
 
 ## Atom Enerjisi ile Patlamaya Sebebiyet Verme Suçunun Unsurları
 
@@ -167,11 +164,9 @@ TCK 195'te yer alan bulaşıcı hastalıklara ilişkin tedbirlere aykırı davra
 
 **Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma suçu**, 5237 sayılı TCK'nın 195. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
+> Bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma
 
-
-Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 195 - (1) Bulaşıcı hastalıklardan birine yakalanmış veya bu hastalıklardan ölmüş kimsenin bulunduğu yerin karantina altına alınmasına dair yetkili makamlarca alınan tedbirlere uymayan kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Bulaşıcı Hastalıklara İlişkin Tedbirlere Aykırı Davranma Suçunun Unsurları
 
@@ -394,8 +389,7 @@ Maddede somut tehlike objektif cezalandırma şartı olarak kabul edilmiştir. Y
 
 Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halinde genel güvenliği kasten tehlikeye sokma suçu oluşmaz:
 
-5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
-
+> 5237 Sayılı TCK'nın 170. maddesinin 1. fıkrasının (c) bendinde düzenlenen silahla ateş etmek suretiyle genel güvenliği kasten tehlikeye sokma suçunun oluşabilmesi için eylemin, kişilerde korku, kaygı ve panik yaratabilecek tarzda gerçekleşmesi yeterli olmayıp, eylemde kullanılan silahın da aynı Kanunun 6. maddesinin 1. fıkrasının (f) bendinde tanımlanan ateşli silahlardan olması, diğer bir anlatımla fonksiyonu itibarıyla ateş etmeye elverişli gerçek bir silah olması gerektiği, kuru sıkı tabir edilen gaz tabancaları, özellikleri gereği bu suç açısından silah sayılamayacaklarından bu nitelikteki tabancayla ateş edilmesinin 5326 Sayılı Kabahatler Yasasının 36. maddesinin 1. fıkrası kapsamında değerlendirilmesi gerektiği sonucuna ulaşılmıştır.(CGK-K.2011/182).
 
 **Soyut tehlike suçu niteliğinde genel güvenliği kasten tehlikeye düşürme (TCK m.170/2):** Soyut tehlike suçları, fiiilin cezalandırılabilmesi için somut bir tehlikenin varlığının aranmadığı, kanundaki hareketin yapılmasının yeterli görüldüğü suçlardır. Bu fıkradaki suçun cezalandırılabilmesi için, kişilerin hayatı, sağlığı veya malvarlığı bakımından tehlike yaratması şart değildir. TCK m.170/2'ye göre soyut tehlike yaratarak genel güvenliği kasten tehlikeye düşürme suçu şu şekilde oluşur:
 
@@ -409,10 +403,9 @@ Ayrıca vurgulayalım ki, kuru sıkı tabanca ile havaya ateş açılması halin
 
 **Molotof Kokteyli Atma (Patlayıcı Madde Kullanma):** Molotof kokteyli, benzin, fitil ve şişe kullanılarak herkes tarafından yapılabilecek patlayıcı bir maddedir. Herhangi bir yere molotof kokteyli atılması halinde, yangın meydana geldği takdirde, fail TCK m.170/1-c maddesi, yangın meydana gelmediği takdirde TCK m.170/2 gereği tehlike hali nedeniyle cezalandırılmalıdır.
 
-...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
-
-26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
-
+> ...Bankası A.Ş. Şubesine 26.09.2000 tarihinde molotof kokteyli atılması ile ilgili "olay yeri inceleme ve tespit raporu" incelendiğinde; TCK'nın 170/1. maddesi kapsamında mütalaa edilebilinecek bir yangın bulunmadığının anlaşıldığı ve bu sebeple suçun teşebbüs aşamasında kaldığının kabulü gerektiği halde tamamlanmış suç gibi tatbike esas alınması,
+>
+> 26.09.2000 tarihli olayda yakma fiilinin yangın boyutuna ulaşmaması ve oluşan neticenin kişilerin sağlığı veya mal varlığı bakımından zarar tehlikesi doğurmaya el verişli hale gelmemiş olması karşısında, eylemin TCK'nın 170/2. maddesinde yer alan salt tehlike suçunu oluşturacağı gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması bozma nedenidir (Y16CD-K.2017/4575).
 
 ### Genel Güvenliği Tehlikeye Sokma ile Diğer Suçlar Arasında İçtima
 
@@ -422,8 +415,7 @@ Genel güvenliği tehlikeye düşürme suçu ile başka suçlar arasındaki bağ
 
 - Maçtan çıktıktan sonra silahla havaya ateş etme halinde genel güvenliği kasten tehlikeye sokma suçu (TCK m.170/1); "çık ulan öldüreceğim seni" diyerek bir kimsenin evinin önünde havaya ateş etme halinde ise, genel güvenliği kasten tehlikeye sokma suçuyla birlikte aynı zamanda silahla tehdit suçu oluşur. Tek fiil ile birden fazla suç meydana geldiğinden ve silahla tehdit suçunun cezası daha ağır olduğu için, fail, sadece silahla tehdit suçu nedeniyle cezalandırılır.
 
-Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
-
+> Kavga olayında yarım saat sonra sanığa ait araçtan mağdura ait işyeri önünde havaya ateş edildiğinin iddia ve kabul edilmesi karşısında eylemin silahla tehdit suçunu oluşturduğunun tartışılmaması (Y8CD-K.2018/8522).
 
 - Bir kimseyi silahla yaralamak istemesine rağmen, yaralama fiili teşebbüs aşamasında kalsa bile fail, kasten yaralamaya teşebbüs suçu nedeniyle cezalandırılır. Çünkü, genel güvenliği kasten tehlikeye düşürme tehlike suçunun cezası, kasten yaralamaya teşebbüs suçundan daha azdır.
 - Eşine kızıp evi yakan kişi, TCK m.170/1'deki genel güvenliği kasten tehlikeye sokma suçu nedeniyle değil, daha fazla cezayı gerektirem kasten mala zarar verme suçu nedeniyle (TCK m.152/2-a) cezalandırılmalıdır.
@@ -706,11 +698,9 @@ Gürültüye neden olma suçunun cezası nedir? Gürültü kirliliği veya gür�
 
 **Gürültüye neden olma suçu**, 5237 sayılı TCK'nın 183. maddesinde "Çevreye Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Gürültüye Neden Olma Suçu
+> Gürültüye Neden Olma Suçu
 
-
-Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 183 - (1) İlgili kanunlarla belirlenen yükümlülüklere aykırı olarak, başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi, iki aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Gürültüye Neden Olma Suçunun Unsurları
 
@@ -845,11 +835,9 @@ Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçunun cezası
 
 **Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçu**, 5237 sayılı TCK'nın 177. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
+> Hayvanın tehlike yaratabilecek şekilde serbest bırakılması
 
-
-Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 177 - 1) Gözetimi altında bulunan hayvanı başkalarının hayatı veya sağlığı bakımından tehlikeli olabilecek şekilde serbest bırakan veya bunların kontrol altına alınmasında ihmal gösteren kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Hayvanın Tehlike Yaratabilecek Şekilde Serbest Bırakılması Suçunun Unsurları
 
@@ -950,20 +938,19 @@ Sanığa ait bulunan ineğin aniden yola çıkması üzerine maddi hasarlı traf
 
 İmar kirliliği suçunu düzenleyen TCK'nın 184. maddesi şu şekildedir:
 
-TCK m.184
-
-(1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
-
-(3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-(4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
-
-(5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
-
-(6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
-
+> TCK m.184
+>
+> (1) Yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan veya yaptıran kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Yapı ruhsatiyesi olmadan başlatılan inşaatlar dolayısıyla kurulan şantiyelere elektrik, su veya telefon bağlantısı yapılmasına müsaade eden kişi, yukarıdaki fıkra hükmüne göre cezalandırılır.
+>
+> (3) Yapı kullanma izni alınmamış binalarda herhangi bir sınai faaliyetin icrasına müsaade eden kişi iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
+>
+> (4) Üçüncü fıkra hariç, bu madde hükümleri ancak belediye sınırları içinde veya özel imar rejimine tabi yerlerde uygulanır.
+>
+> (5) Kişinin, ruhsatsız ya da ruhsata aykırı olarak yaptığı veya yaptırdığı binayı imar planına ve ruhsatına uygun hale getirmesi halinde, bir ve ikinci fıkra hükümleri gereğince kamu davası açılmaz, açılmış olan kamu davası düşer, mahkum olunan ceza bütün sonuçlarıyla ortadan kalkar.
+>
+> (6) İkinci ve üçüncü fıkra hükümleri, 12 Ekim 2004 tarihinden önce yapılmış yapılarla ilgili olarak uygulanmaz.
 
 ## İmar Kirliliği Suçunun Unsurları Nelerdir?
 
@@ -1254,11 +1241,9 @@ Sanığın adına kayıtlı binanın önüne ruhsat almaksızın profil ayaklar 
 
 **İnşaat veya yıkımla ilgili emniyet kurallarına uymama suçu**, 5237 sayılı TCK'nın 176. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İnşaat veya yıkımla ilgili emniyet kurallarına uymama
+> İnşaat veya yıkımla ilgili emniyet kurallarına uymama
 
-
-Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 176 - (1) İnşaat veya yıkım faaliyeti sırasında, insan hayatı veya beden bütünlüğü açısından gerekli olan tedbirleri almayan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İnşaat veya Yıkımla İlgili Emniyet Kurallarına Uymama Suçunun Unsurları
 
@@ -1349,11 +1334,9 @@ Sanığın kendisine ait inşaatta bulunan mağdurun düşerek yaralanmasıyla s
 
 **İşaret ve engel koymama suçu**, 5237 sayılı TCK'nın 178. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-İşaret ve engel koymama suçu
+> İşaret ve engel koymama suçu
 
-
-Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 178 - (1) Herkesin gelip geçtiği yerlerde yapılmakta olan işlerden veya bırakılan eşyadan doğan tehlikeyi önlemek için gerekli işaret veya engelleri koymayan, konulmuş olan işaret veya engelleri kaldıran ya da bunların yerini değiştiren kişi, iki aydan altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## İşaret ve Engel Koymama Suçunun Unsurları
 
@@ -1809,20 +1792,15 @@ Radyasyon yayma suçunun cezası nedir? Radyasyon yayma suçunun unsurları nele
 
 **Radyasyon yayma suçu**, 5237 sayılı TCK'nın 172. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Radyasyon yayma suçu
+> Radyasyon yayma suçu
 
+> Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 172 - (1) Bir başkasını, sağlığını bozmak amacıyla ve bu amacı gerçekleştirmeye elverişli olacak surette, radyasyona tabi tutan kişi, üç yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
 
+> (3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
 
-(2) Birinci fıkradaki fiilin belirsiz sayıda kişilere karşı işlenmiş olması halinde, beş yıldan az olmamak üzere hapis cezasına hükmolunur.
-
-
-(3) Bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olacak biçimde radyasyon yayan veya atom çekirdeklerinin parçalanması sürecine etkide bulunan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.
-
-
-(4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
-
+> (4) Radyasyon yayılmasına veya atom çekirdeklerinin parçalanması sürecine, bir laboratuvar veya tesisin işletilmesi sırasında gerekli dikkat ve özen yükümlülüğüne aykırı olarak neden olan kişi, fiilin bir başkasının hayatı, sağlığı veya malvarlığına önemli ölçüde zarar vermeye elverişli olması halinde, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.
 
 ## Radyasyon Yayma Suçunun Unsurları
 
@@ -2944,11 +2922,9 @@ TCK 194'te yer alan sağlık için tehlikeli madde temini suçunun cezası nedir
 
 **Sağlık için tehlikeli madde temini suçu**, 5237 sayılı TCK'nın 194. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Sağlık için tehlikeli madde temini suçu
+> Sağlık için tehlikeli madde temini suçu
 
-
-Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
-
+> Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
 
 ## Sağlık İçin Tehlikeli Madde Temini Suçunun Unsurları
 
@@ -3027,30 +3003,27 @@ Ulaşımının güven içinde akışını sağlamak için konulmuş her türlü 
 
 Trafik güvenliğini **kasten** tehlikeye düşürme suçu TCK m.179'da düzenlenmiştir:
 
-**TCK m.179**
-
-(1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
-
-(2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
-
+> **TCK m.179**
+>
+> (1) Kara, deniz, hava veya demiryolu ulaşımının güven içinde akışını sağlamak için konulmuş her türlü işareti değiştirerek, kullanılamaz hale getirerek, konuldukları yerden kaldırarak, yanlış işaretler vererek, geçiş, varış, kalkış veya iniş yolları üzerine bir şey koyarak ya da teknik işletim sistemine müdahale ederek, başkalarının hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye neden olan kişiye bir yıldan altı yıla kadar hapis cezası verilir.
+>
+> (2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, dört aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (3) **Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.**
 
 Karayolları Trafik Kanunu'na (KTK) göre, 1 promilin üzerinde alkollü araç sevk ve idare eden sürücüler, TCK md.179’da belirlenen **kasten** trafik güvenliğini tehlikeye düşürme suçunu işlemiş olur (Karayolları Trafik Kanunu md.48/6).
 
-**Karayolları Trafik Kanunu m.48/6-7**
-
-Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
-
-Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
-
+> **Karayolları Trafik Kanunu m.48/6-7**
+>
+> Yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır (m.48/6)
+>
+> Hususi otomobil sürücüleri bakımından 0.50 promilin, diğer araç sürücüleri bakımından 0.20 promilin üzerinde alkollü olan sürücülerin trafik kazasına sebebiyet vermesi hâlinde, ayrıca Türk Ceza Kanununun ilgili hükümleri uygulanır.(m.48/7)
 
 Trafik güvenliğini **taksirle** tehlikeye sokma suçu; dikkat ve özen yükümlülüğüne aykırı bir davranışla işlenebilen bir suçtur:
 
-Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
-
-(1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
-
+> Trafik Güvenliğini Taksirle Tehlikeye Sokma Suçu
+>
+> (1) Deniz, hava veya demiryolu ulaşımında, kişilerin hayatı, sağlığı veya malvarlığı bakımından bir tehlikeye taksirle neden olan kimseye üç aydan üç yıla kadar hapis cezası verilir.
 
 ## Trafik Güvenliğini Tehlikeye Düşürme Suçunun Unsurları
 
@@ -3240,11 +3213,9 @@ TCK 196'da yer alan usulsüz ölü gömülmesi suçunun cezası nedir? Habersiz,
 
 **Usulsüz Ölü Gömülmesi Suçu**, 5237 sayılı TCK'nın 196. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Usulsüz Ölü Gömülmesi
+> Usulsüz Ölü Gömülmesi
 
-
-Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
-
+> Madde 196 - (1) Ölü gömülmesine ayrılan yerlerden başka yerlere ölü gömen veya gömdüren kişi, altı aya kadar hapis cezası ile cezalandırılır.
 
 ## Usulsüz Ölü Gömülmesi Suçunun Unsurları
 
@@ -3296,14 +3267,11 @@ Yiyeceklere, içeceklere ve sulara zehirli madde katma veya bozma suçunun cezas
 
 **Yiyecek, içecek ve suları bozma veya zehirli madde katma suçu**, 5237 sayılı TCK'nın 185. maddesinde "Kamunun Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde katma suçu
+> Zehirli madde katma suçu
 
+> Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
 
-Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
 ## Yiyecek, İçecek ve Suları Bozma veya Zehirli Madde Katma Suçunun Unsurları
 
@@ -3384,11 +3352,9 @@ Sanıklara atılı zehirli madde katma suçunun niteliği itibariyle suçtan do�
 
 **Zehirli madde imal ve ticareti suçu**, 5237 sayılı TCK'nın 193. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde imal ve ticareti suçu
+> Zehirli madde imal ve ticareti suçu
 
-
-Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> Madde 193 - (1) İçeriğinde zehir bulunan ve üretilmesi, bulundurulması veya satılması izne bağlı olan maddeyi izinsiz olarak üreten, bulunduran, satan veya nakleden kişi, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Zehirli Madde İmal ve Ticareti Suçunun Unsurları
 

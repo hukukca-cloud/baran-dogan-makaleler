@@ -1,6 +1,6 @@
 # Av. Baran Doğan — Paket 8: Eşya ve Gayrimenkul Hukuku + Borçlar ve Tazminat Hukuku + İş ve Sosyal Güvenlik Hukuku + Ticaret ve Şirketler Hukuku
 
-Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 71 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
+Bu derleme, Av. Baran Doğan'ın https://barandogan.av.tr adresinde yayımlanan 72 yazısını içermektedir. Yazarın izniyle, atıflı ve ticari olmayan amaçla oluşturulmuştur; tüm hakları yazara aittir. Her yazının başında orijinal kaynak bağlantısı yer almaktadır. Metinler yayım veya son güncelleme tarihindeki mevzuata dayanmaktadır; güncel mevzuat ve içtihatla teyit edilmeden kullanılmamalıdır.
 
 Yapay zekâ ile kullanırken: yanıtların yalnızca bu metinlere dayanmasını ve her tespitin yanında ilgili yazının kaynak bağlantısının belirtilmesini isteyiniz.
 
@@ -2498,8 +2498,7 @@ Medeni Kanun’un aile konutu nedeniyle sağladığı korumadan eksiksiz yararla
 
 Tapu kütüğünde aile konutu şerhi konulmamış olması halinde; tapudaki devir işleminin tarafı olan iyiniyetli üçüncü kişinin hakkı korunur (MK md.1023). Yargısal kararlar, bu halde üçüncü iyiniyetli kişinin taşınmaz iktisabının korunacağı yönündedir (HGK - K. 2013/579; K. 2015/528 ). Üzerinde aile konutu şerhi olmayan taşınmaz devralan, aile konutu olduğunu bilmeyen ya da bilemeyecek durumda olan üçüncü kişinin tapuya güven ilkesinden yararlanması asıldır. Ancak, tapuda aile konut şerhi olmasa bile, bunu bilebilecek durumda olan veya bilen kişinin iyiniyetinin bulunduğunun kabul edilmesi mümkün değildir. Örneğin, bankalar kredi verirken yaptıkları araştırmalarda taşınmazın ne şekilde kullanıldığını raporlamak durumundadır. Taşınmazın mesken olarak kullanıldığı hallerde bankanın iyiniyet savunması dinlenmez. Diğer eşin açık rızası alınmadan ödenen kredi nedeniyle taşınmaza konulan ipotek kaldırılır.
 
-Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
-
+> Mahkemece, davanın aile konutundan kaynaklanan tapu iptali ve tescil davası ( TMK m. 194) olduğu, davacı eşin açık rızası alınmadan yapılan satış işleminin geçersiz olduğu gerekçesiyle tapu iptali ve tescil davasının kabulüyle taşınmazın davalı eş Yüksel adına tapuya kayıt ve tesciline karar verilmiş, verilen bu karar davalı eş tarafından temyiz edilmiştir. Aile konutunun, hak sahibi eş tarafından devri ve konut üzerindeki hakların sınırlandırılması, diğer eşin açık rızasına bağlıdır. (TMK madde 194). Bu rıza alınmadan konutla ilgili yapılan tasarruf işlemi geçersizdir. Bu geçersizliği, rızası gereken eş, konutun bu vasfını devam ettirmesi koşuluyla ileri sürebilir. Evlilik, boşanmayla sona ermekle, Türk Medeni Kanununun 194. maddesinin "aile konutuna" sağladığı koruma da sona erer ve diğer eşin rıza alınmadan yapılan tasarruf işlemi yapıldığı andan itibaren geçerlilik kazanır. Dava konusu taşınmazın maliki olan davalı eş Yüksel ile davacının, karardan önce 03.06.2015 tarihinde kesinleşen karar ile boşanmış oldukları anlaşılmaktadır. Evlilik, karar tarihinden önce boşanma ile sona erdiğine göre, davaya konu taşınmaz aile konutu olmaktan artık çıkmıştır. Bu husus gözetilerek konusuz kalan dava hakkında "karar verilmesine yer olmadığına" şeklinde karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru görülmemiştir (Y2HD-K.2018/2407)
 
 
 ## Tapu İptal ve Tescil Davası Yargıtay Kararları
@@ -3079,7 +3078,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 ## Şufa (Önalım) Hakkı Davası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/gayrimenkul-hukuku/sufa-hakki-onalim-davasi (son güncelleme: 2026-11-06)*
 
 Şufa Hakkı (Önalım Hakkı) Nedir? Şufa Davası veya Önalım Davası, Şufa hakkını kullanma şartları ve Kullanma Süresi, Paydaşlar Arasında Şufa Hakkı, Noterle Bildirim Yükümlülüğü, Şufa Hakkı Bedelde Muvazaa İddiası Yargıtay Kararları
 
@@ -3088,7 +3087,7 @@ Yukarıda da değinildiği gibi irtifak hakkının kapsamını ve tarafların y�
 
 **Şufa hakkı,** diğer bir deyişle önalım hakkı paylı mülkiyette herhangi bir paydaşın payını üçüncü kişilere satması halinde diğer paydaşlara söz konusu payı öncelikle satın alma hakkı veren bir haktır. Şufa hakkı, paylı mülkiyetin kurulmasıyla doğar ve herhangi bir payın üçüncü kişilere satışıyla kullanılabilir hale gelir.
 
-Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur.
+Şufa hakkının (önalım hakkı) kullanılması ile şufa hakkını kullanan paydaş ile payın satıldığı alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkına dayanılarak tapunun iptali ve önalım hakkı sahibi adına tesciline karar verilebilmesi için,  taşınmazın bilirkişi aracılığıyla belirlenen  **rayiç bedeli** ile alıcıya düşen tapu giderlerinin verilen kesin süre içinde önalım hakkı sahibi tarafından mahkeme veznesine nakden yatırılması/depo edilmesi zorunludur. (**Önemli Not:** Taşınmazın rayiç bedeli üzerinde önalım hakkının kullanılabileceğine ilişkin MK m.734/2 hükmü Anayasa Mahkemesi'nin 2026/23 esas ve 2026/162 karar  sayılı kararıyla İPTAL edilmiştir. İptal kararı hükmün 06.11.2026 tarihinde resmi gazetede yayınlanmasından 9 ay sonra yürürlüğe girecektir.).
 
 Önalım hakkı kullanılınca paydaş payını yasal ön alım hakkını kullanan diğer paydaşa devretme yükümlülüğü altına girmektedir. Böylece önalım hakkı taşınmaz mülkiyetinin dolaylı sınırlama biçimlerinden birisidir. Bu hak kullanılmadığı sürece ortada bir kısıtlama olmayıp, önalım hakkının kullanılmasıyla birlikte ortaya çıkar. Yasal önalım hakkının kullanılması, ancak paydaş olmayan birisine yapılan satışta söz konusu olur. Önalım hakkı eskisi gibi irade bildirimi ile değil ancak alıcıya karşı dava açılarak kullanılabilir. Bu hakkın dava dışında kullanılması olanaklı değildir. Önalım davası yenilik doğuran bir dava, kararı da yenilik doğuran bir karardır (HGK-K.2021/646).
 
@@ -4351,8 +4350,7 @@ Genel olarak **tıbbi malpraktis**, diğer bir deyişle *doktorun tıbbi uygulam
 
 Tıbbi malpraktis (kötü hekim uygulaması) kavramı, Türk Tabipleri Birliği (TTB) Hekimlik Meslek Etiği Kuralları'nın 13. maddesinde genel olarak şu şekilde tanımlanmıştır:
 
-Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
-
+> Bilgisizlik, deneyimsizlik ya da ilgisizlik nedeniyle bir hastanın zarar görmesi "hekimliğin kötü uygulaması" anlamına gelir.
 
 ## Tıbbi Malpraktis (Doktor Hatası) Nedeniyle Tazminat Davası Şartları
 
@@ -5825,18 +5823,17 @@ HGK, 14.12.2011, E. 2011/ 14-707-K. 2011 / 769
 
 6098 sayılı Türk Borçlar Kanunu (TBK), "konut ve çatılı işyeri kiralarında sözleşmenin sona ermesi" başlığı altında 350. ve 351. maddelerinde konut ve işyeri ihtiyacı nedeniyle tahliye davası açılması şartlarını şu şekilde düzenlemiştir:
 
-**a. Gereksinim, yeniden inşa ve imar**
-
-**MADDE 350-** Kiraya veren, kira sözleşmesini;
-
-1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
-
-2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
-
-**b. Yeni malikin gereksinimi**
-
-**MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
-
+> **a. Gereksinim, yeniden inşa ve imar**
+>
+> **MADDE 350-** Kiraya veren, kira sözleşmesini;
+>
+> 1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
+>
+> 2\. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.
+>
+> **b. Yeni malikin gereksinimi**
+>
+> **MADDE 351-** Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir. Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi sona erdirme hakkını, sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir.
 
 ## İşyeri İhtiyacı Nedeniyle Tahliye Davasında İhtiyacın İspatlanması
 
@@ -6349,8 +6346,7 @@ Kira sözleşmesinde, Kira bedeli aylık net bir rakamın ödenmesi şeklinde be
 
 Kira sözleşmelerinde, kira bedelinin belirlenmesi dışında kiracı aleyhine değişiklik yapılamaz. (BK 343) Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır. Sözleşmeye buna aykırı hüküm konulamaz. Taraflarca bu konuda bir anlaşma yapılmamışsa, kira bedeli, bir önceki kira yılının “tüketici yat endeksindeki oniki aylık ortalamalara göre değişim” oranını geçmemek koşuluyla hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir. Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda, yeni kira yılında uygulanacak kira bedeli, hâkim tarafından “tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim” oranı, kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir (BK 344).
 
-Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
-
+> Hükme esas alınan bilirkişi raporunda, davaya konu taşınmazın 01.01.2015 tarihinde başlayan kira döneminde yeniden kiraya verilmesi halinde getirebileceği kira bedelinin yıllık brüt 60.000 TL olacağı belirtilmiştir. Mahkemece, hak ve nesafet indirimi yapılmadan tespit kararı verilmesi doğru değildir. Bu durumda davalının eski kiracı olduğu gözetilerek uygun oranda hak ve nesafet indirimi yapılmak suretiyle kira parasının belirlenmesi gerekirken hak ve nesafet indirimi yapılmadan hüküm kurulması doğru değildir."( Yargıtay 3. HD. 20.12.2017 tarihli 2017/3644 Es. 2017/17900Kr. sayılı İlamı)
 
 Döviz ile belirlenen kira bedelleri, 5 yıl geçmedikçe değişiklik yapılamaz. Beş yılın sonunda açılacak kira bedelinin tespiti davasında; hakim, döviz kurundaki -/+ hareketlenme, kiralananın durumu, emsal kira bedellerini gözönünde bulundurarak yeni kira bedelini belirleyecektir.
 
@@ -6372,33 +6368,25 @@ Kira bedelinin tespiti davası yenilenen kira sözleşmesinde yeni kira bedelini
 
 Mahkemece tespit edilen kira bedeli yeni kira sözleşmesinin başından itibaren uygulanır.
 
-01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
-
+> 01 Temmuz 2012 tarihinde yürürlüğe giren 6098 Sayılı Türk Borçlar Kanun'unun 344. maddesinde “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline dair anlaşmalarının, bir önceki kira yılının üretici fiyat endeksindeki artış oranını geçmemesi koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.” hükmüne, Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun 2. maddesinde; geçmişe etkili olma başlığı altında “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kuralları gerçekleştirdikleri tarihe bakılmaksızın, bütün fiil ve işlemlere uygulanır.” hükmüne yer verilmiştir. Aynı Kanunun 7. maddesinde ise görülmekte olan davalara dair uygulama başlığı altında "Türk Borçlar Kanununun kamu düzenine ve genel ahlaka dair kurallar ile geçici ödemelere dair 76. faize dair 88. temerrüt faizine dair 120. ve aşırı ifa güçlüğüne dair 138. maddesi, görülmekte olan davalara da uygulanır." hükmü yer almaktadır. Türk Borçlar Kanununun kira artışına dair 344. maddesindeki düzenleme kiracıları koruyucu nitelikte olup, kamu düzenine ilişkindir. Somut olayda; Taraflar arasında 27/06/2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yıllık kira artışının ... ortalamasına göre veya %12,5 oranında olacağı kararlaştırılmıştır. Davacı alacaklı 03/06/2015 tarihinde başlattığı icra takibi ile ödenmeyen 2013 yılı Haziran ayı ila 2015 yılı Mart ayları arası için toplam 1.610,91 TL kira farkı alacağının tahsilini istemiştir. Davalı borçlu süresinde verdiği itiraz dilekçesi ile borcu bulunmadığını, 2014 ve 2015 yılları için aylık kira bedelinin 550,00 TL olduğunu, kaldı ki ÜFE oranından fazla kira artışı yapılamayacağını belirterek borca ve kira miktarına itiraz etmiştir. Davalı borçlu itirazında aylık kira miktarına açıkça itiraz ettiğine ve kira sözleşmesinde kira artış oranına dair düzenleme yer aldığına göre Mahkemece yukarda izah edilen hususlar dikkate alınarak konusunda uzman bilirkişiden rapor alınmak suretiyle 27/6/2013 sonrası dönemlerde ödenen aylık kira miktarına on iki aylık ortalamaya ait ÜFE oranını geçmeyecek şekilde artış uygulanarak takip konusu aylara ait ödenmesi gereken aylık kira miktarı bulunup sonucuna göre alacak ve tahliye yönünden karar verilmesi gerekirken, bu hususlar üzerinde durulmadan kira sözleşmesinin hususi şartlar bölümünün 6. maddesinde yer alan %12,5 artış şartı uygulanmak suretiyle aylık kira miktarı hesaplanarak yazılı şekilde karar verilmesi doğru değildir.( Yargıtay 8. HD. 6.12.2017 tarihli 2017/4197 Es. 2017/16299Kr. Sayılı İlamı)
 
 ## Kira Sözleşmesinde Kiracı Aleyhine Düzenleme Yasağı (BK m.346)
 
 Kira Sözleşmesinde, kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilesi durumunda bu hüküm geçersizdir. Bu kanun maddesi lafzından da anlaşılacağı üzere emredici bir hükümdür. Kira sözleşmesi ticari bir işletme için yapılmadığı sürece, kira sözleşmesine konulan cezai şart, muacceliyet şartı ve yan giderler (aidat) dışında kiracıya ek mali yükümlülükler getiren hükümler geçersizdir.
 
-6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
+> 6098 Sayılı Türk Borçlar Kanunu'nun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120. ve aşırı ifa güçlüğüne ilişkin 138. maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nin 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Kanun'un geçici 2.maddesinde değişiklik yapan 6353 Sayılı Kanun'un 53.maddesine göre; kiracının Türk Ticaret Kanunu'nda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanunu'nun 323, 325, 331, 340, 343, 344, 346 ve 354. maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
 
+> TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
 
-TTK'nin 14.maddesine göre “bir ticari işletmeyi kısmen dahi olsa kendi adına işleten kimseye tacir denir.” Aynı Yasa'nın 17.maddesi hükmünce de; “iktisadi faaliyeti nakdi sermayesinden ziyade bedeni çalışmasına dayanan ve kazancı ancak geçimini sağlamaya yetecek derecede az olan sanat ve ticaret sahipleri tacir değildir.” düzenlemesi yer almaktadır.
+> 5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
 
+> Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
 
-5362 Sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanunu'nun 3. maddesinde, esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dahil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak ifade edilmiştir. Ayrıca TTK'nin 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
+> 1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
 
+> 2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
 
-Gerçekten, 19.02.1986 tarih 19024 Sayılı Resmi Gazete'de yayımlanan 25.01.1986 tarihli Bakanlar Kurulu Kararı ile TTK'nin 1463.maddesine göre esnaf ve küçük sanatkar ile tacir ve sanayicinin ayrımına dair esaslar tespit edilmiştir. Buna göre;
-
-
-1- ) Koordinasyon kurulunca tespit ve yayınlanacak esnaf ve küçük sanatkar kollarına dahil olup da gelir vergisinden muaf olanlar ile kazançları götürü usulde vergilendirilenler ve işletme hesabına göre, defter tutanlardan iktisadi faaliyetleri nakdi sermayesinden ziyade, bedeni çalışmalarına dayanan ve kazançları ancak geçimlerini sağlamaya yetecek derecede az olan ve Vergi Usul Kanunu'nun 177.maddesinin 1.fıkrasının 1 ve 3 numaralı bentlerinde yer alan limitlerin yarısını, iki numaralı bendinde yazılı nakdi limitin tamamını aşmayanların esnaf ve küçük sanatkar,
-
-
-2- ) Vergi Usul Kanunu'na istinaden birinci sınıf tacir sayılan ve bilanço esasına göre defter tutanlar ile işletme hesabına göre defter tutan ve birinci madde de belirtilenlerin dışında kalanların tacir ve sanayici sayılmaları kararlaştırılmıştır.
-
-
-Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
-
+> Bu durumda mahkemece, yukarıda açıklanan hususlar kendiliğinden göz önünde bulundurularak davalının tacir olup olmadığı hususu araştırılıp, davalının tacir olması durumunda muacceliyet şartının geçerli olacağı gözetilerek kira alacağının buna göre hesaplanması gerekirken, bu husus üzerinde durulmadan eksik araştırma ile yazılı şekilde tacir kabul edilerek karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. (Yargıtay 8 HD 6.12.2018 tarih 2018/10831 Es. 2018/19863 Kr.)
 
 ## Konut ve Çatılı İşyeri Kiralarında Kira Sözleşmesinin Sona Ermesi
 
@@ -6410,16 +6398,13 @@ Kanun Koyucu 6098 Sayılı Borçlar Kanunu ile kiraya verenin kira akdini sona e
 
 Belirli kira sözleşmesinin kiracı tarafından süresinden önce haklı sebep olmadan fesih edilmesi durumunda kiraya veren erken tahliyeden dolayı "kira kaybı alacağı" davası açabilir. Bu dava genel yetki kuralları gereğince davalının ikametgahı ya da taşınmazın bulunduğu yer sulh hukuk mahkemesinde açılır. Kiraya veren tarafından açılan bu kira kaybı alacağı davasında; uzman bilirkişiler tarafından kiralananın cinsi, özellikleri, o muhitte benzer nitelikteki taşınmaza duyulan ihtiyaç ile somut olaya özgü başlıca diğer özelliklere göre kira süresi belirlenir ve buna uygun olarak bir kira kaybı hesabı yapılır. Kiraya verenin de kiralananı yeniden kiraya verebilmek için kendinden beklenen özen ve çabayı göstermesi gerekir.
 
-Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
+> Davalının erken tahliye sebebiyle hükmedilen makul süre kira alacağına dair temyiz itirazlarına gelince; Davada dayanılan ve hükme esas alınan 25.12.2008 başlangıç tarihli ve 24 ay süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 18. maddesinde süre dolmadan kiracı taşınmazı tahliye ederse kalan aylar kirasının muaccel olacağı düzenlemesi bulunmakta ise de; Kiracının, kira süresi sona ermeden kira sözleşmesini tek taraflı olarak feshederek kiralananı tahliye etmesi durumunda kural olarak, kiracı kira süresinin sonuna kadar kiralayanın uğradığı tüm zararı ödemekle yükümlüdür. Ancak, 6098 Sayılı Türk Borçlar Kanunu'nun 114. maddesi ( mülga 818 Sayılı BK.nun 98.maddesi ) göndermesi ile aynı Kanunun 52.maddesi ( mülga BK.nun 44. maddesi ) uyarınca kiraya verenin de zararın artmasına neden olmaması gerekir. Bu husus 6098 Sayılı Türk Borçlar Kanun'unun 325. Maddesinde:" kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder..." denilmek suretiyle hüküm altına alınmıştır. Bu durumda, davacının zararı tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye dair kira parasından ibarettir. Mahkemece mahallinde konusunda uzman bilirkişi marifetiyle keşif yapılarak davaya konu yerin aynı şartlarda ne kadar sürede kiraya verilebileceği hususunda denetime elverişli ve hüküm kurmaya yeterli bilirkişi raporu alınarak, tahliyeden sonra kiracının sorumlu olduğu kira parası miktarının belirlenmesi gerekirken, mahallinde keşif ve bilirkişi incelemesi yapılmaksızın, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir. ( Yargıtay 6. HD 02.11.2016 2016/9799 Es. 2016/6337 Kr.)
 
-
-Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
-
+> Taraflardan birisinin tacir olması durumunda sözleşme serbestisi kuralları uygulanır ve taraflar arasında kararlaştırılan cezai şart, muacceliyet şartı ya da erken tahliye tazminatı hükümleri geçerliliğini korumaya devam etmektedir. "6098 Sayılı Türk Borçlar Kanununun 6353 Sayılı Kanunla değişik geçici 2. maddesinde; “ Kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında, 11/1/2011 tarihli ve 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 342, 343, 344, 346 ve 354. maddeleri 1/7/2012 tarihinden itibaren 8 yıl süreyle uygulanmaz. Bu halde, kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara dair olarak sözleşme serbestisi gereği kira sözleşmesi hükümleri tatbik olunur. Kira sözleşmelerinde hüküm olmayan hallerde mülga Borçlar Kanunu hükümleri uygulanır.” Şeklinde düzenleme bulunmaktadır. Bu düzenlemeler ışığında davalı kiracının tacir olduğunun dosyadaki evraklardan anlaşılması ve TBK 325. maddesinin tacirler için ertelenmiş olması karşısında sözleşme serbestisi hükümlerine göre tarafların sözleşmeye uymalarının gerektiği, davalı kiracı tarafından anahtar tesliminin ispatlanamadığı ve davaya konu taşınmazın 01.05.2010 tarihinde tahliye ve teslim edildiği hususunda tarafların mutabık olmadığının anlaşılmasına göre tacir olan davalının dönem sonuna kadar olan kiradan ve sözleşme serbestisi gereği cezai şarttan sorumlu olduğu bu defaki incelemeden anlaşılmakla,( Yargıtay 3. HD 18.01.2017 tarih 2017/784 Es. 2017/258 Kr.)
 
 Taraflar kira sözleşmesinde kiracıya, kira sözleşmesini önel vererek tek taraflı fesih etme hakkı tanımışlar ise, Yargıtay makul sürenin önel süresini geçemeyeceğini kabul etmektedir.
 
-Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
-
+> Olayımıza gelince; Davacı kiraya veren kiralanana verilen hasarların belirlenmesi için ... Asliye Hukuk Mahkemesi'nin 2012/29 D.İş. sayılı dosyası ile 01.08.2012 tarihinde tespit yaptırmakla kiralananın bu tarihte kiralayanın hakimiyet alanına geçtiğinin kabulü gerekir. Kira sözleşmesinin 25 maddesinde ''Kiracı daireyi tahliye etmeden 45 gün önce haber vermelidir.'' şeklinde ihbar şartına yer verilmiştir.Tarafların serbest iradesi ile konulmuş bu şart geçerli olup tarafları bağlar. Sözleşmede tarafların makul süreyi 45 gün olarak belirlediği ve tahliye tarihinin 01.08.2012 olarak kabulü gerektiğine göre davacı kiraya verenin bu tarihten itibaren sözleşmede kararlaştırılan 45 günlük makul süre ve tespit edilecek onarım süresi kira alacağını isteyebileceği gözetilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile karar verilmesi doğru değildir. (Yargıtay 3. HD 28.12.2017 tarih 201/13632 Es. 2017/18443 Kr.)
 
 ### B-) Kira Sözleşmesinin Dava Yolu İle Sona Ermesi ( BK m.350 vd.)
 
@@ -7206,18 +7191,17 @@ Muvazaa, Türk Borçlar Kanununun 19. maddesinde düzenlenmiş olup bir sözleş
 
 **Genel muvazaa**, 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 19. maddesinde şu şekilde düzenlenmiştir:
 
-D. Sözleşmelerin yorumu, muvazaalı işlemler
-
-MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
-
-tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
-
-gerçek ve ortak iradeleri esas alınır.
-
-Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
-
-karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
-
+> D. Sözleşmelerin yorumu, muvazaalı işlemler
+>
+> MADDE 19- Bir sözleşmenin türünün ve içeriğinin belirlenmesinde ve yorumlanmasında,
+>
+> tarafların yanlışlıkla veya gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın,
+>
+> gerçek ve ortak iradeleri esas alınır.
+>
+> Borçlu, yazılı bir borç tanımasına güvenerek alacağı kazanmış olan üçüncü kişiye
+>
+> karşı, bu işlemin muvazaalı olduğu savunmasında bulunamaz.
 
 (HGK-K.2012/618)
 
@@ -7781,6 +7765,40 @@ Bu durumda kredi sözleşmesinin imzalandığı sırada borçlunun fiil ehliyeti
 O halde Mahkemece; davanın 6098 sayılı Türk Borçlar Kanunu'nun 77-82 maddelerinde yer alan sebepsiz zenginleşme hükümleri esas alınmak suretiyle araştırma yapılarak oluşacak sonuca göre hüküm kurulması gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir (Yargıtay 3HD - E.2025/3339 - K.2025/4408).
 
 **İstanbul Av. Baran Doğan Hukuk Bürosu**
+
+
+---
+
+## Sözleşmenin Devri Nedir?
+
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/borclar-hukuku/sozlesmenin-devri-nedir (son güncelleme: 2026-11-27)*
+
+Sözleşmenin devri, sözleşmeden kaynaklanan bütün hak ve borçları devralana geçiren, devreden, devralan ve sözleşmede kalanın taraf olduğu bir anlaşmadır.
+
+
+## Sözleşmenin Devri Nedir?
+
+(Y6HD-E:2026/1649, K: 2026/3263)
+
+818 sayılı Borçlar Kanunu'nda düzenlenmeyen sözleşmenin devri kurumuna yeni bir düzenleme olarak Türk Borçlar Kanununda (TBK) yer verilmiştir. Önceki Kanunda (BK) sözleşmenin devri düzenlenmemiş olsa da Türk öğreti ve uygulamasında, sözleşmenin devri açıkça kabul edilmiştir. Hattâ bazı kanunlarda, meselâ 2886 sayılı Devlet İhale Kanununun 66 ncı maddesi ile 4735 sayılı Kamu İhale Sözleşmeleri Kanununun 16 ncı maddesinde, sözleşmenin devri düzenlenmiştir.
+
+Sözleşmenin devri, sözleşmeyi devralan ile devreden ve sözleşmede kalan taraf arasında yapılan ve devredenin bu sözleşmeden doğan taraf olma sıfatı ile birlikte bütün hak ve borçlarını devralana geçiren bir anlaşmadır (TBK 205/1). Sözleşmeyi devralan ile devreden arasında yapılan ve sözleşmede kalan diğer tarafça önceden verilen izne dayanan veya sonradan onaylanan anlaşma da, sözleşmenin devri hükümlerine tabidir (TBK 205/2). Sözleşmenin devrinin geçerliliği, devredilen sözleşmenin şekline bağlıdır (TBK 205/3). Kanundan doğan halefiyet hâlleri ile diğer özel hükümler saklıdır (TBK 205/4).
+
+Sözleşmenin devrinde taraflardan biri aynı kalmakta, diğer taraf ise tümüyle sözleşmeden çıkmakta, sözleşmeden doğan hak ve borçlar da tümüyle devralana geçmekte, muaccel hale gelen ve ifa edilmemiş edimleri de kapsayan bütünsel bir değişim meydana gelmektedir. Bu değişim hem geçmişe hem de geleceğe etkili olan külli bir değişimdir. Diğer bir ifadeyle, sözleşmenin devri halinde devralan asıl sözleşmenin tarafı konumuna geçer ve sözleşmeden doğan hak ve yükümlülükler de devralana geçer.
+
+Bu düzenlemelerin sonucu olarak sözleşmeyi devralan davacı, sözleşmenin tarafı haline geldiği kadar, devraldığı sözleşme bakımından devredenin de halefi (ardılı) haline gelmektedir. Bu halefiyet sözleşmeden kaynaklanan bir halefiyettir.
+
+6101 sayılı Türk Borçlar Kanunu'nun (TBK) Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1 ila 6. maddelerinde Kanun'un kural olarak geriye yürümeyeceği belirtildikten sonra hangi hallerde TBK hükümlerinin uygulama alanı bulacağı 2 vd. maddelerinde açıklanmıştır. Kanunun geçmişe etkili olmama başlıklı 1. maddesi hükmüne göre; "Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanunu'nun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tabidir."
+
+Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; davalı-karşı davacı yüklenici H.T. ile dava dışı arsa sahibi T.Y. arasında 06.03.2002 tarihinde yapılmış olan kat karşılığı inşaat sözleşmesi, T.Y. ile davacı-karşı davalı Y.Y. arasında ise 22.01.2015 tarihli Temlik Sözleşmesi bulunmaktadır. Temlik Sözleşmesi 06.03.2002 tarihli sözleşmeyle ilgili olup bu sözleşmeye konu arsanın tapuda Y.Y'a satıldığı belirtildikten sonra 3. bendinde sözleşmeden doğan hak ve alacakların temlik edildiği, tüm hakları halef olarak müteahhitten isteyebileceği 4. Bendinde ise müteahhit tarafından bir hak ve alacak talep edildiğine temlik alanın yerine getireceği hükümlerine yer verilmiştir. 3. bentte hak ve alacakların temlikinden söz edilmiş iken 4. bentte borçlardan da temlik alanın sorumlu olacağı kararlaştırılmış olup hak ve borçları kapsar şekilde devir yapıldığından son sözleşmenin önceki sözleşmenin devri amacıyla yapıldığı açıkça anlaşılmaktadır.
+
+Devire konu sözleşme TBK'nın yürürlüğünden önce yapılmış olsa da sözleşmenin devri TBK döneminde yapıldığından geçerliliği ve sonuçları bakımından uyuşmazlığa TBK hükümleri uygulanmalıdır.
+
+Devir sözleşmesi asıl sözleşmenin şekline bağlı olarak noterde düzenleme şeklinde yapılması gerekirken adi yazılı yapılmış ise de sözleşmenin devri yanında tapu devri de yapıldığından şekil koşulu bakımından bir geçersizlikten söz edilemeyecektir
+
+Sözleşmenin devrinden söz edebilmek için devredilen sözleşmenin tarafları ile sözleşmeyi devralan tarafın katıldığı bir sözleşme olması gerekirken (TBK 205/1) yüklenici taraf olarak yer almadığından bu hükme göre sözleşmenin devrinin gerçekleştiğinden söz edilemez ise de sözleşmede kalan (yüklenici) tarafça, önceden verilen izne dayanan veya sonradan onaylanan anlaşmanın da sözleşmenin devri hükümlerine tabi olduğu (TBK 205/2) hükmüne göre bu sözleşmenin hüküm doğurması mümkün olabilecektir. Önceden verilen bir izin bulunduğu ileri sürülüp ispatlanmamış olsa da yüklenici devir sözleşmesine karşı çıkmadığı gibi hem 2002 tarihli hem de 2015 tarihli sözleşmeye dayanarak karşı dava açmak suretiyle tapu iptali talebinde bulunmuş olduğundan sözleşmenin devrine örtülü de olsa onay verdiğinin kabulü gerekir.
+
+Bu durumda geçerli bir sözleşmenin devri ilişkisi kurulduğu, devralan davacının asıl davayı açmakta aktif husumet ehliyeti bulunduğu kabul edilip işin esası incelenerek bir karar verilmesi gerekirken devir sözleşmesinin onaylandığı iddia ve ispat edilmediği için geçerli bir devir sözleşmesi bulunmadığı kabul edilmek suretiyle asıl davanın aktif husumet yokluğu nedeniyle reddine karar verilmiş olması doğru olmayıp bozmayı gerektirmiştir.
 
 
 ---
@@ -8764,8 +8782,7 @@ Taraflar arasında sözleşme ile başkaca kararlaştırılmamışsa saat ücret
 
 **1.** Fazla çalışma ücretinin hesaplanabilmesi için öncelikle işçinin 1 saatlik normal çalışma ücretinin bulunması gerekir. İşçinin 1 saatlik normal çalışma ücreti şu şekilde hesaplanır:
 
-1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
-
+> 1 Saatlik Norma Çalışma Ücreti Hesaplama: İşçinin aylık maktu ücreti/30 gün/7,5... Örneğin, aylık 1800 TL ücret alan bir işçinin, günlük ücreti 60 TL, 1 saatlik normal ücreti 8 TL olacaktır.
 
 **2.** İşçinin 1 saatlik normal çalışma ücreti bulunduktan sonra, 4857 sayılı İş Kanunu'nu md.41/2 uyarınca, normal çalışma süresi 45 saatin altında olan işyerlerinde normal çalışma ücretinin %25 fazlası; normal çalışma süresi 45 saat olan işyerlerinde normal çalışma ücretinin %50 fazlası, *fazla mesai ücreti* olarak belirlenir. Örneğin, 1 saatlik normal çalışma ücreti 8 TL olan ve normal çalışma süresi haftalık 45 saat çalışılan işyerlerinde 1 saatlik mesai ücreti 12 TL olacaktır.
 
@@ -9569,7 +9586,7 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temy
 
 ## Kıdem Tazminatı Almanın Şartları
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/tazminat-hukuku/kidem-tazminati (son güncelleme: 2026-11-23)*
 
 Kıdem Tazminatı, işçinin işyerinde çalıştığı süre boyunca kazandığı kıdemi karşılığında ödenen bir tazminat olup, işçinin son aldığı brüt ücret üzerinden hesaplanır. Fesih ve diğer haller dışında evlilik, askerlik ve emeklilik gibi haller de kıdem tazminatı alma hakkı doğurur.
 
@@ -9623,6 +9640,32 @@ Yukarıdaki örnekte kıdem tazminatına esas 26.005,5 TL'lik aylık brüt ücre
 ## İşçi Hangi Hallerde Kıdem Tazminatına Hak Kazanır?
 
 İşçi, iş sözleşmesini haklı nedenle feshetmişse her şekilde kıdem tazminatı almaya hak kazanacaktır. İşverenin iş sözleşmesini feshetmesi halinde, işçinin kıdem tazminatı alabilmesi için bu feshin haksız olması gerekir. İşveren haklı nedenlerle iş sözleşmesini feshetmişse veya işçinin yaptığı fesih haksız bir fesih ise işçi, kıdem tazminatına hak kazanamaz.
+
+Süresi belirli olsun veya olmasın işçi, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I. Sağlık sebepleri:**
+
+a) İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa.
+
+b) İşçinin sürekli olarak yakından ve doğrudan buluşup görüştüğü işveren yahut başka bir işçi bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa tutulursa.
+
+**II. Ahlak ve iyiniyet kurallarına uymayan haller ve benzerleri:**
+
+a) İşveren iş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri hakkında yanlış vasıflar veya şartlar göstermek yahut gerçeğe uygun olmayan bilgiler vermek veya sözler söylemek suretiyle işçiyi yanıltırsa.
+
+b) İşveren işçinin veya ailesi üyelerinden birinin şeref ve namusuna dokunacak şekilde sözler söyler, davranışlarda bulunursa veya işçiye cinsel tacizde bulunursa.
+
+c) İşveren işçiye veya ailesi üyelerinden birine karşı sataşmada bulunur veya gözdağı verirse, yahut işçiyi veya ailesi üyelerinden birini kanuna karşı davranışa özendirir, kışkırtır, sürükler, yahut işçiye ve ailesi üyelerinden birine karşı hapsi gerektiren bir suç işlerse yahut işçi hakkında şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa.
+
+d) İşçinin diğer bir işçi veya üçüncü kişiler tarafından işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa.
+
+e) İşveren tarafından işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse,
+
+f) Ücretin parça başına veya iş tutarı üzerinden ödenmesi kararlaştırılıp da işveren tarafından işçiye yapabileceği sayı ve tutardan az iş verildiği hallerde, aradaki ücret farkı zaman esasına göre ödenerek işçinin eksik aldığı ücret karşılanmazsa, yahut çalışma şartları uygulanmazsa.
+
+**III. Zorlayıcı sebepler:**
+
+İşçinin çalıştığı işyerinde bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler ortaya çıkarsa.
 
 ### 1. Sağlık Sebebiyle Fesih Halinde Kıdem Tazminatı Hakkı
 
@@ -9709,6 +9752,44 @@ Parça başı iş yapan işçiye daha az ücret ödeyerek işten ayrılmasını 
 Parça başı çalışılan işyerlerinde işveren, işçinin işi kendiliğinden bırakması için daha az iş veremez. İşçi, diğer işçilerden farklı muamele görüyorsa iş akdini feshederek kıdem tazminatına hak kazanır.
 
 ## İşçi Hangi Hallerde Kıdem Tazminatı Alamaz?
+
+Süresi belirli olsun veya olmasın işveren, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:
+
+**I- Sağlık sebepleri:**
+
+a) İşçinin kendi kastından veya derli toplu olmayan yaşayışından yahut içkiye düşkünlüğünden doğacak bir hastalığa yakalanması veya engelli hâle gelmesi durumunda, bu sebeple doğacak devamsızlığın ardı ardına üç iş günü veya bir ayda beş iş gününden fazla sürmesi.
+
+b) İşçinin tutulduğu hastalığın tedavi edilemeyecek nitelikte olduğu ve işyerinde çalışmasında sakınca bulunduğunun Sağlık Kurulunca saptanması durumunda.
+
+(a) alt bendinde sayılan sebepler dışında işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı; belirtilen hallerin işçinin işyerindeki çalışma süresine göre 17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar. Doğum ve gebelik hallerinde bu süre 74 üncü maddedeki sürenin bitiminde başlar. Ancak işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez.
+
+**II- Ahlak ve iyi niyet kurallarına uymayan haller ve benzerleri:**
+
+a) İş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri için gerekli vasıflar veya şartlar kendisinde bulunmadığı halde bunların kendisinde bulunduğunu ileri sürerek, yahut gerçeğe uygun olmayan bilgiler veya sözler söyleyerek işçinin işvereni yanıltması.
+
+b) İşçinin, işveren yahut bunların aile üyelerinden birinin şeref ve namusuna dokunacak sözler sarfetmesi veya davranışlarda bulunması, yahut işveren hakkında şeref ve haysiyet kırıcı asılsız ihbar ve isnadlarda bulunması.
+
+c) İşçinin işverenin başka bir işçisine cinsel tacizde bulunması.
+
+d) İşçinin işverene yahut onun ailesi üyelerinden birine yahut işverenin başka işçisine sataşması, işyerine sarhoş yahut uyuşturucu madde almış olarak gelmesi ya da işyerinde bu maddeleri kullanması.\[8\]
+
+e) İşçinin, işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak gibi doğruluk ve bağlılığa uymayan davranışlarda bulunması.
+
+f) İşçinin, işyerinde, yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemesi.
+
+g) İşçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç işgünü işine devam etmemesi.
+
+h) İşçinin yapmakla ödevli bulunduğu görevleri kendisine hatırlatıldığı halde yapmamakta ısrar etmesi.
+
+ı) İşçinin kendi isteği veya savsaması yüzünden işin güvenliğini tehlikeye düşürmesi, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin tutarıyla ödeyemeyecek derecede hasara ve kayba uğratması.
+
+**III- Zorlayıcı sebepler:**
+
+İşçiyi işyerinde bir haftadan fazla süre ile çalışmaktan alıkoyan zorlayıcı bir sebebin ortaya çıkması.
+
+**IV-** İşçinin gözaltına alınması veya tutuklanması halinde devamsızlığın 17 nci maddedeki bildirim süresini aşması.
+
+İşçi feshin yukarıdaki bentlerde öngörülen sebeplere uygun olmadığı iddiası ile 18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir.
 
 ### 1. İşçinin Sadakat Yükümlülüğü ve Rekabet Yasağı
 
@@ -10054,8 +10135,7 @@ Olayın meslek hastalığı olup olmadığı ve maluliyet oranına ilişkin SGK 
 
 SGK tarafından işçinin maruz kaldığı olay meslek hastalığı olarak kabul edilmediği takdirde, meslek hastalığının tespiti amacıyla dava açılabilir. Meslek hastalığının tespiti davasını yürütmeye iş mahkemesi görevlidir. Meslek hastalığının tespiti davasında hem işveren hem de SGK'ya birlikte dava açılmalıdır.
 
-506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
-
+> 506 sayılı Yasa'nın 4. maddesinde de, “işveren; ...sigortalıları çalıştıran ... kişiler...” olarak tanımlanmış olup, olayın meslek hastalığı olduğuna yönelik davalar, sonuç itibariyle, sigortalı ile işveren arasındaki ilişkinin hizmet ilişkisi olduğuna yönelik tespit hükmünü de içerdiğinden, bu yöndeki işyeri bilgi ve belgelerine ulaşılmada, kısacası, davanın sübutu ve verilen kararın infazı açısından, işvereninde davada taraf olmasında yasal zorunluluk vardır. Hal böyle olunca, dava dışı işverene de usulüne uygun husumet yöneltilmesi ile davaya katılımı sağlanarak varılacak sonuca göre karar verilmesi gerekirken, eksik araştırma sonucu, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir (Y10HD-K.2015/17863).
 
 ### Meslek Hastalığı Tazminat Davasında Zamanaşımı
 

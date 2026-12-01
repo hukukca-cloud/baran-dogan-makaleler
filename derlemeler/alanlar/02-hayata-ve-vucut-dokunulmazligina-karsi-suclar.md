@@ -18,11 +18,9 @@ Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu
 
 **Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali suçu**, 5237 sayılı TCK'nın 175. maddesinde "Genel Tehlike Yaratan Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
+> Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünün ihlali
 
-
-Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
-
+> Madde 175 - (1) Akıl hastası üzerindeki bakım ve gözetim yükümlülüğünü, başkalarının hayatı, sağlığı veya malvarlığı bakımından tehlikeli olabilecek şekilde ihmal eden kişi, altı aya kadar hapis veya adlî para cezası ile cezalandırılır.
 
 ## Akıl Hastası Üzerindeki Bakım ve Gözetim Yükümlülüğünün İhlali Suçunun Unsurları
 
@@ -104,62 +102,59 @@ Yargıtay kararlarına göre, sanık hekim tarafından meslekî özen yükümlü
 
 **1- Doktorun taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.89 Taksirle Yaralama Suçu
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> TCK m.89 Taksirle Yaralama Suçu
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, üç aydan bir yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, altı aydan üç yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **2- Doktorun taksirle öldürme suçu ve cezası, 5237 sayılı TCK'nın 85. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.85 Taksirle Öldürme Suçu
-
-(1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.85 Taksirle Öldürme Suçu
+>
+> (1) Taksirle bir insanın ölümüne neden olan kişi, iki yıldan altı yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Fiil, birden fazla insanın ölümüne ya da bir veya birden fazla kişinin ölümü ile birlikte bir veya birden fazla kişinin yaralanmasına neden olmuş ise, kişi iki yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.
 
 Suçun bilinçli taksirle işlenmesi halinde ceza üçte birden yarısına kadar artırılır (TCK m.22/3). Hekim kusurunda bilinçli taksirin gerçekleştiğinin kabul edilebilmesi için taksirli suça ek olarak **aşırı güven, mesleki cesaret ve tıp kurallarına çok açık ve kabul edilemez aykırılıklar** ek koşullarının gerçekleşmesi gerekir.
 
 **3- Doktorun görevi kötüye kullanma veya görevi ihmal suçu ve cezası, 5237 sayılı TCK'nın 257. maddesinde şu şekilde düzenlenmiştir:**
 
-TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
-
-(1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
+> TCK m.257 Görevi Kötüye Kullanma ve Görevi İhmal
+>
+> (1) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerine aykırı hareket etmek suretiyle, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Kanunda ayrıca suç olarak tanımlanan haller dışında, görevinin gereklerini yapmakta ihmal veya gecikme göstererek, kişilerin mağduriyetine veya kamunun zararına neden olan ya da kişilere haksız bir menfaat sağlayan kamu görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
 ## Doktor Hakkında Soruşturma İzni Alınması Zorunluluğu
 
@@ -169,8 +164,7 @@ Kamu veya özel hastaneler ile diğer tüm sağlık kurumlarında çalışan hek
 
 3359 sayılı SAĞLIK HİZMETLERİ TEMEL KANUNU aşağıdaki ek 18. maddesi metni aşağıdaki gibidir
 
-"EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
-
+> "EK MADDE 18- Yükseköğretim Kanunu'nun 53 üncü maddesinde yer alan soruşturma usulüne tabi olanlar hariç olmak üzere, kamu veya özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensuplarının sağlık mesleğinin icrası kapsamında yaptıkları muayene, teşhis ve tedaviye ilişkin tıbbi işlem ve uygulamalar nedeniyle yapılan soruşturmalar hakkında 02.12.1999 tarihli ve 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri uygulanır. Soruşturma izni, Sağlık Bakanlığı bünyesinde kurulan Mesleki Sorumluluk Kurulu tarafından verilir. Mesleki Sorumluluk Kurulu, özel sağlık kurum ve kuruluşları ve vakıf üniversitelerinde görev yapan hekim ve diş hekimleri ile diğer sağlık meslek mensupları bakımından il sağlık müdürlüklerinde görevli başkan veya yardımcılarını da ön inceleme yapmak üzere görevlendirebilir. Soruşturma izni verilmesine ilişkin 4483 sayılı Kanun'un 7 nci maddesindeki süreler, iki kat olarak uygulanır. Mesleki Sorumluluk Kurulunun kararlarına karşı Ankara Bölge İdare Mahkemesine itiraz edilebilir.”
 
 Kamu veya özel sağlık kuruluşunda görev yapan sanık hakkında Mesleki Sorumluluk Kurulundan, soruşturma izni istenmesi ve hukuki durumunun buna göre değerlendirilmesi gerekir. Soruşturma izni istenmeden yargılamaya devam edilmesi sanık hakkında yazılı şekilde hüküm kurulması hukuka aykırı olup kararın bozulması nedenidir.
 
@@ -977,24 +971,21 @@ Kasten yaralama suçu, serbest hareketli bir suç tipidir. Mağdura acı veren, 
 
 Mağdur ile fiziksel temasa girmeksizin icra edilen bazı eylemler kasten yaralama suçuna teşebbüs olarak nitelenir:
 
-Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
+> Sanık, olay günü sevk ve idaresindeki araçla önceye dayalı husumeti bulunan A. ve kızı T'yi yolun karşısına geçmeye çalışırken görerek araçla hızlı bir şekilde çok yakınlarından geçmek suretiyle üzerine atılı yaralamaya teşebbüs suçunu işlemiştir (Y3CD-K.2015/4923).
 
 Bir kimseye tokat atmak **kasten yaralama suçu** oluşturur:
 
-Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
+> Sanığın katılana tokat atarak kasten basit yaralama suçunu işlediği katılan ve tanık beyanlarından anlaşılmakla sanığın mahkumiyeti yerine, beraatine kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/5596).
 
 Tırnak ile mağdurun vücudunu çizmek kasten yaralama suçu teşkil eder:
 
-Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
-
+> Mağdurun hazırlık aşamasında sanığın tırnakları ile elini ve yüzünü çizdiğini beyan etmesine ve mağdurun yaralanması nedeniyle aldırılan adli raporda mağdurun sağ el bileğinde ve iki göğüs arası sternal bölgede iki adet yüzeysel sıyrıkların bulunduğu tespit edilmesine göre, sanığın üzerine atılı kasten yaralama suçu vücut bulmuştur (Y3CD-K.2018/15344).
 
 Mağdurun iteklenerek vücut dokunulmazlığının ihlali kasten yaralama suçu olarak kabul edilir:
 
-Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
+> Sanığın müştekiyi iteklemek suretiyle müştekinin vücut dokunulmazlığını ihlal ettiği ve eylemin basit kasten yaralama suçunu oluşturduğu anlaşılmıştır (Y3CD-K.2015/30687).
 
-
-Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
-
+> Sanığın iteklemesi sonucunda mağdurenin düşerek yaralanmasına neden olduğu anlaşılan olayda kasten yaralama suçundan cezalandırılması gerekirken, suç vasfında hataya düşülerek sanığın eyleminin taksirle yaralama olarak değerlendirilerek mağdurenin şikayetten vazgeçmesi nedeniyle yazılı şekilde düşme kararı verilmesi hukuka aykırıdır (Y3CD-K.2014/28856).
 
 ## Kasten Yaralama Suçu Şikayet, Zamanaşımı ve Uzlaştırma
 
@@ -1014,23 +1005,17 @@ Basit kasten yaralama suçu (TCK md.86/1-2) ve kasten yaralamanın ihmali davran
 
 (3) Kasten yaralama suçunun;
 
-a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
+> a) Üstsoya, altsoya, eş, boşandığı eş veya kardeşe karşı,
 
+> b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
 
-b) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,
+> c) Kişinin yerine getirdiği kamu görevi nedeniyle,
 
+> d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
 
-c) Kişinin yerine getirdiği kamu görevi nedeniyle,
+> e) Silahla,
 
-
-d) Kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle,
-
-
-e) Silahla,
-
-
-f) "Canavarca hisle"
-
+> f) "Canavarca hisle"
 
 İşlenmesi halinde, şikâyet aranmaksızın, verilecek ceza yarı oranında, (f) bendi bakımından ise bir kat artırılır.
 
@@ -1038,39 +1023,29 @@ f) "Canavarca hisle"
 
 (1) Kasten yaralama fiili, mağdurun;
 
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
 
+> b) Konuşmasında sürekli zorluğa,
 
-b) Konuşmasında sürekli zorluğa,
+> c) Yüzünde sabit ize,
 
+> d) Yaşamını tehlikeye sokan bir duruma,
 
-c) Yüzünde sabit ize,
-
-
-d) Yaşamını tehlikeye sokan bir duruma,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde dört yıldan, üçüncü fıkraya giren hallerde altı yıldan az olamaz.
 
 (2) Kasten yaralama fiili, mağdurun;
 
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
 
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
 
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
 
+> d) Yüzünün sürekli değişikliğine,
 
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-
-d) Yüzünün sürekli değişikliğine,
-
-
-e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
-
+> e) Gebe bir kadına karşı işlenip de çocuğunun düşmesine,
 
 Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, iki kat artırılır. (7550/m.10 - 04.06.2025) Ancak, verilecek ceza, birinci fıkraya giren hallerde altı yıldan, üçüncü fıkraya giren hallerde dokuz yıldan az olamaz.
 
@@ -1147,7 +1122,7 @@ Kasten yaralama suçunda kemik kırığı veya çıkığı meydana gelmişse 1. 
 
 Diş, bilimsel açıdan kemik olmadığından kemik kırıklarına ilişkin nitelikli hal uygulanmaz. Diş kırıkları, kasten yaralama suçunun basit tıbbi müdahale ile giderilmeyecek basit hali ile (TCK m.86/1) cezalandırılır.
 
-Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
+> Dairemizin yerleşik içtihatlarında diş kırığının kemik kırığından sayılmadığı hususu nazara alınmadan müştekide oluşan sol alt 3 nolu dişte meydana gelen kırıktan dolayı sanığın cezasından TCK'nin 87/3. maddesine göre artırım yapılması bozma nedenidir.(Y3CD-K.2016/14136)
 
 ### Kasten Yaralama Suçu Neticesinde Ölüm Meydana Gelmesi (TCK 87/4)
 
@@ -1619,8 +1594,7 @@ Hemen belirtmek gerekir ki herhangi bir insan da olayın özelliklerine göre be
 
 Bazı durumlarda, mağdurun beden ve ruh bakımından kendisini savunamayacak durumda olup olmadığı Adli Tıp Kurumu'nun raporuyla tespit edilmelidir:
 
-Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
-
+> Gerekçede, maktulün geçirdiği felç sonucunda sakat kalması nedeniyle yatalak ve ağır derecede engelli olup, 42 kilogram ağırlığında, 65 yaşında ve çok zayıf olduğu belirtilmekte ise de; maktulün bu şekilde belirtilen rahatsızlığının 5237 sayılı Yasanın 82/1-e maddesi kapsamında "kendini savunamayacak ölçüde" olup olmadığına ilişkin dosyada bulunan maktule ait tüm evrakların kül halinde Adli Tıp Kurumu Başkanlığı ilgili ihtisas dairesine gönderilerek rapor alınıp değerlendirilmesi ve buna göre sanığın hukuki durumunun tespiti gerekir (Y1CD-K.2020/1204).
 
 ### Kasten Adam Öldürme Suçunun Üstsoy veya Altsoydan Birine veya Eş, Boşandığı Eşe veya Kardeşe Karşı İşlenmesi ve Cezası
 
@@ -1790,7 +1764,7 @@ Kasten adam öldürme suçu, ister bıçakla veya herhangi bir silahla isterse s
 
 ## Kasten Öldürmeye Teşebbüs ve Cezası
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-09-04)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/kasten-oldurmeye-tesebbus-sucu-cezasi (son güncelleme: 2026-11-23)*
 
 Kasten öldürme suçuna teşebbüsün unsurları Yargıtay tarafından belirlenmiş olup; taraflar arasında husumet olup olmadığı, olayda kullanılan aletin elverişli olup olmadığı, darbelerin sayısı ve şiddeti, hayati bölgeye isabet edip etmedikleri, hedef gözetilip gözetilmediği vb. hususlar kriter olarak kabul edilmiştir.
 
@@ -2108,6 +2082,10 @@ Sanık hakkında katılanlar ve müştekilere yönelik kişiyi yerine getirdiği
 
 Sanığın 22.06.2016 tarihli olay tarihinden önce örgüt mensuplarına saldırı eylemini gerçekleştirmeleri için araç temin ettiği, saldırı yapılacak olan yere ilişkin görüntüler ile birlikte aracı ... Kod adlı örgüt mensubuna teslim ettiği, dört terör örgütü mensubu tarafından Tatvan Van Karayolu üzerinde bulunan polis noktasına saldırı yapıldığı, yaşanan çatışmada üç örgüt mensubunun ölü olarak ele geçirildiği, üç sivil vatandaşın hayatını kaybettiği, bir sivil vatandaşın yaralandığı olayda eylemin gerçekleştiriliş biçimi itibariyle kaç kişiye karşı gerçekleştirileceğinin kesin olarak tespit edilememesi ve olayda yaralanan ya da şehit olan güvenlik görevlisi olmaması, hedef olarak seçilen mağdur sayısının sanık tarafından bilindiğine/bilinebilir olduğuna dair delil bulunmaması gözetilmek suretiyle, ölüm veya yaralanmaların da vuku bulmadığı olayda yalnızca bir kez öldürmeye teşebbüs niteliğinde olduğu kabul edilerek "en az bir kişiyi nitelikli öldürmeye teşebbüse yardım" suçundan cezalandırılması gerekirken, yazılı şekilde 9 kez nitelikli kasten öldürmeye teşebbüse yardım etme suçundan cezalandırılması, bozma nedenidir (Yargıtay 3. Ceza Dairesi 2023/22549 E. , 2025/14660 K.).
 
+**Kasten Öldürmeye Teşebbüste Cezanın Belirlenmesi**
+
+Sanığın suça konu eyleminden dolayı teşebbüs nedeniyle takdir edilecek cezanın belirlenmesinde gözetilmesi gereken kriterler dikkate alındığında ise; katılanın batın içi kanama, mide ve bağırsak hasarına yol açacak şekilde kesici delici aletle hayati tehlike geçirecek nitelikte yaralanması sonucu acil ameliyata ve yoğun bakıma alındıktan sonra toplamda bir haftayı hastanede geçirerek taburcu edilmesi nedeniyle cezasında teşdit yapılması gerektiği izahtan varestedir. Ancak katılanın yaralanmasının; TCK'nın 87/1. maddesinde yer alan duyu veya organlarından birinin sürekli olarak zayıflamasına, konuşmasında sürekli zayıflığa veya yüzünde sabit ize ve TCK'nın 87/2. maddesinde yer alan vücudunda iyileşmesi olanağı bulunmayan bir hastalık veya bitkisel hayata girmesine, duyu veya organlarından birinin sürekli işlevini yitirmesine veya yüzünün sürekli değişmesine neden olmaması, TCK'nın 87/3. maddesinde yer alan yaşam fonksiyonlarını etkileyecek düzeyde bir kemik kırık veya çıkığına sebebiyet verecek durumda da olmayıp şifa ile taburcu edilmesi karşısında; sanık hakkında hükmedilecek ceza miktarının, teşebbüs nedeniyle daha vahim olaylarda uygulama imkânı doğabilecek en üst hadden veya üst sınıra yakın şekilde belirlenmesini gerektiren daha ağır bir neticenin oluştuğuna ilişkin başkaca delil veya tespit bulunmadığı da göz önüne alınarak TCK'nın 35/2. maddesi uyarınca müebbet hapis cezası yerine 9 ila 15 yıl arasında makul düzeyde belirlenmesi gerekirken, Bölge Adliye Mahkemesince üst hadde yakın şekilde 13 yıl ... ay hapis cezası olarak belirlenmesinde isabet bulunmadığı ve Özel Dairenin bozma gerekçesinin yerinde olduğu kabul edilmelidir (Ceza Genel Kurulu 2024/503 E. , 2026/451 K.).
+
 
 ---
 
@@ -2124,14 +2102,11 @@ Kötü Muamele Suçu Nedir? Kötü Muamele Suçu Cezası, Şartları ve Unsurlar
 
 *Kötü muamele suçu*, TCK m. 232’de “Aile Düzenine Karşı Suçlar” bölümünde düzenlenmiştir. Bu nedenle, TCK m.232’de düzenlenen kötü muamele suçu ile Avrupa İnsan Hakları Sözleşmesi’nin 3. maddesinde yer alan kötü muamele kavramlarının kısmi bir benzerliği vardır. AİHS m.3’te yer alan kötü muamele kavramı, kamu görevlisi tarafından görevinden dolayı işlenen fiilleri tarif etmek üzere kullanılmaktadır.
 
-Kötü muamele
+> Kötü muamele
 
+> Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
 
-Madde-232 (1) Aynı konutta birlikte yaşadığı kişilerden birine karşı kötü muamelede bulunan kimse, iki aydan bir yıla kadar hapis cezası ile cezalandırılır.
-
-
-(2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
-
+> (2) İdaresi altında bulunan veya büyütmek, okutmak, bakmak, muhafaza etmek veya bir meslek veya sanat öğretmekle yükümlü olduğu kişi üzerinde, sahibi bulunduğu terbiye hakkından doğan disiplin yetkisini kötüye kullanan kişiye, bir yıla kadar hapis cezası verilir.
 
 ## Kötü Muamele Suçunun Unsurları ve Şartları
 
@@ -2745,40 +2720,39 @@ Ceza Genel Kurulunun birçok kararında vurgulandığı ve öğretide de benimse
 
 Taksirle yaralama suçu ve cezası, 5237 sayılı TCK'nın 89. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.89 Taksirle Yaralama Suçu**
-
-(1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
-
-(2) Taksirle yaralama fiili, mağdurun;
-
-a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
-
-b) Vücudunda kemik kırılmasına,
-
-c) Konuşmasında sürekli zorluğa,
-
-d) Yüzünde sabit ize,
-
-e) Yaşamını tehlikeye sokan bir duruma,
-
-f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
-
-(3) Taksirle yaralama fiili, mağdurun;
-
-a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
-
-b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
-
-c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
-
-d) Yüzünün sürekli değişikliğine,
-
-e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
-
-(4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
-
-(5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
-
+> **TCK m.89 Taksirle Yaralama Suçu**
+>
+> (1) Taksirle başkasının vücuduna acı veren veya sağlığının ya da algılama yeteneğinin bozulmasına neden olan kişi, dört aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır.
+>
+> (2) Taksirle yaralama fiili, mağdurun;
+>
+> a) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,
+>
+> b) Vücudunda kemik kırılmasına,
+>
+> c) Konuşmasında sürekli zorluğa,
+>
+> d) Yüzünde sabit ize,
+>
+> e) Yaşamını tehlikeye sokan bir duruma,
+>
+> f) Gebe bir kadının çocuğunun vaktinden önce doğmasına, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, yarısı oranında artırılır.
+>
+> (3) Taksirle yaralama fiili, mağdurun;
+>
+> a) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,
+>
+> b) Duyularından veya organlarından birinin işlevinin yitirilmesine,
+>
+> c) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,
+>
+> d) Yüzünün sürekli değişikliğine,
+>
+> e) Gebe bir kadının çocuğunun düşmesine, Neden olmuşsa, birinci fıkraya göre belirlenen ceza, bir kat artırılır.
+>
+> (4) Fiilin birden fazla kişinin yaralanmasına neden olması halinde, dokuz aydan beş yıla kadar hapis cezasına hükmolunur.
+>
+> (5) Taksirle yaralama suçunun soruşturulması ve kovuşturulması şikâyete bağlıdır. Ancak, birinci fıkra kapsamına giren yaralama hariç, suçun bilinçli taksirle işlenmesi halinde şikâyet aranmaz.
 
 ### Yaralama Suçunda Basit Taksir ve Bilinçli Taksir Ayrımı
 

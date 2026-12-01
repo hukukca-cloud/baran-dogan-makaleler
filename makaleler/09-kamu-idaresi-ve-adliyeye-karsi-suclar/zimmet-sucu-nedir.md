@@ -28,14 +28,13 @@ Zimmet suçu, ancak kamu görevlisi (devlet memuru, avukat, bilirkişi vs.) tara
 
 Zimmet suçu ve cezası, 5237 sayılı TCK'nın 247. maddesinde şu şekilde düzenlenmiştir:
 
-**TCK m.247**
-
-(1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
-
-(2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
-
-(3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
-
+> **TCK m.247**
+>
+> (1) Görevi nedeniyle zilyedliği kendisine devredilmiş olan veya koruma ve gözetimiyle yükümlü olduğu malı kendisinin veya başkasının zimmetine geçiren kamu görevlisi, beş yıldan oniki yıla kadar hapis cezası ile cezalandırılır.
+>
+> (2) Suçun, zimmetin açığa çıkmamasını sağlamaya yönelik hileli davranışlarla işlenmesi halinde, verilecek ceza yarı oranında artırılır.
+>
+> (3) Zimmet suçunun, malın geçici bir süre kullanıldıktan sonra iade edilmek üzere işlenmesi halinde, verilecek ceza yarı oranına kadar indirilebilir.
 
 TCK md.247'de düzenlenen zimmet suçu; rüşvet suçu (TCK md.252), irtikap suçu (TCK md.250) ve görevi kötüye kullanma suçu (TCK md.257) ile karıştırılmamalıdır.
 

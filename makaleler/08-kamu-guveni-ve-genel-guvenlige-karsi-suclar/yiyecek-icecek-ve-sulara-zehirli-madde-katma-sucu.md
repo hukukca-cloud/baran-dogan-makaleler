@@ -24,14 +24,11 @@ Yiyeceklere, içeceklere ve sulara zehirli madde katma veya bozma suçunun cezas
 
 **Yiyecek, içecek ve suları bozma veya zehirli madde katma suçu**, 5237 sayılı TCK'nın 185. maddesinde "Kamunun Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Zehirli madde katma suçu
+> Zehirli madde katma suçu
 
+> Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
 
-Madde 185 - (1) İçilecek sulara veya yenilecek veya içilecek veya kullanılacak veya tüketilecek her çeşit besin veya şeylere zehir katarak veya başka suretlerle bunları bozarak kişilerin hayatını ve sağlığını tehlikeye düşüren kimseye iki yıldan onbeş yıla kadar hapis cezası verilir.
-
-
-(2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
-
+> (2) Yukarıdaki fıkrada belirtilen fiillerin dikkat ve özen yükümlülüğüne aykırı olarak işlenmesi halinde, üç aydan bir yıla kadar hapis cezasına hükmolunur.
 
 ## Yiyecek, İçecek ve Suları Bozma veya Zehirli Madde Katma Suçunun Unsurları
 

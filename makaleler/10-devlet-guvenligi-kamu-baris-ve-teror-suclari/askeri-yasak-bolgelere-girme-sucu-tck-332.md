@@ -24,14 +24,11 @@ Askeri yasak bölgelere girme suçunun cezası nedir? TCK 332. madde metni, dava
 
 **Askerî yasak bölgelere girme suçu**, 5237 sayılı TCK'nın 332. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Askerî Yasak Bölgelere Girme
+> Askerî Yasak Bölgelere Girme
 
+> Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 332 - (1) Devletin askerî yararı gereği girilmesi yasaklanmış olan yerlere, gizlice veya hile ile girenlere iki yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Askeri Yasak Bölgelere Girme Suçunun Unsurları
 

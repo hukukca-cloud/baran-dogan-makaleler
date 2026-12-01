@@ -9,7 +9,7 @@ Yapay zekâ ile kullanırken: yanıtların yalnızca bu metinlere dayanmasını 
 
 ## Ceza Hukukunda Mahsup (TCK 63)
 
-*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/mahsup-nedir-baska-suctan-tutuklulugun-gozalti-suresi-ve-cezanin-mahsubu-sartlari (son güncelleme: 2026-02-26)*
+*Kaynak: Av. Baran Doğan — https://barandogan.av.tr/blog/ceza-hukuku/mahsup-nedir-baska-suctan-tutuklulugun-gozalti-suresi-ve-cezanin-mahsubu-sartlari (son güncelleme: 2026-11-30)*
 
 Ceza hukukunda mahsup nedir? Başka suçtan tutukluluk, gözaltı, gözlem altına alma veya yabancı bir ülkede hükümlülükte geçirilen süreler nasıl mahsup edilir? TCK 63'e göre cezaevinde yatılan sürenin mahsubu için zamanaşımı süresi var mı? Mahsup kararını kim verir?
 
@@ -18,8 +18,7 @@ Ceza hukukunda mahsup nedir? Başka suçtan tutukluluk, gözaltı, gözlem altı
 
 **Ceza hukukunda mahsup**, hüküm kesinleşmeden önce kişi özgürlüğünün kısıtlanması sonucunu doğuran tüm haller nedeniyle geçirilen sürelerin mahkum olunan cezadan indirilmesini ifade etmektedir (TCK m.63). Örneğin, tutukluluk, gözaltı veya ceza ehliyetinin tespiti için hastaneden gözlem altında geçirilen tüm süreler hükmedilen cezadan mahsup edilebilir.
 
-**TCK 63** - Hüküm kesinleşmeden önce gerçekleşen ve şahsi hürriyeti sınırlama sonucunu doğuran bütün haller nedeniyle geçirilmiş süreler, hükmolunan hapis cezasından indirilir. Adlî para cezasına hükmedilmesi durumunda, bir gün beşyüz Türk Lirası sayılmak üzere, bu cezadan indirim yapılır.
-
+> **TCK 63** - Hüküm kesinleşmeden önce gerçekleşen ve şahsi hürriyeti sınırlama sonucunu doğuran bütün haller nedeniyle geçirilmiş süreler, hükmolunan hapis cezasından indirilir. Adlî para cezasına hükmedilmesi durumunda, bir gün beşyüz Türk Lirası sayılmak üzere, bu cezadan indirim yapılır.
 
 Mahsubun şartları varsa her türlü özgürlük kısıtlaması cezadan indirilir. Bir kimsenin kendi fiili ve kusuru nedeniyle hürriyeti kısıtlansa dahi mahsup hakkı vardır. Çünkü, 5237 sayılı TCK "mahsubun mecburiliği" sistemini kabul etmiştir. Örneğin, "A şahsını ben öldürdüm" diyerek kendisinin tutuklanmasına sebep olan kişinin daha sonra yalan söylediği anlaşılsa bile, kasten öldürme suçundan beraat, suç üstlenme suçu nedeniyle mahkumiyet kararı verildiğinde tutuklulukta geçirdiği sürelerin mahsup edilmesi hukuki zorunluluktur. Mahkeme hakiminin mahsup yapılıp yapılması konusunda takdir hakkı yoktur.
 
@@ -38,6 +37,8 @@ Ceza hukukunda mahsup sadece tutuklu kalınan suça ilişkin dosyadan mahkumiyet
 
 Örneğin, bir kimse 01.06.2017 tarihinde hırsızlık suçu nedeniyle 3 ay tutuklu kalmış ve 01.09.2017 tarihinde cezaevinden tahliye edilmiştir. Tahliye edilmesine rağmen hırsızlık suçu nedeniyle açılan ceza davasının yargılaması devam etmiştir. Yargılama devam ederken 01.04.2018 tarihinde bu kez yağma (gasp) suçu işlemiştir. Bu durumda, yağma suçu nedeniyle hükmedilen hapis cezası kesinleştiğinde ilk suç nedeniyle cezaevinde geçirilen 3 aylık süre yağma suçu nedeniyle hükmedilecek hapis cezasından mahsup edilebilir.
 
+> **Önemli Not:** Anayasa mahkemesi bir bireysel başvuruda mahsup sistemini tamamen değiştirebilecek bir hüküm kurmuştur. Anayasa Mahkemesi; mahsup yargılamanın yapıldığı dosyadaki mahkumiyetten değil de başka bir ceza davasının mahkumiyetine uygulanacaksa, o dosyadaki suçun,  tutuklu kalınan suçtan verilen hükmün kesinleşmesinden önce işlenmesi gerektiği şeklindeki şartın hukuka aykırı olduğunu ve kesinleşme tarihinden önce işlenip işlenmediğine bakılmaksızın mahsup talep edilebileceğine karar vermiştir (Anayasa Mahkemesi Genel Kurulu,  2/4/2026 tarihli ve 2022/101643 nolu bireysel başvuru kararı.)
+
 Başka suçtan dolayı kişi hürriyetinin kısıtlanması sonucunu doğuran tutukluluk, gözaltına alma veya gözlem altına alma şeklindeki tüm uygulamalar nedeniyle geçirilen sürelerin yukarıdaki koşulların oluşması halinde cezadan mahsup edilmesi gerekir.
 
 Mahsup koşulları yargısal kararlarda şu şekilde ifade edilmektedir:
@@ -50,8 +51,7 @@ Ceza hukukunda mahsup, hüküm tamamen infaz edilinceye kadar yapılabilir. Yani
 
 Aynı veya başka suçtan tutukluluk, gözaltı veya gözlem altında geçrilen süreler, yargılama neticesinde hükmedilen adli para cezasından da mahsup edilebilir. Mahsup hükümlerini düzenleyen TCK m.63'e göre, adli para cezasına hükmedilmesi durumunda, başka veya aynı suç nedeniyle tutuklulukta geçirilen bir gün 500 TL sayılmak üzere cezadan indirim yapılır. Örneğin, 3 gün gözaltında, 17 gün tutuklu kalan sanık yargılama neticesinde 10.000 TL adli para cezasına mahkum edildiğinde; mahsup uygulaması ile 20 gün x 500 TL= 10.000 TL (gözaltı/tutukluluk süresi toplamı x 1 gün karşılığı adli para cezası) adli para cezasını karşıladığından hükümlünün adli para cezası infaz edilmiş sayılır.
 
-Hükümlü İbrahim Y.'ın, gözetim altında ve tutuklulukta geçirdiği 24 günlü sürenin birgün karşılığı ... YTL. sayılmak suretiyle, tayin olunan ... YTL adli para cezasından mahsup edilmesine, yapılan mahsup işlemi sonucu itibariyle infazı gereken para cezası bulunmadığından, ... YTL adli para cezasına konu ilamın infaz edilmiş sayılmasına karar verilmiştir (Y2CD-K.2006/15939).
-
+> Hükümlü İbrahim Y.'ın, gözetim altında ve tutuklulukta geçirdiği 24 günlü sürenin birgün karşılığı ... YTL. sayılmak suretiyle, tayin olunan ... YTL adli para cezasından mahsup edilmesine, yapılan mahsup işlemi sonucu itibariyle infazı gereken para cezası bulunmadığından, ... YTL adli para cezasına konu ilamın infaz edilmiş sayılmasına karar verilmiştir (Y2CD-K.2006/15939).
 
 ### Yabancı Ülkede Tutukluluk, Hükümlülük ve Gözaltında Geçirlen Sürelerin Mahsubu
 

@@ -24,17 +24,13 @@ Suç işlemeye tahrik etme suçunun cezası nedir? Halkı, insanları suç işle
 
 **Suç işlemeye tahrik suçu**, 5237 sayılı TCK'nın 214. maddesinde "Kamu Barışına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Suç İşlemeye Tahrik Suçu
+> Suç İşlemeye Tahrik Suçu
 
+> Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
 
-Madde 214 (1) Suç işlemek için alenen tahrikte bulunan kişi, altı aydan beş yıla kadar hapis cezası ile cezalandırılır.
+> (2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
 
-
-(2) Halkın bir kısmını diğer bir kısmına karşı silahlandırarak, birbirini öldürmeye tahrik eden kişi, onbeş yıldan yirmidört yıla kadar hapis cezası ile cezalandırılır.
-
-
-(3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
-
+> (3) Tahrik konusu suçların işlenmesi halinde, tahrik eden kişi, bu suçlara azmettiren sıfatıyla cezalandırılır.
 
 ## Suç İşlemeye Tahrik Suçunun Unsurları
 

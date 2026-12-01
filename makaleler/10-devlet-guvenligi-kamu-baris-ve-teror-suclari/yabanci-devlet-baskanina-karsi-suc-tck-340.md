@@ -24,14 +24,11 @@ Yabancı devlet başkanına karşı suçun cezası nedir? TCK 340. madde metni, 
 
 **Yabancı devlet başkanına karşı suç**, 5237 sayılı TCK'nın 340. maddesinde "Yabancı Devletlerle Olan İlişkilere Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Yabancı Devlet Başkanına Karşı Suç
+> Yabancı Devlet Başkanına Karşı Suç
 
+> Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
 
-Madde 340 - (1) Yabancı devletlerden birinin başkanına karşı bir suç işleyen kişiye verilecek ceza, sekizde biri oranında artırılır. Suçun müebbet hapis cezasını gerektirmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.
-
-
-(2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
-
+> (2) Fiil, soruşturulması ve kovuşturulması şikayete bağlı suçlardan ise, soruşturma ve kovuşturma yabancı devletin şikayetine bağlıdır.
 
 Bu maddede yazılı hükümlerin uygulanması, karşılıklılık koşuluna bağlıdır (TCK m.443).
 

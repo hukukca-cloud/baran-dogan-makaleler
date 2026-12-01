@@ -104,13 +104,11 @@ Tensip zaptı, açılan davanın mahiyeti, yargılama usulü ve mahkemece alına
 
 Tensip zaptıyla bazı işlemler için kesin süre verilmesi mümkün değildir. Örneğin, tarafların tanık listesini sunması için tensip zaptıyla kesin süre verilemez:
 
-Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
-
+> Tanık deliline dayanmış ve fakat tanık listesi sunmamış tarafa, tanık listesi sunması için kesin sürenin ön inceleme sonunda verilmesi gereklidir. Tensip zaptında bu yönde verilen kesin süre hukuki sonuç doğurmayacaktır. (Y (K.)22. Hukuk Dairesi 2017/27164 E. , 2020/2062 K.)
 
 Dava şartlarındaki eksiklik gibi bazı hallerde ise mahkemenin tensip zaptıyla kesin süre vermesi zorunluluktur. Örneğin, dava harç ve giderlerinin yatırılmadığı hallerde mahkeme tensip zaptıyla davacıya kesin süre vermelidir:
 
-Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
-
+> Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için **kesin süre verir.** Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder (HMK m.115/2).
 
 ### Tensip Zaptında Bozma İbaresi Nedir?
 

@@ -24,14 +24,11 @@ Halkı Askerlikten Soğutma suçunun cezası nedir? TCK 318. madde metni, zamana
 
 **Halkı askerlikten soğutma suçu**, 5237 sayılı TCK'nın 318. maddesinde "Milli Savunmaya Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Halkı Askerlikten Soğutma Suçu
+> Halkı Askerlikten Soğutma Suçu
 
+> Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
 
-Madde 318 - (1) Askerlik hizmetini yapanları firara sevk edecek veya askerlik hizmetine katılacak olanları bu hizmeti yapmaktan vazgeçirecek şekilde teşvik veya telkinde bulunanlara altı aydan iki yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
-
+> (2) Fiil, basın ve yayın yolu ile işlenirse ceza yarısı oranında artırılır.
 
 ## Halkı Askerlikten Soğutma Suçunun Unsurları
 

@@ -148,11 +148,9 @@ Uygulamada, mahkemeler şüpheli veya sanığın gıyabında (yokluğunda) "tutu
 
 Tutuklamaya yönelik yakalama kararalarında itiraz kanun yolunun gösterilmemesi yanıltıcı/hukuka aykırı olmakla birlikte şüpheli veya sanığın bu hakkını kullanmasını engellemez.
 
-Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
+> Sanık .... müdafiinin tutuklamaya yönelik yakalama kararının KALDIRILMASI TALEBİNİN REDDİNE, Sanık .....'a verilen sonuç ceza miktarı ve hakkında tutuklamaya yönelik yakalama kararı çıkartılması nedenlerinde bir degisiklik olmamasına göre CMK'nın 100 vd. maddeleri uyarınca sanık hakkındaki TUTUKLAMAYA YÖNELİK YAKALAMA KARARININ DEVAMINA,
 
-
-Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
-
+> Tutuklamaya yönelik yakalama kararının kaldırılması talebinin reddi kararı yönünden, CMK'nın 267. ve devamı maddeleri uyarınca Dairemize verilecek dilekçe veya tutanaga geçirilmek üzere zabıt kâtibine beyanda bulunmak veyahut da bir baska ilk derece ceza mahkemesi veya bölge adliye mahkemesi ceza dairesi aracılıgıyla dilekçe gönderilmek, tutuklu sanık yönünden ise; CMK'nın 263/1. maddesi geregince bulundugu ceza infaz kurumu veya tutukevi müdürüne beyanda bulunmak veya bu hususta bir dilekçe vermek suretiyle Istanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nde İTİRAZ kanun yolu açık olmak üzere, karar verildi (ISTANBUL BÖLGE ADLIYE MAHKEMESI 21. CEZA DAIRESI ESAS NO : 2019/2673 KARAR NO : 2019/859).
 
 ### Tutuklama Kararı Verilemeyecek Haller Nelerdir?
 

@@ -24,14 +24,11 @@ Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçunun cezası nedir
 
 **Devlet güvenliği ile ilgili belgeleri elinde bulundurma suçu**, 5237 sayılı TCK'nın 339. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Devlet güvenliği ile ilgili belgeleri elinde bulundurma
+> Devlet güvenliği ile ilgili belgeleri elinde bulundurma
 
+> Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
 
-Madde 339 - (1) Devletin güvenliği veya iç veya dış siyasal yararları bakımından gizli kalması gereken bilgileri veya yetkili makamların açıklanmasını yasakladığı ve niteliği bakımından gizli kalması gereken hususları elde etmeye yarayan ve elde bulundurulması için kabul edilebilir bir neden gösterilemeyen belgelerle veya bu nitelikteki herhangi bir şeyle yakalanan kimseye bir yıldan beş yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş zamanında işlenirse faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Devlet Güvenliği ile İlgili Belgeleri Elinde Bulundurma Suçunun Unsurları
 

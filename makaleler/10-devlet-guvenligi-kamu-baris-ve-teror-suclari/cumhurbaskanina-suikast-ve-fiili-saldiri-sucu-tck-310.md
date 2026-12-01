@@ -24,14 +24,11 @@ Cumhurbaşkanına suikast ve fiilî saldırı (tehdit, yaralama, şantaj, özel 
 
 **Cumhurbaşkanına suikast ve fiili saldırı suçu**, 5237 sayılı TCK'nın 310. maddesinde "Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Cumhurbaşkanına suikast ve fiilî saldırı
+> Cumhurbaşkanına suikast ve fiilî saldırı
 
+> Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
 
-Madde 310 - (1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.
-
-
-(2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
-
+> (2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.
 
 ## Cumhurbaşkanına Suikast ve Fiili Saldırı (Tehdit, Yaralama vb.) Suçunun Unsurları
 

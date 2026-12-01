@@ -71,8 +71,7 @@ Dolaylı fail, suçun işlenmesinde kusur yeteneği olmayan kişileri kullandı�
 
 Azmettiren, sadece azmettirdiği fiil nedeniyle sorumlu tutulur:
 
-Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
-
+> Sanık ...'in azmettirmesinin, diğer katılanların öldürülmesine yönelik olduğu anlaşılmasına karşın, azmettiren sanığın, olayla ilgisi olmadığı halde silahlı saldırı sırasında aldığı isabetler sonucu yaralanan katılan ...'ın olası kastla yaralanması eyleminden sorumlu tutulamayacağının gözetilmemesi, bozma nedenidir (Y1CD-K.2018/4084)
 
 Öğretideki görüşler ve Yargıtay'ın yerleşik uygulamalarına göre; kural olarak **azmettiren ancak azmettirdiği fiilden sorumludur. Üzerinde anlaşılan fiile bağlı olmayan neticelerin azmettirene yüklenmesi mümkün değildir.** Fail iştirak iradesine dahil olan suçtan başka bir suç işlerse, işlenen suçun niteliği ile iştirak iradesine konu suçun niteliğine bakmak gerekir. İştirak iradesi dışında kararlaştırılan suçla bağlantılı olan suçtan daha hafifini işlerse (öldürme yerine yaralama gibi) gerçekleşen neticeden sorumlu tutulacaktır. Ancak iştirak iradesi kasten yaralama iken, azmettirilen adam öldürme suçunu işlerse, yani nicelik yönünden sınır aşılmışsa azmettiren, azmettirilenin işlediği kasten öldürme suçundan sorumlu tutulamaz ise de, yaralama sonucu ölümün de meydana gelebileceğini öngörme yükümlülüğü altında bulunduğundan, neticesi sebebiyle ağırlaşmış yaralama suçu (md.87/4) kapsamında sorumlu olacaktır. Zira yaralama suçuna azmettiren kişi, yaralamanın en ağır şekli olan yaralama sonucu ölüme sebebiyet vermek neticesinin meydana gelebileceğini öngörebilecektir. Fail iştirak iradesine dahil olan bu suçun niteliğinden tamamen farklı bir suç işlerse yani iştirak iradesi öldürme iken, fail hırsızlık, yağma, cinsel saldırı gibi suçlar işlerse bu suçlardan azmettiren sorumlu tutulamayacaktır.
 Suçun işlenmesinde kullanılan araçlar kastın belirlenmesinde nazara alınmalıdır. Bomba atma, yangın çıkarma, otomatik silahla tarama, çok sayıda ateş etme, biyolojik ve nükleer silah kullanma yöntemleri ile başka kişilerin de zarar görmeleri mutlak ve muhakkak olduğu eylemlerin olası kast ile işlendiği söylenemez. Eylem neticesinde başkalarının zarar göreceği objektif olarak mutlak ve muhakkak ise, tüm neticelerden doğrudan kast ile sorumlu olunacaktır. Bunun yanında azmettiren azmettirme eylemi sırasında hedef alınan kişi yanında başkalarının da ölebileceğini, zarar göreceğini biliyor, bu neticeyi kabulleniyor ya da başkalarının zarar görmesinde sakınca görmediğini ifade ediyorsa, fail tüm neticelerden olası kast kapsamında sorumlu olacaktır. Mağdurun kimliğinde yanılmış olmak kanuni tanıma uygun haksızlığın gerçekleşmesi bakımından ilke olarak önemsizdir. Sapmanın önemsiz olması durumunda fail tarafından işlenen fiil, arka plandaki kişiye yüklenebilecektir. Zira suçun konusunda yanılma düşünülen ve gerçekte tecavüze uğrayan konunun farklı olmasını ifade etmektedir. Eğer her iki konu aynı değerde ise failin suçun konusu hakkındaki yanılgısı önemsizdir. Buna göre, azmettirmede fail istenilen kişiyi değil de yanılma sonucu farklı bir kişiyi öldürmüş ise bu yanılgı gerek fail gerekse azmettiren bakımından önemsizdir. Şahısta hata halinde ise hata hükümlerinin uygulanması söz konusu olacaktır (CGK-K.2022/211).
@@ -330,14 +329,11 @@ Suçun icrasına iştirak etmekle birlikte, işlenişine bulunduğu katkının n
 1. Suçun işlenmesine yardım eden kişiye, işlenen suçun ağırlaştırılmış müebbet hapis cezasını gerektirmesi hâlinde, onbeş yıldan yirmi yıla; müebbet hapis cezasını gerektirmesi hâlinde, on yıldan onbeş yıla kadar hapis cezası verilir. Diğer hâllerde cezanın yarısı indirilir. Ancak, bu durumda verilecek ceza sekiz yılı geçemez.
 2. Aşağıdaki hâllerde kişi işlenen suçtan dolayı yardım eden sıfatıyla sorumlu olur:
 
-a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
+> a) Suç işlemeye teşvik etmek veya suç işleme kararını kuvvetlendirmek veya fiilin işlenmesinden sonra yardımda bulunacağını vaat etmek.
 
+> b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
 
-b) Suçun nasıl işleneceği hususunda yol göstermek veya fiilin işlenmesinde kullanılan araçları sağlamak.
-
-
-c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
-
+> c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştırmak" şeklinde tanımlanmış,
 
 **TCK 40. maddesinde ise bağlılık kuralı**;
 
@@ -350,25 +346,19 @@ c) Suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak i
 
 1- Bir suçun işlenmesine maddi yardımda bulunma çok çeşitli şekillerde ortaya çıkmakla birlikte anılan maddede maddi yardım;
 
-a) Suçun işlenmesinde kullanılan araçları temin etmek,
+> a) Suçun işlenmesinde kullanılan araçları temin etmek,
 
-
-b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
-
+> b) Suçun işlenmesinden önce veya işlenmesi sırasında maddi yardımda bulunarak icrasını kolaylaştırmak olarak sayılmıştır.
 
 2- Manevi yardım ise;
 
-a) Suç işlemeye teşvik,
+> a) Suç işlemeye teşvik,
 
+> b) Suç işleme kararını kuvvetlendirmek,
 
-b) Suç işleme kararını kuvvetlendirmek,
+> c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
 
-
-c) Suçun işlenmesinden sonra yardımda bulunmayı vaad etmek,
-
-
-d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
-
+> d) Suçun nasıl işleneceği konusunda yol göstermek, şeklinde belirtilmiştir.
 
 Görüldüğü üzere, TCK'nın 37 ve 39. maddelerindeki açık düzenlemeler uyarınca suçun kanunî tanımında yer alan fiili gerçekleştirenler "fail" olarak kabul edilirken, suçun kanunî tanımında yer alan fiili gerçekleştirmeyen, ancak suç işlemeye teşvik eden veya suç işleme kararını kuvvetlendiren veya fiilin işlenmesinden sonra yardımda bulunacağını vaat eden, suçun nasıl işleneceği hususunda yol gösteren veya fiilin işlenmesinde kullanılan araçları sağlayan, suçun işlenmesinden önce veya işlenmesi sırasında yardımda bulunarak icrasını kolaylaştıran kimseler ise "suça yardım eden" olarak sorumlu tutulmaktadır
 

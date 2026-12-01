@@ -26,10 +26,9 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 Çocuk pornografisi suçu, 5237 sayılı TCK'nın 226. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TCK m.226/3**
-
-(3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/3**
+>
+> (3) Müstehcen görüntü, yazı veya sözleri içeren ürünlerin üretiminde çocukları, temsili çocuk görüntülerini veya çocuk gibi görünen kişileri kullanan kişi, beş yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Bu ürünleri ülkeye sokan, çoğaltan, satışa arz eden, satan, nakleden, depolayan, ihraç eden, bulunduran ya da başkalarının kullanımına sunan kişi, iki yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi suçu oluşturan iki ayrı suç tanımlanmıştır:
 
@@ -39,10 +38,9 @@ Madde metninden de anlaşılacağı üzere TCK m.226/3'te çocuk pornografisi su
 
 Çocuklara ait pronografik ürünlerin (resim, video vs.) basın yayın yoluyla yayınlanması veya başka çocukların görmesinin, dinlemesinin veya okumasının sağlanması, TCK'nın 226. maddesinin 5. fıkrasında cezayı ağırlaştıran neden olarak düzenlenmiştir:
 
-**TCK m.226/5**
-
-(5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
-
+> **TCK m.226/5**
+>
+> (5) Üç ve dördüncü fıkralardaki ürünlerin içeriğini basın ve yayın yolu ile yayınlayan veya yayınlanmasına aracılık eden ya da çocukların görmesini, dinlemesini veya okumasını sağlayan kişi, altı yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.
 
 ## Çocuk Pornografisi Suçunun Unsurları
 

@@ -610,14 +610,13 @@ Sanığın eylemini internet ilanı vererek gerçekleştirmesi karşısında, ey
 
 İnternet ve sosyal medya üzerinden işlenen her türlü dolandırıcılık suçu, TCK m.158/1-f maddesine göre bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçu hükümleri gereği cezalandırılacaktır:
 
-**TCK m.158/1-f**
-
-1. Dolandırıcılık suçunun;
-
-f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
-
-İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
-
+> **TCK m.158/1-f**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> f) Bilişim sistemlerinin araç olarak kullanılması suretiyle,
+>
+> İşlenmesi halinde, üç yıldan on yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, (e), **(f)**, (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz**.
 
 ## Bilişim Yoluyla İnternet Üzerinden Nitelikli Dolandırıcılık Suçunun Unsurları
 
@@ -1473,24 +1472,23 @@ Sosyal medya veya internet üzerinden işlenen hakaret suçu iki farklı eylem b
 
 Hakaret suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka yöntemlerle de internet üzerinden işlenebilmektedir. İnternet üzerinden hakaret suçu işleyen kişi TCK m.125 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.125**
-
-(1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
-
-(2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
-
-(3) Hakaret suçunun;
-
-a) Kamu görevlisine karşı görevinden dolayı,
-
-b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
-
-c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
-
-(4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
-
-(5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
-
+> **TCK m.125**
+>
+> (1) Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir.
+>
+> (2) Fiilin, mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle işlenmesi halinde, yukarıdaki fıkrada belirtilen cezaya hükmolunur.
+>
+> (3) Hakaret suçunun;
+>
+> a) Kamu görevlisine karşı görevinden dolayı,
+>
+> b) Dini, siyasi, sosyal, felsefi inanç, düşünce ve kanaatlerini açıklamasından, değiştirmesinden, yaymaya çalışmasından, mensup olduğu dinin emir ve yasaklarına uygun davranmasından dolayı,
+>
+> c) Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle, İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz.
+>
+> (4) Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.
+>
+> (5) Kurul hâlinde çalışan kamu görevlilerine görevlerinden dolayı hakaret edilmesi hâlinde suç, kurulu oluşturan üyelere karşı işlenmiş sayılır. Ancak, bu durumda zincirleme suça ilişkin madde hükümleri uygulanır.
 
 ## Hangi Sözlerle İnternetten Hakaret Suçu İşlenebilir?
 
@@ -1579,8 +1577,7 @@ Genel bir ceza hukuku kurumu olan haksız tahrik, hakaret suçunda özel bir şe
 
 Sosyal medya veya internet üzerinden hakaret suçunun kasten yaralama, tehdit, şantaj vb. **haksız bir fiile tepki olarak işlenmesi halinde** faile ceza verilmeyebilir:
 
-Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
-
+> Hakaret suçunun; katılanın, sanığın kolundan tutarak alt kata indirmek amacıyla iteklemesi biçimindeki ve kasten yaralama niteliğindeki haksız hareketine tepki olarak işlendiğinin anlaşılması nedeniyle TCK'nın 129/2. maddesi ve CMK'nın 223/4. maddeleri uyarınca ceza verilmesine yer olmadığına karar verilmesi isabetlidir (Y4CD-K.2011/816).
 
 ### İnternet Yoluyla Hakaret Suçunda Mağdurun Belirlenmesi (TCK m.126)
 
@@ -1733,24 +1730,23 @@ Sosyal medya veya internet üzerinden işlenen tehdit suçunun temel şekli; fai
 
 Tehdit suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen her türlü tehdit suçu TCK m.106 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.106**
-
-1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
-
-(2) Tehdidin;
-
-a) Silahla,
-
-b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
-
-c) Birden fazla kişi tarafından birlikte,
-
-d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
-
-İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
-
-(3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
-
+> **TCK m.106**
+>
+> 1. Bir başkasını, kendisinin veya yakınının hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle tehdit eden kişi, altı aydan iki yıla kadar hapis cezası ile cezalandırılır. Malvarlığı itibarıyla büyük bir zarara uğratacağından veya sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, 2 aydan altı aya kadar hapis veya adlî para cezasına hükmolunur.
+>
+> (2) Tehdidin;
+>
+> a) Silahla,
+>
+> b) Kişinin kendisini tanınmayacak bir hale koyması suretiyle, imzasız mektupla veya özel işaretlerle,
+>
+> c) Birden fazla kişi tarafından birlikte,
+>
+> d) Var olan veya var sayılan suç örgütlerinin oluşturdukları korkutucu güçten yararlanılarak,
+>
+> İşlenmesi halinde, fail hakkında iki yıldan yedi yıla kadar hapis cezasına hükmolunur.
+>
+> (3) Tehdit amacıyla kasten öldürme, kasten yaralama veya malvarlığına zarar verme suçunun işlenmesi halinde, ayrıca bu suçlardan dolayı ceza verilir.
 
 ## İnternet Üzerinden Tehdit Suçunun Unsurları
 
@@ -1877,12 +1873,11 @@ Sosyal medya veya internet üzerinden işlenen şantaj suçu, facebook üzerinde
 
 Şantaj suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet üzerinden işlenen şantaj suçu TCK m.107 hükümleri gereği cezalandırılmaktadır:
 
-**TCK m.107**
-
-(1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
-
-(2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
-
+> **TCK m.107**
+>
+> (1) Hakkı olan veya yükümlü olduğu bir şeyi yapacağından veya yapmayacağından bahisle, bir kimseyi kanuna aykırı veya yükümlü olmadığı bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, **bir yıldan üç yıla kadar hapis ve beşbin güne kadar adli para cezası** ile cezalandırılır.
+>
+> (2) Kendisine veya başkasına yarar sağlamak maksadıyla bir kişinin şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı veya isnat edileceği tehdidinde bulunulması halinde de birinci fıkraya göre cezaya hükmolunur.
 
 ## İnternet Üzerinden Şantaj Suçunun Unsurları
 
@@ -2032,12 +2027,11 @@ Sosyal medya veya internet üzerinden işlenen özel hayatın gizliliğini ihlal
 
 Özel hayatın gizliliğini ihlal suçu; instagram, facebook, twitter, telegram, whatsapp vb. uygulamalar ve sosyal medya hesapları aracılığıyla işlendiği gibi e-mail (e-posta) göndermek gibi başka sayısız yöntemle de internet üzerinden işlenebilmektedir. İnternet ve sosyal medya üzerinden işlenen her türlü özel hayatın gizliliğini ihlal suçu TCK m.134 hükümleri gereği cezalandırılacaktır:
 
-**TCK m.134**
-
-(1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
-
-(2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
-
+> **TCK m.134**
+>
+> (1) Kişilerin özel hayatının gizliliğini ihlal eden kimse, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır. Gizliliğin görüntü veya seslerin kayda alınması suretiyle ihlal edilmesi halinde, verilecek ceza bir kat artırılır.
+>
+> (2) Kişilerin özel hayatına ilişkin görüntü veya sesleri hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır. İfşa edilen bu verilerin basın ve yayın yoluyla yayımlanması halinde de aynı cezaya hükmolunur.
 
 ## İnternet Üzerinden Özel Hayatın Gizliliğini İhlal Suçunun Unsurları
 
@@ -2303,18 +2297,17 @@ Dosyanın incelenmesinde; olay gecesi yapılan isimsiz ihbar sonrasında kolluk 
 
 7258 sayılı kanunun 5. maddesi, yurtiçinde ve yurtdışında yasadışı bahis veya şans oyunu oynatılmasını, oynanmasına yer ve imkan sağlanmasını cezalandırmaktadır.
 
-**7258 sayılı Kanun m.5**
-
-a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
-
-b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
-
-c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
-
-ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
-
-d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
-
+> **7258 sayılı Kanun m.5**
+>
+> a) Spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis veya şans oyunlarını oynatanlar ya da oynanmasına yer veya imkân sağlayanlar üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> b) Yurt dışında oynatılan spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarının internet yoluyla ve sair suretle erişim sağlayarak Türkiye’den oynanmasına imkân sağlayan kişiler, dört yıldan altı yıla kadar hapis cezasıyla cezalandırılır.
+>
+> c) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarıyla bağlantılı olarak para nakline aracılık eden kişiler, üç yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> ç) Kişileri reklam vermek ve sair surette spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis ya da şans oyunlarını oynamaya teşvik edenler, bir yıldan üç yıla kadar hapis ve üç bin güne kadar adli para cezasıyla cezalandırılır.
+>
+> d) Spor müsabakalarına dayalı sabit ihtimalli veya müşterek bahis veya şans oyunlarını oynayanlar mahallin en büyük mülki idare amiri tarafından beş bin liradan yirmi bin liraya kadar idari para cezası ile cezalandırılır.
 
 7258 sayılı kanunun 5. maddesine göre *yasadışı bahis suçu* ve kabahati teşkil eden fiiller şunlardır:
 
@@ -2341,8 +2334,7 @@ Türkiye'de spor müsabakalarına dayalı sabit ihtimalli ve müşterek bahis ve
 
 Yasadışı bahis oynatma suçlarına ilişkin soruşturmalarda şüphelilerin zilyetliğindeki yerlerde arama işlemi yapılmakta, arama neticesinde suçta kullanıldığı şüphesiyle elde edilen materyallere el konulmaktadır. Şüpheli veya sanığa ait bilgisayar, cep telefonu, tablet vb. araçlara el konulduğunda mutlaka uzman bir bilirkişi marifetiyle incelenmek suretiyle rapor hazırlanmalıdır:
 
-Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
-
+> Sanığın sahibi olduğu işyerinde bulunan ve dava konusu olay sebebiyle el konulan bilgisayarın, konusunda uzman bilirkişiye tevdi edilerek, sanığın; internet yoluyla ve sair suretle erişim sağlayarak kanunun verdiği yetkiye dayalı olmaksızın spor müsabakaları ile ilişkili olarak sabit ihtimalli veya müşterek bahis oynatıp oynatmadığı, oynanmasına yer veya imkân sağlayıp sağlamadığı ya da yurt dışında oynatılan her çeşit bahis veya şans oyunlarının Türkiye'den oynanmasına imkan sağlayıp sağlamadığı hususlarında rapor alındıktan sonra, hukuki durumunun tayin ve takdiri gerekirken hiçbir teknik inceleme yaptırmadan eksik araştırma ve kovuşturma ile yasadışı bahsin yurtdışından oynandığına ilişkin kabülün hangi sebebe dayandığı hususunun tartışılmadığı yetersiz gerekçe ile yazılı şekilde hüküm kurulması (Y19CD-K.2018/2249).
 
 **Yasadışı bahis oynatma suçunun cezası**,  üç yıldan beş yıla kadar hapis ve on bin güne kadar adli para cezasıdır (7258 sayılı kanun m.5/1-a).
 

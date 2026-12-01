@@ -44,8 +44,7 @@ Hükümlüler açısından TCK'nın 294/2. maddesinde düzenlenen hükümlünün
 
 Gözaltına alınan kişinin kendisinin kolluğun gözetimi altındayken kaçması herhangi bir suç teşkil etmez. Gözaltındaki kişinin kendi çabası ile kaçması kanunda suç olarak tanımlanmamıştır. Ancak, kaçma fiiline bir kimse yardım ettiği takdirde gözaltına alınan kaçmasına imkan sağlama suçu oluşur.
 
-Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
-
+> Uyuşturucu madde kullanmak suçundan Cumhuriyet savcısının talimatıyla gözaltında iken kolluk görevlisinin elinden kaçan sanığın konumu TCK'nın 294/8. maddesine uymadığı gibi hükümlü veya tutuklu olmaması nedeniyle TCK'nın 292. maddesindeki suçun unsurları da oluşmadığından beraatine karar verilmesi gerekir (Y16CD-K:2016/1615)
 
 Tutuklu veya hükümlünün; kolluğun, adli veya idari merciilerin egemenliği altındayken kendi çabası ile kaçması halinde tutuklu veya hükümlünün kaçması suçu unsurları oluşur.
 

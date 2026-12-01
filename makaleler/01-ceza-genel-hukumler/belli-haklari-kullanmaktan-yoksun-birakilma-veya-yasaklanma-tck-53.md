@@ -36,22 +36,21 @@ Belli hakları kullanmaktan yoksun bırakılma tedbirine üç farklı şekilde h
 
 Mahkumiyetin kanuni/zorunlu sonucu olan belli hakları kullanmaktan yoksun bırakılma tedbiri TCK'nın 53. maddesinin 1. fıkrasında düzenlenmiştir:
 
-**TCK m.53/1**
-
-TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
-
-a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
-
-b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
-
-c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
-
-d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
-
-e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
-
-Yoksun bırakılır.
-
+> **TCK m.53/1**
+>
+> TCK m.53 - (1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;
+>
+> a) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,
+>
+> b) Seçme ve seçilme ehliyetinden (Anayasa Mahkemesinin iptal kararı nedeniyle uygulanmamaktadır.<sup>1</sup>),
+>
+> c) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,
+>
+> d) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,
+>
+> e) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten,
+>
+> Yoksun bırakılır.
 
 Kasten işlenen suçlarda hapis cezası mahkumiyetinin kanuni sonucu olarak bazı hakların kullanılması kendiliğinden yasaklanmış olur. Mahkemenin bir takdir hakkı yoktur, tedbir ceza mahkumiyetinin zorunlu bir sonucu olarak ortaya çıkmaktadır. 5237 sayılı TCK'da güvenlik tedbiri olarak mahkumiyetin doğal sonucu olarak düzenlenen belli hakları kullanmaktan yoksun bırakılma tedbirleri, kararda gösterilmemiş olsa bile hükümlü açısından kazanılmış hakka konu olamazlar, başka bir anlatımla aleyhe bozma yasağı kapsamında değerlendirilemezler (YCGK-K.2016/24). TCK m.51/1'deki güvenlik tedbirlerine mahkemece hükmedilmemiş olsa bile, kararın infazı aşamasında bu tedbirlere hükmedilmiş gibi infaz uygulaması yapılarak sanık hakkında bu tedbirler uygulanır.
 
@@ -73,10 +72,9 @@ Hükümlünün koşullu salıverilmesi, hapis cezasının ertelenmesi veya denet
 
 Cezasını cezaevinin dışında infaz eden hükümlünün, TCK 53/1-e maddesi gereği bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etme yasağının uygulanmamasına karar verilebilir.
 
-**TCK m.53/3**
-
-TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
-
+> **TCK m.53/3**
+>
+> TCK m.53 - (3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.
 
 Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhalefet edilmek sureti ile, 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılmasının uygulanamayacağı göz ardı edilerek koşullu tahliye tarihine kadar 53/1-c maddesinde düzenlenen hakları kullanmaktan yoksun bırakılması, bozma nedenidir (Y15CD-K.2020/3945).
 
@@ -84,30 +82,25 @@ Uzun süreli hapis cezası ertelenen sanık hakkında TCK 53/3. maddesine muhale
 
 Kanunun kendisine tanıdığı bazı hak ve yetkileri kötüye kullanarak suç işleyen kişi, bu hak veya yetkileri kullanmaktan yasaklanmasına karar verilir. TCK m.53/5'te yer alan düzenleme şu şekildedir:
 
-**TCK m.53/5**
-
-TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
-
+> **TCK m.53/5**
+>
+> TCK m.53 - (5): Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.
 
 Bu fıkranın uygulanabilmesi için TCK m.53/1'de yer alan hak veya yetkilerden birinin kötüye kullanılması suretiyle suçun işlenmesi gerekir. Örneğin, bir avukatın avukatlık yetkisini kötüye kullanması, muhasebecilik, mali müşavirlik, noterlik, mimarlık, mühendislik vb. mesleklerinin veya velayet, vesayet, kayyımlık gibi yetkilerin kötüye kullanılması suretiyle suç işlenmesi halinde, suç işleyen kişinin belli bir süreyle bu meslek veya statülere dair hak veya yetkileri kullanması yasaklanır.
 
-TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
-
+> TCK'nın 53/1-e maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle atılı suçu işleyen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y5CD-K.2014/5808)
 
 Bazı hak ve yetkilerin kötüye kullanılması nedeniyle belli hakları kullanmaktan yasaklılık, cezanın infazından sonra, yani bihakkın tahliye tarihinden sonra başlar. Örneğin, mühendislik yetkisini kötüye kullanmak suretiyle resmi evrakta sahtecilik veya özel evrakta sahtecilik suçu nedeniyle hakkında 2 yıl hapis cezası ve TCK m.53/5 gereği 1 yıl mühendislik yapma hakkı yasaklanan kişinin cezasının infazına 01.01.2018 tarihinden başlandığında bihakkın tahliye tarihi 01.01.2020 yılı olacaktır. Bu kişinin mühendislik yetkisini kullanma hakkına getirilen kısıtlama da 01.01.2020 tarihinden itibaren başlayacaktır. Hapis cezasının ertelenmesi halinde, mahkemenin hükmettiği denetim süresi bittikten sonra, belli hakları kullanmaktan yoksun bırakma tedbirinin uygulanması söz konusu olacaktır.
 
 TCK m.53/5 fıkrasındaki yasaklılık halleri hem hapis cezası hem de adli para cezasına hükmedilmesi halinde uygulanır. Ancak, ister hapis cezası isterse adli para cezasına hükmedilsin, suçun kasten işlenen suçlardan olması şarttır.
 
-Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
-
+> Yüklenen suçu TCK'nın 53/1-e maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, aynı Kanun'un 53/5. maddesi gereğince, ayrıca, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi, bozma nedenidir (Y9CD-K.2021/3218).
 
 Kısa veya uzun süreli hapis cezası ertelense dahi, TCK m.53/1'deki hak ve yetkiler kötüye kullanılmak suretiyle işlenen suçlar nedeniyle TCK m.53/5 gereği yasaklılık kararı verilmelidir.
 
-Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
+> Sanık hakkında tayin olunan kısa süreli hapis cezası ertelenmesine rağmen, TCK'nın 53/1. maddesi gereğince hak yoksunluklarına hükmolunması suretiyle TCK'nın 53/4. maddesine aykırı davranılması; yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilmesine rağmen sanık hakkında aynı Kanunun 53/5. maddesinin uygulanmaması, bozma nedenidir (Y5CD-K.2019/6691).
 
-
-Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
-
+> Zimmet suçundan kurulan hükümde verilen kısa süreli olmayan erteli hapis cezasının yasal sonucu olarak TCK'nın 53/3. maddesi de nazara alınarak 53/1. maddesinde belirlenen hak yoksunluklarına hükmedilmesi gerekirken, sanığın TCK'nın 53/1. maddesinde sayılan hakları kullanmaktan yoksun bırakılmasına karar verilmesine yer olmadığına karar verilmek suretiyle anılan Kanunun 53/1. maddesine muhalefet edilmesi; yüklenen zimmet suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. madde ve fıkrası gereğince, ayrıca, cezasının infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi; yüklenen görevi kötüye kullanma suçunu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işlediği kabul edilen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasından yasaklanmasına karar verilmesi gerektiğinin nazara alınmaması, bozma nedenidir (Y5CD-K.2020/12453).
 
 Hakim, hükmettiği hapis veya adli para cezasının yarısından bir katına kadar hak ve yetkinin kullanılmasının yasaklanması konusunda takdir hakkına sahiptir. Yani, hakimin takdir hakkı sadece kanunda belirlenen aralıklarda süreyi belirleme konusundadır.
 
@@ -117,8 +110,7 @@ Adli para cezasına hükmedildiğinde yasaklılık süresi, hükümde gösterile
 
 Bazı şartların gerçekleşmesi halinde mahkemenin **takdir hakkını** kullanarak sanık hakkında belli hakları kullanmaktan yoksun bırakma kararı vermesi mümkündür (TCK m.53/6).
 
-TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
-
+> TCK m.53 - (6) - Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.
 
 Mahkeme takdir hakkını kullanarak iki şekilde belli hakları kullanmaktan yasaklama kararı verebilir:
 
@@ -129,8 +121,7 @@ Her iki yasaklama da ancak taksir veya bilinçli taksirle işlenen suçlar açı
 
 Taksirle veya bilinçli taksirle işlenen suç neticesinde adli para cezası veya hapis cezası verilmesi veya hapis cezasının ertelenmesinin bir önemi yoktur. Tüm bu hallerde, mahkeme, takdir hakkını kullanarak sanığı belli hakları kullanmaktan yasaklayabilir:
 
-Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
-
+> Sürücü belgesinin geri alınması ceza olmayıp tedbir niteliğinde olduğundan, 5237 sayılı TCK'nun hükmü karşısında ertelenmesi mümkün değildir (Y9CD-K.2007/5516).
 
 TCK m.53/6'da kastedilen meslek veya sanat, bir kamu kurumunun veya kamu kurumu mahiyetindeki meslek kuruluşunun iznine tabi bir meslek veya sanat olması olabileceği gibi serbest piyasa içinde icra edilen herhangi bir meslek veya sanat da olabilir. Ancak, bir meslek veya sanatın icrasının yasaklanabilmesi için, o meslek veya sanatın bir izne veya ruhsata tabi olarak icra edilmesi şarttır. Örneğin, bir doktorun ameliyat sırasında yaptığı yanlış uygulama yüzünden bir kişi vefat ederse, taksirle öldürme suçu işlenmiş olur. Taksirle ölüme neden olma suçu ile doktorluk mesleğinin ifası arasında illiyet bağı olduğundan, mahkeme, takdir hakkını kullanarak suçu işleyen kişiyi 3 aydan 3 yıla kadar bu mesleği yapmaktan yasaklayabilir.
 

@@ -26,16 +26,15 @@ Kamu kurum ve kuruluşlarının zararına olarak işlenen dolandırıcılık su�
 
 Kamu kurum ve kuruluşlarının zararına olarak işlenen nitelikli dolandırıcılık suçunun cezası, 5237 sayılı TCK'nın 158/1-e-son bendinde şu şekilde düzenlenmiştir:
 
-**TCK m.158**
-
-1. Dolandırıcılık suçunun;
-
-e) Kamu kurum ve kuruluşlarının zararına olarak,
-
-İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
-
-(3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
-
+> **TCK m.158**
+>
+> 1. Dolandırıcılık suçunun;
+>
+> e) Kamu kurum ve kuruluşlarının zararına olarak,
+>
+> İşlenmesi halinde, **üç yıldan on yıla** kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur. Ancak, **(e)**, (f), (j), (k) ve (l) bentlerinde sayılan hâllerde hapis cezasının alt sınırı **dört yıldan**, adli para cezasının miktarı suçtan elde edilen menfaatin iki katından az olamaz.
+>
+> (3) Bu madde ile 157 nci maddede yer alan suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında; suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde verilecek ceza bir kat artırılır.
 
 ## Kamu Kurum ve Kuruluşlarının Zararına Nitelikli Dolandırıcılık Suçunun Unsurları
 

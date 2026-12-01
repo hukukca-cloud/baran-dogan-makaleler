@@ -33,10 +33,9 @@ Av. Kasım Balcı - Av. Baran Doğan
 
 Anlaşmalı boşanma davası, 4721 sayılı Türk Medeni Kanunu'nun 166. maddesinin 3. fıkrasında şu şekilde düzenlenmiştir:
 
-**TMK m.166/3**
-
-"**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
-
+> **TMK m.166/3**
+>
+> "**Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde, evlilik birliği temelinden sarsılmış sayılır. Bu hâlde boşanma kararı verilebilmesi için, hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi ve boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır. Hâkim, tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir. Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur. Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı  hükmü uygulanmaz.**"
 
 Çekişmeli boşanma davası ise, taraflar arasında boşanmada hangi tarafın kusurlu olduğu, maddi ve manevi tazminat, nafaka, velayet, ev eşyalarının paylaşımı vb. gibi konularda çekişmenin yaşandığı bir dava türüdür. Çekişmeli boşanma davası, genel veya özel boşanma sebepleri olmak üzere iki kategorik sebebe dayanılarak açılabilir.
 
@@ -154,8 +153,7 @@ Zorunlu olmamakla birlikte; eşler, anlaşmalı boşanma davasında mal rejimini
 
 Eşler, mal rejiminin tasfiyesine dair birbirlerinden herhangi bir talepte bulunmayacaksa, anlaşmalı boşanma protokolüne şu ibarelerin kısaca yazılması gerekmektedir:
 
-"*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
-
+> "*Tarafların mal rejiminin tasfiyesinden kaynaklanan katılma, değer artış payı veya katkı payı alacağı talepleri yoktur.*"
 
 Eşler, boşanma protokolü ile evlilik içinde edinilmiş malları diledikleri gibi aralarında paylaşma hakkına sahiptir. Örneğin, evlilik içerisinde edinilmiş 5 evi bulunan erkek eşe ait 3 evin kadın eşe bırakılması, 2 evin de erkek eşte kalması yönünde protokol yapılabilir.
 
@@ -195,13 +193,11 @@ Anlaşmalı olarak boşanmak isteyen eşlerin boşanmanın mali sonuçları ile 
 
 Hakim tarafların ve çocuğun menfaatini göz önünde tutarak anlaşmalı boşanma protokolünde gerekli gördüğü değişiklikleri tarafların onayını alarak yapabilir. Hakim, boşanma protokolünde değişiklik yapmak istiyorsa, taraflara değişiklik yapma önerisinde bulunmalıdır, taraflar öneriyi kabul ettiklerinde hakim anlaşmalı boşanma kararı vermelidir. Hakimin önerisi taraflarca kabul edilmediği takdirde davaya çekişmeli boşanma davası olarak devam edilmelidir:
 
-**Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
-
+> **Hâkim tarafların ve çocukların menfaatlerini göz önünde tutarak anlaşmada gerekli gördüğü değişikliği yapabilir ise de bu durumda yapılacak iş, taraflara bir öneride bulunmak, öneri kabul edildiği takdirde buna göre karar vermek, kabul edilmediği ve taraflarca anlaşmaya varılarak mahkemenin de uygun bulacağı yeni bir düzenleme de yapılmadığı taktirde, davanın Türk Medeni Kanununun 166/1. maddesi uyarınca çekişmeli boşanma davası olarak sürdürülüp sonucu uyarınca karar vermekten ibarettir. Tarafların boşanmanın mali sonuçları ve çocukların durumu hakkındaki düzenlemelerden birinde dahi anlaşmaya varmamış olmaları, Türk Medeni Kanunu'nun 166/3. maddesi uyarınca boşanma kararı vermeye engeldir.** (Hukuk Genel Kurulu         2017/2650 E.  ,  2019/485 K.)
 
 Eşlerin hazırladığı anlaşmalı boşanma protokolünü mahkemeye sunmalarından sonra anlaşmanın özgür iradelerine dayandığını hakim huzurunda bizzat açıklamaları gereklidir. Hakim tarafları dinler ve boşanma protokolünün tarafların özgür iradelerine uygun olduğunu görürse, protokol içeriğine müdahale edilecek bir husus da yoksa, anlaşmalı boşanma kararı verir. Tarafların özgür iradelerine dayanmayan zor ve baskı kullanılarak hazırlanan protokoller hukuka aykırı olup hukuken hiçbir sonuç doğurmazlar:
 
-**Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
-
+> **Davacı kadının anlaşmalı boşanma davası yargılamasında boşanmak istememesine rağmen davalı erkeğin, ortak çocukları ve davacı kadını korkutacak şekilde tehdit ettiği, hem kendisi hem de kızının can güvenliği, ölüm tehdidi ve korkusu ile davalı erkeğin istediği şekilde ve şartlarda anlaşmalı boşanmayı kabul etmek zorunda kaldığı, kadının ailesinin yanına dönünce suç duyurusunda bulunduğu ve Amasra Asliye Ceza Mahkemesinin 2022/97 E. sayılı dosyası ile erkeğin “tehdit" suçunun gerçekleştirdiğinin sabit olması nedeniyle davalı erkeğin cezalandırılmasına karar verildiği, taraflar arasındaki gerçekleşen anlaşmalı boşanma davasında davacı kadının iradesinin serbestçe açıklanmadığının ispat edildiği, davacı kadın için yargılamanın iadesi şartlarının oluştuğu anlaşılmıştır. O halde davacının iradesinin sakatlanması nedeniyle yargılamanın iadesi talebinin kabulü ile davanın esası hakkında yeniden yargılama yapılıp sonucu uyarınca karar verilmesi gerekirken yazılı şekilde hüküm tesisi yerinde olmadığından, kararın bozulmasına karar verilmesi gerekmiştir.** (Yargıtay 2. Hukuk Dairesi     2023/8763 E.  ,  2024/2370 K.).
 
 Özetle, Yargıtaya uygulamasına göre, anlaşmalı boşanma protokolü çerçevesinde boşanmaya karar verilebilmesi için şu şartların gerçekleşmesi gerekir:
 
@@ -234,8 +230,7 @@ Tarafların müşterek çocuğu Alican'ın (TC Kimlik No:....) velayeti davacı 
 
 Müşterek çocuk velayet kendisine verilen davacı Ayşe Demir'le birlikte yaşayacaktır. Müşterek çocuk ile davalı baba arasında kişisel ilişki şu şekilde tesis edilecektir:
 
-*Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
-
+> *Velayeti davacı anneye verilen çocuk ile davalı baba arasında her ayın 1. ve 3. Cumartesi günü sabah saat 10.00'dan pazar günü sabah saat 17.00'a kadar, dini bayramların 2.günü saat sabah 10.00'dan 3.günü sabah saat 17.00 a kadar, 1 Temmuz sabah saat 10.00'dan 15 Temmuz saat 15.00'e kadar baba ile yatılı kalacak şekilde şahsi ilişki tesisi konusunda taraflarca anlaşmaya varılmıştır.*
 
 **5. Müşterek Çocuğun Giderleri**
 

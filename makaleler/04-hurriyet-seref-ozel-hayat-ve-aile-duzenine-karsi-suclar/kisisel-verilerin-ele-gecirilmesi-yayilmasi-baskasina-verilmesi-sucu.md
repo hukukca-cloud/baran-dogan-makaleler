@@ -26,8 +26,7 @@ Kişisel verileri hukuka aykırı olarak verme veya ele geçirme suçu; kişinin
 
 5237 sayılı TCK'nın 136. maddesinde "Verileri Hukuka Aykırı Olarak Verme veya Ele Geçirme" başlığıyla düzenlenen suçun madde metni şu şekildedir :
 
-**Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır (TCK m.136/1).**
-
+> **Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır (TCK m.136/1).**
 
 Kişisel verileri hukuka aykırı olarak verme veya ele geçirme suçu, seçimlik hareketli bir suç olarak düzenlenmiştir. Bu nedenle, aşağıdaki üç seçimlik hareketten herhangi birinin hukuka aykırı bir şekilde yapılmasıyla failin cezalandırılması gerekir:
 

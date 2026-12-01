@@ -24,14 +24,11 @@ Taksir sonucu casusluk fiillerinin işlenmesi suçunun cezası nedir? TCK 338. m
 
 **Taksir sonucu casusluk fiillerinin işlenmesi suçu**, 5237 sayılı TCK'nın 338. maddesinde "Devlet Sırlarına Karşı Suçlar ve Casusluk" bölümünde şu şekilde düzenlenmiştir:
 
-Taksir Sonucu Casusluk Fiillerinin İşlenmesi
+> Taksir Sonucu Casusluk Fiillerinin İşlenmesi
 
+> Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
 
-Madde 338 - (1) Bu bölümde tanımlanan suçların işlenmesi, ilgili kişilerin dikkat ve özen yükümlülüğüne aykırı davranmaları sonucu mümkün olmuş veya kolaylaşmış ise, taksirle davranan faile altı aydan üç yıla kadar hapis cezası verilir.
-
-
-(2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
-
+> (2) Fiil, savaş sırasında işlenmiş veya Devletin savaş hazırlıklarını veya savaş etkinliğini veya askerî hareketlerini tehlikeyle karşı karşıya bırakmış ise, taksirle davranan faile üç yıldan sekiz yıla kadar hapis cezası verilir.
 
 ## Taksir Sonucu Casusluk Fiillerinin İşlenmesi Suçunun Unsurları
 

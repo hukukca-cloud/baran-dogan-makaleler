@@ -32,48 +32,46 @@ lisans: Yazarın izniyle, atıflı ve ticari olmayan kullanım (bkz. IZIN.md)
 
 **İnsanlığa karşı suçlar**, 5237 sayılı TCK'nın 77. maddesinde şu şekilde düzenlenmiştir:
 
-İnsanlığa karşı suçlar
-
-Madde 77- (1) Aşağıdaki fiillerin, siyasal, felsefi, ırki veya dini saiklerle toplumun bir kesimine karşı bir plan
-doğrultusunda sistemli olarak işlenmesi, insanlığa karşı suç oluşturur:
-
-a) Kasten öldürme.
-
-b) Kasten yaralama.
-
-c) İşkence, eziyet veya köleleştirme.
-
-d) Kişi hürriyetinden yoksun kılma.
-
-e) Bilimsel deneylere tabi kılma.
-
-f) Cinsel saldırıda bulunma, çocukların cinsel istismarı.
-
-g) Zorla hamile bırakma.
-
-h) Zorla fuhşa sevketme.
-
-(2) Birinci fıkranın (a) bendindeki fiilin işlenmesi halinde, fail hakkında ağırlaştırılmış müebbet hapis cezasına; diğer
-bentlerde tanımlanan fiillerin işlenmesi halinde ise, sekiz yıldan az olmamak üzere hapis cezasına hükmolunur. Ancak,
-birinci fıkranın (a) ve (b) bentleri kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen
-mağdur sayısınca gerçek içtima hükümleri uygulanır.
-
-(3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(4) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> İnsanlığa karşı suçlar
+>
+> Madde 77- (1) Aşağıdaki fiillerin, siyasal, felsefi, ırki veya dini saiklerle toplumun bir kesimine karşı bir plan
+> doğrultusunda sistemli olarak işlenmesi, insanlığa karşı suç oluşturur:
+>
+> a) Kasten öldürme.
+>
+> b) Kasten yaralama.
+>
+> c) İşkence, eziyet veya köleleştirme.
+>
+> d) Kişi hürriyetinden yoksun kılma.
+>
+> e) Bilimsel deneylere tabi kılma.
+>
+> f) Cinsel saldırıda bulunma, çocukların cinsel istismarı.
+>
+> g) Zorla hamile bırakma.
+>
+> h) Zorla fuhşa sevketme.
+>
+> (2) Birinci fıkranın (a) bendindeki fiilin işlenmesi halinde, fail hakkında ağırlaştırılmış müebbet hapis cezasına; diğer
+> bentlerde tanımlanan fiillerin işlenmesi halinde ise, sekiz yıldan az olmamak üzere hapis cezasına hükmolunur. Ancak,
+> birinci fıkranın (a) ve (b) bentleri kapsamında işlenen kasten öldürme ve kasten yaralama suçları açısından, belirlenen
+> mağdur sayısınca gerçek içtima hükümleri uygulanır.
+>
+> (3) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (4) Bu suçlardan dolayı zamanaşımı işlemez.
 
 5237 sayılı TCK'da insanlığa karşı işlenen suçların örgütlü işlenmesi halinde aşağıdaki şekilde cezalandırılacağı kabul edilmiştir:
 
-Örgüt
-
-Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
-onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
-
-(2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
-
-(3) Bu suçlardan dolayı zamanaşımı işlemez.
-
+> Örgüt
+>
+> Madde 78- (1) Yukarıdaki maddelerde yazılı suçları işlemek maksadıyla örgüt kuran veya yöneten kişi, on yıldan
+> onbeş yıla kadar hapis cezası ile cezalandırılır. Bu örgütlere üye olanlara beş yıldan on yıla kadar hapis cezası verilir.
+>
+> (2) Bu suçlardan dolayı tüzel kişiler hakkında da güvenlik tedbirine hükmolunur.
+>
+> (3) Bu suçlardan dolayı zamanaşımı işlemez.
 
 ## Uluslararası Ceza Hukukunda İnsanlığa Karşı Suçlar
 

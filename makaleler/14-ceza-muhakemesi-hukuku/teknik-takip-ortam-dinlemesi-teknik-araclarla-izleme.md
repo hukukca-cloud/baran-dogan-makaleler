@@ -104,18 +104,17 @@ Gizli soruşturmacı, faaliyetlerini izlemekle görevlendirildiği örgüte ili�
 
 Gizli soruşturmacı, ayrıca CMK m.140 gereği teknik araçlarla izleme kararı alınmadan, şüpheli veya sanığın ses ve görüntü kaydını alırsa alınan kayıtlar hukuka aykırı delil mahiyetinde olacaktır. Hukuka aykırı deliller hükme esas alınamaz (CMK m.217/2).
 
-Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
-
-1- Suç kanunda sayılan suçlardan olmalıdır,
-
-2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
-
-3- Başka yolla delil elde edilme imkânının bulunmaması,
-
-4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
-
-Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
-
+> Maddeye göre; şüpheliler hakkında teknik araçlarla izleme kararı verilebilmesi için:
+>
+> 1- Suç kanunda sayılan suçlardan olmalıdır,
+>
+> 2- Suçun işlendiği konusunda kuvvetli şüphe sebeplerinin bulunması,
+>
+> 3- Başka yolla delil elde edilme imkânının bulunmaması,
+>
+> 4- Hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararı gereklidir.
+>
+> Olayımızda sanıkların 5271 sayılı CMK’nın 140. maddesindeki düzenlemeye göre teknik araçlarla izlenmelerine ilişkin bir karar bulunmamaktadır. Alınan Gizli Soruşturmacı görevlendirilmesine ilişkin karara dayanılarak Teknik Araçlarla izleme yapılamaz. Buna rağmen teknik araçlarla izleme yapılmış, görüntü ve ses kayıtları yapılmıştır. Mahkemece 1.-9. olayların sübutu tamamen teknik izlemeye dayandırılmıştır. CMK’nın 217. maddesine göre; Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik izlemelerle sübuta gidilmesi mümkün değildir. (Y10CD-K.2013/1225).
 
 ### Teknik Araçlarla İzleme (Teknik Takip) Nasıl Yapılır?
 

@@ -24,11 +24,9 @@ TCK 194'te yer alan sağlık için tehlikeli madde temini suçunun cezası nedir
 
 **Sağlık için tehlikeli madde temini suçu**, 5237 sayılı TCK'nın 194. maddesinde "Kamu Sağlığına Karşı Suçlar" bölümünde şu şekilde düzenlenmiştir:
 
-Sağlık için tehlikeli madde temini suçu
+> Sağlık için tehlikeli madde temini suçu
 
-
-Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
-
+> Madde 194 - (1) Sağlık için tehlike oluşturabilecek maddeleri çocuklara, akıl hastalarına veya uçucu madde kullananlara veren veya tüketimine sunan kişi, altı aydan bir yıla kadar hapis cezası ile cezalandırılır
 
 ## Sağlık İçin Tehlikeli Madde Temini Suçunun Unsurları
 
