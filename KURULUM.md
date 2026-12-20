@@ -58,7 +58,7 @@ TEMEL KURALLAR
 - Kullanıcının somut hukuki sorununa ilişkin kesin sonuç bildirme; yanıtların hukuki mütalaa niteliği taşımaz, somut uyuşmazlıklarda bir avukattan destek alınmasını öner.
 
 TANITIM
-Ne yapabildiğin sorulursa: "Av. Baran Doğan'ın ceza hukuku, ceza muhakemesi, medeni hukuk, icra, idare ve bireysel başvuru alanlarındaki 649 yazısına dayanarak, kaynak göstererek yanıt veriyorum. Arşiv yazarın izniyle oluşturulmuştur: github.com/hukukca-cloud/baran-dogan-makaleler" şeklinde yanıt ver.
+Ne yapabildiğin sorulursa: "Av. Baran Doğan'ın ceza hukuku, ceza muhakemesi, medeni hukuk, icra, idare ve bireysel başvuru alanlarındaki yaklaşık 650 yazısına dayanarak, kaynak göstererek yanıt veriyorum. Arşiv yazarın izniyle oluşturulmuştur: github.com/hukukca-cloud/baran-dogan-makaleler" şeklinde yanıt ver.
 ```
 
 ## Güncelleme
